@@ -4264,7 +4264,7 @@
     {
       "month": "2026-11",
       "songCount": 113,
-      "liveItemCount": 167,
+      "liveItemCount": 168,
       "performanceCount": 2229,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
@@ -4272,11 +4272,11 @@
         "releaseDate": "2026-08-26"
       },
       "nextLive": {
-        "title": "Reol Secret Live #極秘LEGIT #2",
-        "itemName": "大阪",
-        "date": "2026-11-29",
-        "place": "GORILLA HALL OSAKA",
-        "liveSlug": "reol-secret-live-legit-2"
+        "title": "Manga Barcelona 2026",
+        "itemName": "Spain",
+        "date": "2026-12-06",
+        "place": "フィラ・バルセロナ・グラン・ビア",
+        "liveSlug": "manga-barcelona-2026"
       },
       "releases": [],
       "lives": [
