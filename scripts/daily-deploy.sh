@@ -1,6 +1,6 @@
 #!/bin/zsh
-# 毎日の自動デプロイの入口(plan/47)。中身は scripts/daily-deploy.ts。
-#   scripts/daily-deploy.sh install    launchd に登録(1時間ごとに起こす。その日まだなら1回だけデプロイ)
+# 自動デプロイの入口(plan/47)。中身は scripts/daily-deploy.ts。
+#   scripts/daily-deploy.sh install    launchd に登録(1時間ごとに起こし、その時間にまだなら1回デプロイ)
 #   scripts/daily-deploy.sh uninstall  launchd から外す
 #   scripts/daily-deploy.sh check      条件と GitHub への接続だけ確かめる(デプロイしない)
 #   scripts/daily-deploy.sh            launchd から呼ばれる本体

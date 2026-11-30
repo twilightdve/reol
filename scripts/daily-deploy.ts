@@ -1,7 +1,7 @@
-// 毎日の自動デプロイ(plan/47)。launchd が1時間ごとに起こし、その日まだなら1回だけ動く。
+// 自動デプロイ(plan/47)。launchd が1時間ごとに起こし、その時間(日本時間)にまだなら1回だけ動く(2026-12-01 から1時間ごと)。
 //
 // 出すのは「最後に手動でデプロイした版」だけ(2026-10-18 ユーザー決定)。コードの公開は今までどおり頼まれた時だけで、
-// 毎日変わるのは表示回数(GA4)・シートのデータ・予約公開の反映だけ。
+// 自動で変わるのは表示回数(GA4)・シートのデータ・予約公開の反映だけ。
 // - main の HEAD が、最後にデプロイした版(.deploy-local/deployed-commit。npm run deploy の後に書く)と違えば出さない。
 // - 作業中のコピーには触らない(git fetch・merge・checkout はしない)。条件がそろわない時は出さずに次の機会を待つ。
 // - 重い処理(gatsby develop・build・jest・playwright)が動いている時は出さない(メモリ不足で PC が落ちたことがある)。
@@ -14,11 +14,10 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
 
 const STATE_DIR = ".deploy-local";
 const DEPLOYED_COMMIT = `${STATE_DIR}/deployed-commit`;
-const LAST_RUN = `${STATE_DIR}/last-run`; // デプロイを試みた日(成功・失敗とも。同じ日に2回は試みない)
+const LAST_RUN = `${STATE_DIR}/last-run`; // デプロイを試みた時間 YYYY-MM-DDTHH(日本時間。成功・失敗とも。同じ時間に2回は試みない)
 const LAST_SKIP_NOTICE = `${STATE_DIR}/last-skip-notice`; // 出せなかったことを知らせた日(1日1回まで)
 const PAGEVIEWS_FILE = ".analytics-local/article-pageviews.json";
-const EARLIEST_HOUR = 4; // 日本時間でこの時刻より前は動かない
-const SKIP_NOTICE_HOUR = 21; // この時刻を過ぎても出せていなければ知らせる
+const SKIP_NOTICE_HOUR = 21; // この時刻を過ぎてもその日1回も出せていなければ知らせる
 const TIMEOUT_MS = 40 * 60 * 1000;
 // ビルドのたびに書き直される物。check-deploy-ready.ts と揃える(ogimage.png が無いと、手でデプロイした後ずっと止まっていた)
 const GENERATED_PATHS = ["static/data", "static/relive/generated", "static/og", "static/ogimage.png"];
@@ -27,6 +26,7 @@ const check = process.argv.includes("--check");
 const jst = new Date(Date.now() + 9 * 60 * 60 * 1000);
 const today = jst.toISOString().slice(0, 10);
 const hour = jst.getUTCHours();
+const slot = jst.toISOString().slice(0, 13); // この時間の枠(YYYY-MM-DDTHH)
 
 const log = (msg: string) => console.log(`[${new Date().toISOString()}] ${msg}`);
 const read = (file: string) => (existsSync(file) ? readFileSync(file, "utf8").trim() : "");
@@ -81,26 +81,25 @@ const runDeploy = () =>
 
 const main = async () => {
   if (check) {
-    log(`確認: 今日 ${today} ${hour}時 / 最後に試みた日 ${read(LAST_RUN) || "なし"}`);
+    log(`確認: いま ${slot}時 / 最後に試みた時間 ${read(LAST_RUN) || "なし"}`);
     log(`確認: 出せない理由 ${blocker() ?? "なし(出せる)"}`);
     log(`確認: GitHub への接続 ${sh("git ls-remote origin refs/heads/gh-pages").slice(0, 12)}…`);
     log(`確認: GA の認証ファイル ${existsSync(`${process.env.HOME}/.config/gcloud/application_default_credentials.json`) ? "あり" : "なし"}`);
     return;
   }
-  if (read(LAST_RUN) === today) return;
-  if (hour < EARLIEST_HOUR) return;
+  if (read(LAST_RUN) === slot) return;
 
   const reason = blocker();
   if (reason) {
     log(`出しません: ${reason}`);
-    if (hour >= SKIP_NOTICE_HOUR && read(LAST_SKIP_NOTICE) !== today) {
+    if (hour >= SKIP_NOTICE_HOUR && !read(LAST_RUN).startsWith(today) && read(LAST_SKIP_NOTICE) !== today) {
       write(LAST_SKIP_NOTICE, today);
       notify(`今日の自動デプロイはできませんでした: ${reason}`);
     }
     return;
   }
 
-  write(LAST_RUN, today);
+  write(LAST_RUN, slot);
   notify("自動デプロイを始めます(10分ほど)。終わるまで開発サーバーを起動しないでください");
   const started = Date.now();
   const code = await runDeploy();
