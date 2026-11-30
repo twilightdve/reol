@@ -185,12 +185,12 @@
       "venueName": "横浜アリーナ",
       "venueId": "venue_横浜アリ_ナ",
       "type": "event",
-      "songCount": 0,
+      "songCount": 7,
       "playablePolicySummary": {
-        "required": 0,
+        "required": 6,
         "special": 0,
         "medley": 0,
-        "cover": 0,
+        "cover": 1,
         "se": 0,
         "unknown": 0
       }

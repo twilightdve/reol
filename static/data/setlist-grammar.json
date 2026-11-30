@@ -294,8 +294,8 @@
       "from": "切っ先(Edge)",
       "to": "SCORPION",
       "count": 3,
-      "total": 16,
-      "rate": 0.1875,
+      "total": 17,
+      "rate": 0.17647058823529413,
       "sources": [
         {
           "liveTitle": "超音楽祭 in ニコニコ超会議2024",
@@ -448,8 +448,8 @@
       "from": "第六感",
       "to": "煽げや尊し(Agitate)",
       "count": 3,
-      "total": 41,
-      "rate": 0.07317073170731707,
+      "total": 42,
+      "rate": 0.07142857142857142,
       "sources": [
         {
           "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
@@ -472,8 +472,8 @@
       "from": "第六感",
       "to": "No title",
       "count": 3,
-      "total": 41,
-      "rate": 0.07317073170731707,
+      "total": 42,
+      "rate": 0.07142857142857142,
       "sources": [
         {
           "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
@@ -880,6 +880,27 @@
       ]
     },
     {
+      "name": "RE RESCUE",
+      "count": 3,
+      "sources": [
+        {
+          "liveTitle": "Reol Oneman Live 2025 カルチュア・カリキュラム",
+          "liveSlug": "reol-oneman-live-2025",
+          "date": "2025-01-19"
+        },
+        {
+          "liveTitle": "Dios対バンツアー2025「脱構築β with」福岡UNITEDLAB",
+          "liveSlug": "dios2025-withunitedlab",
+          "date": "2025-02-16"
+        },
+        {
+          "liveTitle": "東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino",
+          "liveSlug": "presents-animax-musix-2026-supported-by-lemino",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
       "name": "うつくしじごく (Utsukushi Jigoku)",
       "count": 3,
       "sources": [
@@ -961,22 +982,6 @@
           "liveTitle": "Reol Oneman Live 'No title' in SHANGHAI",
           "liveSlug": "reol-oneman-live-no-title-in-shanghai",
           "date": "2025-08-17"
-        }
-      ]
-    },
-    {
-      "name": "RE RESCUE",
-      "count": 2,
-      "sources": [
-        {
-          "liveTitle": "Reol Oneman Live 2025 カルチュア・カリキュラム",
-          "liveSlug": "reol-oneman-live-2025",
-          "date": "2025-01-19"
-        },
-        {
-          "liveTitle": "Dios対バンツアー2025「脱構築β with」福岡UNITEDLAB",
-          "liveSlug": "dios2025-withunitedlab",
-          "date": "2025-02-16"
         }
       ]
     },
@@ -1545,9 +1550,9 @@
       "releaseDate": "2026-01-21",
       "songCount": 6,
       "playedSongCount": 5,
-      "totalPlays": 130,
+      "totalPlays": 132,
       "firstPlayedDate": "2025-11-09",
-      "lastPlayedDate": "2026-08-01",
+      "lastPlayedDate": "2026-11-20",
       "coverageRate": 0.833
     },
     {
@@ -1569,9 +1574,9 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 93,
+      "totalPlays": 94,
       "firstPlayedDate": "2020-08-16",
-      "lastPlayedDate": "2026-08-01",
+      "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
     },
     {
@@ -1725,9 +1730,9 @@
       "releaseDate": "2024-10-06",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 37,
+      "totalPlays": 38,
       "firstPlayedDate": "2024-08-17",
-      "lastPlayedDate": "2026-07-26",
+      "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
     },
     {
@@ -1737,9 +1742,9 @@
       "releaseDate": "2023-07-07",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 34,
+      "totalPlays": 35,
       "firstPlayedDate": "2023-07-22",
-      "lastPlayedDate": "2025-12-06",
+      "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
     },
     {
@@ -1845,9 +1850,9 @@
       "releaseDate": "2020-11-04",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 9,
+      "totalPlays": 10,
       "firstPlayedDate": "2020-11-07",
-      "lastPlayedDate": "2025-02-16",
+      "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
     },
     {

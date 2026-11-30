@@ -5840,6 +5840,12 @@
         "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
         "discographyReportName": "＜インタビュー＞Reol×ぬゆり「 No title - Seaside Remix」の邂逅は必然だった？　原点の再解釈、その背景にある想いとは",
         "discographyReportUrl": "https://www.billboard-japan.com/special/detail/3629"
+      },
+      {
+        "discographyRepoUuid": "01a22693-b304-7136-b2fc-8326fbbebcff",
+        "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
+        "discographyReportName": "No title - Seaside Remix｜新たなフェーズと原点の再解釈",
+        "discographyReportUrl": "https://www.thefirsttimes.jp/interview/0000171728/"
       }
     ],
     "posts": [
@@ -8900,6 +8906,12 @@
         "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
         "discographyReportName": "Reol「文明EP」インタビュー――いままでのReolを上書きするために",
         "discographyReportUrl": "https://e.usen.com/archive/sub-archive/24359.html"
+      },
+      {
+        "discographyRepoUuid": "01a21eab-ef5c-78ae-a084-f3aa4338f7f1",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyReportName": "Reol『文明EP』レビュー",
+        "discographyReportUrl": "https://mikiki.tokyo.jp/articles/-/21311"
       }
     ],
     "posts": [
@@ -9294,6 +9306,12 @@
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "discographyReportName": "TeddyLoid×Reol×Giga 日本人としてのオリジナリティーの必要性",
         "discographyReportUrl": "https://www.cinra.net/article/interview-201811-teddyloid"
+      },
+      {
+        "discographyRepoUuid": "01a22884-3190-761b-a356-855fa5023563",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyReportName": "【インタビュー】Reol　月刊ローチケ11月15日号",
+        "discographyReportUrl": "https://l-tike.com/concert/feature/reol/18111500/"
       }
     ],
     "posts": [
@@ -10088,7 +10106,14 @@
     "xfdUrl": "https://youtu.be/94Dt0qVPAAM",
     "themeColorPrimary": "#FC3049",
     "themeColorSecondary": "#521421",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a228c8-718d-76d9-86cd-42c195908e25",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyReportName": "ReolがHAL東京で特別講義！楽曲・映像制作の秘密を明かす",
+        "discographyReportUrl": "https://prtimes.jp/main/html/rd/p/000000145.000011137.html"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8283-59bf-70cc-959e-c5bbfb7268d4",
@@ -10244,6 +10269,18 @@
         "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
         "discographyReportName": "Reolが壊したい虚構や虚像とは何なのか。6月に開催されるワンマンライブ「刮目相待」を控える彼女に、作品やライブへの思いを聞いた。",
         "discographyReportUrl": "https://www.diskgarage.com/digaonline/interview/83185"
+      },
+      {
+        "discographyRepoUuid": "01a228c8-7188-7750-b940-16aec2644dbc",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyReportName": "【インタビュー】Reol",
+        "discographyReportUrl": "https://l-tike.com/concert/feature/reol/18041600/"
+      },
+      {
+        "discographyRepoUuid": "01a228c8-7189-718a-9d0d-c6cdf8a03153",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyReportName": "Reolが語る“音楽を続けていく”という強い思い「辛くても曲を書き続けたことがプラスになっている」",
+        "discographyReportUrl": "https://realsound.jp/2018/04/post-180394.html"
       }
     ],
     "posts": [

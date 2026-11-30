@@ -3805,12 +3805,12 @@
       ],
       "newSongs": [
         {
-          "songName": "美辞目録 (Rhetoric Index)",
-          "slug": "rhetoric-index"
-        },
-        {
           "songName": "うつくしじごく (Utsukushi Jigoku)",
           "slug": "utsukushi-jigoku"
+        },
+        {
+          "songName": "美辞目録 (Rhetoric Index)",
+          "slug": "rhetoric-index"
         },
         {
           "songName": "おとめの肖像 (Portrait of Her)",
@@ -4265,7 +4265,7 @@
       "month": "2026-11",
       "songCount": 113,
       "liveItemCount": 168,
-      "performanceCount": 2229,
+      "performanceCount": 2236,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",

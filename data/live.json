@@ -266,7 +266,71 @@
         "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3247.6766833139773!2d139.61760477578017!3d35.512272072642276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185eda022dd1bd%3A0x2ed62e22af68ca17!2z5qiq5rWc44Ki44Oq44O844OK!5e0!3m2!1sja!2sjp!4v1743277674670!5m2!1sja!2sjp",
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
-        "setList": [],
+        "setList": [
+          {
+            "liveItemSongUuid": "01a21c10-1d4c-743b-bf8c-ad6794488bf8",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "切っ先(Edge)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a21c10-1d4d-79d3-ba71-1600e4dd7012",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "Q?",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a21c10-1d4e-7644-a143-f5bfff7679c1",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "うつくしじごく (Utsukushi Jigoku)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a21c10-1d4f-71f0-84cc-aa6e2f33bdae",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "God knows...",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a21c10-1d50-775d-8e06-96c423f182e2",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "DEAD CENTER feat. LiSA",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a21c10-1d51-7fe6-a108-229a73292f3e",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a21c10-1d52-7395-b614-f5b6d5902dfe",
+            "liveItemUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+            "liveItemSongName": "RE RESCUE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+            "matchSource": "sheet"
+          }
+        ],
         "posts": []
       }
     ],
@@ -7892,6 +7956,12 @@
         "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
         "liveReportName": "須田景凪 presents “MINGLE -三面鏡-” セットリスト（公式スマートリンク）",
         "liveReportUrl": "https://keinasuda.lnk.to/20250726_MINGLE_Chevon_Reol"
+      },
+      {
+        "liveReportUuid": "01a22c61-9067-7394-b169-e41404c6e0b4",
+        "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
+        "liveReportName": "須田景凪、Reol・Chevonを迎えた対バンイベント＜MINGLE -三面鏡-＞開催。リスペクトと愛が溢れた格別な一夜",
+        "liveReportUrl": "https://barks.jp/news/1004731/"
       }
     ]
   },
@@ -11691,6 +11761,12 @@
         "liveUuid": "019e8284-825f-70e6-a02e-a13ba8fa9c23",
         "liveReportName": "Reol ASIA TOUR “UNBOX” TAIPEI｜開催後レポート（RAKUZINE）",
         "liveReportUrl": "https://rakuzine.com/news/6754"
+      },
+      {
+        "liveReportUuid": "01a22d8c-d079-717c-a4c3-82f94af9608d",
+        "liveUuid": "019e8284-825f-70e6-a02e-a13ba8fa9c23",
+        "liveReportName": "Reol ASIA TOUR “UNBOX” TAIPEI｜開催後ライブレポート（MeMeOn）",
+        "liveReportUrl": "https://memeon-music.com/2024/03/16/reol-10/"
       }
     ]
   },
@@ -25421,6 +25497,18 @@
         "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
         "liveReportName": "Reol、“冥土に誘う”ツアー最終公演でファンと再び約束交わす",
         "liveReportUrl": "https://natalie.mu/music/news/310398"
+      },
+      {
+        "liveReportUuid": "01a21ee3-e4b4-7193-8a85-6e624c0251f5",
+        "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
+        "liveReportName": "Concert View: Reol Wraps Up Tour Finale at Zepp Tokyo and Readies to Embark to South Korea & China",
+        "liveReportUrl": "https://www.moshimoshi-nippon.jp/150322"
+      },
+      {
+        "liveReportUuid": "01a21ee3-e4b4-79b4-895e-5069c61e11af",
+        "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
+        "liveReportName": "ReolのジャパンツアーファイナルをZepp Tokyoで観た!",
+        "liveReportUrl": "https://rockinon.com/blog/japan/182055"
       }
     ]
   },
@@ -25978,6 +26066,12 @@
         "liveUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
         "liveReportName": "Reolが壊したい虚構や虚像とは何なのか。6月に開催されるワンマンライブ「刮目相待」を控える彼女に、作品やライブへの思いを聞いた。",
         "liveReportUrl": "https://www.diskgarage.com/digaonline/interview/83185/2"
+      },
+      {
+        "liveReportUuid": "01a228c8-718a-7072-97fb-269a41482954",
+        "liveUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
+        "liveReportName": "Reolの進化は止まらない。新しい門出を祝うワンマンライブ",
+        "liveReportUrl": "https://music.fanplus.co.jp/liveReport/20180611988057514"
       }
     ]
   },
@@ -26083,6 +26177,12 @@
         "liveUuid": "019e8284-7196-75bd-8b5d-ddadb0486814",
         "liveReportName": "LIVE REPORT | ビクターロック祭り2018 オフィシャルサイト",
         "liveReportUrl": "http://www.rockmatsuri.com/2018/roar/"
+      },
+      {
+        "liveReportUuid": "01a228c8-718c-7f14-aa8a-fba789392557",
+        "liveUuid": "019e8284-7196-75bd-8b5d-ddadb0486814",
+        "liveReportName": "「ビクターロック祭り2018」ライブレポート PART2",
+        "liveReportUrl": "https://e.usen.com/archive/sub-archive/20781.html"
       }
     ]
   },
@@ -27567,6 +27667,12 @@
         "liveUuid": "019e8284-7017-73c9-b0e6-5b6e10dc165d",
         "liveReportName": "「世界中を虜にしたい」REOL、大盛況のワンマンで目標宣言",
         "liveReportUrl": "https://natalie.mu/music/news/223374"
+      },
+      {
+        "liveReportUuid": "01a22ce0-cb55-7e03-9c27-63a9c8f32c86",
+        "liveUuid": "019e8284-7017-73c9-b0e6-5b6e10dc165d",
+        "liveReportName": "REOL、世界水準センスを日本独自の音世界で奏でる最先端GIG",
+        "liveReportUrl": "https://music.fanplus.co.jp/liveReport/20170309491003dd6"
       }
     ]
   },
