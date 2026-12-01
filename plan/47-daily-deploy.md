@@ -40,6 +40,14 @@ main に未デプロイの変更がある日は出さない(手動でデプロ�
 - 出す版の決め方(最後に手動でデプロイした版だけ)・出さない条件・40分の打ち切りは変えない。1回10〜14分なので、次の時間と重ならない。
 - 1時間ごとに約12分ビルドが走り、gh-pages に1時間ごとにコミットが増える。始める時の通知も1時間ごとに出る。
 
+## 2b. 消す時に止まらないようにする(2026-12-02)
+
+ユーザー「ENOTEMPTY で失敗する原因を調べて」→「再試行を入れて」。
+
+- 自動デプロイが 2026-11-27 4時・12-01 19時・12-02 1時に、ビルドの最初(prebuild の gatsby clean)で `ENOTEMPTY: directory not empty, rmdir`(public/quiz・.cache)で止まっていた。次の時間には出ている。
+- gatsby clean は fs.rm を1回だけ呼ぶ。消している間に別のプロセスが同じフォルダへ書くと、最後のフォルダが空にならずに止まる。ビルド中、作ったばかりの public・.cache のフォルダのほとんどに .DS_Store が書かれていた(Finder が付ける com.apple.FinderInfo つき。書いているのが Finder かは未確認)。
+- `scripts/clean.mjs` を足し、predevelop・prebuild・clean の gatsby clean を置き換えた。消すものは gatsby clean と同じ(.cache・public・node_modules/.cache の babel-loader と terser-webpack-plugin)。ENOTEMPTY・EBUSY・EPERM なら 0.5秒×回数 待って全体を消し直す(10回まで。待つのは合わせて最大約23秒)。それでも消せなければ今までどおり失敗する。
+
 ## 3. 注意
 
 - Mac の電源が切れている日は動かない。寝ていた時は、起きた時(作業を始めた時)に動く。
