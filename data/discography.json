@@ -9582,6 +9582,12 @@
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "discographyReportName": "【インタビュー】Reol　月刊ローチケ11月15日号",
         "discographyReportUrl": "https://l-tike.com/concert/feature/reol/18111500/"
+      },
+      {
+        "discographyRepoUuid": "01a230fe-8f81-7a01-8b01-000000000001",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyReportName": "事実上｜王道J-POPへの照準と作品・アートワークの表現設計",
+        "discographyReportUrl": "https://realsound.jp/2018/10/post-270362.html"
       }
     ],
     "posts": [
@@ -10268,7 +10274,14 @@
     "xfdUrl": "https://youtu.be/PW6QxMCqpc0",
     "themeColorPrimary": "#013186",
     "themeColorSecondary": "#0189F5",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a2313e-3fee-71e8-9b4a-b932f81d9e2c",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyReportName": "SAIREN｜HAL東京特別講義で語られた実写MVの制作過程",
+        "discographyReportUrl": "https://prtimes.jp/main/html/rd/p/000000145.000011137.html"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8283-60f2-755f-bbad-eb4a9f0d78e5",
@@ -10382,6 +10395,12 @@
         "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
         "discographyReportName": "ReolがHAL東京で特別講義！楽曲・映像制作の秘密を明かす",
         "discographyReportUrl": "https://prtimes.jp/main/html/rd/p/000000145.000011137.html"
+      },
+      {
+        "discographyRepoUuid": "01a2313e-3fee-780e-b629-c12f7ea67a45",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyReportName": "Reolが歌うHALのための「サイサキ」",
+        "discographyReportUrl": "https://utaten.com/specialArticle/index/2772"
       }
     ],
     "posts": [
@@ -10952,7 +10971,14 @@
     "xfdUrl": "https://youtu.be/qSyHAAvbBYs",
     "themeColorPrimary": "#313B5E",
     "themeColorSecondary": "#AFC6E8",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a2313e-3fee-70f9-9193-c7af374db523",
+        "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
+        "discographyReportName": "平面鏡｜冷めた感覚と寒色系サウンドの制作意図",
+        "discographyReportUrl": "https://realsound.jp/2018/04/post-180394.html"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8283-416e-7f77-b270-47c0753cd4ca",
@@ -11257,6 +11283,12 @@
         "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
         "discographyReportName": "ネット・シーンとCDリスナーを繋げたい―ニコ動発の3人組REOL、とことんエッジーなダンス・ポップ揃う初作『Σ』を語る",
         "discographyReportUrl": "https://mikiki.tokyo.jp/articles/-/12560?page=2"
+      },
+      {
+        "discographyRepoUuid": "01a231b9-5f21-7317-bdcc-31eab117b6c7",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyReportName": "REOLが語る、“異質”のクリエイター3人がタッグ組んだ理由「精神的な部分で共鳴できる」",
+        "discographyReportUrl": "https://realsound.jp/2016/10/post-9941.html"
       }
     ],
     "posts": [
