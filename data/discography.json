@@ -7430,6 +7430,12 @@
         "discographyUuid": "019e8282-6cae-7c1e-b86a-3ce6f91ae023",
         "discographyReportName": "Reol x HA-XC90Tスペシャル・インタビュー",
         "discographyReportUrl": "https://www.victor.jp/headphones/column/drawyoursounds/vol-31/"
+      },
+      {
+        "discographyRepoUuid": "01a23019-94bd-7d42-85ac-bad189e8033e",
+        "discographyUuid": "019e8282-6cae-7c1e-b86a-3ce6f91ae023",
+        "discographyReportName": "Q?｜ドラムンベースとコロナ禍の制作背景",
+        "discographyReportUrl": "https://www.thefirsttimes.jp/interview/0000057719/"
       }
     ],
     "posts": [
@@ -7527,7 +7533,14 @@
     "xfdUrl": "https://youtu.be/xmveCjFDS7k",
     "themeColorPrimary": "#414141",
     "themeColorSecondary": "#E4E2ED",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a23019-94be-707d-b575-7f9562832fa7",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyReportName": "第六感｜タイアップ発想とサウンド設計",
+        "discographyReportUrl": "https://www.thefirsttimes.jp/interview/0000057719/"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8283-b7b6-77af-8459-497b5a3251ea",
@@ -8673,7 +8686,7 @@
         "discographyRepoUuid": "019e8283-022a-7f54-9079-bd34b54fe1f9",
         "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
         "discographyReportName": "「いつか消えてしまう感情」を歌う、Reolの曲作りに迫る",
-        "discographyReportUrl": "https://meetia.net/interview/reol_interview/"
+        "discographyReportUrl": "https://web.archive.org/web/20260514101904/https://meetia.net/interview/reol_interview/"
       }
     ],
     "posts": [
@@ -9182,6 +9195,12 @@
         "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
         "discographyReportName": "Reol『文明EP』レビュー",
         "discographyReportUrl": "https://mikiki.tokyo.jp/articles/-/21311"
+      },
+      {
+        "discographyRepoUuid": "01a230ca-1601-7a01-8b01-000000000001",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyReportName": "文明EP｜作品構想と「ウテナ」の制作背景を語る月刊ローチケ取材",
+        "discographyReportUrl": "https://l-tike.com/concert/feature/reol/19051500/"
       }
     ],
     "posts": [
@@ -12163,7 +12182,14 @@
     "xfdUrl": "https://youtu.be/AwfhX1REZ50",
     "themeColorPrimary": "#6FA1CE",
     "themeColorSecondary": "#B78A61",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a23215-734f-7914-854c-cd88a15518e0",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyReportName": "動画デビューからわずか3年　海外でも話題の次世代ボーカリスト・れをる、最新作の中毒性とは",
+        "discographyReportUrl": "https://realsound.jp/2015/07/post-4051.html"
+      }
+    ],
     "posts": [],
     "songs": [
       {
@@ -12786,7 +12812,14 @@
     "xfdUrl": "https://youtu.be/5vebKoO__8A",
     "themeColorPrimary": "#6FA1CE",
     "themeColorSecondary": "#B78A61",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a2325c-3ef8-7591-bee8-43990f6264b7",
+        "discographyUuid": "019e8282-611c-7892-b3c0-d8335a952feb",
+        "discographyReportName": "動画デビューからわずか3年　海外でも話題の次世代ボーカリスト・れをる、最新作の中毒性とは",
+        "discographyReportUrl": "https://realsound.jp/2015/07/post-4051.html"
+      }
+    ],
     "posts": [],
     "songs": []
   },
@@ -12816,7 +12849,14 @@
     "xfdUrl": "https://youtu.be/WwX5E63wGF4",
     "themeColorPrimary": "#0E0D15",
     "themeColorSecondary": "#B7B18F",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a2325c-3ef9-7d50-b5f6-47ef1f1b6ed6",
+        "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
+        "discographyReportName": "動画デビューからわずか3年　海外でも話題の次世代ボーカリスト・れをる、最新作の中毒性とは",
+        "discographyReportUrl": "https://realsound.jp/2015/07/post-4051.html"
+      }
+    ],
     "posts": [],
     "songs": []
   },
