@@ -15,6 +15,8 @@ import SEO from "../components/SEO";
 import LazyComponent from "../components/modules/LazyComponent";
 import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
+import ReportLinks from "../components/index/live/ReportLinks";
+import { LiveReport } from "../types/live";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
 import { trackEvent } from "../utils/analytics";
 import { LangLink, useDict } from "../i18n/site/SiteLangContext";
@@ -43,7 +45,7 @@ export interface LiveTourPageContext {
   setlistShowCount: number;
   /** 演奏された曲。count は演奏された公演の数。多い順、同じ数なら最初に出てきた順 */
   songs: { name: string; slug: string | null; count: number }[];
-  reports: { liveReportUuid: string; liveReportName: string; liveReportUrl: string }[];
+  reports: LiveReport[];
   posts: { livePostUuid: string; livePostId: string; livePostHTML: string }[];
 }
 
@@ -266,22 +268,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
         {reports.length > 0 && (
           <section className="mb-10">
             <Kicker className="mb-4">LIVE REPORT</Kicker>
-            <ul className="list-disc space-y-1 pl-5 text-xs">
-              {reports.map((report) => (
-                <li key={report.liveReportUuid} className="leading-relaxed">
-                  <a
-                    href={report.liveReportUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => trackEvent("report_click", { category: "outbound", label: report.liveReportName })}
-                    className="inline-flex items-center gap-1 text-bx-ink transition-opacity hover:opacity-80"
-                  >
-                    {report.liveReportName}
-                    <GoLinkExternal className="h-3 w-3" />
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <ReportLinks reports={reports} />
           </section>
         )}
 
