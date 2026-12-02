@@ -2566,6 +2566,12 @@
         "discographyUuid": "019e8282-7af1-7f98-999d-09232d2ba3c3",
         "discographyReportName": "Reolがバンドメンバーと激しくセッション「SHINOBI」MV、作曲の堀江晶太がギターで参加",
         "discographyReportUrl": "https://natalie.mu/music/news/605856"
+      },
+      {
+        "discographyRepoUuid": "01a23557-36a7-7c13-a299-ece26dd79430",
+        "discographyUuid": "019e8282-7af1-7f98-999d-09232d2ba3c3",
+        "discographyReportName": "A conversation with Reol: It was really nostalgic to create SHINOBI",
+        "discographyReportUrl": "https://otakublend.com/a-conversation-with-reol-it-was-really-nostalgic-to-create-shinobi/"
       }
     ],
     "posts": [
@@ -2873,7 +2879,14 @@
     "xfdUrl": "https://youtu.be/h9r8cT25_3U",
     "themeColorPrimary": "#7AABB9",
     "themeColorSecondary": "#CFCFCF",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a2357c-78e7-7df2-92c4-9739187bed25",
+        "discographyUuid": "019e8282-7a2b-7261-a873-761451702a1c",
+        "discographyReportName": "「RE RESCUE」ミュージックビデオ公開｜Reol公式コメント",
+        "discographyReportUrl": "https://reol.jp/news/detail/386"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8284-58f5-722f-b693-3dccc9560a99",

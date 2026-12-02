@@ -73,9 +73,9 @@
       "displayName": "JフェスOFFICIAL｜COUNTDOWN JAPAN 26/27開催",
       "postedAt": "2026-11-25",
       "category": "その他",
-      "sourceType": "liveItem",
-      "sourceTitle": "COUNTDOWN JAPAN 26/27 - 幕張メッセ",
-      "sourceSlug": "/live/7b28ff0b8bcc/"
+      "sourceType": "live",
+      "sourceTitle": "COUNTDOWN JAPAN 26/27",
+      "sourceSlug": "/live/#live-countdown-japan-2627"
     },
     {
       "id": "2124121250364874849",
@@ -216,9 +216,9 @@
       "displayName": "Reol OFFICIAL",
       "postedAt": "2026-11-11",
       "category": "公式",
-      "sourceType": "liveItem",
-      "sourceTitle": "COUNTDOWN JAPAN 26/27 - 幕張メッセ",
-      "sourceSlug": "/live/7b28ff0b8bcc/"
+      "sourceType": "live",
+      "sourceTitle": "COUNTDOWN JAPAN 26/27",
+      "sourceSlug": "/live/#live-countdown-japan-2627"
     },
     {
       "id": "2119817977058955491",
@@ -381,9 +381,9 @@
       "displayName": "Reol れをる",
       "postedAt": "2026-10-30",
       "category": "本人",
-      "sourceType": "liveItem",
-      "sourceTitle": "MIKITOP Tribute Live ”MIKIROCK PARTY” - 東京ガーデンシアター",
-      "sourceSlug": "/live/585982729ed6-2/"
+      "sourceType": "live",
+      "sourceTitle": "MIKITOP Tribute Live ”MIKIROCK PARTY”",
+      "sourceSlug": "/live/#live-mikitop-tribute-live-mikirock-party"
     },
     {
       "id": "2116124304207491170",
@@ -392,9 +392,9 @@
       "displayName": "Reol OFFICIAL",
       "postedAt": "2026-10-30",
       "category": "公式",
-      "sourceType": "liveItem",
-      "sourceTitle": "MIKITOP Tribute Live ”MIKIROCK PARTY” - 東京ガーデンシアター",
-      "sourceSlug": "/live/585982729ed6-2/"
+      "sourceType": "live",
+      "sourceTitle": "MIKITOP Tribute Live ”MIKIROCK PARTY”",
+      "sourceSlug": "/live/#live-mikitop-tribute-live-mikirock-party"
     },
     {
       "id": "2114741146890952917",
@@ -491,9 +491,9 @@
       "displayName": "Reol OFFICIAL",
       "postedAt": "2026-10-14",
       "category": "公式",
-      "sourceType": "liveItem",
-      "sourceTitle": "COUNTDOWN JAPAN 26/27 - 幕張メッセ",
-      "sourceSlug": "/live/7b28ff0b8bcc/"
+      "sourceType": "live",
+      "sourceTitle": "COUNTDOWN JAPAN 26/27",
+      "sourceSlug": "/live/#live-countdown-japan-2627"
     },
     {
       "id": "2107395454577016895",
