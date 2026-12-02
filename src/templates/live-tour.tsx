@@ -101,16 +101,27 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
   };
   const hideSongs = ongoing && !spoilerAck;
 
-  const songRow = (s: { name: string; slug: string | null; count: number }, showCount: boolean) => (
-    <li key={`${s.slug ?? s.name}`} className="flex items-baseline justify-between gap-4 border-b border-bx-line py-2 text-sm">
-      {s.slug ? (
-        <LangLink to={`/songs/${s.slug}/`} className="min-w-0 text-bx-ink transition-colors hover:text-bx-blue">
-          {s.name}
-        </LangLink>
-      ) : (
-        <span className="min-w-0 text-bx-ink">{s.name}</span>
-      )}
-      {showCount && <span className="flex-shrink-0 text-xs tabular-nums text-bx-ink3">{t.playedIn(s.count, setlistShowCount)}</span>}
+  // 公演ページのセトリ(SetlistRows)・DISCOGRAPHY の収録曲と同じ行。番号の位置に演奏した公演数を置く
+  const songRow = (s: { name: string; slug: string | null; count: number }) => (
+    <li key={`${s.slug ?? s.name}`} className="border-b border-bx-line">
+      <div className="flex min-h-[46px] items-center gap-3 py-2.5 text-sm">
+        <span className="min-w-[2.75rem] text-xs font-bold tabular-nums text-bx-ink3">
+          <span aria-hidden="true">
+            {s.count}/{setlistShowCount}
+          </span>
+          <span className="sr-only">{t.playedIn(s.count, setlistShowCount)}</span>
+        </span>
+        <span className="flex-1 font-medium text-bx-ink">{s.name}</span>
+        {s.slug && (
+          <LangLink
+            to={`/songs/${s.slug}/`}
+            className="inline-flex flex-shrink-0 items-center gap-1 rounded-full border border-bx-yellow px-2.5 py-1 text-xs font-extrabold text-bx-yellow transition-colors hover:bg-bx-yellow hover:text-bx-bg"
+            title={tLive.songPageTitle}
+          >
+            {tLive.detail}
+          </LangLink>
+        )}
+      </div>
     </li>
   );
 
@@ -228,7 +239,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
                     {t.everyShow(setlistShowCount, total)}
                     <span className="ml-2 text-xs font-normal text-bx-ink3">{t.songCount(everyShow.length)}</span>
                   </h2>
-                  <ul className="border-t border-bx-line">{everyShow.map((s) => songRow(s, false))}</ul>
+                  <ul className="border-t border-bx-line">{everyShow.map((s) => songRow(s))}</ul>
                 </div>
               )}
               {someShows.length > 0 && (
@@ -237,7 +248,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
                     {t.someShows}
                     <span className="ml-2 text-xs font-normal text-bx-ink3">{t.songCount(someShows.length)}</span>
                   </h2>
-                  <ul className="border-t border-bx-line">{someShows.map((s) => songRow(s, true))}</ul>
+                  <ul className="border-t border-bx-line">{someShows.map((s) => songRow(s))}</ul>
                 </div>
               )}
             </>
