@@ -19,6 +19,7 @@ import {
 } from "./enhanced-live";
 import { checkCircleClass } from "../../collection/checkCircle";
 import { ExpandMark } from "../../redesign";
+import SetlistRows from "./SetlistRows";
 import { useTheme } from "../../../hooks/useTheme";
 
 type Props = {
@@ -214,8 +215,8 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
           )}
           {/* Setlist */}
           <div className="mb-3">
-            <div className="flex items-center justify-between mb-2 pb-1 border-b border-bx-line">
-              <h5 className="text-sm font-semibold text-bx-ink">
+            <div className="flex items-center justify-between pb-3">
+              <h5 className="text-sm font-bold text-bx-ink">
                 {t.setlist}
               </h5>
               {setlist.setList && setlist.setList.length > 0 && (
@@ -239,11 +240,9 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
               )}
             </div>
             {setlist.setList && setlist.setList.length > 0 ? (
-              <ol className="space-y-1 text-xs list-decimal list-inside text-bx-ink" style={{ whiteSpace: "pre-line" }}>
-                {setlist.setList.map((song, songIndex) => {
-                  const text = song.liveItemSongName
-                    ?.replace(/<br\s*\/?>/gi, '\n')
-                    .replace(/\n\n+/g, '\n');
+              <SetlistRows
+                showTitle={setlist.liveItemName ? `${liveTitle} ${setlist.liveItemName}` : liveTitle}
+                rows={setlist.setList.map((song, songIndex) => {
                   const slug =
                     (song.songUuid
                       ? songSlugByUuid.byUuid.get(song.songUuid)
@@ -253,27 +252,20 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
                       : undefined);
                   const linkable =
                     song.songUuid !== undefined && song.songUuid !== null;
-                  return (
-                    <li key={song.liveItemSongUuid ?? songIndex} className="leading-relaxed">
-                      {linkable ? (
-                        <LangLink
-                          to={
-                            slug
-                              ? `/songs/${slug}/`
-                              : `/songs/stats/?songUuid=${song.songUuid}#song-${song.songUuid}`
-                          }
-                          className="underline underline-offset-2 decoration-dotted hover:opacity-80"
-                          title={slug ? t.songPageTitle : t.songStatsTitle}
-                        >
-                          {text}
-                        </LangLink>
-                      ) : (
-                        text
-                      )}
-                    </li>
-                  );
+                  return {
+                    key: song.liveItemSongUuid ?? String(songIndex),
+                    name: song.liveItemSongName ?? "",
+                    isSegment: song.type === "segment",
+                    href: linkable
+                      ? slug
+                        ? `/songs/${slug}/`
+                        : `/songs/stats/?songUuid=${song.songUuid}#song-${song.songUuid}`
+                      : undefined,
+                    hrefIsStats: linkable && !slug,
+                    videoId: song.youtubeVideoId,
+                  };
                 })}
-              </ol>
+              />
             ) : (
               <p className="text-xs text-bx-ink2">
                 {t.noSetlist}
