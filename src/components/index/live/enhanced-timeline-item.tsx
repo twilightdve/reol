@@ -485,7 +485,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     <GoListUnordered className="text-lg" aria-hidden="true" />
                   </div>
                 ) : null}
-                <div className="flex-1 min-w-0 flex items-start justify-between gap-3">
+                <div className="flex-1 min-w-0 flex items-center justify-between gap-3">
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1.5">
                       <span className="text-xs font-medium text-bx-ink2">
@@ -512,19 +512,9 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     </h3>
                   </div>
 
-                  {/* 展開ボタンと、その下に参戦済みのチェック(1公演だけの時) */}
-                  <div className="flex flex-shrink-0 flex-col items-end gap-2">
-                    {/* 行のどこを押しても開く(親の onClick)。ボタンは読み上げとキーボードのため */}
-                    <button
-                      type="button"
-                      onClick={handleToggleButton}
-                      className="flex flex-shrink-0 items-center gap-1.5 py-1.5 pl-1.5 text-xs font-medium text-bx-ink3 transition-colors group-hover:text-bx-ink"
-                      aria-expanded={false}
-                      aria-label={t.expand}
-                    >
-                      {(live.items?.length ?? 0) > 1 && <span>{t.showCount(live.items?.length ?? 0)}</span>}
-                      <ExpandMark open={false} />
-                    </button>
+                  {/* 右端に横一列で、参戦済みのチェック(1公演だけの時)と展開の「＋」。
+                      縦に積むと中心がずれて見えるため。「＋」はどの行でも右端に揃う */}
+                  <div className="flex flex-shrink-0 items-center gap-3">
                     {onlyItemUuid && (
                       <button
                         type="button"
@@ -537,6 +527,17 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                         ✓
                       </button>
                     )}
+                    {/* 行のどこを押しても開く(親の onClick)。ボタンは読み上げとキーボードのため */}
+                    <button
+                      type="button"
+                      onClick={handleToggleButton}
+                      className="flex flex-shrink-0 items-center gap-1.5 py-1.5 pl-1.5 text-xs font-medium text-bx-ink3 transition-colors group-hover:text-bx-ink"
+                      aria-expanded={false}
+                      aria-label={t.expand}
+                    >
+                      {(live.items?.length ?? 0) > 1 && <span>{t.showCount(live.items?.length ?? 0)}</span>}
+                      <ExpandMark open={false} />
+                    </button>
                   </div>
                 </div>
               </div>
