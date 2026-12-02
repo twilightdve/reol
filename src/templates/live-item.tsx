@@ -10,16 +10,16 @@
  */
 import React, { useState } from "react";
 import { HeadFC, PageProps } from "gatsby";
-import { GoLinkExternal } from "react-icons/go";
 import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import EmptyState from "../components/common/EmptyState";
 import LazyComponent from "../components/modules/LazyComponent";
 import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
-import { useAppDispatch, useAppSelector } from "../redux/hooks";
-import { stopMedia } from "../redux/slices/playerSlice";
-import { FiMusic, FiPlay, FiX, FiCopy, FiCheck } from "react-icons/fi";
+import SetlistRows from "../components/index/live/SetlistRows";
+import ReportLinks from "../components/index/live/ReportLinks";
+import { LiveReport } from "../types/live";
+import { FiMusic, FiCopy, FiCheck } from "react-icons/fi";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
 import { trackEvent } from "../utils/analytics";
 import { LangLink, useDict, useSiteLang } from "../i18n/site/SiteLangContext";
@@ -71,11 +71,7 @@ export interface LiveItemPageContext {
     liveItemPostId: string;
     liveItemPostHTML: string;
   }[];
-  reports: {
-    liveReportUuid: string;
-    liveReportName: string;
-    liveReportUrl: string;
-  }[];
+  reports: LiveReport[];
   /** 同ツアー内の他公演(回遊用) */
   siblingItems: SiblingItem[];
 }
@@ -106,26 +102,6 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
   const heading = liveItemName || liveTitle;
   const mcCount = setList.filter(isNonSongItem).length;
   const songCount = setList.length - mcCount;
-
-  // セットリスト内の曲ごとのYouTube映像(演奏映像)はクリックで展開する
-  const [expandedSongVideos, setExpandedSongVideos] = useState<Set<string>>(
-    new Set()
-  );
-  const dispatch = useAppDispatch();
-  const playingVideoId = useAppSelector((state) => state.player.current?.videoId);
-  const toggleSongVideo = (key: string, videoId?: string | null) => {
-    // 閉じる時は、その映像が流れていれば止める(閉じても右上の小窓で流れ続けないように)
-    if (expandedSongVideos.has(key) && videoId && playingVideoId === videoId) dispatch(stopMedia());
-    setExpandedSongVideos((prev) => {
-      // 開く際は他を全て閉じて常に最大1件だけ展開する(プレイヤーは1つなので、開いた方に切り替わる)
-      if (prev.has(key)) return new Set();
-      trackEvent("live_item_song_video_toggle", {
-        category: "engagement",
-        label: key,
-      });
-      return new Set([key]);
-    });
-  };
 
   // セットリストのクリップボードコピー
   const [setListCopied, setSetListCopied] = useState(false);
@@ -306,70 +282,22 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
               description={t.noSetlistDesc}
             />
           ) : (
-            <ul className="space-y-1 text-sm list-none text-bx-ink">
-              {(() => {
-                let songIndex = 0;
-                return setList.map((song) => {
-                  if (isNonSongItem(song)) {
-                    return (
-                      <li
-                        key={song.liveItemSongUuid}
-                        className="leading-relaxed pl-6 text-bx-ink3 text-xs italic"
-                      >
-                        {song.liveItemSongName}
-                      </li>
-                    );
-                  }
-                  songIndex += 1;
-                  const isVideoExpanded = expandedSongVideos.has(
-                    song.liveItemSongUuid
-                  );
-                  return (
-                    <li key={song.liveItemSongUuid} className="leading-relaxed pl-1">
-                      <span className="inline-block w-6 text-bx-ink3">{songIndex}.</span>
-                      {song.slug ? (
-                        <LangLink
-                          to={`/songs/${song.slug}/`}
-                          className="hover:text-bx-blue underline underline-offset-2 decoration-dotted transition-colors"
-                        >
-                          {song.liveItemSongName}
-                        </LangLink>
-                      ) : (
-                        song.liveItemSongName
-                      )}
-                      {song.youtubeVideoId && (
-                        <button
-                          type="button"
-                          onClick={() => toggleSongVideo(song.liveItemSongUuid, song.youtubeVideoId)}
-                          aria-expanded={isVideoExpanded}
-                          className="ml-2 inline-flex items-center gap-1 align-middle text-[11px] text-bx-blue hover:opacity-80 transition-opacity"
-                        >
-                          {isVideoExpanded ? (
-                            <>
-                              <FiX className="w-3 h-3" />
-                              {t.closeVideo}
-                            </>
-                          ) : (
-                            <>
-                              <FiPlay className="w-3 h-3" />
-                              {t.watchVideo}
-                            </>
-                          )}
-                        </button>
-                      )}
-                      {song.youtubeVideoId && isVideoExpanded && (
-                        <PlayerSlot
-                          videoId={song.youtubeVideoId}
-                          title={`${song.liveItemSongName.replace(/<br\s*\/?>/gi, " / ")}(${heading})`}
-                          className="mt-2 mb-1 rounded-lg border border-bx-line"
-                          autoStart
-                        />
-                      )}
-                    </li>
-                  );
-                });
-              })()}
-            </ul>
+            <SetlistRows
+              showTitle={heading}
+              rows={setList.map((song) => ({
+                key: song.liveItemSongUuid,
+                name: song.liveItemSongName,
+                isSegment: isNonSongItem(song),
+                href: song.slug ? `/songs/${song.slug}/` : undefined,
+                videoId: song.youtubeVideoId,
+              }))}
+              onVideoStart={(row) =>
+                trackEvent("live_item_song_video_toggle", {
+                  category: "engagement",
+                  label: row.key,
+                })
+              }
+            />
           )}
         </section>
 
@@ -397,27 +325,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         {reports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">LIVE REPORT</Kicker>
-            <ul className="list-disc pl-5 text-xs space-y-1">
-              {reports.map((report) => (
-                <li key={report.liveReportUuid} className="leading-relaxed">
-                  <a
-                    href={report.liveReportUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      trackEvent("report_click", {
-                        category: "outbound",
-                        label: report.liveReportName,
-                      })
-                    }
-                    className="hover:opacity-80 transition-opacity inline-flex items-center gap-1 text-bx-ink"
-                  >
-                    {report.liveReportName}
-                    <GoLinkExternal className="w-3 h-3" />
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <ReportLinks reports={reports} />
           </section>
         )}
 

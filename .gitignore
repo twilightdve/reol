@@ -26,3 +26,5 @@ master/*.bak*
 # site-check スキルの道具と、測定の生の出力(まとめだけ .claude/skills/site-check/history/ に残す)
 .claude/skills/site-check/node_modules/
 .site-check/
+# LIVE REPORT の記事の OGP の控え(plan/81)。ビルドのたびに媒体へ読みに行かないため
+.ogp-local/

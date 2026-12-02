@@ -9,7 +9,6 @@ import { FiCopy, FiCheck } from "react-icons/fi";
 import { useColorPalette } from "../../../hooks/useColorPalette";
 import Tweets from "../../modules/tweets";
 import PlayerSlot from "../../player/PlayerSlot";
-import { trackEvent } from "../../../utils/analytics";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { supabase } from "../../../lib/supabase";
 import {
@@ -19,6 +18,8 @@ import {
 } from "./enhanced-live";
 import { checkCircleClass } from "../../collection/checkCircle";
 import { ExpandMark } from "../../redesign";
+import SetlistRows from "./SetlistRows";
+import ReportLinks from "./ReportLinks";
 import { useTheme } from "../../../hooks/useTheme";
 import { tourTitleColor, isOngoing, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
 
@@ -166,8 +167,8 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
           )}
           {/* Setlist */}
           <div className="mb-3">
-            <div className="flex items-center justify-between mb-2 pb-1 border-b border-bx-line">
-              <h5 className="text-sm font-semibold text-bx-ink">
+            <div className="flex items-center justify-between pb-3">
+              <h5 className="text-sm font-bold text-bx-ink">
                 {t.setlist}
               </h5>
               {setlist.setList && setlist.setList.length > 0 && (
@@ -191,11 +192,9 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
               )}
             </div>
             {setlist.setList && setlist.setList.length > 0 ? (
-              <ol className="space-y-1 text-xs list-decimal list-inside text-bx-ink" style={{ whiteSpace: "pre-line" }}>
-                {setlist.setList.map((song, songIndex) => {
-                  const text = song.liveItemSongName
-                    ?.replace(/<br\s*\/?>/gi, '\n')
-                    .replace(/\n\n+/g, '\n');
+              <SetlistRows
+                showTitle={setlist.liveItemName ? `${liveTitle} ${setlist.liveItemName}` : liveTitle}
+                rows={setlist.setList.map((song, songIndex) => {
                   const slug =
                     (song.songUuid
                       ? songSlugByUuid.byUuid.get(song.songUuid)
@@ -205,27 +204,20 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
                       : undefined);
                   const linkable =
                     song.songUuid !== undefined && song.songUuid !== null;
-                  return (
-                    <li key={song.liveItemSongUuid ?? songIndex} className="leading-relaxed">
-                      {linkable ? (
-                        <LangLink
-                          to={
-                            slug
-                              ? `/songs/${slug}/`
-                              : `/songs/stats/?songUuid=${song.songUuid}#song-${song.songUuid}`
-                          }
-                          className="underline underline-offset-2 decoration-dotted hover:opacity-80"
-                          title={slug ? t.songPageTitle : t.songStatsTitle}
-                        >
-                          {text}
-                        </LangLink>
-                      ) : (
-                        text
-                      )}
-                    </li>
-                  );
+                  return {
+                    key: song.liveItemSongUuid ?? String(songIndex),
+                    name: song.liveItemSongName ?? "",
+                    isSegment: song.type === "segment",
+                    href: linkable
+                      ? slug
+                        ? `/songs/${slug}/`
+                        : `/songs/stats/?songUuid=${song.songUuid}#song-${song.songUuid}`
+                      : undefined,
+                    hrefIsStats: linkable && !slug,
+                    videoId: song.youtubeVideoId,
+                  };
                 })}
-              </ol>
+              />
             ) : (
               <p className="text-xs text-bx-ink2">
                 {t.noSetlist}
@@ -655,30 +647,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                 <h4 className="text-sm font-bold pb-3 text-bx-ink">
                   LIVE REPORT
                 </h4>
-                <ul className="list-disc pl-5 text-xs space-y-1">
-                  {live.reports.map((report) => (
-                    <li
-                      key={`report-${report.liveUuid}-${report.liveReportUuid}`}
-                      className="leading-relaxed"
-                    >
-                      <a
-                        href={report.liveReportUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() =>
-                          trackEvent("report_click", {
-                            category: "outbound",
-                            label: report.liveReportName,
-                          })
-                        }
-                        className="hover:opacity-80 transition-opacity inline-flex items-center gap-1 text-bx-ink"
-                      >
-                        {report.liveReportName}
-                        <GoLinkExternal className="w-3 h-3" />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                <ReportLinks reports={live.reports} />
               </div>
             )}
 
