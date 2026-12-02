@@ -510,13 +510,14 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     <h3 className={`text-sm sm:text-base font-bold leading-tight transition-colors ${titleColorClass} ${isOneman ? "group-hover:opacity-80" : "group-hover:text-bx-blueLight"}`} style={titleStyle}>
                       {live.title}
                     </h3>
-                    {/* 参戦済みの記録(1公演だけの時。2026-10-21 ユーザー指定)。丸だけでは意味が伝わらないため、文字を添える */}
+                    {/* 参戦済みの記録(1公演だけの時。2026-10-21 ユーザー指定)。丸だけでは意味が伝わらないため、文字を添える。
+                        付けていない時は押すと何が起きるか(「参戦済みにする」)、付けた時は状態(「参戦済み」)を出す。
+                        文字が状態で変わるので aria-pressed は付けない(読み上げで状態が二重になる) */}
                     {onlyItemUuid && (
                       <button
                         type="button"
                         onClick={handleToggleOnlyItem}
-                        aria-pressed={isOnlyItemAttended}
-                        title={isOnlyItemAttended ? t.unmarkAttended : t.markAttended}
+                        title={isOnlyItemAttended ? t.unmarkAttended : undefined}
                         className={`group/att mt-2 inline-flex items-center gap-1.5 py-0.5 text-xs font-bold transition-colors ${
                           isOnlyItemAttended ? "text-bx-blue" : "text-bx-ink3 hover:text-bx-blue"
                         }`}
@@ -527,7 +528,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                         >
                           ✓
                         </span>
-                        {t.attended}
+                        {isOnlyItemAttended ? t.attended : t.markAttended}
                       </button>
                     )}
                   </div>
