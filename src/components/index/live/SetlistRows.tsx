@@ -40,7 +40,7 @@ const SetlistRows: React.FC<Props> = ({ rows, showTitle, onVideoStart }) => {
         songIndex += 1;
         return (
           <li key={row.key} className="border-b border-bx-line">
-            <div className="flex items-center gap-3 py-2.5 text-sm">
+            <div className="flex min-h-[46px] items-center gap-3 py-2.5 text-sm">
               <span className="min-w-[1.5rem] text-xs font-bold tabular-nums text-bx-ink3">
                 {String(songIndex).padStart(2, "0")}
               </span>
