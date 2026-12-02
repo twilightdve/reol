@@ -2,7 +2,7 @@ import React from "react";
 import { render, screen, fireEvent } from "@testing-library/react";
 import { Provider } from "react-redux";
 import { configureStore } from "@reduxjs/toolkit";
-import TrackingFooter from "../trackingFooter";
+import TrackingFooter, { tabForPath } from "../trackingFooter";
 import routeReducer from "../../../redux/slices/routeSlice";
 import { ROUTE_NAMES } from "../../../types/common";
 
@@ -136,5 +136,25 @@ describe("TrackingFooter", () => {
       expect(tab).toHaveAttribute("aria-selected");
       expect(tab).toHaveAttribute("aria-label");
     });
+  });
+});
+
+describe("tabForPath", () => {
+  it("パスから現在地のタブを決める(言語の接頭辞は外して見る)", () => {
+    expect(tabForPath("/")).toBe("HOME");
+    expect(tabForPath("/en/")).toBe("HOME");
+    expect(tabForPath("/articles/no-title/")).toBe("READING");
+    expect(tabForPath("/live/")).toBe("LIVE");
+    expect(tabForPath("/live/kanagawa-2/")).toBe("LIVE");
+    expect(tabForPath("/ko/live/tour/reol-oneman-live-2025/")).toBe("LIVE");
+    expect(tabForPath("/discography/")).toBe("DISCOGRAPHY");
+    expect(tabForPath("/songs/edge/")).toBe("DISCOGRAPHY");
+    expect(tabForPath("/place/")).toBe("PLACE");
+  });
+
+  it("どのタブにも属さないページは null", () => {
+    expect(tabForPath("/search/")).toBeNull();
+    expect(tabForPath("/quiz/")).toBeNull();
+    expect(tabForPath("/on-this-day/")).toBeNull();
   });
 });

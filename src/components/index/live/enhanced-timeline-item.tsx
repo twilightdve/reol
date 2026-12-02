@@ -330,6 +330,21 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const handleTitleClick = useCallback(() => {
     setIsExpand((prev) => !prev);
   }, []);
+  // LIVE を初めて開いた時は、日付がいちばん早い公演のセトリを開いておく(1 公演だけの LIVE はその公演)。
+  // 読み込み時に全 LIVE 分を開くと参戦数の問い合わせが LIVE の数だけ走るので、開いた時に決める。
+  // 公演へのリンク(#live-item-…)で開いた時は、その公演だけを開く
+  const firstItemIndex = React.useMemo(() => {
+    const items = live.items ?? [];
+    if (items.length === 0) return -1;
+    return items.reduce((best, it, i) => (it.date.localeCompare(items[best].date) < 0 ? i : best), 0);
+  }, [live.items]);
+  const openedOnce = React.useRef(false);
+  useEffect(() => {
+    if (!isExpand || openedOnce.current) return;
+    openedOnce.current = true;
+    if (firstItemIndex < 0) return;
+    setExpandedSets((prev) => (prev.size > 0 ? prev : new Set([firstItemIndex])));
+  }, [isExpand, firstItemIndex]);
   // 印のボタン。親の行にも onClick があるので、伝えずにここで1回だけ切り替える
   const handleToggleButton = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();

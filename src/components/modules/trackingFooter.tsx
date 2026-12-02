@@ -11,8 +11,23 @@ import { DEFAULT_LANG } from "../../i18n/site/langs";
 import { stripLangPrefix } from "../../utils/i18nRoutes";
 
 type Props = {
-  /** 今のパス。読みもの(/articles/ 以下)を開いている時は READING を選択中にする */
+  /** 今のパス。どのタブを現在地にするかはパスで決める */
   pathname?: string;
+};
+
+/**
+ * パスから現在地のタブを決める(plan/77 の 6)。公演ページ・曲のページのように
+ * Redux の currentRoute を更新しないページでも、正しいタブを光らせるため。
+ * どのタブにも属さないページ(検索・診断・今日は何の日など)は null で、どれも光らせない。
+ */
+export const tabForPath = (pathname: string): string | null => {
+  const path = stripLangPrefix(pathname || "/").path;
+  if (path === "/" || path === "") return "HOME";
+  if (path.startsWith("/articles/")) return "READING";
+  if (path.startsWith("/live/")) return "LIVE";
+  if (path.startsWith("/discography/") || path.startsWith("/songs/")) return "DISCOGRAPHY";
+  if (path.startsWith("/place/")) return "PLACE";
+  return null;
 };
 
 const TrackingFooter: React.FC<Props> = ({ pathname = "" }) => {
@@ -26,10 +41,10 @@ const TrackingFooter: React.FC<Props> = ({ pathname = "" }) => {
     () => ROUTE_NAMES.filter((r) => r !== "READING" || lang === DEFAULT_LANG),
     [lang]
   );
-  // 記事のページは Redux の currentRoute を更新しないので、パスで決める
-  const currentRoute = stripLangPrefix(pathname || "/").path.startsWith("/articles/")
-    ? "READING"
-    : selectedRoute;
+  // 現在地はパスで決める。パスが無い時(テストなど)だけ Redux の currentRoute を使う
+  const currentRoute = pathname ? tabForPath(pathname) : selectedRoute;
+  // 現在地が無いページでも Tab で入れるよう、その時は先頭のタブを入口にする
+  const focusRoute = currentRoute && routes.includes(currentRoute) ? currentRoute : routes[0];
 
   // アイコンマッピングをuseMemoで最適化
   const iconMap = useMemo(() => {
@@ -82,7 +97,7 @@ const TrackingFooter: React.FC<Props> = ({ pathname = "" }) => {
             <li
               key={`route-${route}`}
               role="tab"
-              tabIndex={currentRoute === route ? 0 : -1}
+              tabIndex={focusRoute === route ? 0 : -1}
               aria-selected={currentRoute === route}
               aria-label={`Navigate to ${route} section`}
               onClick={handleNavigation(route)}
