@@ -76,6 +76,10 @@ export const query = graphql`
           liveUuid
           liveReportName
           liveReportUrl
+          ogImage
+          ogImageWidth
+          ogImageHeight
+          ogSiteName
         }
         posts {
           livePostUuid

@@ -9,7 +9,6 @@ import { FiCopy, FiCheck } from "react-icons/fi";
 import { useColorPalette } from "../../../hooks/useColorPalette";
 import Tweets from "../../modules/tweets";
 import PlayerSlot from "../../player/PlayerSlot";
-import { trackEvent } from "../../../utils/analytics";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { supabase } from "../../../lib/supabase";
 import {
@@ -20,6 +19,7 @@ import {
 import { checkCircleClass } from "../../collection/checkCircle";
 import { ExpandMark } from "../../redesign";
 import SetlistRows from "./SetlistRows";
+import ReportLinks from "./ReportLinks";
 import { useTheme } from "../../../hooks/useTheme";
 
 type Props = {
@@ -703,30 +703,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                 <h4 className="text-sm font-bold pb-3 text-bx-ink">
                   LIVE REPORT
                 </h4>
-                <ul className="list-disc pl-5 text-xs space-y-1">
-                  {live.reports.map((report) => (
-                    <li
-                      key={`report-${report.liveUuid}-${report.liveReportUuid}`}
-                      className="leading-relaxed"
-                    >
-                      <a
-                        href={report.liveReportUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={() =>
-                          trackEvent("report_click", {
-                            category: "outbound",
-                            label: report.liveReportName,
-                          })
-                        }
-                        className="hover:opacity-80 transition-opacity inline-flex items-center gap-1 text-bx-ink"
-                      >
-                        {report.liveReportName}
-                        <GoLinkExternal className="w-3 h-3" />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                <ReportLinks reports={live.reports} />
               </div>
             )}
 

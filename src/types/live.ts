@@ -73,6 +73,11 @@ export type LiveReport = {
   liveUuid: string;
   liveReportName: string;
   liveReportUrl: string;
+  /** 記事の OGP。画像は媒体のサーバーから直接読み込む(plan/81) */
+  ogImage?: string | null;
+  ogImageWidth?: number | null;
+  ogImageHeight?: number | null;
+  ogSiteName?: string | null;
 };
 
 export type MergedLive = Merge<

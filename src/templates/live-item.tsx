@@ -10,7 +10,6 @@
  */
 import React, { useState } from "react";
 import { HeadFC, PageProps } from "gatsby";
-import { GoLinkExternal } from "react-icons/go";
 import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import EmptyState from "../components/common/EmptyState";
@@ -18,6 +17,8 @@ import LazyComponent from "../components/modules/LazyComponent";
 import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
 import SetlistRows from "../components/index/live/SetlistRows";
+import ReportLinks from "../components/index/live/ReportLinks";
+import { LiveReport } from "../types/live";
 import { FiMusic, FiCopy, FiCheck } from "react-icons/fi";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
 import { trackEvent } from "../utils/analytics";
@@ -70,11 +71,7 @@ export interface LiveItemPageContext {
     liveItemPostId: string;
     liveItemPostHTML: string;
   }[];
-  reports: {
-    liveReportUuid: string;
-    liveReportName: string;
-    liveReportUrl: string;
-  }[];
+  reports: LiveReport[];
   /** 同ツアー内の他公演(回遊用) */
   siblingItems: SiblingItem[];
 }
@@ -327,27 +324,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         {reports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">LIVE REPORT</Kicker>
-            <ul className="list-disc pl-5 text-xs space-y-1">
-              {reports.map((report) => (
-                <li key={report.liveReportUuid} className="leading-relaxed">
-                  <a
-                    href={report.liveReportUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      trackEvent("report_click", {
-                        category: "outbound",
-                        label: report.liveReportName,
-                      })
-                    }
-                    className="hover:opacity-80 transition-opacity inline-flex items-center gap-1 text-bx-ink"
-                  >
-                    {report.liveReportName}
-                    <GoLinkExternal className="w-3 h-3" />
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <ReportLinks reports={reports} />
           </section>
         )}
 
