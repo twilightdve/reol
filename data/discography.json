@@ -965,6 +965,12 @@
         "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
         "discographyReportName": "Reol、原点回帰で表現した“自分勝手な音楽”　癖を突き詰めた先にあった「唯一無二」",
         "discographyReportUrl": "https://encount.press/archives/928766/"
+      },
+      {
+        "discographyRepoUuid": "01a23464-4a4a-721b-a8fd-7664734e6165",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyReportName": "Reolの歌声はどう変わった？「れをる」・ユニットREOL・ソロから『美辞学』まで",
+        "discographyReportUrl": "https://hightonelab.jp/reol-vocal-evolution/"
       }
     ],
     "posts": [
@@ -8687,6 +8693,12 @@
         "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
         "discographyReportName": "「いつか消えてしまう感情」を歌う、Reolの曲作りに迫る",
         "discographyReportUrl": "https://web.archive.org/web/20260514101904/https://meetia.net/interview/reol_interview/"
+      },
+      {
+        "discographyRepoUuid": "01a22848-6c2d-7505-8601-3040e5228ddb",
+        "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
+        "discographyReportName": "Reolに取材しました！",
+        "discographyReportUrl": "https://rockinon.com/blog/japan/187960"
       }
     ],
     "posts": [
@@ -9601,6 +9613,12 @@
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "discographyReportName": "【インタビュー】Reol　月刊ローチケ11月15日号",
         "discographyReportUrl": "https://l-tike.com/concert/feature/reol/18111500/"
+      },
+      {
+        "discographyRepoUuid": "01a22884-3191-7771-85f3-5dc95f2248d6",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyReportName": "Reolの1stフルアルバム『事実上』がすごい! 初インタビューは必読です",
+        "discographyReportUrl": "https://rockinon.com/blog/japan/181105"
       },
       {
         "discographyRepoUuid": "01a230fe-8f81-7a01-8b01-000000000001",
@@ -12931,7 +12949,14 @@
     "xfdUrl": "https://youtu.be/LfephiFN76E",
     "themeColorPrimary": "#070E79",
     "themeColorSecondary": "#7ACFEE",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a232a8-2e28-7d2b-bf8b-38aba1cf6562",
+        "discographyUuid": "019e8282-5e20-730a-bb7e-b8f9134590c6",
+        "discographyReportName": "No title｜原点とタイトルの意味を語るインタビュー",
+        "discographyReportUrl": "https://www.thefirsttimes.jp/interview/0000171728/"
+      }
+    ],
     "posts": [],
     "songs": []
   },
@@ -13547,7 +13572,14 @@
     "xfdUrl": "https://youtu.be/p-o_bMkzOW0",
     "themeColorPrimary": "#A8F4FC",
     "themeColorSecondary": "#D557D7",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a232e0-2f60-7abc-8def-0123456789ab",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "discographyReportName": "LUVORATORRRRRY!｜海外での広がりを語るインタビュー",
+        "discographyReportUrl": "https://www.cinra.net/article/interview-201811-teddyloid?page=2"
+      }
+    ],
     "posts": [],
     "songs": []
   },
@@ -13817,7 +13849,14 @@
     "xfdUrl": "https://youtu.be/2auo4lkBvZ4",
     "themeColorPrimary": "#FFF915",
     "themeColorSecondary": "#FB545D",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a23351-6b90-73d4-a4c6-52dc47c76372",
+        "discographyUuid": "019e8282-529b-7f9f-a917-de14024488de",
+        "discographyReportName": "REOLが語る、“異質”のクリエイター3人がタッグ組んだ理由「精神的な部分で共鳴できる」",
+        "discographyReportUrl": "https://realsound.jp/2016/10/post-9941.html"
+      }
+    ],
     "posts": [],
     "songs": []
   },
@@ -13922,7 +13961,14 @@
     "xfdUrl": "https://youtu.be/40sYUYQiwpA",
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a2338c-55d2-72a1-92c5-bdf3a45f379e",
+        "discographyUuid": "019e8282-4f78-753c-894f-468ce44df2e4",
+        "discographyReportName": "REOLが語る、“異質”のクリエイター3人がタッグ組んだ理由「精神的な部分で共鳴できる」",
+        "discographyReportUrl": "https://realsound.jp/2016/10/post-9941.html"
+      }
+    ],
     "posts": [],
     "songs": []
   },
