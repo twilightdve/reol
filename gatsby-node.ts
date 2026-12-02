@@ -52,6 +52,7 @@ import { classifyPostHandle, parsePostEmbedHtml, type PostCategory } from "./src
 // ページ側が JS で今の時刻と比べて、過ぎていれば出す(builtAt をページ情報で渡す)
 const BUILT_AT = Date.now();
 import { resolveSongArtworkUrls } from "./scripts/resolve-song-artwork-urls";
+import { resolveReportOgp } from "./scripts/resolve-report-ogp";
 import {
   MusicBrainzService,
   Record as MbRecord,
@@ -190,7 +191,22 @@ const createLiveNodes = async (
   const livePosts: LivePost[] = await sheet.getLivePosts();
   const liveItemSongsRaw: LiveItemSong[] = await sheet.getLiveItemSongs();
   const liveItemPosts: LiveItemPost[] = await sheet.getLiveItemPosts();
-  const liveReports: LiveReport[] = await sheet.getLiveReports();
+  const liveReportsRaw: LiveReport[] = await sheet.getLiveReports();
+  // LIVE REPORT のカード用に記事の OGP(画像の URL・サイト名)を読む。画像は保存しない(plan/81)
+  const reportOgp = await resolveReportOgp(liveReportsRaw.map((r) => r.liveReportUrl));
+  console.log(
+    `[report-ogp] reports=${liveReportsRaw.length}, fetched=${reportOgp.fetched}, withImage=${reportOgp.withImage}`
+  );
+  const liveReports: LiveReport[] = liveReportsRaw.map((r) => {
+    const ogp = reportOgp.byUrl.get(r.liveReportUrl);
+    return {
+      ...r,
+      ogImage: ogp?.image ?? null,
+      ogImageWidth: ogp?.imageWidth ?? null,
+      ogImageHeight: ogp?.imageHeight ?? null,
+      ogSiteName: ogp?.siteName ?? null,
+    };
+  });
 
   // セトリの曲名を Discography の songUuid に解決して埋め込む
   // シート側 (live_item_song.songUuid) が埋まっていればそれを優先、無ければ matcher で fallback
@@ -1499,6 +1515,14 @@ export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] 
       themeColorSecondary: String
     }
 
+    # LIVE REPORT の OGP(全件 null のビルドでもクエリできるよう明示定義。plan/81)
+    type LiveLiveInfosReports {
+      ogImage: String
+      ogImageWidth: Int
+      ogImageHeight: Int
+      ogSiteName: String
+    }
+
     # トップページ用のビルド時統計(nextLive が null でもクエリできるよう明示定義)
     type SiteStats implements Node {
       siteStats: SiteStatsData
@@ -2511,11 +2535,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
         name: string;
         spotifyPlaylistId: string | null;
         youtubeVideoId: string | null;
-        reports: {
-          liveReportUuid: string;
-          liveReportName: string;
-          liveReportUrl: string;
-        }[];
+        reports: LiveReport[];
         items: {
           liveItemUuid: string;
           slug: string;
@@ -2559,6 +2579,10 @@ export const createPages: GatsbyNode["createPages"] = async ({
             liveReportUuid
             liveReportName
             liveReportUrl
+            ogImage
+            ogImageWidth
+            ogImageHeight
+            ogSiteName
           }
           items {
             liveItemUuid
