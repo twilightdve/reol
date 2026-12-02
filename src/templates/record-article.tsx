@@ -120,7 +120,14 @@ const RecordArticlePage: React.FC<PageProps<object, RecordArticlePageContext>> =
           </p>
         </footer>
       </main>
-      <ArticleEnd articleId={id} series={series} tags={pageContext.tags} related={pageContext.related ?? []} builtAt={pageContext.builtAt} />
+      <ArticleEnd
+        articleId={id}
+        series={series}
+        tags={pageContext.tags}
+        related={pageContext.related ?? []}
+        builtAt={pageContext.builtAt}
+        share={{ slug: pageContext.slug, title, publishedAt, unlisted: pageContext.unlisted, preview: pageContext.preview, noindex: pageContext.noindex }}
+      />
     </Layout>
   );
 };

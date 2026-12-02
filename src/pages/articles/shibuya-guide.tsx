@@ -26,6 +26,8 @@ import { useDeepLinkScroll } from "../../hooks/useDeepLinkScroll";
 import { SHIBUYA_GUIDE, guidePath } from "../../utils/songArticles/guides";
 import { seriesBySlug, seriesPath } from "../../utils/songArticles/series";
 import { ARTICLES_FEED_PATH, ARTICLES_FEED_TITLE } from "../../utils/songArticles/feed";
+import ShareButtons from "../../components/modules/ShareButtons";
+import { shareUrlFor } from "../../utils/share";
 import PlayerSlot from "../../components/player/PlayerSlot";
 import MapEmbed from "../../components/common/MapEmbed";
 import type { RoutePoint } from "../../components/place/ShibuyaRouteMap";
@@ -850,6 +852,14 @@ const ShibuyaGuidePage: FC = () => {
           </p>
           <p>それだけで、遠征が少し特別なものになるかもしれません。</p>
           <p>渋谷は Reol の交差点。</p>
+          {/* 共有(plan/82) */}
+          <ShareButtons
+            url={shareUrlFor(PATH, "ja")}
+            text={`${TITLE} | !Legit(非公式ファンサイト)`}
+            contentType="guide"
+            itemId={SHIBUYA_GUIDE.slug}
+            className="pt-4"
+          />
           <p className="pt-4 text-[14px]">
             <In to="/place/">聖地の一覧(全国の地図)へ</In>
             {SERIES && (

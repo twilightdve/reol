@@ -5,10 +5,12 @@ import { seriesPath, tagFilterPath } from "../../utils/songArticles/series";
 import ArticleCarousel from "./ArticleCarousel";
 import { isReleased, useNow } from "../../utils/songArticles/schedule";
 import { ArticleLikeState, fetchArticleLikes, setArticleLike } from "../../services/articleLikeService";
+import ShareButtons from "../modules/ShareButtons";
+import { shareUrlFor } from "../../utils/share";
 
 /**
  * 記事ページの末尾(記事別デザインの外・下に、サイト共通の配色で置く)。
- * いいねボタン → その他の記事(最大3本)→ シリーズとタグ。2026-10-11
+ * いいねボタンと共有(plan/82)→ その他の記事(最大3本)→ シリーズとタグ。2026-10-11
  * 見出しは「関連記事」ではなく「その他の記事」(2026-10-11 ユーザー指定: 何が関連か分かりにくく、記事数も少ないため)
  */
 
@@ -91,13 +93,29 @@ const ArticleEnd: React.FC<{
   related: { slug: string; title: string; songTitle: string; publishedAt?: string | null; cover?: string | null }[];
   /** ビルド時刻。予約公開の記事は公開日時を過ぎるまで「その他の記事」に出さない(plan/43) */
   builtAt?: number;
-}> = ({ articleId, series, tags, related: relatedAll, builtAt }) => {
+  /**
+   * 共有(plan/82)に使う、この記事の URL・題と公開の状態。
+   * 予約公開で時間前・限定公開・プレビューの記事には共有ボタンを出さない(公開前の URL を広めないため)
+   */
+  share: { slug: string; title: string; publishedAt: string | null; unlisted?: boolean; preview?: boolean; noindex?: boolean };
+}> = ({ articleId, series, tags, related: relatedAll, builtAt, share }) => {
   const now = useNow(builtAt);
   const related = relatedAll.filter((r) => isReleased(r.publishedAt, now)).slice(0, 3);
+  const shareable = !share.unlisted && !share.preview && !share.noindex && isReleased(share.publishedAt, now);
   return (
   <div className="border-t border-bx-line bg-bx-bg text-bx-ink">
     <div className="container mx-auto max-w-3xl px-4 sm:px-6 py-10">
-      <LikeButton articleId={articleId} />
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+        <LikeButton articleId={articleId} />
+        {shareable && (
+          <ShareButtons
+            url={shareUrlFor(`/articles/${share.slug}/`, "ja")}
+            text={`${share.title} | !Legit(非公式ファンサイト)`}
+            contentType="article"
+            itemId={share.slug}
+          />
+        )}
+      </div>
 
       {related.length > 0 && (
         <section aria-labelledby="article-others" className="mt-10">

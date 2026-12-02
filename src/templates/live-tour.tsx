@@ -19,10 +19,12 @@ import ReportLinks from "../components/index/live/ReportLinks";
 import { LiveReport } from "../types/live";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
 import { trackEvent } from "../utils/analytics";
-import { LangLink, useDict } from "../i18n/site/SiteLangContext";
+import { LangLink, useDict, useSiteLang } from "../i18n/site/SiteLangContext";
 import { getDict } from "../i18n/site/dict";
 import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
 import { localizePath } from "../utils/i18nRoutes";
+import { shareUrlFor } from "../utils/share";
+import ShareButtons from "../components/modules/ShareButtons";
 import { buildBreadcrumbList } from "../utils/jsonLd";
 import { useTheme } from "../hooks/useTheme";
 import { isOngoing, spoilerStorageKey, tourTitleColor } from "../utils/liveTour";
@@ -54,6 +56,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
   const t = dict.tour;
   const tShow = dict.show;
   const tLive = dict.live;
+  const lang = useSiteLang();
   const { theme } = useTheme();
   const {
     liveUuid,
@@ -166,6 +169,14 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
               </a>
             )}
           </div>
+          {/* 共有(plan/82) */}
+          <ShareButtons
+            url={shareUrlFor(`/live/tour/${slug}/`, lang)}
+            text={dict.share.tourText(title)}
+            contentType="tour"
+            itemId={slug}
+            className="mt-5"
+          />
         </header>
 
         {/* ②映像 */}

@@ -26,6 +26,8 @@ import { LangLink, useDict, useSiteLang } from "../i18n/site/SiteLangContext";
 import { getDict, SiteDict } from "../i18n/site/dict";
 import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
 import { localizePath } from "../utils/i18nRoutes";
+import { shareUrlFor } from "../utils/share";
+import ShareButtons from "../components/modules/ShareButtons";
 import { buildBreadcrumbList, buildMusicEvent, isValidIsoDate, REOL_PERFORMER } from "../utils/jsonLd";
 
 type SetListSong = {
@@ -129,12 +131,10 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     });
   };
 
-  // Xシェア: intentリンク(外部サービスへの送信はユーザーのクリック起点)
-  const shareUrl = `https://reol.twilightea.com${localizePath(`/live/${slug}/`, lang)}`;
-  const shareText = t.shareText(heading);
-  const shareIntentUrl = `https://x.com/intent/post?text=${encodeURIComponent(
-    shareText
-  )}&url=${encodeURIComponent(shareUrl)}`;
+  // 共有(plan/82)。外部サービスへの送信はユーザーのクリック起点
+  const shareUrl = shareUrlFor(`/live/${slug}/`, lang);
+  // 公演名だけ(「大阪」など)では何の公演か分からないので、LIVE の名前を前に付ける
+  const shareText = t.shareText(liveItemName ? `${liveTitle} ${liveItemName}` : liveTitle);
 
   return (
     <Layout title={heading}>
@@ -175,7 +175,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
           </div>
         </header>
 
-        {/* ②公式導線ボタン群 + Xシェア */}
+        {/* ②公式導線ボタン群 + 共有(plan/82。共有は次の段) */}
         <section className="mb-8 flex flex-wrap items-center gap-3">
           {placeSite && (
             <a
@@ -203,18 +203,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
               {t.relive}
             </LangLink>
           )}
-          <a
-            href={shareIntentUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() =>
-              trackEvent("live_item_share", { category: "share", label: heading })
-            }
-            className="text-[12px] font-extrabold tracking-wide rounded-full px-5 py-2 border border-bx-line text-bx-ink3 hover:border-bx-blue hover:text-bx-ink transition-colors"
-            title={t.shareTitle}
-          >
-            {t.share}
-          </a>
+          <ShareButtons url={shareUrl} text={shareText} contentType="live_item" itemId={slug} className="w-full" />
         </section>
 
         {/* ③会場マップ */}

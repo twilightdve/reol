@@ -4,6 +4,7 @@ import { useQuizT, quizT, getQuizType } from "../data/reol-type/i18n";
 import { LangLink as Link } from "../i18n/site/SiteLangContext";
 import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
 import { localizePath } from "../utils/i18nRoutes";
+import { trackShare } from "../utils/share";
 import { type TypeCode } from "../data/reol-type/types";
 import SEO from "../components/SEO";
 import {
@@ -132,6 +133,7 @@ const ReolTypeDetailPage = ({ pageContext }: PageProps<object, PageContext>) => 
       url: `${SITE_URL}${localizePath(`/quiz/reol-type/types/${typeCode.toLowerCase()}/`, lang)}`,
     });
     const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`;
+    trackShare('quiz', 'x', typeCode);
     window.open(url, '_blank');
   }, [typeCode, lang, t]);
 
@@ -147,6 +149,7 @@ const ReolTypeDetailPage = ({ pageContext }: PageProps<object, PageContext>) => 
       song: localTypeInfo.songLabel,
       url: `${SITE_URL}${localizePath(`/quiz/reol-type/types/${typeCode.toLowerCase()}/`, lang)}`,
     });
+    trackShare('quiz', 'copy', typeCode);
     navigator.clipboard.writeText(text).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);

@@ -18,6 +18,7 @@ import SEO from "../../components/SEO";
 import { Kicker } from "../../components/redesign";
 import { buildBreadcrumbList } from "../../utils/jsonLd";
 import { trackEvent } from "../../utils/analytics";
+import { trackShare } from "../../utils/share";
 import { CARD_STYLES } from "../../components/profileCard/cardStyles";
 import { ProfileCardFace, cardAccent, cardInitial } from "../../components/profileCard/ProfileCardFace";
 import { LiveItemRef, liveLabel, useCardDraft } from "../../components/profileCard/useCardDraft";
@@ -247,6 +248,7 @@ const CardEditor: React.FC<{ data: CardPageData }> = ({ data }) => {
       const blob = await renderCardImage(payload, canvas, await loadIconImage(iconSrc));
       const result = await shareOrDownload(blob, "profile-card.png");
       trackEvent("profile_card_image", { category: "engagement", label: result });
+      if (result === "shared") trackShare("profile_card", "native", "card");
     } catch {
       toast.error("画像を作れませんでした");
     } finally {
@@ -259,6 +261,7 @@ const CardEditor: React.FC<{ data: CardPageData }> = ({ data }) => {
       await navigator.clipboard.writeText(url);
       toast.success("リンクをコピーしました");
       trackEvent("profile_card_copy", { category: "engagement" });
+      trackShare("profile_card", "copy", "card");
     } catch {
       toast.error("コピーできませんでした");
     }

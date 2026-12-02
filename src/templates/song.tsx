@@ -30,6 +30,8 @@ import { LangLink, useDict, useSiteLang } from "../i18n/site/SiteLangContext";
 import { getDict, SiteDict } from "../i18n/site/dict";
 import { DEFAULT_LANG, INTL_LOCALE, isSiteLang } from "../i18n/site/langs";
 import { localizePath } from "../utils/i18nRoutes";
+import { shareUrlFor } from "../utils/share";
+import ShareButtons from "../components/modules/ShareButtons";
 import { isReleased, useNow } from "../utils/songArticles/schedule";
 import {
   buildBreadcrumbList,
@@ -164,12 +166,9 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
     });
   };
 
-  // Xシェア: intentリンク(外部サービスへの送信はユーザーのクリック起点)
-  const shareUrl = `https://reol.twilightea.com${localizePath(`/songs/${slug}/`, lang)}`;
+  // 共有(plan/82)。外部サービスへの送信はユーザーのクリック起点
+  const shareUrl = shareUrlFor(`/songs/${slug}/`, lang);
   const shareText = t.shareText(songName);
-  const shareIntentUrl = `https://x.com/intent/post?text=${encodeURIComponent(
-    shareText
-  )}&url=${encodeURIComponent(shareUrl)}`;
 
   const otherAlbumSongs = (albumSongs ?? []).filter((s) => s.slug !== slug);
 
@@ -251,7 +250,7 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
           ))}
         </section>
 
-        {/* ③公式導線ボタン群(あるものだけ) + Xシェア */}
+        {/* ③公式導線ボタン群(あるものだけ) + 共有(plan/82。共有は次の段) */}
         <section className="mb-8 flex flex-wrap items-center gap-3">
             {downloadUrl && (
               <a
@@ -286,18 +285,7 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
                 {t.watchMv}
               </a>
             )}
-            <a
-              href={shareIntentUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent("song_share", { category: "share", label: songName })
-              }
-              className="text-[12px] font-extrabold tracking-wide rounded-full px-5 py-2 border border-bx-line text-bx-ink3 hover:border-bx-blue hover:text-bx-ink transition-colors"
-              title={t.shareTitle}
-            >
-              {t.share}
-            </a>
+            <ShareButtons url={shareUrl} text={shareText} contentType="song" itemId={slug} className="w-full" />
           </section>
 
         {/* ③''楽曲記事(読みもの)への導線。公開済みで、この曲との対応が確認できた記事だけ */}
