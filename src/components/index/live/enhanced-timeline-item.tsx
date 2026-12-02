@@ -485,7 +485,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     <GoListUnordered className="text-lg" aria-hidden="true" />
                   </div>
                 ) : null}
-                <div className="flex-1 min-w-0 flex items-start justify-between gap-3">
+                <div className="flex-1 min-w-0 flex items-center justify-between gap-3">
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1.5">
                       <span className="text-xs font-medium text-bx-ink2">
@@ -510,34 +510,41 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     <h3 className={`text-sm sm:text-base font-bold leading-tight transition-colors ${titleColorClass} ${isOneman ? "group-hover:opacity-80" : "group-hover:text-bx-blueLight"}`} style={titleStyle}>
                       {live.title}
                     </h3>
-                  </div>
-
-                  {/* 展開ボタンと、その下に参戦済みのチェック(1公演だけの時) */}
-                  <div className="flex flex-shrink-0 flex-col items-end gap-2">
-                    {/* 行のどこを押しても開く(親の onClick)。ボタンは読み上げとキーボードのため */}
-                    <button
-                      type="button"
-                      onClick={handleToggleButton}
-                      className="flex flex-shrink-0 items-center gap-1.5 py-1.5 pl-1.5 text-xs font-medium text-bx-ink3 transition-colors group-hover:text-bx-ink"
-                      aria-expanded={false}
-                      aria-label={t.expand}
-                    >
-                      {(live.items?.length ?? 0) > 1 && <span>{t.showCount(live.items?.length ?? 0)}</span>}
-                      <ExpandMark open={false} />
-                    </button>
+                    {/* 参戦済みの記録(1公演だけの時。2026-10-21 ユーザー指定)。丸だけでは意味が伝わらないため、文字を添える。
+                        付けていない時は押すと何が起きるか(「参戦済みにする」)、付けた時は状態(「参戦済み」)を出す。
+                        文字が状態で変わるので aria-pressed は付けない(読み上げで状態が二重になる) */}
                     {onlyItemUuid && (
                       <button
                         type="button"
                         onClick={handleToggleOnlyItem}
-                        aria-pressed={isOnlyItemAttended}
-                        aria-label={isOnlyItemAttended ? t.unmarkAttended : t.markAttended}
-                        title={isOnlyItemAttended ? t.attended : t.markAttended}
-                        className={`w-6 h-6 flex-shrink-0 rounded-full border-2 flex items-center justify-center text-[10px] font-bold transition-colors ${checkCircleClass(isOnlyItemAttended)}`}
+                        title={isOnlyItemAttended ? t.unmarkAttended : undefined}
+                        className={`group/att mt-2 inline-flex items-center gap-1.5 py-0.5 text-xs font-bold transition-colors ${
+                          isOnlyItemAttended ? "text-bx-blue" : "text-bx-ink3 hover:text-bx-blue"
+                        }`}
                       >
-                        ✓
+                        <span
+                          aria-hidden="true"
+                          className={`flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full border-2 text-[9px] font-bold transition-colors ${checkCircleClass(isOnlyItemAttended)} group-hover/att:border-bx-blue`}
+                        >
+                          ✓
+                        </span>
+                        {isOnlyItemAttended ? t.attended : t.markAttended}
                       </button>
                     )}
                   </div>
+
+                  {/* 右端は、開く操作だけ。公演の数を添えて、「＋」で何が開くか分かるようにする(1公演の時も出す) */}
+                  {/* 行のどこを押しても開く(親の onClick)。ボタンは読み上げとキーボードのため */}
+                  <button
+                    type="button"
+                    onClick={handleToggleButton}
+                    className="flex flex-shrink-0 items-center gap-1.5 py-1.5 pl-1.5 text-xs font-medium text-bx-ink3 transition-colors group-hover:text-bx-ink"
+                    aria-expanded={false}
+                    aria-label={t.expand}
+                  >
+                    {(live.items?.length ?? 0) > 0 && <span>{t.showCount(live.items?.length ?? 0)}</span>}
+                    <ExpandMark open={false} />
+                  </button>
                 </div>
               </div>
             ) : (
