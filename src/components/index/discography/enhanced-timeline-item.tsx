@@ -16,7 +16,9 @@ import {
   timelineContentTheme,
 } from "./enhanced-discography";
 import { trackEvent } from "../../../utils/analytics";
-import { LangLink, useDict } from "../../../i18n/site/SiteLangContext";
+import { LangLink, useDict, useSiteLang } from "../../../i18n/site/SiteLangContext";
+import ShareButtons from "../../modules/ShareButtons";
+import { shareUrlFor } from "../../../utils/share";
 import { formatLabel } from "../../../i18n/site/dict";
 import { checkCircleClass } from "../../collection/checkCircle";
 
@@ -89,6 +91,7 @@ SongCard.displayName = 'SongCard';
 const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
   const dict = useDict();
   const t = dict.discography;
+  const lang = useSiteLang();
 
   const [isExpand, setIsExpand] = useState(false);
 
@@ -321,6 +324,17 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
                       videoId={youtubeVideoId}
                       title={`${item.title} ${videoLabel}`}
                       className="mt-4 rounded-lg border border-bx-line"
+                    />
+                  )}
+                  {/* 共有(plan/82)。作品ごとのページは無いので、一覧のこの作品の # を共有する(開くとここまで動いて開く) */}
+                  {item.slug && (
+                    <ShareButtons
+                      url={shareUrlFor(`/discography/#disc-${item.slug}`, lang)}
+                      text={dict.share.releaseText(item.title)}
+                      contentType="release"
+                      itemId={item.slug}
+                      fromList
+                      className="mt-4"
                     />
                   )}
                   {item.songs.length > 0 && (

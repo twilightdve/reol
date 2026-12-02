@@ -5,10 +5,12 @@ import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import { Kicker } from "../components/redesign";
 import { shiftMonthDay } from "../utils/monthDay";
-import { LangLink as Link, pageDictFor, useDict, usePageDict } from "../i18n/site/SiteLangContext";
+import { LangLink as Link, pageDictFor, useDict, usePageDict, useSiteLang } from "../i18n/site/SiteLangContext";
 import { onThisDayDict } from "../i18n/site/pages/onThisDay";
 import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
 import { formatLabel } from "../i18n/site/dict";
+import ShareButtons from "../components/modules/ShareButtons";
+import { shareUrlFor } from "../utils/share";
 
 type OnThisDayDict = (typeof onThisDayDict)["ja"];
 
@@ -147,6 +149,7 @@ const OnThisDayPage: React.FC<PageProps<object, OnThisDayPageContext>> = ({
   const { monthDay, events, nearbyEvents } = pageContext;
   const t = usePageDict(onThisDayDict);
   const dict = useDict();
+  const lang = useSiteLang();
   const metaOf = (ev: OnThisDayEvent): string | null => {
     const parts =
       ev.kind === "release"
@@ -202,6 +205,16 @@ const OnThisDayPage: React.FC<PageProps<object, OnThisDayPageContext>> = ({
           <p className="text-xs text-bx-ink3">
             {t.lead(label)}
           </p>
+          {/* 共有(plan/82)。出来事のある日だけ(その日の OGP 画像があるのは、出来事のある日だけ) */}
+          {events.length > 0 && (
+            <ShareButtons
+              url={shareUrlFor(`/on-this-day/${monthDay}/`, lang)}
+              text={`${t.title(label)}${dict.share.siteSuffix}`}
+              contentType="on_this_day"
+              itemId={monthDay}
+              className="mt-4"
+            />
+          )}
         </header>
 
         <nav className="flex items-center justify-between mb-6 text-sm">

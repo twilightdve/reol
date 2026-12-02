@@ -1,7 +1,9 @@
 import React, { useState, useCallback, useEffect } from "react";
 import { Timeline } from "flowbite-react";
 import { useStaticQuery, graphql } from "gatsby";
-import { LangLink, useDict } from "../../../i18n/site/SiteLangContext";
+import { LangLink, useDict, useSiteLang } from "../../../i18n/site/SiteLangContext";
+import ShareButtons from "../../modules/ShareButtons";
+import { shareUrlFor } from "../../../utils/share";
 import { LiveInfo, MergedLiveItem } from "../../../types/live";
 import { FaCalendarAlt } from "react-icons/fa";
 import { GoListUnordered, GoLinkExternal } from "react-icons/go";
@@ -45,6 +47,8 @@ type SetCardProps = {
 
 const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpanded, songSlugByUuid, onToggleExpand }) => {
   const t = useDict().live;
+  const tShow = useDict().show;
+  const lang = useSiteLang();
   // コレクション台帳(参戦済み記録、localStorage完結)。DISCOGRAPHYの
   // 所有/視聴済みとは別の記録(namespace="attended")なので混ざらない。
   const { owned: attended, mounted, toggle } = useCollectionOwned("attended");
@@ -223,7 +227,7 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
                 {t.noSetlist}
               </p>
             )}
-            <div className="mt-3">
+            <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3">
               <LangLink
                 to={`/live/${setlist.slug}/`}
                 onClick={(e) => e.stopPropagation()}
@@ -232,6 +236,14 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
                 {t.toShowPage}
                 <GoLinkExternal className="text-[10px]" />
               </LangLink>
+              {/* 共有(plan/82)。一覧の # ではなく公演ページの URL を共有する(X のカードに公演ごとの画像が出る) */}
+              <ShareButtons
+                url={shareUrlFor(`/live/${setlist.slug}/`, lang)}
+                text={tShow.shareText(setlist.liveItemName ? `${liveTitle} ${setlist.liveItemName}` : liveTitle)}
+                contentType="live_item"
+                itemId={setlist.slug}
+                fromList
+              />
             </div>
           </div>
         </div>
@@ -245,6 +257,8 @@ SetCard.displayName = 'SetCard';
 const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const t = useDict().live;
   const tTour = useDict().tour;
+  const tShare = useDict().share;
+  const lang = useSiteLang();
   const { theme } = useTheme();
   // ワンマンは題名を公演の色にして見分ける(種類はシートの type 列のまま)。
   // 文字の印や線は付けない(2026-11-19 ユーザー判断)。読み上げにだけ「ワンマン」を伝える
@@ -582,17 +596,27 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
               hidden={!isExpand}
               onClick={(e) => e.stopPropagation()}
             >
-              {/* 公演が 2 つ以上ある LIVE は、ツアーのページへ(plan/80)。折りたたみ中も HTML に置く */}
+              {/* 公演が 2 つ以上ある LIVE は、ツアーのページへ(plan/80)。折りたたみ中も HTML に置く。
+                  共有(plan/82)は一覧の # ではなく、ツアーページの URL(X のカードにツアーごとの画像が出る)。
+                  1 公演の LIVE は、開いた公演の中の共有(公演ページの URL)だけにする */}
               {live.items.length >= 2 && (
-                <p className="mb-3 flex justify-end">
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+                  <ShareButtons
+                    url={shareUrlFor(`/live/tour/${live.slug}/`, lang)}
+                    text={tShare.tourText(live.title)}
+                    contentType="tour"
+                    itemId={live.slug}
+                    fromList
+                  />
                   <LangLink
                     to={`/live/tour/${live.slug}/`}
-                    className="inline-flex items-center gap-1 rounded-full border border-bx-yellow px-2.5 py-1 text-xs font-extrabold text-bx-yellow transition-colors hover:bg-bx-yellow hover:text-bx-bg"
+                    // 共有のボタンが折り返しても、「まとめ」は右端に置く
+                    className="ml-auto inline-flex items-center gap-1 rounded-full border border-bx-yellow px-2.5 py-1 text-xs font-extrabold text-bx-yellow transition-colors hover:bg-bx-yellow hover:text-bx-bg"
                     title={tTour.toTourTitle}
                   >
                     {tTour.toTour}
                   </LangLink>
-                </p>
+                </div>
               )}
               {isOngoingTour && !spoilerAck && (
                 <div

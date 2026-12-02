@@ -23,6 +23,7 @@ import { sorterDict } from "../../i18n/site/pages/sorter";
 import { DEFAULT_LANG, isSiteLang } from "../../i18n/site/langs";
 import { getDict } from "../../i18n/site/dict";
 import { localizePath } from "../../utils/i18nRoutes";
+import { trackShare } from "../../utils/share";
 
 type SorterDict = (typeof sorterDict)["ja"];
 
@@ -602,6 +603,7 @@ const SongSorterPage: React.FC<PageProps<SorterPageData>> = ({ data }) => {
         ? finished.finalMatch.p2
         : finished.finalMatch.p1;
     const text = `${t.shareBody(size, finished.champion.songName, runnerUp?.songName ?? null)}\n\nhttps://reol.twilightea.com${sorterPath}`;
+    trackShare("sorter", "copy", String(size));
     navigator.clipboard.writeText(text).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
@@ -619,6 +621,7 @@ const SongSorterPage: React.FC<PageProps<SorterPageData>> = ({ data }) => {
     if (navigator.share && navigator.canShare?.({ files: [file] })) {
       try {
         await navigator.share({ files: [file] });
+        trackShare("sorter", "native", String(size));
         return;
       } catch (e) {
         if ((e as Error).name === "AbortError") return;

@@ -119,6 +119,20 @@ const en: SiteDict = {
     loading: "Loading...",
     loadError: (err: string) => `Failed to load: ${err}`,
   },
+  share: {
+    groupLabel: "Share",
+    x: "Post on X",
+    xTitle: "Post this page on X",
+    native: "Share",
+    nativeTitle: "Share with another app",
+    copy: "Copy link",
+    copied: "Copied",
+    copyFailed: "Couldn't copy. Select the URL below and copy it.",
+    siteSuffix: " | !Legit (unofficial fan site)",
+    // ツアー名に Reol が入っている時は、先頭の Reol を重ねない
+    tourText: (name: string) => `${/reol/i.test(name) ? "" : "Reol "}“${name}”: all dates and songs played | !Legit (unofficial fan site)`,
+    releaseText: (title: string) => `“${title}” — Reol DISCOGRAPHY | !Legit (unofficial fan site)`,
+  },
   discography: {
     intro: "A timeline of Reol's releases, from singles and albums to cover videos (utattemita).",
     metaDescription:
@@ -223,8 +237,6 @@ const en: SiteDict = {
     lyricsLink: "Lyrics (Uta-Net, Japanese)",
     watchMv: "Watch the official MV",
     articles: "Read about this song (in Japanese)",
-    shareTitle: "Share this song page on X",
-    share: "Share on X",
     historyKicker: (n: string) => `PERFORMANCE HISTORY — ${n}`,
     noHistoryTitle: "No live performances recorded yet",
     noHistoryDesc: "When this song is performed live, it will show up here.",
@@ -246,13 +258,12 @@ const en: SiteDict = {
   },
   show: {
     setlistCopyTitle: (title: string) => `${title} setlist`,
-    shareText: (heading: string) => `Reol “${heading}”: setlist and venue | !Legit (unofficial fan site)`,
+    // 公演の名前に Reol が入っている時は、先頭の Reol を重ねない
+    shareText: (heading: string) => `${/reol/i.test(heading) ? "" : "Reol "}“${heading}”: setlist and venue | !Legit (unofficial fan site)`,
     venue: "Venue",
     venueSite: "Venue website",
     reliveTitle: "Relive Player (beta) — play this setlist with your own local audio files",
     relive: "Relive Player (beta, bring your own audio)",
-    shareTitle: "Share this show page on X",
-    share: "Share on X",
     mapTitle: (heading: string) => `Venue map - ${heading}`,
     setlistKicker: (n: number) => `SETLIST — ${n} ${n === 1 ? "SONG" : "SONGS"}`,
     mcCount: (n: number) => ` (MC ${n})`,

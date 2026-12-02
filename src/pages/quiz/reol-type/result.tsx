@@ -17,6 +17,7 @@ import {
 } from "../../../components/reolType/TypeParts";
 import { generateResultShareCard, saveShareImage } from "../../../components/reolType/shareCards";
 import { trackOfficialLinkClick } from "../../../utils/analytics";
+import { trackShare } from "../../../utils/share";
 
 const STORAGE_KEY = "reol_type_answers";
 const SITE_URL = "https://reol.twilightea.com";
@@ -144,6 +145,7 @@ const ResultPage = () => {
       url: `${SITE_URL}${localizePath(`/quiz/reol-type/types/${result.typeCode.toLowerCase()}/`, lang)}`,
     });
     const url = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`;
+    trackShare('quiz', 'x', result.typeCode);
     window.open(url, '_blank');
   };
 
@@ -160,6 +162,7 @@ const ResultPage = () => {
       song: localTypeInfo.songLabel,
       url: `${SITE_URL}${localizePath(`/quiz/reol-type/`, lang)}`,
     });
+    trackShare('quiz', 'copy', result.typeCode);
     navigator.clipboard.writeText(text).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);

@@ -42,7 +42,14 @@ const SongArticlePage: React.FC<PageProps<object, SongArticlePageContext>> = ({ 
       <Layout title={title}>
         <ScheduledNotice publishedAt={pageContext.publishedAt} builtAt={pageContext.builtAt} unlisted={pageContext.unlisted} />
         <Design {...pageContext} />
-        <ArticleEnd articleId={id} series={pageContext.series} tags={pageContext.tags} related={pageContext.related ?? []} builtAt={pageContext.builtAt} />
+        <ArticleEnd
+          articleId={id}
+          series={pageContext.series}
+          tags={pageContext.tags}
+          related={pageContext.related ?? []}
+          builtAt={pageContext.builtAt}
+          share={{ slug: pageContext.slug, title, publishedAt, unlisted: pageContext.unlisted, preview, noindex: pageContext.noindex }}
+        />
       </Layout>
     );
   }
@@ -108,7 +115,14 @@ const SongArticlePage: React.FC<PageProps<object, SongArticlePageContext>> = ({ 
           </p>
         </footer>
       </main>
-      <ArticleEnd articleId={id} series={pageContext.series} tags={pageContext.tags} related={pageContext.related ?? []} builtAt={pageContext.builtAt} />
+      <ArticleEnd
+          articleId={id}
+          series={pageContext.series}
+          tags={pageContext.tags}
+          related={pageContext.related ?? []}
+          builtAt={pageContext.builtAt}
+          share={{ slug: pageContext.slug, title, publishedAt, unlisted: pageContext.unlisted, preview, noindex: pageContext.noindex }}
+        />
     </Layout>
   );
 };

@@ -10,6 +10,7 @@ import { usePageDict, useSiteLang } from "../../../i18n/site/SiteLangContext";
 import { heardShareDict } from "../../../i18n/site/pages/heardShare";
 import { localizePath } from "../../../utils/i18nRoutes";
 import { trackEvent } from "../../../utils/analytics";
+import { trackShare } from "../../../utils/share";
 
 type HeardShareDict = (typeof heardShareDict)["ja"];
 
@@ -200,6 +201,7 @@ const HeardSongsShare: React.FC<{ stats: HeardShareStats }> = ({ stats }) => {
     if (navigator.share && navigator.canShare?.({ files: [file] })) {
       try {
         await navigator.share({ files: [file], text: `${text}\n${url}` });
+        trackShare("heard_card", "native", "heard");
         return;
       } catch (e) {
         if ((e as Error).name === "AbortError") return;
@@ -218,6 +220,7 @@ const HeardSongsShare: React.FC<{ stats: HeardShareStats }> = ({ stats }) => {
       setTimeout(() => setCopied(false), 2000);
     });
     trackEvent("heard_share_card", { category: "engagement", label: "テキストコピー" });
+    trackShare("heard_card", "copy", "heard");
   };
 
   const xIntent = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
@@ -249,7 +252,10 @@ const HeardSongsShare: React.FC<{ stats: HeardShareStats }> = ({ stats }) => {
           href={xIntent}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => trackEvent("heard_share_card", { category: "engagement", label: "Xでポスト" })}
+          onClick={() => {
+            trackEvent("heard_share_card", { category: "engagement", label: "Xでポスト" });
+            trackShare("heard_card", "x", "heard");
+          }}
           className="px-3 py-1.5 text-[11px] font-bold rounded-full border border-bx-blue text-bx-blue hover:bg-bx-blue hover:text-bx-bg transition-colors"
         >
           {t.postToX}

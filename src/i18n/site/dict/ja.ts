@@ -125,6 +125,21 @@ const ja = {
     loading: "読み込み中...",
     loadError: (err: string) => `読み込みに失敗しました: ${err}`,
   },
+  // 共有ボタン(plan/82)
+  share: {
+    groupLabel: "共有",
+    x: "Xに投稿",
+    xTitle: "このページを X に投稿する",
+    native: "共有",
+    nativeTitle: "ほかのアプリで共有する",
+    copy: "リンクをコピー",
+    copied: "コピーしました",
+    copyFailed: "コピーできませんでした。下の URL を選んでコピーしてください。",
+    siteSuffix: " | !Legit(非公式ファンサイト)",
+    // ツアー名に Reol が入っている時は、先頭の Reol を重ねない
+    tourText: (name: string) => `${/reol/i.test(name) ? "" : "Reol"}「${name}」の公演一覧・演奏された曲 | !Legit(非公式ファンサイト)`,
+    releaseText: (title: string) => `『${title}』— Reol DISCOGRAPHY | !Legit(非公式ファンサイト)`,
+  },
   discography: {
     intro: "DISCOGRAPHYではこれまでのリリース情報や歌ってみた動画などの一覧を時間軸で掲載しています。",
     metaDescription:
@@ -221,8 +236,6 @@ const ja = {
     lyricsLink: "歌詞を見る(歌ネット)",
     watchMv: "公式MVを見る",
     articles: "この曲の読みもの",
-    shareTitle: "この曲のページをXでシェア",
-    share: "Xでシェア",
     historyKicker: (n: string) => `PERFORMANCE HISTORY — ${n}件`,
     noHistoryTitle: "ライブ演奏の記録はまだありません",
     noHistoryDesc: "今後のライブで披露された際にはここに演奏履歴が追加されます。",
@@ -243,13 +256,12 @@ const ja = {
   },
   show: {
     setlistCopyTitle: (title: string) => `${title} セットリスト`,
-    shareText: (heading: string) => `Reol「${heading}」のセットリスト・会場情報 | !Legit(非公式ファンサイト)`,
+    // 公演の名前に Reol が入っている時は、先頭の Reol を重ねない
+    shareText: (heading: string) => `${/reol/i.test(heading) ? "" : "Reol"}「${heading}」のセットリスト・会場情報 | !Legit(非公式ファンサイト)`,
     venue: "会場",
     venueSite: "会場サイトを見る",
     reliveTitle: "Relive Player (β) — このセットリストをローカル音源で再生します",
     relive: "Relive Player (β・要自前音源)",
-    shareTitle: "この公演のページをXでシェア",
-    share: "Xでシェア",
     mapTitle: (heading: string) => `会場マップ - ${heading}`,
     setlistKicker: (n: number) => `SETLIST — ${n}曲`,
     mcCount: (n: number) => `（MC ${n}）`,
