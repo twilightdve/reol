@@ -22,7 +22,7 @@ import { Kicker, StatCounter } from "../../redesign";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { LangLink, usePageDict } from "../../../i18n/site/SiteLangContext";
 import { placeDict } from "../../../i18n/site/pages/place";
-import { checkCircleClass } from "../../collection/checkCircle";
+import CheckToggle from "../../collection/CheckToggle";
 import { SHIBUYA_GUIDE, guidePath } from "../../../utils/songArticles/guides";
 
 // Leaflet はビルド時(Node)には動かないので、ブラウザで動的に読み込む
@@ -754,23 +754,7 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
                         id={`place-${place.slug}`}
                         className="scroll-mt-20 border-b border-bx-line"
                       >
-                        <div className="flex items-center gap-1 py-3">
-                          <button
-                            type="button"
-                            onClick={() => toggleVisited(place.placeUuid)}
-                            aria-pressed={isVisited}
-                            aria-label={`${place.title} ${isVisited ? t.unmarkVisited : t.markVisited}`}
-                            title={isVisited ? t.visited : t.markVisited}
-                            className="group/check flex h-10 w-9 flex-shrink-0 items-center justify-center rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-bx-yellow"
-                          >
-                            <span
-                              className={`flex h-6 w-6 items-center justify-center rounded-full border-2 text-[10px] font-bold transition-colors ${
-                                checkCircleClass(isVisited)
-                              }`}
-                            >
-                              ✓
-                            </span>
-                          </button>
+                        <div className="py-3">
                           <h3 className="min-w-0 flex-1">
                             <button
                               type="button"
@@ -820,6 +804,17 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
                               />
                             </button>
                           </h3>
+                          {/* 巡礼済みの記録。題の列に揃えて、行の下に置く(押しても開閉しない) */}
+                          <div className="mt-1.5 pl-[108px] sm:pl-[140px]">
+                            <CheckToggle
+                              checked={isVisited}
+                              onToggle={() => toggleVisited(place.placeUuid)}
+                              label={t.markVisited}
+                              checkedLabel={t.visited}
+                              uncheckTitle={t.unmarkVisited}
+                              itemName={place.title}
+                            />
+                          </div>
                         </div>
 
                         {isExpanded && (
