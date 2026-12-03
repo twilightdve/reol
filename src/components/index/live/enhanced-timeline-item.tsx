@@ -18,7 +18,7 @@ import {
   timelinePointTheme,
   timelineContentTheme,
 } from "./enhanced-live";
-import { checkCircleClass } from "../../collection/checkCircle";
+import CheckToggle from "../../collection/CheckToggle";
 import { ExpandMark } from "../../redesign";
 import SetlistRows from "./SetlistRows";
 import ReportLinks from "./ReportLinks";
@@ -53,10 +53,6 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
   // 所有/視聴済みとは別の記録(namespace="attended")なので混ざらない。
   const { owned: attended, mounted, toggle } = useCollectionOwned("attended");
   const isAttended = mounted && attended.has(setlist.liveItemUuid);
-  const handleToggleAttended = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    toggle(setlist.liveItemUuid);
-  };
 
   // 「N人が参戦済み」の集計表示。この公演を展開した時だけ取得する。個人の特定はできない集計値のみ。
   const [attendedCount, setAttendedCount] = useState<number | null>(null);
@@ -105,33 +101,29 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
         className="group/set flex items-start justify-between gap-3 py-3 text-sm cursor-pointer"
         onClick={onToggleExpand}
       >
-        <div className="flex items-center gap-3 min-w-0 flex-1">
-          <button
-            type="button"
-            onClick={handleToggleAttended}
-            aria-pressed={isAttended}
-            aria-label={
-              isAttended ? t.unmarkAttended : t.markAttended
-            }
-            title={isAttended ? t.attended : t.markAttended}
-            className={`w-6 h-6 flex-shrink-0 rounded-full border-2 flex items-center justify-center text-[10px] font-bold transition-colors ${
-              checkCircleClass(isAttended)
-            }`}
-          >
-            ✓
-          </button>
-          <span className="font-bold text-bx-ink flex-shrink-0">
-            {setlist.date
-              ? setlist.date
-                  .split("-")
-                  .slice(1)
-                  .map((n, i) => (i === 0 ? String(parseInt(n, 10)) : n))
-                  .join("/")
-              : `Set ${index + 1}`}
-          </span>
-          <span className="truncate text-sm font-semibold text-bx-ink transition-colors group-hover/set:text-bx-blueLight">
-            {setlist.liveItemName || setlist.place || `Set ${index + 1}`}
-          </span>
+        <div className="min-w-0 flex-1">
+          <div className="flex items-center gap-3 min-w-0">
+            <span className="font-bold text-bx-ink flex-shrink-0">
+              {setlist.date
+                ? setlist.date
+                    .split("-")
+                    .slice(1)
+                    .map((n, i) => (i === 0 ? String(parseInt(n, 10)) : n))
+                    .join("/")
+                : `Set ${index + 1}`}
+            </span>
+            <span className="truncate text-sm font-semibold text-bx-ink transition-colors group-hover/set:text-bx-blueLight">
+              {setlist.liveItemName || setlist.place || `Set ${index + 1}`}
+            </span>
+          </div>
+          <CheckToggle
+            checked={isAttended}
+            onToggle={() => toggle(setlist.liveItemUuid)}
+            label={t.markAttended}
+            checkedLabel={t.attended}
+            uncheckTitle={t.unmarkAttended}
+            className="mt-1.5"
+          />
         </div>
         <div className="flex items-center gap-2 flex-shrink-0">
           {setlist.setList && setlist.setList.length > 0 && (
@@ -276,13 +268,6 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const onlyItemUuid = live.items?.length === 1 ? live.items[0].liveItemUuid : null;
   const { owned: attended, mounted: attendedMounted, toggle: toggleAttended } = useCollectionOwned("attended");
   const isOnlyItemAttended = !!onlyItemUuid && attendedMounted && attended.has(onlyItemUuid);
-  const handleToggleOnlyItem = useCallback(
-    (e: React.MouseEvent) => {
-      e.stopPropagation();
-      if (onlyItemUuid) toggleAttended(onlyItemUuid);
-    },
-    [onlyItemUuid, toggleAttended]
-  );
 
   // セットリスト曲から楽曲詳細ページ(/songs/<slug>/)へリンクするための songUuid → slug 解決マップ。
   // ページは songStats(代表曲のみ)にしか存在しないため、discographyの全曲(重複あり)
@@ -510,26 +495,16 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     <h3 className={`text-sm sm:text-base font-bold leading-tight transition-colors ${titleColorClass} ${isOneman ? "group-hover:opacity-80" : "group-hover:text-bx-blueLight"}`} style={titleStyle}>
                       {live.title}
                     </h3>
-                    {/* 参戦済みの記録(1公演だけの時。2026-10-21 ユーザー指定)。丸だけでは意味が伝わらないため、文字を添える。
-                        付けていない時は押すと何が起きるか(「参戦済みにする」)、付けた時は状態(「参戦済み」)を出す。
-                        文字が状態で変わるので aria-pressed は付けない(読み上げで状態が二重になる) */}
+                    {/* 参戦済みの記録(1公演だけの時。2026-10-21 ユーザー指定) */}
                     {onlyItemUuid && (
-                      <button
-                        type="button"
-                        onClick={handleToggleOnlyItem}
-                        title={isOnlyItemAttended ? t.unmarkAttended : undefined}
-                        className={`group/att mt-2 inline-flex items-center gap-1.5 py-0.5 text-xs font-bold transition-colors ${
-                          isOnlyItemAttended ? "text-bx-blue" : "text-bx-ink3 hover:text-bx-blue"
-                        }`}
-                      >
-                        <span
-                          aria-hidden="true"
-                          className={`flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full border-2 text-[9px] font-bold transition-colors ${checkCircleClass(isOnlyItemAttended)} group-hover/att:border-bx-blue`}
-                        >
-                          ✓
-                        </span>
-                        {isOnlyItemAttended ? t.attended : t.markAttended}
-                      </button>
+                      <CheckToggle
+                        checked={isOnlyItemAttended}
+                        onToggle={() => toggleAttended(onlyItemUuid)}
+                        label={t.markAttended}
+                        checkedLabel={t.attended}
+                        uncheckTitle={t.unmarkAttended}
+                        className="mt-2"
+                      />
                     )}
                   </div>
 

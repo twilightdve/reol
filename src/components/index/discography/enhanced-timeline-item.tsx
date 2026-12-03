@@ -20,7 +20,7 @@ import { LangLink, useDict, useSiteLang } from "../../../i18n/site/SiteLangConte
 import ShareButtons from "../../modules/ShareButtons";
 import { shareUrlFor } from "../../../utils/share";
 import { formatLabel } from "../../../i18n/site/dict";
-import { checkCircleClass } from "../../collection/checkCircle";
+import CheckToggle from "../../collection/CheckToggle";
 
 type Props = {
   item: DiscographyWithSongs;
@@ -120,13 +120,6 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
   // コレクション台帳(所有/視聴済み記録。未ログインはlocalStorageのみ、ログイン時はDBにも保存)
   const { owned, mounted, toggle } = useCollectionOwned();
   const isOwned = mounted && owned.has(item.discographyUuid);
-  const handleToggleOwned = useCallback(
-    (e: React.MouseEvent) => {
-      e.stopPropagation();
-      toggle(item.discographyUuid);
-    },
-    [toggle, item.discographyUuid]
-  );
 
   // 「N人が所有/視聴済み」の集計表示。カードを展開した時だけ取得する(94件全カード分を
   // 常時取得すると無駄なリクエストが大量発生するため)。個人の特定はできない集計値のみ。
@@ -213,20 +206,16 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
     xfdVideoId ?? item.songs.map((s) => getYouTubeVideoId(s.musicVideoUrl)).find(Boolean) ?? null;
   const videoLabel = xfdVideoId ? "XFD" : "MV";
 
-  // コレクション台帳の所有/視聴済みトグル(カード全体のクリック=展開と競合しないようstopPropagation)
-  const ownedToggleButton = (
-    <button
-      type="button"
-      onClick={handleToggleOwned}
-      aria-pressed={isOwned}
-      aria-label={isOwned ? t.unmarkOwned : t.markOwned}
-      title={isOwned ? t.owned : t.markOwned}
-      className={`flex-shrink-0 w-6 h-6 rounded-full border-2 flex items-center justify-center text-[10px] font-bold transition-colors ${
-        checkCircleClass(isOwned)
-      }`}
-    >
-      ✓
-    </button>
+  // コレクション台帳の所有/視聴済みトグル(題の下に置く。押しても行は開閉しない)
+  const ownedToggle = (
+    <CheckToggle
+      checked={isOwned}
+      onToggle={() => toggle(item.discographyUuid)}
+      label={t.markOwned}
+      checkedLabel={t.owned}
+      uncheckTitle={t.unmarkOwned}
+      className="mt-1"
+    />
   );
 
   return (
@@ -268,13 +257,12 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
                     </div>
                   </div>
 
-                  {/* 2行目：タイトル　所有トグル */}
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="flex-1 min-w-0 truncate text-sm sm:text-[15px] font-bold leading-tight text-bx-ink transition-colors group-hover:text-bx-blueLight">
-                      {item.title}
-                    </h3>
-                    {ownedToggleButton}
-                  </div>
+                  {/* 2行目：タイトル */}
+                  <h3 className="truncate text-sm sm:text-[15px] font-bold leading-tight text-bx-ink transition-colors group-hover:text-bx-blueLight">
+                    {item.title}
+                  </h3>
+                  {/* 3行目：所有/視聴済み */}
+                  {ownedToggle}
                 </div>
               </div>
             ) : (
@@ -292,8 +280,8 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
                         {item.title}
                       </h3>
                     </div>
-                    {ownedToggleButton}
                   </div>
+                  <div>{ownedToggle}</div>
 
                   {ownedCount !== null && ownedCount > 0 && (
                     <p className="text-xs text-bx-ink3 mt-1">{t.ownedCount(ownedCount)}</p>
