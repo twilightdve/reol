@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b",
+  "tourName": "Reol「れをるをでんぱとう」アコースティック生配信",
+  "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信 YouTube",
+  "date": "2021-02-28",
+  "venueName": "YouTube Live",
+  "venueId": "venue_youtube_live",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+    "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+    "sourceId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-967d-71fc-80e8-01fa7bb979f8",
+      "order": 1,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-967e-7d4a-b3a5-dba060ba9242",
+      "order": 2,
+      "rawTitle": "飛行艇",
+      "displayTitle": "飛行艇",
+      "normalizedTitle": "飛行艇",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-967f-7f02-9b01-3811450110d3",
+      "order": 3,
+      "rawTitle": "情熱",
+      "displayTitle": "情熱",
+      "normalizedTitle": "情熱",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-9680-77a7-8461-7492909ed37d",
+      "order": 4,
+      "rawTitle": "激白",
+      "displayTitle": "激白",
+      "normalizedTitle": "激白",
+      "policy": "required",
+      "trackId": "song_019e8282-a043-72e8-a2e5-fe78da7ab58c",
+      "aliases": [],
+      "expectedDurationSec": 206.7,
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-9681-7e10-a79e-ca19e6d5499f",
+      "order": 5,
+      "rawTitle": "名前のない怪物",
+      "displayTitle": "名前のない怪物",
+      "normalizedTitle": "名前のない怪物",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-9682-73f9-bb74-2c7a948f73e5",
+      "order": 6,
+      "rawTitle": "un, deux, trois",
+      "displayTitle": "un, deux, trois",
+      "normalizedTitle": "undeuxtrois",
+      "policy": "required",
+      "trackId": "song_019e8282-afa5-7e91-9c36-59164936111c",
+      "aliases": [],
+      "expectedDurationSec": 225.6,
+      "afterglowTailSec": 11.4,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-9683-7eed-8eef-39779a12f806",
+      "order": 7,
+      "rawTitle": "No title",
+      "displayTitle": "No title",
+      "normalizedTitle": "notitle",
+      "policy": "required",
+      "trackId": "song_019e8282-8424-7cc7-a286-7bf3738631d1",
+      "aliases": [],
+      "expectedDurationSec": 243.9,
+      "afterglowTailSec": 12.4,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-9684-7f30-8f1b-870e8377b2a9",
+      "order": 8,
+      "rawTitle": "染",
+      "displayTitle": "染",
+      "normalizedTitle": "染",
+      "policy": "required",
+      "trackId": "song_019e8282-908f-7915-a305-74f7c9d6efcc",
+      "aliases": [],
+      "expectedDurationSec": 284,
+      "afterglowTailSec": 15.6,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b_entry_01a2429a-9685-7350-8ef1-3e39a7a6b9d9",
+      "order": 9,
+      "rawTitle": "サイサキ",
+      "displayTitle": "サイサキ",
+      "normalizedTitle": "サイサキ",
+      "policy": "required",
+      "trackId": "song_019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+      "aliases": [],
+      "expectedDurationSec": 217.7,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

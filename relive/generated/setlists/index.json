@@ -2295,6 +2295,25 @@
       }
     },
     {
+      "setlistId": "live_item_01a2429a-9675-7063-9c56-2bb93862f81b",
+      "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+      "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+      "title": "Reol「れをるをでんぱとう」アコースティック生配信 YouTube",
+      "date": "2021-02-28",
+      "venueName": "YouTube Live",
+      "venueId": "venue_youtube_live",
+      "type": "oneman",
+      "songCount": 9,
+      "playablePolicySummary": {
+        "required": 6,
+        "special": 0,
+        "medley": 0,
+        "cover": 3,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
       "setlistId": "live_item_019e8284-b588-74d5-99f6-8cb4ee707858",
       "liveUuid": "019e8284-7836-736b-be31-ed5a2dda7959",
       "liveItemUuid": "019e8284-b588-74d5-99f6-8cb4ee707858",
@@ -2318,13 +2337,13 @@
       "title": "YOUTUBE MUSIC WEEKEND YouTube",
       "date": "2020-12-06",
       "type": "event",
-      "songCount": 1,
+      "songCount": 8,
       "playablePolicySummary": {
-        "required": 0,
-        "special": 1,
+        "required": 8,
+        "special": 0,
         "medley": 0,
         "cover": 0,
-        "se": 1,
+        "se": 0,
         "unknown": 0
       }
     },

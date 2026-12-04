@@ -190,30 +190,6 @@
       ]
     },
     {
-      "from": "サイサキ",
-      "to": "白夜(White Midnight)",
-      "count": 3,
-      "total": 13,
-      "rate": 0.23076923076923078,
-      "sources": [
-        {
-          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
-          "liveSlug": "reol-oneman-live-2022",
-          "date": "2022-04-27"
-        },
-        {
-          "liveTitle": "Simple Life Shanghai 上海簡単生活節",
-          "liveSlug": "simple-life-shanghai",
-          "date": "2023-10-05"
-        },
-        {
-          "liveTitle": "Reol Oneman Live 2025 カルチュア・カリキュラム",
-          "liveSlug": "reol-oneman-live-2025",
-          "date": "2025-01-19"
-        }
-      ]
-    },
-    {
       "from": "Boy",
       "to": "DDD",
       "count": 3,
@@ -262,11 +238,35 @@
       ]
     },
     {
+      "from": "サイサキ",
+      "to": "白夜(White Midnight)",
+      "count": 3,
+      "total": 14,
+      "rate": 0.21428571428571427,
+      "sources": [
+        {
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveSlug": "reol-oneman-live-2022",
+          "date": "2022-04-27"
+        },
+        {
+          "liveTitle": "Simple Life Shanghai 上海簡単生活節",
+          "liveSlug": "simple-life-shanghai",
+          "date": "2023-10-05"
+        },
+        {
+          "liveTitle": "Reol Oneman Live 2025 カルチュア・カリキュラム",
+          "liveSlug": "reol-oneman-live-2025",
+          "date": "2025-01-19"
+        }
+      ]
+    },
+    {
       "from": "劣等上等",
       "to": "十中八九",
       "count": 4,
-      "total": 18,
-      "rate": 0.2222222222222222,
+      "total": 19,
+      "rate": 0.21052631578947367,
       "sources": [
         {
           "liveTitle": "SUMMER SONIC 2023",
@@ -376,8 +376,8 @@
       "from": "劣等上等",
       "to": "サイサキ",
       "count": 3,
-      "total": 18,
-      "rate": 0.16666666666666666,
+      "total": 19,
+      "rate": 0.15789473684210525,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live 2019「侵攻アップグレード」",
@@ -448,8 +448,8 @@
       "from": "第六感",
       "to": "煽げや尊し(Agitate)",
       "count": 3,
-      "total": 42,
-      "rate": 0.07142857142857142,
+      "total": 44,
+      "rate": 0.06818181818181818,
       "sources": [
         {
           "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
@@ -472,8 +472,8 @@
       "from": "第六感",
       "to": "No title",
       "count": 3,
-      "total": 42,
-      "rate": 0.07142857142857142,
+      "total": 44,
+      "rate": 0.06818181818181818,
       "sources": [
         {
           "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
@@ -496,7 +496,7 @@
   "topOpeners": [
     {
       "name": "第六感",
-      "count": 6,
+      "count": 7,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -527,6 +527,11 @@
           "liveTitle": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
           "liveSlug": "central-music-entertainment-festival-2025vival",
           "date": "2025-04-05"
+        },
+        {
+          "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
+          "liveSlug": "reolwodenpatou-acoustic-2021",
+          "date": "2021-02-28"
         }
       ]
     },
@@ -723,7 +728,7 @@
   "topClosers": [
     {
       "name": "第六感",
-      "count": 17,
+      "count": 18,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -734,6 +739,11 @@
           "liveTitle": "JAPAN ONLINE FESTIVAL 2020",
           "liveSlug": "japan-online-festival-2020",
           "date": "2020-11-07"
+        },
+        {
+          "liveTitle": "YOUTUBE MUSIC WEEKEND",
+          "liveSlug": "youtube-music-weekend",
+          "date": "2020-12-06"
         },
         {
           "liveTitle": "LIVE YEAH!!! vol.3~みんなで作るサイコーPARTY!!!~",
@@ -1112,13 +1122,18 @@
     },
     {
       "year": "2021",
-      "topSong": "HYPE MODE",
-      "count": 1,
+      "topSong": "第六感",
+      "count": 2,
       "sources": [
         {
-          "liveTitle": "LIVE YEAH!!! vol.3~みんなで作るサイコーPARTY!!!~",
-          "liveSlug": "live-yeah-vol3party",
-          "date": "2021-03-04"
+          "liveTitle": "ヒプノシスマイク -Division Rap Battle- 7th LIVE\"SUMMIT OF DIVISIONS\"",
+          "liveSlug": "division-rap-battle-7th-livesummit-of-divisions",
+          "date": "2021-08-07"
+        },
+        {
+          "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
+          "liveSlug": "reolwodenpatou-acoustic-2021",
+          "date": "2021-02-28"
         }
       ]
     },
@@ -1285,10 +1300,10 @@
         "un, deux, trois",
         "-orderly-",
         "サイサキ",
+        "第六感",
         "激白",
         "煩悩遊戯",
-        "No title",
-        "第六感"
+        "No title"
       ],
       "removed": []
     },
@@ -1490,7 +1505,7 @@
       "releaseDate": "2015-07-29",
       "songCount": 16,
       "playedSongCount": 16,
-      "totalPlays": 168,
+      "totalPlays": 170,
       "firstPlayedDate": "2015-11-26",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1502,7 +1517,7 @@
       "releaseDate": "2014-08-17",
       "songCount": 11,
       "playedSongCount": 10,
-      "totalPlays": 162,
+      "totalPlays": 163,
       "firstPlayedDate": "2015-11-26",
       "lastPlayedDate": "2026-05-31",
       "coverageRate": 0.909
@@ -1514,7 +1529,7 @@
       "releaseDate": "2018-10-17",
       "songCount": 10,
       "playedSongCount": 9,
-      "totalPlays": 151,
+      "totalPlays": 153,
       "firstPlayedDate": "2018-11-30",
       "lastPlayedDate": "2025-12-28",
       "coverageRate": 0.9
@@ -1538,7 +1553,7 @@
       "releaseDate": "2020-01-22",
       "songCount": 9,
       "playedSongCount": 9,
-      "totalPlays": 141,
+      "totalPlays": 142,
       "firstPlayedDate": "2019-12-29",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1574,7 +1589,7 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 97,
+      "totalPlays": 99,
       "firstPlayedDate": "2020-08-16",
       "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
@@ -1586,7 +1601,7 @@
       "releaseDate": "2019-03-20",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 70,
+      "totalPlays": 73,
       "firstPlayedDate": "2019-07-13",
       "lastPlayedDate": "2025-11-09",
       "coverageRate": 1
@@ -1598,7 +1613,7 @@
       "releaseDate": "2025-01-15",
       "songCount": 3,
       "playedSongCount": 2,
-      "totalPlays": 60,
+      "totalPlays": 61,
       "firstPlayedDate": "2013-09-23",
       "lastPlayedDate": "2026-08-01",
       "coverageRate": 0.667
@@ -1700,6 +1715,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+      "discographyTitle": "サイサキ",
+      "discographySlug": "saisaki",
+      "releaseDate": "2018-05-16",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 42,
+      "firstPlayedDate": "2018-06-01",
+      "lastPlayedDate": "2026-05-23",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
       "discographyTitle": "Boy",
       "discographySlug": "boy",
@@ -1721,18 +1748,6 @@
       "totalPlays": 42,
       "firstPlayedDate": "2022-12-23",
       "lastPlayedDate": "2025-11-09",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
-      "discographyTitle": "サイサキ",
-      "discographySlug": "saisaki",
-      "releaseDate": "2018-05-16",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 41,
-      "firstPlayedDate": "2018-06-01",
-      "lastPlayedDate": "2026-05-23",
       "coverageRate": 1
     },
     {
@@ -1826,7 +1841,7 @@
       "releaseDate": "2019-07-24",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 19,
+      "totalPlays": 20,
       "firstPlayedDate": "2019-07-13",
       "lastPlayedDate": "2024-04-06",
       "coverageRate": 1

@@ -24382,6 +24382,120 @@
     ]
   },
   {
+    "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+    "slug": "reolwodenpatou-acoustic-2021",
+    "type": "oneman",
+    "title": "Reol「れをるをでんぱとう」アコースティック生配信",
+    "name": "Reol",
+    "date": "2021-02-28",
+    "siteUrl": "https://x.com/RRReol_official/status/1365997075536613379",
+    "youtubeVideoId": null,
+    "spotifyPlaylistId": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "posts": [],
+    "items": [
+      {
+        "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+        "slug": "youtube-20210228",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "liveItemName": "YouTube",
+        "date": "2021-02-28",
+        "place": "YouTube Live",
+        "placeSite": null,
+        "address": null,
+        "googleMapsUrl": null,
+        "spotifyPlaylistId": null,
+        "youtubeVideoId": null,
+        "setList": [
+          {
+            "liveItemSongUuid": "01a2429a-967d-71fc-80e8-01fa7bb979f8",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-967e-7d4a-b3a5-dba060ba9242",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "飛行艇",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-967f-7f02-9b01-3811450110d3",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "情熱",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9680-77a7-8461-7492909ed37d",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "激白",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9681-7e10-a79e-ca19e6d5499f",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "名前のない怪物",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9682-73f9-bb74-2c7a948f73e5",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "un, deux, trois",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9683-7eed-8eef-39779a12f806",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9684-7f30-8f1b-870e8377b2a9",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "染",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9685-7350-8ef1-3e39a7a6b9d9",
+            "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+            "liveItemSongName": "サイサキ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+            "matchSource": "sheet"
+          }
+        ],
+        "posts": []
+      }
+    ],
+    "reports": []
+  },
+  {
     "liveUuid": "019e8284-7836-736b-be31-ed5a2dda7959",
     "slug": "countdown-japan-2021",
     "type": "event",
@@ -24467,11 +24581,74 @@
           {
             "liveItemSongUuid": "019e82a7-0377-70ee-ba61-0ecb300adf00",
             "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
-            "liveItemSongName": "",
-            "type": null,
+            "liveItemSongName": "ウテナ",
+            "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9676-79ec-81ab-0e986c6f38be",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "シンカロン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a763-7a98-ab53-31b9a3d16b68",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9677-7006-8048-298e324d6f91",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "ゆーれいずみー",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9678-76e9-a645-7579015474f5",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "真空オールドローズ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a3bf-78da-920a-67daf07accf9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-9679-7d6b-9d94-cacc97a59bce",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-967a-7c8e-9548-dcecdff6928a",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "劣等上等",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-967b-7429-915c-0bff0b6fd20c",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "染",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2429a-967c-7031-bd68-d3bbffe2f5ce",
+            "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
           }
         ],
         "posts": []
@@ -25188,6 +25365,15 @@
           {
             "liveItemSongUuid": "019e82a6-fcf9-7834-b5db-aed29429dd63",
             "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": "UbeG_GmPZlY",
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "019e82a6-fd7e-7342-8fbe-606b675800e0",
+            "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
             "liveItemSongName": "激白",
             "type": "song",
             "youtubeVideoId": null,
@@ -25195,7 +25381,7 @@
             "matchSource": "sheet"
           },
           {
-            "liveItemSongUuid": "019e82a6-fd7e-7342-8fbe-606b675800e0",
+            "liveItemSongUuid": "019e82a6-ff02-7430-ad24-78717e1f549b",
             "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
             "liveItemSongName": "煩悩遊戯",
             "type": "song",
@@ -25204,21 +25390,12 @@
             "matchSource": "sheet"
           },
           {
-            "liveItemSongUuid": "019e82a6-ff02-7430-ad24-78717e1f549b",
+            "liveItemSongUuid": "019fac14-937f-7afc-98d3-cc9dd93532d8",
             "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
             "liveItemSongName": "No title",
             "type": "song",
             "youtubeVideoId": null,
             "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
-            "matchSource": "sheet"
-          },
-          {
-            "liveItemSongUuid": "019fac14-937f-7afc-98d3-cc9dd93532d8",
-            "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
-            "liveItemSongName": "第六感",
-            "type": "song",
-            "youtubeVideoId": "UbeG_GmPZlY",
-            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
             "matchSource": "sheet"
           }
         ],

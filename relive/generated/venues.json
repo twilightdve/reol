@@ -835,6 +835,27 @@
     },
     {
       "schemaVersion": 1,
+      "venueId": "venue_youtube_live",
+      "name": "YouTube Live",
+      "aliases": [],
+      "type": "virtual",
+      "typeGuessReason": [
+        "virtual_keyword"
+      ],
+      "siteUrl": null,
+      "address": null,
+      "googleMapsUrl": null,
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a2429a-9674-758c-92d4-a5426aae04c0"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a2429a-9675-7063-9c56-2bb93862f81b"
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "venueId": "venue_zepp_divercity_tokyo",
       "name": "Zepp DiverCity (TOKYO)",
       "aliases": [

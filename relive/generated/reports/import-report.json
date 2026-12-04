@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:01:37.596Z",
+  "generatedAt": "2026-12-04T19:53:27.234Z",
   "counts": {
-    "sourceLives": 80,
-    "sourceLiveItems": 176,
-    "sourceSetlistEntries": 2372,
+    "sourceLives": 81,
+    "sourceLiveItems": 177,
+    "sourceSetlistEntries": 2388,
     "sourceDiscographies": 96,
     "sourceSongs": 253,
     "generatedTracks": 253,
-    "generatedSetlists": 176,
-    "generatedVenues": 120,
+    "generatedSetlists": 177,
+    "generatedVenues": 121,
     "verifiedVenueCapacities": 21,
-    "venueCapacitiesNeedingVerification": 99,
-    "matchedEntries": 2069,
+    "venueCapacitiesNeedingVerification": 100,
+    "matchedEntries": 2083,
     "candidateEntries": 18,
-    "specialEntries": 121,
-    "unmatchedEntries": 164
+    "specialEntries": 120,
+    "unmatchedEntries": 167
   },
   "unmatchedRawTitles": [
     {
@@ -870,6 +870,15 @@
       "reason": "no_discography_match"
     },
     {
+      "rawTitle": "情熱",
+      "normalizedTitle": "情熱",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_01a2429a-9675-7063-9c56-2bb93862f81b"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
       "rawTitle": "信濃の国",
       "normalizedTitle": "信濃の国",
       "count": 1,
@@ -1055,6 +1064,24 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "飛行艇",
+      "normalizedTitle": "飛行艇",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_01a2429a-9675-7063-9c56-2bb93862f81b"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "名前のない怪物",
+      "normalizedTitle": "名前のない怪物",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_01a2429a-9675-7063-9c56-2bb93862f81b"
       ],
       "reason": "no_discography_match"
     },
