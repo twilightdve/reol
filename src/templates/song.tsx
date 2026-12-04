@@ -15,7 +15,6 @@
 import React, { useState } from "react";
 import { HeadFC, PageProps } from "gatsby";
 import { FiMic, FiPlay, FiX } from "react-icons/fi";
-import { GoLinkExternal } from "react-icons/go";
 import PlayerSlot from "../components/player/PlayerSlot";
 import { useAppDispatch, useAppSelector } from "../redux/hooks";
 import { stopMedia } from "../redux/slices/playerSlice";
@@ -25,6 +24,8 @@ import EmptyState from "../components/common/EmptyState";
 import LazyComponent from "../components/modules/LazyComponent";
 import Tweets from "../components/modules/tweets";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
+import ReportList from "../components/index/discography/ReportList";
+import { splitOfficial } from "../utils/officialSite";
 import { trackEvent, trackOfficialLinkClick } from "../utils/analytics";
 import { LangLink, useDict, useSiteLang } from "../i18n/site/SiteLangContext";
 import { getDict, SiteDict } from "../i18n/site/dict";
@@ -114,6 +115,7 @@ export interface SongPageContext {
 const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext }) => {
   const lang = useSiteLang();
   const t = useDict().song;
+  const tCommon = useDict().common;
   const locale = INTL_LOCALE[lang];
   const {
     songName,
@@ -139,6 +141,8 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
     articles: allArticles,
     builtAt,
   } = pageContext;
+  // 公式サイト(reol.jp)の記事は「公式情報」、それ以外はインタビューに分ける
+  const { official: officialReports, others: mediaReports } = splitOfficial(albumReports ?? [], (r) => r.discographyReportUrl);
   // 予約公開(plan/43): 公開日時を過ぎた記事だけ
   const now = useNow(builtAt);
   const articles = allArticles?.filter((a) => isReleased(a.publishedAt, now));
@@ -375,31 +379,19 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
           </section>
         )}
 
-        {/* ④'収録アルバムのインタビュー */}
-        {albumReports && albumReports.length > 0 && (
+        {/* ④'収録アルバムの公式情報(reol.jp)。公式サイトの発売・公開の案内は、インタビューと分けて先に出す */}
+        {officialReports.length > 0 && (
+          <section className="mb-8">
+            <Kicker className="mb-4">{tCommon.officialInfo}</Kicker>
+            <ReportList reports={officialReports} />
+          </section>
+        )}
+
+        {/* ④''収録アルバムのインタビュー */}
+        {mediaReports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">INTERVIEW</Kicker>
-            <ul className="list-disc pl-5 text-xs space-y-1">
-              {albumReports.map((report) => (
-                <li key={report.discographyRepoUuid} className="leading-relaxed">
-                  <a
-                    href={report.discographyReportUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() =>
-                      trackEvent("report_click", {
-                        category: "outbound",
-                        label: report.discographyReportName,
-                      })
-                    }
-                    className="hover:opacity-80 transition-opacity inline-flex items-center gap-1 text-bx-ink"
-                  >
-                    {report.discographyReportName}
-                    <GoLinkExternal className="w-3 h-3" />
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <ReportList reports={mediaReports} />
           </section>
         )}
 

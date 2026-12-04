@@ -117,6 +117,8 @@ const zhHant: SiteDict = {
     backHome: "返回 HOME",
     loading: "載入中...",
     loadError: (err: string) => `載入失敗：${err}`,
+    /** Reol 公式サイト(reol.jp)の記事を、媒体のレポートと分けて出す欄 */
+    officialInfo: "官方資訊",
   },
   share: {
     groupLabel: "分享",
