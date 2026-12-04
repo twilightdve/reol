@@ -21,25 +21,28 @@ type Props = {
   /** 映像の小窓に出す題に添える公演名 */
   showTitle: string;
   onVideoStart?: (row: SetlistRow) => void;
+  /** LIVE 一覧の中では点線にする(ライヴ同士の実線の仕切りと見分けるため)。公演ページは実線のまま */
+  dashed?: boolean;
 };
 
-const SetlistRows: React.FC<Props> = ({ rows, showTitle, onVideoStart }) => {
+const SetlistRows: React.FC<Props> = ({ rows, showTitle, onVideoStart, dashed = false }) => {
   const t = useDict().live;
+  const line = dashed ? "border-dashed border-bx-line" : "border-bx-line";
   let songIndex = 0;
   return (
-    <ol className="border-t border-bx-line">
+    <ol className={`border-t ${line}`}>
       {rows.map((row) => {
         const name = row.name.replace(/<br\s*\/?>/gi, "\n").replace(/\n\n+/g, "\n");
         if (row.isSegment) {
           return (
-            <li key={row.key} className="border-b border-bx-line py-1.5 pl-9 text-xs italic text-bx-ink3">
+            <li key={row.key} className={`border-b ${line} py-1.5 pl-9 text-xs italic text-bx-ink3`}>
               {name}
             </li>
           );
         }
         songIndex += 1;
         return (
-          <li key={row.key} className="border-b border-bx-line">
+          <li key={row.key} className={`border-b ${line}`}>
             <div className="flex min-h-[46px] items-center gap-3 py-2.5 text-sm">
               <span className="min-w-[1.5rem] text-xs font-bold tabular-nums text-bx-ink3">
                 {String(songIndex).padStart(2, "0")}

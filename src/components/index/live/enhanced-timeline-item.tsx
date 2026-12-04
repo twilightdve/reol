@@ -94,7 +94,8 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
   return (
     <li
       id={`live-item-${setlist.slug}`}
-      className="scroll-mt-24 border-b border-bx-line"
+      // ライヴ同士の仕切り(実線)と見分けるため、ライヴの中の区切りは点線にする。最後の公演の下はライヴの仕切りに任せる
+      className="scroll-mt-24 border-b border-dashed border-bx-line last:border-b-0"
       onClick={(e) => e.stopPropagation()}
     >
       {/* セットリストヘッダー */}
@@ -190,6 +191,7 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
             </div>
             {setlist.setList && setlist.setList.length > 0 ? (
               <SetlistRows
+                dashed
                 showTitle={setlist.liveItemName ? `${liveTitle} ${setlist.liveItemName}` : liveTitle}
                 rows={setlist.setList.map((song, songIndex) => {
                   const slug =
@@ -632,7 +634,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                   </button>
                 </div>
               )}
-              <ul className="border-t border-bx-line" hidden={isOngoingTour && !spoilerAck}>
+              <ul className="border-t border-dashed border-bx-line" hidden={isOngoingTour && !spoilerAck}>
                 {live.items
                   .map((setlist, originalIndex) => ({ setlist, originalIndex }))
                   .sort((a, b) => a.setlist.date.localeCompare(b.setlist.date))
