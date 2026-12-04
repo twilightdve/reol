@@ -70,6 +70,7 @@ const FeaturesPage: React.FC = () => {
         { to: "/timemachine/", title: home.timemachineTitle, desc: home.timemachineDesc, label: "タイムマシン" },
         { to: `/on-this-day/${monthDay}/`, title: t.onThisDayTitle, desc: t.onThisDayDesc, label: "On This Day" },
         { to: "/posts/", title: home.postsTitle, desc: home.postsDesc, label: "関連ポスト" },
+        { to: "/line-blog/", title: t.lineBlogTitle, desc: t.lineBlogDesc, label: "LINE BLOG" },
         { to: "/place/", title: t.placeTitle, desc: t.placeDesc, label: "聖地マップ" },
         { to: "/search/", title: t.searchTitle, desc: t.searchDesc, label: "横断検索" },
       ],
