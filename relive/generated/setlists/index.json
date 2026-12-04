@@ -1260,13 +1260,13 @@
       "venueName": "Zepp New Taipei",
       "venueId": "venue_zepp_new_taipei",
       "type": "oneman",
-      "songCount": 0,
+      "songCount": 25,
       "playablePolicySummary": {
-        "required": 0,
-        "special": 0,
+        "required": 24,
+        "special": 1,
         "medley": 0,
         "cover": 0,
-        "se": 0,
+        "se": 1,
         "unknown": 0
       }
     },
@@ -2134,13 +2134,13 @@
       "venueName": "Zepp Haneda",
       "venueId": "venue_zepp_haneda",
       "type": "oneman",
-      "songCount": 1,
+      "songCount": 22,
       "playablePolicySummary": {
-        "required": 0,
-        "special": 1,
+        "required": 22,
+        "special": 0,
         "medley": 0,
         "cover": 0,
-        "se": 1,
+        "se": 0,
         "unknown": 0
       }
     },
@@ -2153,13 +2153,13 @@
       "venueName": "仙台PIT",
       "venueId": "venue_仙台pit",
       "type": "oneman",
-      "songCount": 1,
+      "songCount": 22,
       "playablePolicySummary": {
-        "required": 0,
-        "special": 1,
+        "required": 22,
+        "special": 0,
         "medley": 0,
         "cover": 0,
-        "se": 1,
+        "se": 0,
         "unknown": 0
       }
     },
@@ -2172,13 +2172,13 @@
       "venueName": "Zepp Fukuoka",
       "venueId": "venue_zepp_fukuoka",
       "type": "oneman",
-      "songCount": 1,
+      "songCount": 23,
       "playablePolicySummary": {
-        "required": 0,
-        "special": 1,
+        "required": 23,
+        "special": 0,
         "medley": 0,
         "cover": 0,
-        "se": 1,
+        "se": 0,
         "unknown": 0
       }
     },
@@ -3302,13 +3302,13 @@
       "venueName": "原宿 ASTRO HALL",
       "venueId": "venue_原宿_astro_hall",
       "type": "event",
-      "songCount": 1,
+      "songCount": 6,
       "playablePolicySummary": {
         "required": 0,
-        "special": 1,
+        "special": 0,
         "medley": 0,
-        "cover": 0,
-        "se": 1,
+        "cover": 6,
+        "se": 0,
         "unknown": 0
       }
     },

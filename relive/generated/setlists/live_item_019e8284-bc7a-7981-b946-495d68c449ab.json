@@ -17,15 +17,400 @@
       "schemaVersion": 1,
       "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_019e82a7-5112-7453-ab88-f3c2df800b98",
       "order": 1,
-      "rawTitle": "",
-      "displayTitle": "",
-      "normalizedTitle": "",
-      "policy": "se",
-      "afterglowTailSec": 4,
-      "note": "placeholder",
+      "rawTitle": "introduction of GEKIA",
+      "displayTitle": "introduction of GEKIA",
+      "normalizedTitle": "introductionofgekia",
+      "policy": "required",
+      "afterglowTailSec": 8,
+      "note": "source_inst",
       "match": {
-        "status": "special",
-        "reason": "placeholder"
+        "status": "candidate",
+        "score": 0.6,
+        "candidates": [
+          "song_019e8282-e639-74a1-9b8c-fbd1e6171dbd"
+        ],
+        "reason": "partial_title_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c3d-7f86-8b15-27a7b33019b0",
+      "order": 2,
+      "rawTitle": "赤裸裸",
+      "displayTitle": "赤裸裸",
+      "normalizedTitle": "赤裸裸",
+      "policy": "required",
+      "trackId": "song_019e8282-b714-7a5d-933a-34fa187bc83b",
+      "aliases": [
+        "赤裸裸"
+      ],
+      "expectedDurationSec": 160.1,
+      "afterglowTailSec": 12.4,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c3e-76a5-8407-785be7072187",
+      "order": 3,
+      "rawTitle": "宵々古今",
+      "displayTitle": "宵々古今",
+      "normalizedTitle": "宵々古今",
+      "policy": "required",
+      "trackId": "song_019e8282-91d8-7397-a5fd-4aa163c238ca",
+      "aliases": [],
+      "expectedDurationSec": 257.7,
+      "afterglowTailSec": 13,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c3f-77f9-ba1a-8e270a4a0509",
+      "order": 4,
+      "rawTitle": "insider",
+      "displayTitle": "insider",
+      "normalizedTitle": "insider",
+      "policy": "required",
+      "trackId": "song_019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "aliases": [],
+      "expectedDurationSec": 221.9,
+      "afterglowTailSec": 12.8,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c40-7eed-85ca-cc903bd3d226",
+      "order": 5,
+      "rawTitle": "煩悩遊戯",
+      "displayTitle": "煩悩遊戯",
+      "normalizedTitle": "煩悩遊戯",
+      "policy": "required",
+      "trackId": "song_019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "aliases": [],
+      "expectedDurationSec": 192.5,
+      "afterglowTailSec": 11.8,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c41-77eb-accc-a61571b4a919",
+      "order": 6,
+      "rawTitle": "Nd60",
+      "displayTitle": "Nd60",
+      "normalizedTitle": "nd60",
+      "policy": "required",
+      "trackId": "song_019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+      "aliases": [],
+      "expectedDurationSec": 241.1,
+      "afterglowTailSec": 11.2,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c42-75f4-bbaa-3725539fc50c",
+      "order": 7,
+      "rawTitle": "たい",
+      "displayTitle": "たい",
+      "normalizedTitle": "たい",
+      "policy": "required",
+      "trackId": "song_019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "aliases": [],
+      "expectedDurationSec": 224.7,
+      "afterglowTailSec": 11.9,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c43-752f-b0c5-5f2fd34eff6c",
+      "order": 8,
+      "rawTitle": "No title",
+      "displayTitle": "No title",
+      "normalizedTitle": "notitle",
+      "policy": "required",
+      "trackId": "song_019e8282-8424-7cc7-a286-7bf3738631d1",
+      "aliases": [],
+      "expectedDurationSec": 243.9,
+      "afterglowTailSec": 12.4,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c44-745c-8e08-21cd247763c5",
+      "order": 9,
+      "rawTitle": "十中八九",
+      "displayTitle": "十中八九",
+      "normalizedTitle": "十中八九",
+      "policy": "required",
+      "trackId": "song_019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "aliases": [],
+      "expectedDurationSec": 225.6,
+      "afterglowTailSec": 11.7,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c45-7389-9319-1a67f70f088b",
+      "order": 10,
+      "rawTitle": "interlude of GEKIA",
+      "displayTitle": "interlude of GEKIA",
+      "normalizedTitle": "interludeofgekia",
+      "policy": "required",
+      "afterglowTailSec": 8,
+      "note": "source_inst",
+      "match": {
+        "status": "candidate",
+        "score": 0.6,
+        "candidates": [
+          "song_019e8282-83b6-73df-ac13-a6be6454dd56",
+          "song_019e8282-c82c-7262-a65a-211b2147ab6c",
+          "song_019e8282-cd29-73f2-ac10-20f49741fb8c"
+        ],
+        "reason": "partial_title_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c46-7f82-882b-3ed0f846bbe1",
+      "order": 11,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c47-78da-b40a-21d5b8df1c83",
+      "order": 12,
+      "rawTitle": "Q?",
+      "displayTitle": "Q?",
+      "normalizedTitle": "q",
+      "policy": "required",
+      "trackId": "song_019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "aliases": [],
+      "expectedDurationSec": 194,
+      "afterglowTailSec": 12.5,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c48-730f-ba3a-c6928c19c9cd",
+      "order": 13,
+      "rawTitle": "404 not found",
+      "displayTitle": "404 not found",
+      "normalizedTitle": "404notfound",
+      "policy": "required",
+      "trackId": "song_019e8282-987d-71ac-b390-33bdbee08323",
+      "aliases": [],
+      "expectedDurationSec": 244.9,
+      "afterglowTailSec": 12.3,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c49-70a3-8b89-f7d9ff54fe31",
+      "order": 14,
+      "rawTitle": "ミュータント",
+      "displayTitle": "ミュータント",
+      "normalizedTitle": "ミュータント",
+      "policy": "required",
+      "trackId": "song_019e8282-b605-7246-8348-d347270aa7e6",
+      "aliases": [],
+      "expectedDurationSec": 248.1,
+      "afterglowTailSec": 11.5,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c4a-78fa-8bec-8b28a4ad436f",
+      "order": 15,
+      "rawTitle": "ハルシアン",
+      "displayTitle": "ハルシアン",
+      "normalizedTitle": "ハルシアン",
+      "policy": "required",
+      "trackId": "song_019e8282-8a79-7924-be2a-2ae51e764636",
+      "aliases": [],
+      "expectedDurationSec": 178.6,
+      "afterglowTailSec": 12.1,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c4b-7da0-bb76-f9cb2befa6ae",
+      "order": 16,
+      "rawTitle": "サイサキ",
+      "displayTitle": "サイサキ",
+      "normalizedTitle": "サイサキ",
+      "policy": "required",
+      "trackId": "song_019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+      "aliases": [],
+      "expectedDurationSec": 217.7,
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c4c-71ce-9e9f-91a2f020a721",
+      "order": 17,
+      "rawTitle": "白夜",
+      "displayTitle": "白夜",
+      "normalizedTitle": "白夜",
+      "policy": "required",
+      "trackId": "song_019e8282-b315-798d-b991-c7fc740b5dc5",
+      "aliases": [
+        "白夜"
+      ],
+      "expectedDurationSec": 251.2,
+      "afterglowTailSec": 12.1,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c4d-7b2a-a824-cee1d543e313",
+      "order": 18,
+      "rawTitle": "Ms.CONTROL",
+      "displayTitle": "Ms.CONTROL",
+      "normalizedTitle": "mscontrol",
+      "policy": "required",
+      "trackId": "song_019e8282-b4cf-7347-9d12-536f29d4cf12",
+      "aliases": [],
+      "expectedDurationSec": 190.4,
+      "afterglowTailSec": 12.9,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c4e-75f4-9f8d-f68d7137a813",
+      "order": 19,
+      "rawTitle": "激白",
+      "displayTitle": "激白",
+      "normalizedTitle": "激白",
+      "policy": "required",
+      "trackId": "song_019e8282-a043-72e8-a2e5-fe78da7ab58c",
+      "aliases": [],
+      "expectedDurationSec": 206.7,
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c4f-7fb1-bff0-ccff5578f9a4",
+      "order": 20,
+      "rawTitle": "LUVORATORRRRRY!",
+      "displayTitle": "LUVORATORRRRRY!",
+      "normalizedTitle": "luvoratorrrrry",
+      "policy": "required",
+      "trackId": "song_019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+      "aliases": [],
+      "expectedDurationSec": 204.2,
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c50-7cbd-9672-04ab84d14d31",
+      "order": 21,
+      "rawTitle": "金字塔 GEKIA Remix",
+      "displayTitle": "金字塔 GEKIA Remix",
+      "normalizedTitle": "金字塔gekiaremix",
+      "policy": "required",
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-bc7a-7981-b946-495d68c449ab_entry_01a2403a-9c51-7585-82e1-10154696ecd8",
+      "order": 22,
+      "rawTitle": "Boy",
+      "displayTitle": "Boy",
+      "normalizedTitle": "boy",
+      "policy": "required",
+      "trackId": "song_019e8282-b38d-7f15-8cf5-c31353acff03",
+      "aliases": [],
+      "expectedDurationSec": 251.8,
+      "afterglowTailSec": 15.1,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     }
   ]

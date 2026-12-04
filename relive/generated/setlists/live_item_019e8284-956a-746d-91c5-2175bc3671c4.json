@@ -17,15 +17,90 @@
       "schemaVersion": 1,
       "entryId": "live_item_019e8284-956a-746d-91c5-2175bc3671c4_entry_019e82a6-1d52-785d-aca3-5794b077f25d",
       "order": 1,
-      "rawTitle": "",
-      "displayTitle": "",
-      "normalizedTitle": "",
-      "policy": "se",
-      "afterglowTailSec": 4,
-      "note": "placeholder",
+      "rawTitle": "歌舞伎",
+      "displayTitle": "歌舞伎",
+      "normalizedTitle": "歌舞伎",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
       "match": {
-        "status": "special",
-        "reason": "placeholder"
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-956a-746d-91c5-2175bc3671c4_entry_01a2403a-9c20-7ddd-892f-cad402ae67b9",
+      "order": 2,
+      "rawTitle": "OSCA",
+      "displayTitle": "OSCA",
+      "normalizedTitle": "osca",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-956a-746d-91c5-2175bc3671c4_entry_01a2403a-9c21-72e3-ba0d-527270ed4ef3",
+      "order": 3,
+      "rawTitle": "nakano kill you",
+      "displayTitle": "nakano kill you",
+      "normalizedTitle": "nakanokillyou",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-956a-746d-91c5-2175bc3671c4_entry_01a2403a-9c22-723a-bc65-5bc97ae6bd1b",
+      "order": 4,
+      "rawTitle": "ジッタードール",
+      "displayTitle": "ジッタードール",
+      "normalizedTitle": "ジッタードール",
+      "policy": "cover",
+      "afterglowTailSec": 8,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-956a-746d-91c5-2175bc3671c4_entry_01a2403a-9c23-75e4-8f46-5e4c1ee56be6",
+      "order": 5,
+      "rawTitle": "再教育",
+      "displayTitle": "再教育",
+      "normalizedTitle": "再教育",
+      "policy": "cover",
+      "afterglowTailSec": 12,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019e8284-956a-746d-91c5-2175bc3671c4_entry_01a2403a-9c24-72bc-963b-2cf48be83ef8",
+      "order": 6,
+      "rawTitle": "Tell your world",
+      "displayTitle": "Tell your world",
+      "normalizedTitle": "tellyourworld",
+      "policy": "cover",
+      "afterglowTailSec": 12,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
       }
     }
   ]

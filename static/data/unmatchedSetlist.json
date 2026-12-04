@@ -1,10 +1,10 @@
 {
   "summary": {
-    "totalSetlistInstances": 2280,
-    "matchedInstances": 1996,
-    "unmatchedInstances": 274,
+    "totalSetlistInstances": 2374,
+    "matchedInstances": 2077,
+    "unmatchedInstances": 286,
     "uniqueSongsPlayed": 113,
-    "uniqueUnmatched": 130
+    "uniqueUnmatched": 139
   },
   "unmatched": [
     {
@@ -31,14 +31,9 @@
     },
     {
       "name": "",
-      "count": 34,
+      "count": 30,
       "type": null,
       "samples": [
-        {
-          "date": "2014-02-01",
-          "liveTitle": "amphead nico nico singer music live vol.03",
-          "liveItemName": null
-        },
         {
           "date": "2015-02-01",
           "liveTitle": "nico nico Spirit.",
@@ -48,6 +43,11 @@
           "date": "2015-10-23",
           "liveTitle": "れをる単独公演「極彩色HighFidelity」",
           "liveItemName": "東の宴"
+        },
+        {
+          "date": "2016-07-02",
+          "liveTitle": "日本工学院ミュージックカレッジ presents Summer Rise 2016",
+          "liveItemName": null
         }
       ]
     },
@@ -118,6 +118,28 @@
       ]
     },
     {
+      "name": "ジッタードール",
+      "count": 3,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2015-11-26",
+          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
+          "liveItemName": "西の宴"
+        },
+        {
+          "date": "2016-01-09",
+          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
+          "liveItemName": "華の宴 in 上海"
+        },
+        {
+          "date": "2014-02-01",
+          "liveTitle": "amphead nico nico singer music live vol.03",
+          "liveItemName": null
+        }
+      ]
+    },
+    {
       "name": "Winners feat. Reol & Giga",
       "count": 3,
       "type": "song",
@@ -184,6 +206,28 @@
       ]
     },
     {
+      "name": "introduction of GEKIA",
+      "count": 3,
+      "type": "inst",
+      "samples": [
+        {
+          "date": "2022-05-02",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "福岡"
+        },
+        {
+          "date": "2022-05-08",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "宮城"
+        },
+        {
+          "date": "2022-05-12",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "東京"
+        }
+      ]
+    },
+    {
       "name": "不乱不破",
       "count": 3,
       "type": "song",
@@ -224,6 +268,50 @@
           "date": "2026-04-19",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "熊本"
+        }
+      ]
+    },
+    {
+      "name": "interlude of GEKIA",
+      "count": 3,
+      "type": "inst",
+      "samples": [
+        {
+          "date": "2022-05-02",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "福岡"
+        },
+        {
+          "date": "2022-05-08",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "宮城"
+        },
+        {
+          "date": "2022-05-12",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "東京"
+        }
+      ]
+    },
+    {
+      "name": "金字塔 GEKIA Remix",
+      "count": 3,
+      "type": "song",
+      "samples": [
+        {
+          "date": "2022-05-02",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "福岡"
+        },
+        {
+          "date": "2022-05-08",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "宮城"
+        },
+        {
+          "date": "2022-05-12",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "東京"
         }
       ]
     },
@@ -275,23 +363,6 @@
           "date": "2015-07-11",
           "liveTitle": "Stars on Planet 2015 大宮",
           "liveItemName": "夜の部"
-        }
-      ]
-    },
-    {
-      "name": "ジッタードール",
-      "count": 2,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2015-11-26",
-          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-          "liveItemName": "西の宴"
-        },
-        {
-          "date": "2016-01-09",
-          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-          "liveItemName": "華の宴 in 上海"
         }
       ]
     },
@@ -535,6 +606,18 @@
         {
           "date": "2013-09-23",
           "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
+          "liveItemName": null
+        }
+      ]
+    },
+    {
+      "name": "歌舞伎",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2014-02-01",
+          "liveTitle": "amphead nico nico singer music live vol.03",
           "liveItemName": null
         }
       ]
@@ -1724,6 +1807,66 @@
           "date": "2026-11-20",
           "liveTitle": "東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino",
           "liveItemName": null
+        }
+      ]
+    },
+    {
+      "name": "OSCA",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2014-02-01",
+          "liveTitle": "amphead nico nico singer music live vol.03",
+          "liveItemName": null
+        }
+      ]
+    },
+    {
+      "name": "nakano kill you",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2014-02-01",
+          "liveTitle": "amphead nico nico singer music live vol.03",
+          "liveItemName": null
+        }
+      ]
+    },
+    {
+      "name": "再教育",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2014-02-01",
+          "liveTitle": "amphead nico nico singer music live vol.03",
+          "liveItemName": null
+        }
+      ]
+    },
+    {
+      "name": "Tell your world",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2014-02-01",
+          "liveTitle": "amphead nico nico singer music live vol.03",
+          "liveItemName": null
+        }
+      ]
+    },
+    {
+      "name": "第六感 feat. 東京ゲゲゲイ MIKEY",
+      "count": 1,
+      "type": "song",
+      "samples": [
+        {
+          "date": "2022-05-12",
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveItemName": "東京"
         }
       ]
     }

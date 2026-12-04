@@ -61,6 +61,106 @@
   },
   {
     "a": {
+      "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+      "liveItemSlug": "taipei",
+      "liveTitle": "Reol ASIA TOUR \"UNBOX\"",
+      "liveItemName": "TAIPEI",
+      "date": "2024-03-16",
+      "place": "Zepp New Taipei"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-c98c-76af-8d99-c0380da22a1d",
+      "liveItemSlug": "black",
+      "liveTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
+      "liveItemName": "大阪 #black",
+      "date": "2023-11-18",
+      "place": "フェスティバルホール"
+    },
+    "sharedCount": 20,
+    "score": 0.714
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+      "liveItemSlug": "taipei",
+      "liveTitle": "Reol ASIA TOUR \"UNBOX\"",
+      "liveItemName": "TAIPEI",
+      "date": "2024-03-16",
+      "place": "Zepp New Taipei"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "liveItemSlug": "black-2",
+      "liveTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
+      "liveItemName": "福岡 #black",
+      "date": "2023-12-01",
+      "place": "Zepp Fukuoka"
+    },
+    "sharedCount": 20,
+    "score": 0.714
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+      "liveItemSlug": "taipei",
+      "liveTitle": "Reol ASIA TOUR \"UNBOX\"",
+      "liveItemName": "TAIPEI",
+      "date": "2024-03-16",
+      "place": "Zepp New Taipei"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "liveItemSlug": "black-3",
+      "liveTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
+      "liveItemName": "愛知 #black",
+      "date": "2023-12-24",
+      "place": "Zepp Nagoya"
+    },
+    "sharedCount": 20,
+    "score": 0.714
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+      "liveItemSlug": "taipei",
+      "liveTitle": "Reol ASIA TOUR \"UNBOX\"",
+      "liveItemName": "TAIPEI",
+      "date": "2024-03-16",
+      "place": "Zepp New Taipei"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "liveItemSlug": "black-4",
+      "liveTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
+      "liveItemName": "東京 #black",
+      "date": "2023-12-25",
+      "place": "昭和女子大学人見記念講堂"
+    },
+    "sharedCount": 20,
+    "score": 0.714
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+      "liveItemSlug": "taipei",
+      "liveTitle": "Reol ASIA TOUR \"UNBOX\"",
+      "liveItemName": "TAIPEI",
+      "date": "2024-03-16",
+      "place": "Zepp New Taipei"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "liveItemSlug": "black-5",
+      "liveTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
+      "liveItemName": "宮城 #black",
+      "date": "2024-02-03",
+      "place": "仙台 GIGS"
+    },
+    "sharedCount": 20,
+    "score": 0.714
+  },
+  {
+    "a": {
       "liveItemUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
       "liveItemSlug": "luckyfes23",
       "liveTitle": "LuckyFes'23",
@@ -898,105 +998,5 @@
     },
     "sharedCount": 5,
     "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-d978-7444-bec2-7ce4b9e8cba0",
-      "liveItemSlug": "chou-ongaku-sai",
-      "liveTitle": "超音楽祭 in ニコニコ超会議2024",
-      "liveItemName": null,
-      "date": "2024-04-27",
-      "place": "幕張メッセ"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
-      "liveItemSlug": "mirrorball",
-      "liveTitle": "MIRRORBALL PARADE vol.3",
-      "liveItemName": null,
-      "date": "2023-09-10",
-      "place": "新潟テルサ"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-d9da-7681-9fb4-337a29b66f3d",
-      "liveItemSlug": "furederikku",
-      "liveTitle": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
-      "liveItemName": null,
-      "date": "2024-06-22",
-      "place": "福岡　スカラエスパシオ"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
-      "liveItemSlug": "luckyfes23",
-      "liveTitle": "LuckyFes'23",
-      "liveItemName": null,
-      "date": "2023-07-16",
-      "place": "国営ひたち海浜公園"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-c793-7d38-804e-ee0da3207283",
-      "liveItemSlug": "jaiga-ousaka-2",
-      "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
-      "liveItemName": null,
-      "date": "2023-07-22",
-      "place": "舞洲スポーツアイランド"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
-      "liveItemSlug": "shiatoru",
-      "liveTitle": "Sakura-Con 2025",
-      "liveItemName": "シアトル",
-      "date": "2025-04-18〜2025-04-20",
-      "place": "Seattle Convention Center"
-    },
-    "sharedCount": 6,
-    "score": 0.375
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-db67-7983-b404-0dff42e5887c",
-      "liveItemSlug": "ousaka-7",
-      "liveTitle": "軌道共鳴2024",
-      "liveItemName": "大阪",
-      "date": "2024-09-20",
-      "place": "なんばHatch"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-de55-75b3-97dc-27fec072c212",
-      "liveItemSlug": "kankoku-2",
-      "liveTitle": "WONDERLIVET2024",
-      "liveItemName": "韓国",
-      "date": "2024-11-10",
-      "place": "KINTEX HALL"
-    },
-    "sharedCount": 6,
-    "score": 0.375
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
-      "liveItemSlug": "chiba",
-      "liveTitle": "Sammy presents NEW HORIZON FEST",
-      "liveItemName": "千葉",
-      "date": "2025-08-02",
-      "place": "幕張メッセ"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
-      "liveItemSlug": "shiatoru",
-      "liveTitle": "Sakura-Con 2025",
-      "liveItemName": "シアトル",
-      "date": "2025-04-18〜2025-04-20",
-      "place": "Seattle Convention Center"
-    },
-    "sharedCount": 6,
-    "score": 0.375
   }
 ]

@@ -13103,7 +13103,233 @@
         "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7228.4866915453995!2d121.44948000000001!3d25.05974!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a914b663455b%3A0xee6cea3890a8418f!2sZepp!5e0!3m2!1sja!2sjp!4v1704741265932!5m2!1sja!2sjp",
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
-        "setList": [],
+        "setList": [
+          {
+            "liveItemSongUuid": "01a2403a-9c68-7653-9d1d-f99bbd7c3050",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "introduction",
+            "type": "segment",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-e639-74a1-9b8c-fbd1e6171dbd",
+            "matchSource": "stripped"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c69-789a-812a-5f87958e762b",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "Final Call",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-bd6b-7747-9245-2e75cfa1eda2",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c6a-786f-b377-6cbaa205e2f4",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "VIP KID",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9100-7de6-b068-abb907e16395",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c6b-7924-8424-de50becf2f81",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c6c-7b32-b11a-24cde57e2fe5",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "ウテナ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c6d-7aa3-937b-3892f8848673",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "SCORPION",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c6e-7cef-95aa-a94aa7a6660b",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "Ms.CONTROL",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c6f-78fb-9e05-f2bfa271c9ed",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "GRIMOIRE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c70-7d7d-930e-493faa3a65b1",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "secret trip",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b92f-7d20-bd2e-2189afd4074b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c71-7c2e-b9ad-fb949328a2a2",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "ミラージュ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c72-7c5b-86ae-ff51aa50f18d",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "シンカロン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a763-7a98-ab53-31b9a3d16b68",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c73-7105-ace7-1d46033f1688",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "-Interlude-",
+            "type": "inst",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-83b6-73df-ac13-a6be6454dd56",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c74-745e-96b3-e55b9984ee50",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "十中八九",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c75-7601-b1ed-f612eb57140d",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "煽げや尊し(Agitate)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c76-77a5-87fc-ca13ca135408",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "さよならのすゝめ、今日のつづき",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c77-7fbe-98d9-3d5fec886392",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "染",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c78-7513-87d2-30e7ba014451",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "切っ先(Edge)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c79-75c6-97bc-3f75257fca2d",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "Boy",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c7a-7192-bf90-8238fe74711a",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "DDD",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-c12d-7b1c-ad00-b0329fafa802",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c7b-79fa-a33a-a12211aa9419",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "TAKE OFF",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c7c-7cea-ac3b-a73907cdcbb4",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "綺羅綺羅(Glitter)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c7d-70b3-a771-b32926fa3f49",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "赤裸裸(NAKED)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c7e-708c-8969-c86c8daa4448",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "ヒビカセ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-801f-7552-a1a6-fa5a912a47f8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c7f-7717-89d2-8c7c479d25f2",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "煩悩遊戯",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c80-714f-a879-2d25b237778c",
+            "liveItemUuid": "019e8284-d7df-7be2-a435-262dac645f01",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          }
+        ],
         "posts": [
           {
             "liveItemPostUuid": "01a21bb5-cddb-7163-97ac-db9a63df71bd",
@@ -22346,11 +22572,209 @@
           {
             "liveItemSongUuid": "019e82a7-509f-7121-a738-03d04e65cbdc",
             "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
-            "liveItemSongName": "",
-            "type": null,
+            "liveItemSongName": "introduction of GEKIA",
+            "type": "inst",
             "youtubeVideoId": null,
             "songUuid": null,
             "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c26-769c-bae8-149995d9aa90",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "赤裸裸",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c27-715b-b634-6e3d259e7ce1",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "オオエドランヴ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8086-71d2-b69e-440dd933a405",
+            "matchSource": "sheet-normalized"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c28-7938-85cb-6890504e9b15",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "insider",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c29-715f-8abe-295babc1e100",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "煩悩遊戯",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c2a-7142-b8ad-6851a7c27d02",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "Nd60",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c2b-7d0a-acb5-146f14bed479",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c2c-7a4a-b7bb-44a8c7f93a88",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c2d-7edc-a6d3-4062a6443411",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "十中八九",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c2e-7118-8b8d-9de8bc3f8c40",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "interlude of GEKIA",
+            "type": "inst",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c2f-7566-9f64-488be2a0f022",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c30-7e97-8c21-b8c96eb13aed",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "Q?",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c31-71ff-b1af-96e767be54c0",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "404 not found",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c32-73a0-a5b5-d7d65d6f90de",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "ミュータント",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b605-7246-8348-d347270aa7e6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c33-7f75-9e70-d0559b6b0975",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "ハルシアン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c34-7d36-9f76-1879affdeeb0",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "サイサキ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c35-70b7-bdb2-2b521b692be7",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "白夜",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c36-7ef9-9352-29e2a1babce1",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "Ms.CONTROL",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c37-756c-8077-f78108a7d48f",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "激白",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c38-7d43-be1e-11ecae44f8a2",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "ヒビカセ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-801f-7552-a1a6-fa5a912a47f8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c39-7bf0-ab68-b08c56a24a7a",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "金字塔 GEKIA Remix",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c3a-7235-9392-fa6a55a34afd",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "1LDK（弾き語り）",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c3b-7486-86f5-4f88a08c9b94",
+            "liveItemUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+            "liveItemSongName": "Boy",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+            "matchSource": "sheet"
           }
         ],
         "posts": [
@@ -22384,11 +22808,200 @@
           {
             "liveItemSongUuid": "019e82a7-5112-7453-ab88-f3c2df800b98",
             "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
-            "liveItemSongName": "",
-            "type": null,
+            "liveItemSongName": "introduction of GEKIA",
+            "type": "inst",
             "youtubeVideoId": null,
             "songUuid": null,
             "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c3d-7f86-8b15-27a7b33019b0",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "赤裸裸",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c3e-76a5-8407-785be7072187",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "宵々古今",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-91d8-7397-a5fd-4aa163c238ca",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c3f-77f9-ba1a-8e270a4a0509",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "insider",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c40-7eed-85ca-cc903bd3d226",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "煩悩遊戯",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c41-77eb-accc-a61571b4a919",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "Nd60",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c42-75f4-bbaa-3725539fc50c",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c43-752f-b0c5-5f2fd34eff6c",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c44-745c-8e08-21cd247763c5",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "十中八九",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c45-7389-9319-1a67f70f088b",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "interlude of GEKIA",
+            "type": "inst",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c46-7f82-882b-3ed0f846bbe1",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c47-78da-b40a-21d5b8df1c83",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "Q?",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c48-730f-ba3a-c6928c19c9cd",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "404 not found",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c49-70a3-8b89-f7d9ff54fe31",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "ミュータント",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b605-7246-8348-d347270aa7e6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c4a-78fa-8bec-8b28a4ad436f",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "ハルシアン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c4b-7da0-bb76-f9cb2befa6ae",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "サイサキ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c4c-71ce-9e9f-91a2f020a721",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "白夜",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c4d-7b2a-a824-cee1d543e313",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "Ms.CONTROL",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c4e-75f4-9f8d-f68d7137a813",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "激白",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c4f-7fb1-bff0-ccff5578f9a4",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "LUVORATORRRRRY!",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c50-7cbd-9672-04ab84d14d31",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "金字塔 GEKIA Remix",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c51-7585-82e1-10154696ecd8",
+            "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+            "liveItemSongName": "Boy",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+            "matchSource": "sheet"
           }
         ],
         "posts": [
@@ -22440,11 +23053,200 @@
           {
             "liveItemSongUuid": "019e82a7-5187-737e-8989-680f4b6f60a9",
             "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
-            "liveItemSongName": "",
-            "type": null,
+            "liveItemSongName": "introduction of GEKIA",
+            "type": "inst",
             "youtubeVideoId": null,
             "songUuid": null,
             "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c53-7e28-b61a-0bdcd14a1714",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "赤裸裸",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c54-783c-a435-46f2401ff62b",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "宵々古今",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-91d8-7397-a5fd-4aa163c238ca",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c55-7941-94b9-1b40e4348292",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "insider",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c56-797f-a3a4-7329361a8e0c",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "煩悩遊戯",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c57-7bdc-b77b-fa05be4573f9",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "Nd60",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c58-72aa-8c3d-2fff3f0d5906",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c59-7122-9833-b6c5e0635785",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c5a-72fb-b4e0-e032018a8a3f",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "十中八九",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c5b-716e-a59f-2f258a5d33ee",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "interlude of GEKIA",
+            "type": "inst",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c5c-7c9a-828e-14644103f677",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "金字塔 GEKIA Remix",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c5d-7f3a-97b8-60a763b768aa",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "Q?",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c5e-7637-bebf-ef5581e6d16a",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "404 not found",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c5f-7020-a5b4-bca869191494",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "ミュータント",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b605-7246-8348-d347270aa7e6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c60-7f4c-bf39-c6c620ccb279",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "ハルシアン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c61-7aac-9711-ff5e77cf3f3c",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "サイサキ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c62-7376-8e42-f97f38678be6",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "白夜",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c63-72db-a726-7205264a4820",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "Ms.CONTROL",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c64-71f3-9621-b78198032cc3",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "激白",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c65-7ac5-9631-50e7b48b31e7",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "ヒビカセ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-801f-7552-a1a6-fa5a912a47f8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c66-7c43-a44e-1d4270e4ff6e",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "第六感 feat. 東京ゲゲゲイ MIKEY",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c67-7fd4-89e7-ebfc190d7e38",
+            "liveItemUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+            "liveItemSongName": "Boy",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+            "matchSource": "sheet"
           }
         ],
         "posts": [
@@ -30811,8 +31613,53 @@
           {
             "liveItemSongUuid": "019e82a6-1d52-785d-aca3-5794b077f25d",
             "liveItemUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
-            "liveItemSongName": "",
-            "type": null,
+            "liveItemSongName": "歌舞伎",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c20-7ddd-892f-cad402ae67b9",
+            "liveItemUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
+            "liveItemSongName": "OSCA",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c21-72e3-ba0d-527270ed4ef3",
+            "liveItemUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
+            "liveItemSongName": "nakano kill you",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c22-723a-bc65-5bc97ae6bd1b",
+            "liveItemUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
+            "liveItemSongName": "ジッタードール",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c23-75e4-8f46-5e4c1ee56be6",
+            "liveItemUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
+            "liveItemSongName": "再教育",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2403a-9c24-72bc-963b-2cf48be83ef8",
+            "liveItemUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
+            "liveItemSongName": "Tell your world",
+            "type": "cover",
             "youtubeVideoId": null,
             "songUuid": null,
             "matchSource": "none"

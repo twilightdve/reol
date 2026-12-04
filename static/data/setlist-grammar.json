@@ -1490,7 +1490,7 @@
       "releaseDate": "2015-07-29",
       "songCount": 16,
       "playedSongCount": 16,
-      "totalPlays": 164,
+      "totalPlays": 168,
       "firstPlayedDate": "2015-11-26",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1502,22 +1502,10 @@
       "releaseDate": "2014-08-17",
       "songCount": 11,
       "playedSongCount": 10,
-      "totalPlays": 153,
+      "totalPlays": 162,
       "firstPlayedDate": "2015-11-26",
       "lastPlayedDate": "2026-05-31",
       "coverageRate": 0.909
-    },
-    {
-      "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
-      "discographyTitle": "Σ",
-      "discographySlug": "siguma",
-      "releaseDate": "2016-10-19",
-      "songCount": 13,
-      "playedSongCount": 13,
-      "totalPlays": 144,
-      "firstPlayedDate": "2017-02-26",
-      "lastPlayedDate": "2026-08-01",
-      "coverageRate": 1
     },
     {
       "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
@@ -1526,10 +1514,22 @@
       "releaseDate": "2018-10-17",
       "songCount": 10,
       "playedSongCount": 9,
-      "totalPlays": 139,
+      "totalPlays": 151,
       "firstPlayedDate": "2018-11-30",
       "lastPlayedDate": "2025-12-28",
       "coverageRate": 0.9
+    },
+    {
+      "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+      "discographyTitle": "Σ",
+      "discographySlug": "siguma",
+      "releaseDate": "2016-10-19",
+      "songCount": 13,
+      "playedSongCount": 13,
+      "totalPlays": 150,
+      "firstPlayedDate": "2017-02-26",
+      "lastPlayedDate": "2026-08-01",
+      "coverageRate": 1
     },
     {
       "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
@@ -1538,7 +1538,7 @@
       "releaseDate": "2020-01-22",
       "songCount": 9,
       "playedSongCount": 9,
-      "totalPlays": 136,
+      "totalPlays": 141,
       "firstPlayedDate": "2019-12-29",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1562,7 +1562,7 @@
       "releaseDate": "2023-10-18",
       "songCount": 7,
       "playedSongCount": 6,
-      "totalPlays": 107,
+      "totalPlays": 111,
       "firstPlayedDate": "2023-01-26",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 0.857
@@ -1574,7 +1574,7 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 94,
+      "totalPlays": 97,
       "firstPlayedDate": "2020-08-16",
       "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
@@ -1586,7 +1586,7 @@
       "releaseDate": "2019-03-20",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 65,
+      "totalPlays": 70,
       "firstPlayedDate": "2019-07-13",
       "lastPlayedDate": "2025-11-09",
       "coverageRate": 1
@@ -1604,13 +1604,25 @@
       "coverageRate": 0.667
     },
     {
+      "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+      "discographyTitle": "赤裸裸(NAKED)",
+      "discographySlug": "naked",
+      "releaseDate": "2022-05-18",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 59,
+      "firstPlayedDate": "2022-04-27",
+      "lastPlayedDate": "2026-05-31",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
       "discographyTitle": "エンドレスEP",
       "discographySlug": "ep",
       "releaseDate": "2017-10-11",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 57,
+      "totalPlays": 58,
       "firstPlayedDate": "2016-01-09",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1622,21 +1634,9 @@
       "releaseDate": "2022-07-27",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 56,
+      "totalPlays": 57,
       "firstPlayedDate": "2022-08-06",
       "lastPlayedDate": "2026-07-26",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
-      "discographyTitle": "赤裸裸(NAKED)",
-      "discographySlug": "naked",
-      "releaseDate": "2022-05-18",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 55,
-      "firstPlayedDate": "2022-04-27",
-      "lastPlayedDate": "2026-05-31",
       "coverageRate": 1
     },
     {
@@ -1664,6 +1664,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+      "discographyTitle": "白夜(White Midnight)",
+      "discographySlug": "white-midnight",
+      "releaseDate": "2021-07-28",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 45,
+      "firstPlayedDate": "2021-06-26",
+      "lastPlayedDate": "2026-07-26",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-780c-7488-b7d0-eaaa2772bbe8",
       "discographyTitle": "感情御中 -WANT U LUV IT",
       "discographySlug": "want-u-luv-it",
@@ -1676,15 +1688,27 @@
       "coverageRate": 1
     },
     {
-      "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
-      "discographyTitle": "白夜(White Midnight)",
-      "discographySlug": "white-midnight",
-      "releaseDate": "2021-07-28",
+      "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+      "discographyTitle": "第六感",
+      "discographySlug": "dairokkan-2",
+      "releaseDate": "2021-12-15",
+      "songCount": 3,
+      "playedSongCount": 3,
+      "totalPlays": 43,
+      "firstPlayedDate": "2022-04-27",
+      "lastPlayedDate": "2024-10-26",
+      "coverageRate": 1
+    },
+    {
+      "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
+      "discographyTitle": "Boy",
+      "discographySlug": "boy",
+      "releaseDate": "2021-10-24",
       "songCount": 1,
       "playedSongCount": 1,
       "totalPlays": 42,
-      "firstPlayedDate": "2021-06-26",
-      "lastPlayedDate": "2026-07-26",
+      "firstPlayedDate": "2022-04-27",
+      "lastPlayedDate": "2026-05-31",
       "coverageRate": 1
     },
     {
@@ -1694,7 +1718,7 @@
       "releaseDate": "2022-10-28",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 41,
+      "totalPlays": 42,
       "firstPlayedDate": "2022-12-23",
       "lastPlayedDate": "2025-11-09",
       "coverageRate": 1
@@ -1706,21 +1730,9 @@
       "releaseDate": "2018-05-16",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 38,
+      "totalPlays": 41,
       "firstPlayedDate": "2018-06-01",
       "lastPlayedDate": "2026-05-23",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
-      "discographyTitle": "Boy",
-      "discographySlug": "boy",
-      "releaseDate": "2021-10-24",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 38,
-      "firstPlayedDate": "2022-04-27",
-      "lastPlayedDate": "2026-05-31",
       "coverageRate": 1
     },
     {
@@ -1742,21 +1754,9 @@
       "releaseDate": "2023-07-07",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 35,
+      "totalPlays": 36,
       "firstPlayedDate": "2023-07-22",
       "lastPlayedDate": "2026-11-20",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
-      "discographyTitle": "第六感",
-      "discographySlug": "dairokkan-2",
-      "releaseDate": "2021-12-15",
-      "songCount": 3,
-      "playedSongCount": 3,
-      "totalPlays": 33,
-      "firstPlayedDate": "2022-04-27",
-      "lastPlayedDate": "2024-10-26",
       "coverageRate": 1
     },
     {
@@ -1766,7 +1766,7 @@
       "releaseDate": "2023-05-24",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 32,
+      "totalPlays": 33,
       "firstPlayedDate": "2023-04-30",
       "lastPlayedDate": "2025-07-26",
       "coverageRate": 1
@@ -1790,7 +1790,7 @@
       "releaseDate": "2022-11-16",
       "songCount": 2,
       "playedSongCount": 1,
-      "totalPlays": 30,
+      "totalPlays": 31,
       "firstPlayedDate": "2022-12-29",
       "lastPlayedDate": "2025-02-02",
       "coverageRate": 0.5
@@ -1850,7 +1850,7 @@
       "releaseDate": "2020-11-04",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 10,
+      "totalPlays": 13,
       "firstPlayedDate": "2020-11-07",
       "lastPlayedDate": "2026-11-20",
       "coverageRate": 1

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T08:02:19.031Z",
+  "generatedAt": "2026-12-04T09:01:58.571Z",
   "counts": {
     "sourceLives": 80,
     "sourceLiveItems": 176,
-    "sourceSetlistEntries": 2278,
+    "sourceSetlistEntries": 2372,
     "sourceDiscographies": 95,
     "sourceSongs": 252,
     "generatedTracks": 252,
@@ -12,10 +12,10 @@
     "generatedVenues": 120,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 99,
-    "matchedEntries": 1988,
-    "candidateEntries": 12,
-    "specialEntries": 124,
-    "unmatchedEntries": 154
+    "matchedEntries": 2069,
+    "candidateEntries": 18,
+    "specialEntries": 121,
+    "unmatchedEntries": 164
   },
   "unmatchedRawTitles": [
     {
@@ -39,6 +39,28 @@
         "live_item_019e8284-b3e6-7700-a8f3-930cd4f8c114",
         "live_item_019e8284-aa1a-7693-9934-f043910ff12e",
         "live_item_019e8284-a9ab-73bb-a2f5-5dcab3612283"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "ジッタードール",
+      "normalizedTitle": "ジッタードール",
+      "count": 3,
+      "exampleSetlistIds": [
+        "live_item_019e8284-9a1c-7fe1-982e-0ccb2ec4e42e",
+        "live_item_019e8284-9998-73ba-9d7c-ecb64e09dc3a",
+        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "金字塔 GEKIA Remix",
+      "normalizedTitle": "金字塔gekiaremix",
+      "count": 3,
+      "exampleSetlistIds": [
+        "live_item_019e8284-bcdb-782a-9b24-39c6b22953bb",
+        "live_item_019e8284-bc7a-7981-b946-495d68c449ab",
+        "live_item_019e8284-bc20-7763-bc08-90bcab6c5a75"
       ],
       "reason": "no_discography_match"
     },
@@ -122,16 +144,6 @@
       "exampleSetlistIds": [
         "live_item_019e8284-9896-7155-836a-98d540826296",
         "live_item_019e8284-9819-73ae-8333-0afd8dcf0783"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "ジッタードール",
-      "normalizedTitle": "ジッタードール",
-      "count": 2,
-      "exampleSetlistIds": [
-        "live_item_019e8284-9a1c-7fe1-982e-0ccb2ec4e42e",
-        "live_item_019e8284-9998-73ba-9d7c-ecb64e09dc3a"
       ],
       "reason": "no_discography_match"
     },
@@ -318,6 +330,24 @@
       "reason": "no_discography_match"
     },
     {
+      "rawTitle": "nakano kill you",
+      "normalizedTitle": "nakanokillyou",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "OSCA",
+      "normalizedTitle": "osca",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
       "rawTitle": "REOL MASH UP Remix TIME",
       "normalizedTitle": "mashupremixtime",
       "count": 1,
@@ -359,6 +389,15 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "Tell your world",
+      "normalizedTitle": "tellyourworld",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
       ],
       "reason": "no_discography_match"
     },
@@ -687,6 +726,15 @@
       "reason": "no_discography_match"
     },
     {
+      "rawTitle": "歌舞伎",
+      "normalizedTitle": "歌舞伎",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
       "rawTitle": "花鳥風月（佐香智久）",
       "normalizedTitle": "花鳥風月佐香智久",
       "count": 1,
@@ -773,6 +821,15 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "再教育",
+      "normalizedTitle": "再教育",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
       ],
       "reason": "no_discography_match"
     },
@@ -953,6 +1010,15 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-bda7-7685-a591-5a5345dd93bc"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "第六感 feat. 東京ゲゲゲイ MIKEY",
+      "normalizedTitle": "第六感feat東京ゲゲゲイmikey",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019e8284-bcdb-782a-9b24-39c6b22953bb"
       ],
       "reason": "no_discography_match"
     },
