@@ -77,7 +77,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
   } = pageContext;
 
   const tCommon = dict.common;
-  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外は LIVE REPORT に分ける
+  // 公式サイト(reol.jp)の記事は「公式情報」、それ以外は LIVE REPORT に分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
 
   const titleColor = tourTitleColor(themeColorPrimary, themeColorSecondary, theme);
@@ -291,7 +291,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
           </section>
         )}
 
-        {/* 公式案内(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
+        {/* 公式情報(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
         {officialReports.length > 0 && (
           <section className="mb-10">
             <Kicker className="mb-4">{tCommon.officialInfo}</Kicker>

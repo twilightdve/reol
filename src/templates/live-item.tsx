@@ -103,7 +103,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
   } = pageContext;
 
   const tCommon = useDict().common;
-  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外は LIVE REPORT に分ける
+  // 公式サイト(reol.jp)の記事は「公式情報」、それ以外は LIVE REPORT に分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
   const heading = liveItemName || liveTitle;
   const mcCount = setList.filter(isNonSongItem).length;
@@ -314,7 +314,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
           </section>
         )}
 
-        {/* 公式案内(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
+        {/* 公式情報(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
         {officialReports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">{tCommon.officialInfo}</Kicker>

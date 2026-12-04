@@ -252,7 +252,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const tTour = useDict().tour;
   const tShare = useDict().share;
   const tCommon = useDict().common;
-  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外は LIVE REPORT に分ける
+  // 公式サイト(reol.jp)の記事は「公式情報」、それ以外は LIVE REPORT に分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(live.reports ?? [], (r) => r.liveReportUrl);
   const lang = useSiteLang();
   const { theme } = useTheme();
@@ -666,7 +666,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
           )}
           {isExpand && (
             <>
-            {/* 公式案内(reol.jp)と LIVE レポート(媒体)。公式サイトの開催案内をレポートと呼ばないよう分ける */}
+            {/* 公式情報(reol.jp)と LIVE レポート(媒体)。公式サイトの開催案内をレポートと呼ばないよう分ける */}
             {officialReports.length > 0 && (
               <div className="mt-4 transition-all duration-300">
                 <h4 className="text-sm font-bold pb-3 text-bx-ink">{tCommon.officialInfo}</h4>

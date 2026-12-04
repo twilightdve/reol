@@ -117,7 +117,7 @@ const zhHans: SiteDict = {
     loading: "加载中...",
     loadError: (err: string) => `加载失败：${err}`,
     /** Reol 公式サイト(reol.jp)の記事を、媒体のレポートと分けて出す欄 */
-    officialInfo: "官方公告",
+    officialInfo: "官方信息",
   },
   share: {
     groupLabel: "分享",

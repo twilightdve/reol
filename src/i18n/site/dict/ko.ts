@@ -118,7 +118,7 @@ const ko: SiteDict = {
     loading: "불러오는 중...",
     loadError: (err: string) => `불러오지 못했습니다: ${err}`,
     /** Reol 公式サイト(reol.jp)の記事を、媒体のレポートと分けて出す欄 */
-    officialInfo: "공식 안내",
+    officialInfo: "공식 정보",
   },
   share: {
     groupLabel: "공유",

@@ -141,7 +141,7 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
     articles: allArticles,
     builtAt,
   } = pageContext;
-  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外はインタビューに分ける
+  // 公式サイト(reol.jp)の記事は「公式情報」、それ以外はインタビューに分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(albumReports ?? [], (r) => r.discographyReportUrl);
   // 予約公開(plan/43): 公開日時を過ぎた記事だけ
   const now = useNow(builtAt);
@@ -379,7 +379,7 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
           </section>
         )}
 
-        {/* ④'収録アルバムの公式案内(reol.jp)。公式サイトの発売・公開の案内は、インタビューと分けて先に出す */}
+        {/* ④'収録アルバムの公式情報(reol.jp)。公式サイトの発売・公開の案内は、インタビューと分けて先に出す */}
         {officialReports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">{tCommon.officialInfo}</Kicker>

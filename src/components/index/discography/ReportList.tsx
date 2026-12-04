@@ -3,7 +3,7 @@ import { GoLinkExternal } from "react-icons/go";
 import { trackEvent } from "../../../utils/analytics";
 
 /**
- * 作品のインタビュー・公式案内のリンクを、点つきの文字の並びで出す。
+ * 作品のインタビュー・公式情報のリンクを、点つきの文字の並びで出す。
  * DISCOGRAPHY 一覧と楽曲ページの両方で使う。
  */
 type Report = {

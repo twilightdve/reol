@@ -125,7 +125,7 @@ const ja = {
     loading: "読み込み中...",
     loadError: (err: string) => `読み込みに失敗しました: ${err}`,
     /** Reol 公式サイト(reol.jp)の記事を、媒体のレポートと分けて出す欄 */
-    officialInfo: "公式案内",
+    officialInfo: "公式情報",
   },
   // 共有ボタン(plan/82)
   share: {

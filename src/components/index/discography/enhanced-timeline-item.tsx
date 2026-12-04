@@ -207,7 +207,7 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
     xfdVideoId ?? item.songs.map((s) => getYouTubeVideoId(s.musicVideoUrl)).find(Boolean) ?? null;
   const videoLabel = xfdVideoId ? "XFD" : "MV";
 
-  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外はインタビューに分ける
+  // 公式サイト(reol.jp)の記事は「公式情報」、それ以外はインタビューに分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(item.reports ?? [], (r) => r.discographyReportUrl);
 
   // コレクション台帳の所有/視聴済みトグル(題の下に置く。押しても行は開閉しない)
@@ -364,7 +364,7 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
                     </div>
                   )}
 
-                  {/* 公式案内(reol.jp)。公式サイトの発売・公開の案内は、媒体のインタビューと分けて先に出す */}
+                  {/* 公式情報(reol.jp)。公式サイトの発売・公開の案内は、媒体のインタビューと分けて先に出す */}
                   {officialReports.length > 0 && (
                     <div className="mt-4 transition-all duration-300">
                       <h4 className="text-sm font-bold pb-3 text-bx-ink">
