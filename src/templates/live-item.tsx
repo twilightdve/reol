@@ -18,6 +18,7 @@ import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
 import SetlistRows from "../components/index/live/SetlistRows";
 import ReportLinks from "../components/index/live/ReportLinks";
+import { splitOfficial } from "../utils/officialSite";
 import { LiveReport } from "../types/live";
 import { FiMusic, FiCopy, FiCheck } from "react-icons/fi";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
@@ -101,6 +102,9 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     siblingItems,
   } = pageContext;
 
+  const tCommon = useDict().common;
+  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外は LIVE REPORT に分ける
+  const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
   const heading = liveItemName || liveTitle;
   const mcCount = setList.filter(isNonSongItem).length;
   const songCount = setList.length - mcCount;
@@ -310,11 +314,19 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
           </section>
         )}
 
+        {/* 公式案内(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
+        {officialReports.length > 0 && (
+          <section className="mb-8">
+            <Kicker className="mb-4">{tCommon.officialInfo}</Kicker>
+            <ReportLinks reports={officialReports} />
+          </section>
+        )}
+
         {/* ⑤''LIVE REPORT(ツアー単位) */}
-        {reports.length > 0 && (
+        {mediaReports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">LIVE REPORT</Kicker>
-            <ReportLinks reports={reports} />
+            <ReportLinks reports={mediaReports} />
           </section>
         )}
 

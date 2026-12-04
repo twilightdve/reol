@@ -16,6 +16,7 @@ import LazyComponent from "../components/modules/LazyComponent";
 import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
 import ReportLinks from "../components/index/live/ReportLinks";
+import { splitOfficial } from "../utils/officialSite";
 import { LiveReport } from "../types/live";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
 import { trackEvent } from "../utils/analytics";
@@ -74,6 +75,10 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
     reports,
     posts,
   } = pageContext;
+
+  const tCommon = dict.common;
+  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外は LIVE REPORT に分ける
+  const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
 
   const titleColor = tourTitleColor(themeColorPrimary, themeColorSecondary, theme);
   const total = items.length;
@@ -286,11 +291,19 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
           </section>
         )}
 
+        {/* 公式案内(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
+        {officialReports.length > 0 && (
+          <section className="mb-10">
+            <Kicker className="mb-4">{tCommon.officialInfo}</Kicker>
+            <ReportLinks reports={officialReports} />
+          </section>
+        )}
+
         {/* ⑥LIVE REPORT */}
-        {reports.length > 0 && (
+        {mediaReports.length > 0 && (
           <section className="mb-10">
             <Kicker className="mb-4">LIVE REPORT</Kicker>
-            <ReportLinks reports={reports} />
+            <ReportLinks reports={mediaReports} />
           </section>
         )}
 

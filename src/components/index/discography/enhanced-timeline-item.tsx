@@ -1,9 +1,10 @@
 import React, { useState, useCallback, useEffect } from "react";
+import { splitOfficial } from "../../../utils/officialSite";
+import ReportList from "./ReportList";
 import { useStaticQuery, graphql } from "gatsby";
 import { Timeline } from "flowbite-react";
 import { DiscographyWithSongs, Song } from "../../../types/discography";
 import { FaMusic } from "react-icons/fa6";
-import { GoLinkExternal } from "react-icons/go";
 import { FiCopy, FiCheck } from "react-icons/fi";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { supabase } from "../../../lib/supabase";
@@ -15,7 +16,6 @@ import {
   timelinePointTheme,
   timelineContentTheme,
 } from "./enhanced-discography";
-import { trackEvent } from "../../../utils/analytics";
 import { LangLink, useDict, useSiteLang } from "../../../i18n/site/SiteLangContext";
 import ShareButtons from "../../modules/ShareButtons";
 import { shareUrlFor } from "../../../utils/share";
@@ -91,6 +91,7 @@ SongCard.displayName = 'SongCard';
 const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
   const dict = useDict();
   const t = dict.discography;
+  const tCommon = dict.common;
   const lang = useSiteLang();
 
   const [isExpand, setIsExpand] = useState(false);
@@ -205,6 +206,9 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
   const youtubeVideoId =
     xfdVideoId ?? item.songs.map((s) => getYouTubeVideoId(s.musicVideoUrl)).find(Boolean) ?? null;
   const videoLabel = xfdVideoId ? "XFD" : "MV";
+
+  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外はインタビューに分ける
+  const { official: officialReports, others: mediaReports } = splitOfficial(item.reports ?? [], (r) => r.discographyReportUrl);
 
   // コレクション台帳の所有/視聴済みトグル(題の下に置く。押しても行は開閉しない)
   const ownedToggle = (
@@ -360,36 +364,23 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
                     </div>
                   )}
 
+                  {/* 公式案内(reol.jp)。公式サイトの発売・公開の案内は、媒体のインタビューと分けて先に出す */}
+                  {officialReports.length > 0 && (
+                    <div className="mt-4 transition-all duration-300">
+                      <h4 className="text-sm font-bold pb-3 text-bx-ink">
+                        {tCommon.officialInfo}
+                      </h4>
+                      <ReportList reports={officialReports} />
+                    </div>
+                  )}
+
                   {/* インタビュー・レポート */}
-                  {item.reports && item.reports.length > 0 && (
+                  {mediaReports.length > 0 && (
                     <div className="mt-4 transition-all duration-300">
                       <h4 className="text-sm font-bold pb-3 text-bx-ink">
                         {t.interview}
                       </h4>
-                      <ul className="list-disc pl-5 text-xs space-y-1">
-                        {item.reports.map((report) => (
-                          <li
-                            key={`report-${report.discographyUuid}-${report.discographyRepoUuid}`}
-                            className="leading-relaxed"
-                          >
-                            <a
-                              href={report.discographyReportUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              onClick={() =>
-                                trackEvent("report_click", {
-                                  category: "outbound",
-                                  label: report.discographyReportName,
-                                })
-                              }
-                              className="hover:opacity-80 transition-opacity inline-flex items-center gap-1 text-bx-ink"
-                            >
-                              {report.discographyReportName}
-                              <GoLinkExternal className="w-3 h-3" />
-                            </a>
-                          </li>
-                        ))}
-                      </ul>
+                      <ReportList reports={mediaReports} />
                     </div>
                   )}
                   

@@ -118,6 +118,8 @@ const en: SiteDict = {
     backHome: "Back to HOME",
     loading: "Loading...",
     loadError: (err: string) => `Failed to load: ${err}`,
+    /** Reol 公式サイト(reol.jp)の記事を、媒体のレポートと分けて出す欄 */
+    officialInfo: "Official announcements",
   },
   share: {
     groupLabel: "Share",

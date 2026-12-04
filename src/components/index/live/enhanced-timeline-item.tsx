@@ -22,6 +22,7 @@ import CheckToggle from "../../collection/CheckToggle";
 import { ExpandMark } from "../../redesign";
 import SetlistRows from "./SetlistRows";
 import ReportLinks from "./ReportLinks";
+import { splitOfficial } from "../../../utils/officialSite";
 import { useTheme } from "../../../hooks/useTheme";
 import { tourTitleColor, isOngoing, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
 
@@ -250,6 +251,9 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const t = useDict().live;
   const tTour = useDict().tour;
   const tShare = useDict().share;
+  const tCommon = useDict().common;
+  // 公式サイト(reol.jp)の記事は「公式案内」、それ以外は LIVE REPORT に分ける
+  const { official: officialReports, others: mediaReports } = splitOfficial(live.reports ?? [], (r) => r.liveReportUrl);
   const lang = useSiteLang();
   const { theme } = useTheme();
   // ワンマンは題名を公演の色にして見分ける(種類はシートの type 列のまま)。
@@ -662,13 +666,19 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
           )}
           {isExpand && (
             <>
-            {/* LIVEレポート */}
-            {live.reports && live.reports.length > 0 && (
+            {/* 公式案内(reol.jp)と LIVE レポート(媒体)。公式サイトの開催案内をレポートと呼ばないよう分ける */}
+            {officialReports.length > 0 && (
+              <div className="mt-4 transition-all duration-300">
+                <h4 className="text-sm font-bold pb-3 text-bx-ink">{tCommon.officialInfo}</h4>
+                <ReportLinks reports={officialReports} />
+              </div>
+            )}
+            {mediaReports.length > 0 && (
               <div className="mt-4 transition-all duration-300">
                 <h4 className="text-sm font-bold pb-3 text-bx-ink">
                   LIVE REPORT
                 </h4>
-                <ReportLinks reports={live.reports} />
+                <ReportLinks reports={mediaReports} />
               </div>
             )}
 
