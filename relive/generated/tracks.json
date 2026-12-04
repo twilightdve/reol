@@ -7457,6 +7457,26 @@
         "songUuid": "01a1afd0-081a-73eb-870a-8a3345f706ba",
         "spotifyTrackId": "5dAaTzAuPiXL3i8kCt904j"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a240e2-83a2-7d70-b629-52db20863585",
+      "canonicalTitle": "幸福の致死量 feat. Reol",
+      "aliases": [],
+      "artistNames": [
+        "トップハムハット狂 × 武富士アコム feat. Reol",
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "幸福の致死量feat"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
+        "songUuid": "01a240e2-83a2-7d70-b629-52db20863585",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

@@ -1998,6 +1998,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
+      "discographyTitle": "幸福の致死量 feat. Reol",
+      "discographySlug": "kofuku-no-chishiryo-feat-reol",
+      "releaseDate": "2021-10-17",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }

@@ -7200,6 +7200,42 @@
     ]
   },
   {
+    "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
+    "slug": "kofuku-no-chishiryo-feat-reol",
+    "title": "幸福の致死量 feat. Reol",
+    "releaseDate": "2021-10-17",
+    "name": "トップハムハット狂 × 武富士アコム feat. Reol",
+    "format": "MV",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a240e2-83a2-7d70-b629-52db20863585",
+        "slug": "kofuku-no-chishiryo-feat-reol",
+        "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
+        "discographyTitle": "幸福の致死量 feat. Reol",
+        "songNo": 1,
+        "songName": "幸福の致死量 feat. Reol",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
+  },
+  {
     "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
     "slug": "white-midnight",
     "title": "白夜(White Midnight)",
@@ -14008,21 +14044,6 @@
     "xfdUrl": "https://youtu.be/IkyPpjhWJaQ",
     "themeColorPrimary": "#CEE980",
     "themeColorSecondary": "#0C602C",
-    "reports": [],
-    "posts": [],
-    "songs": []
-  },
-  {
-    "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
-    "slug": "kofuku-no-chishiryo-feat-reol",
-    "title": "幸福の致死量 feat. Reol",
-    "releaseDate": "",
-    "name": "トップハムハット狂 × 武富士アコム feat. Reol",
-    "format": "",
-    "siteUrl": "",
-    "xfdUrl": null,
-    "themeColorPrimary": null,
-    "themeColorSecondary": null,
     "reports": [],
     "posts": [],
     "songs": []
