@@ -17,6 +17,8 @@ type FeaturesDict = {
   discographyDesc: string;
   onThisDayTitle: string;
   onThisDayDesc: string;
+  lineBlogTitle: string;
+  lineBlogDesc: string;
   placeTitle: string;
   placeDesc: string;
   searchTitle: string;
@@ -41,6 +43,8 @@ const ja: FeaturesDict = {
   discographyDesc: "リリースと歌ってみたを時系列で。",
   onThisDayTitle: "On This Day",
   onThisDayDesc: "今日と同じ日付に起きたリリース・ライブ。",
+  lineBlogTitle: "Reol 公式LINE BLOG アーカイヴ",
+  lineBlogDesc: "曲作りやライヴについて、当時のReolが綴った記事を読む。",
   placeTitle: "聖地マップ",
   placeDesc: "MV・ジャケットのロケ地を地図で。",
   searchTitle: "横断検索",
@@ -64,6 +68,8 @@ const en: FeaturesDict = {
   discographyDesc: "Releases and covers in chronological order.",
   onThisDayTitle: "On This Day",
   onThisDayDesc: "Releases and live shows that happened on today's date.",
+  lineBlogTitle: "Reol’s LINE BLOG archive",
+  lineBlogDesc: "Read archived posts from Reol’s official blog (in Japanese).",
   placeTitle: "Filming Locations",
   placeDesc: "MV and cover-art locations on a map.",
   searchTitle: "Search",
@@ -86,6 +92,8 @@ const zhHant: FeaturesDict = {
   discographyDesc: "依時間順序整理發行作品與翻唱。",
   onThisDayTitle: "On This Day",
   onThisDayDesc: "與今天同一天發生的發行與演唱會。",
+  lineBlogTitle: "Reol 官方 LINE BLOG 典藏",
+  lineBlogDesc: "閱讀 Reol 記述創作與演唱會的日文部落格文章。",
   placeTitle: "聖地地圖",
   placeDesc: "以地圖呈現 MV 與封面的取景地。",
   searchTitle: "綜合搜尋",
@@ -108,6 +116,8 @@ const zhHans: FeaturesDict = {
   discographyDesc: "按时间顺序整理发行作品与翻唱。",
   onThisDayTitle: "On This Day",
   onThisDayDesc: "与今天同一天发生的发行与演唱会。",
+  lineBlogTitle: "Reol 官方 LINE BLOG 存档",
+  lineBlogDesc: "阅读 Reol 记录创作与演唱会的日文博客文章。",
   placeTitle: "圣地地图",
   placeDesc: "以地图呈现 MV 与封面的取景地。",
   searchTitle: "综合搜索",
@@ -131,6 +141,8 @@ const ko: FeaturesDict = {
   discographyDesc: "발매작과 커버를 시간 순으로.",
   onThisDayTitle: "On This Day",
   onThisDayDesc: "오늘과 같은 날짜에 있었던 발매·라이브.",
+  lineBlogTitle: "Reol 공식 LINE BLOG 아카이브",
+  lineBlogDesc: "Reol이 곡 작업과 라이브에 대해 쓴 일본어 블로그 글.",
   placeTitle: "성지 지도",
   placeDesc: "MV·재킷 촬영지를 지도로.",
   searchTitle: "통합 검색",

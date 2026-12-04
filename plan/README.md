@@ -89,6 +89,7 @@ Reol非公式ファンサイト「!Legit」(https://reol.twilightea.com/) の UI
 | [80-live-tour-pages.md](./80-live-tour-pages.md) | ツアー・連続公演のページ `/live/tour/<slug>/`。公演が 2 つ以上ある LIVE 20 件だけ(1 公演だけの LIVE は公演ページが詳細ページ)。公演一覧と、セットリストのある公演から数えた「演奏された曲」。5 言語。LIVE 一覧の「まとめ」と公演ページから入る |
 | [81-live-report-ogp-cards.md](./81-live-report-ogp-cards.md) | LIVE REPORT を OGP 画像つきのカードに(案2、ユーザー判断)。画像は保存せず媒体のサーバーから直接読み込み、切り取らない。控えは `.ogp-local/`、記事ごとに止める `REPORT_IMAGE_OFF`。68 件中 59 件に画像 |
 | [82-share-buttons.md](./82-share-buttons.md) | 共有ボタンの計画(まだ作っていない)。自分の OGP 画像を持つ 6 か所(読みもの・聖地ガイド・ツアー・On This Day・楽曲・公演)と、LIVE 一覧・DISCOGRAPHY の 1 件ごと(LIVE は自分のページの URL、作品は `#disc-` の URL)に共通の部品で置き、`share` イベントで測って 4 週間後に続けるかを決める。今の X ボタンは 90 日で 0 回、診断の共有は記録なし。手紙・ボタンの形などは運営の判断待ち |
+| [83-line-blog-archive.md](./83-line-blog-archive.md) | 旧 LINE BLOG の 13 記事の索引 `/line-blog/` を、引き継ぎ一式から取り込んだ記録。本文は載せず Wayback Machine の保存版へリンク。紹介文 3 件を本文に合わせて直した。5 言語の機能一覧から入れる |
 | [40-end-article-design.md](./40-end-article-design.md) | 楽曲記事「エンド」の記事別デザイン: 曇った海の水平線に沈む終止符、エンド●レス、黒枠の葬式、届かない電話、光に包まれた終止符 |
 | [legit-improvement-plan.md](./legit-improvement-plan.md) | 外部観察ベースの改善プラン・実装引き継ぎ資料(2026-07-26)。見送り項目リスト(§6)を含む — 大半実装済み(状況は27で更新) |
 | [issues/](./issues/) | GitHub Issue化できる粒度の個別Issue案(13件) |
