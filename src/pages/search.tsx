@@ -3,6 +3,8 @@ import { HeadFC } from "gatsby";
 import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import { buildBreadcrumbList } from "../utils/jsonLd";
+import { isOngoing } from "../utils/liveTour";
+import { tourDates } from "../utils/tourSetlists";
 import { normalizeSongName } from "../utils/songMatcher";
 import { trackEvent } from "../utils/analytics";
 import { Kicker } from "../components/redesign";
@@ -254,12 +256,13 @@ const SearchPage: React.FC = () => {
           score: titleLower === qLower ? 100 : 75,
         });
       }
+      const searchSetlist = !isOngoing(tourDates(l));
       // セトリ内検索: 部分一致だけ
       for (const item of l.items ?? []) {
         const placeMatch = item.place?.toLowerCase().includes(qLower);
         const itemNameMatch = item.liveItemName?.toLowerCase().includes(qLower);
         // セトリスト内の曲名一致
-        const songMatch = (item.setList ?? []).some((sg) => {
+        const songMatch = searchSetlist && (item.setList ?? []).some((sg) => {
           const n = sg.liveItemSongName?.toLowerCase() ?? "";
           if (!n) return false;
           return n.includes(qLower) || (qNorm && normalizeSongName(sg.liveItemSongName).includes(qNorm));

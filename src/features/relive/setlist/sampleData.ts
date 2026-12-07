@@ -1,4 +1,6 @@
 import { withPrefix } from "gatsby";
+import { spoilerStorageKey } from "../../../utils/liveTour";
+import { ongoingItemIds } from "../../../utils/tourSetlists";
 import type { Setlist, TrackMaster, VenuePreset } from "../types/relive";
 import { deriveVenueAcoustic } from "./acousticDerivation";
 
@@ -110,19 +112,26 @@ export const loadReliveSampleData = async (): Promise<ReliveSampleData> => {
     readJson<GeneratedVenuesJson>("/relive/generated/venues.json"),
     readJson<GeneratedSetlistsIndexJson>("/relive/generated/setlists/index.json"),
   ]);
-  const selectedSetlist =
-    setlistsIndex.setlists.find((item) => item.songCount > 0)?.setlistId ||
-    setlistsIndex.setlists[0]?.setlistId;
-  if (!selectedSetlist) {
-    throw new Error("Generated relive setlist index is empty");
-  }
-  const setlist = await readJson<Setlist>(`/relive/generated/setlists/${selectedSetlist}.json`);
+  const tours = Array.from(new Set(setlistsIndex.setlists.map((item) => item.liveUuid)), (liveUuid) => ({ liveUuid }));
+  const ongoing = ongoingItemIds(tours, setlistsIndex.setlists, new Date());
+  const visibleSetlists = setlistsIndex.setlists.filter((item) => {
+    if (!ongoing.has(item.liveItemUuid)) return true;
+    try {
+      return window.sessionStorage.getItem(spoilerStorageKey(item.liveUuid)) === "1";
+    } catch {
+      return false;
+    }
+  });
+  const selectedSetlist = visibleSetlists.find((item) => item.songCount > 0) ?? visibleSetlists[0];
+  const setlist = selectedSetlist
+    ? await readJson<Setlist>(`/relive/generated/setlists/${selectedSetlist.setlistId}.json`)
+    : bundledSampleData.setlist;
 
   return {
     tracks: tracksJson.tracks,
     venues: venuesJson.venues.map(toVenuePreset),
     setlist,
-    setlistsIndex: setlistsIndex.setlists,
+    setlistsIndex: visibleSetlists,
   };
 };
 

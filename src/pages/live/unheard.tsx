@@ -257,6 +257,7 @@ export const query = graphql`
     live {
       liveInfos {
         title
+        date
         items {
           liveItemUuid
           slug

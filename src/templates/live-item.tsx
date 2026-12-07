@@ -18,6 +18,9 @@ import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
 import SetlistRows from "../components/index/live/SetlistRows";
 import ReportLinks from "../components/index/live/ReportLinks";
+import TourSpoilerNotice from "../components/index/live/TourSpoilerNotice";
+import { useTourSpoilers } from "../hooks/useTourSpoilers";
+import { isOngoing } from "../utils/liveTour";
 import { splitOfficial } from "../utils/officialSite";
 import { LiveReport } from "../types/live";
 import { FiMusic, FiCopy, FiCheck } from "react-icons/fi";
@@ -60,6 +63,7 @@ export interface LiveItemPageContext {
   liveUuid: string;
   liveSlug: string;
   liveTitle: string;
+  liveDate?: string;
   liveItemName: string | null;
   date: string;
   place: string | null;
@@ -78,6 +82,9 @@ export interface LiveItemPageContext {
   /** 同ツアー内の他公演(回遊用) */
   siblingItems: SiblingItem[];
 }
+
+const tourDates = (ctx: LiveItemPageContext) =>
+  [ctx.liveDate, ctx.date, ...ctx.siblingItems.map((item) => item.date)];
 
 const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
   pageContext,
@@ -102,6 +109,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     siblingItems,
   } = pageContext;
 
+  const { hideSpoilers, acceptSpoilers } = useTourSpoilers(pageContext.liveUuid, tourDates(pageContext));
   const tCommon = useDict().common;
   // 公式サイト(reol.jp)の記事は「公式情報」、それ以外は LIVE REPORT に分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
@@ -194,7 +202,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
               {t.venueSite}
             </a>
           )}
-          {setList.length > 0 && (
+          {!hideSpoilers && setList.length > 0 && (
             <LangLink
               to={`/relive/?setlistId=${slug}`}
               onClick={() =>
@@ -230,7 +238,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         )}
 
         {/* ④'YouTube(公演のアーカイブ動画等) */}
-        {youtubeVideoId && (
+        {!hideSpoilers && youtubeVideoId && (
           <section className="mb-8">
             <PlayerSlot
               {...(isYoutubePlaylistId(youtubeVideoId) ? { list: youtubeVideoId } : { videoId: youtubeVideoId })}
@@ -247,7 +255,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
               {t.setlistKicker(songCount)}
               {mcCount > 0 ? t.mcCount(mcCount) : ""}
             </Kicker>
-            {setList.length > 0 && (
+            {!hideSpoilers && setList.length > 0 && (
               <button
                 type="button"
                 onClick={handleCopySetList}
@@ -267,7 +275,9 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
               </button>
             )}
           </div>
-          {setList.length === 0 ? (
+          {hideSpoilers ? (
+            <TourSpoilerNotice onAccept={acceptSpoilers} />
+          ) : setList.length === 0 ? (
             <EmptyState
               icon={<FiMusic />}
               tone="dark"
@@ -295,7 +305,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         </section>
 
         {/* ⑤'Spotifyプレイリスト */}
-        {spotifyPlaylistId && (
+        {!hideSpoilers && spotifyPlaylistId && (
           <section className="mb-8">
             <LazyComponent>
               <div className="rounded-xl border border-bx-line overflow-hidden">
@@ -323,7 +333,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         )}
 
         {/* ⑤''LIVE REPORT(ツアー単位) */}
-        {mediaReports.length > 0 && (
+        {!hideSpoilers && mediaReports.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">LIVE REPORT</Kicker>
             <ReportLinks reports={mediaReports} />
@@ -372,7 +382,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         )}
 
         {/* ⑤''''関連ポスト */}
-        {posts.length > 0 && (
+        {!hideSpoilers && posts.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">{t.relatedPosts}</Kicker>
             <Tweets
@@ -451,7 +461,7 @@ export const Head: HeadFC<object, LiveItemPageContext> = ({ pageContext }) => {
     const event = buildMusicEvent({ name: heading, startDate: date, place });
     // セットリスト(MC等は除く)を構造化データ化する。「この公演で何を演奏したか」に
     // 生成AIが直接答えられるようにするため。楽曲詳細ページがある曲はurlで紐付ける。
-    const workPerformed = setList
+    const workPerformed = (isOngoing(tourDates(pageContext)) ? [] : setList)
       .filter((song) => !isNonSongItem(song))
       .map((song) => ({
         "@type": "MusicRecording" as const,

@@ -62,22 +62,24 @@ export const tourTitleColor = (
   return null;
 };
 
+const tourDay = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit",
+});
+
 /**
  * 始まっていて終わっていない(今日以前の公演と、今日以降の公演が両方ある)か。
  * 日付は "YYYY-MM-DD" のほか、複数日にまたがる表記("YYYY-MM-DD〜YYYY-MM-DD" 等)がある。
  * すべて先の日付だけのツアーはネタバレが無いので対象外。
  */
 export const isOngoing = (dates: (string | null | undefined)[], now: Date = new Date()): boolean => {
-  const today = new Date(now);
-  today.setHours(0, 0, 0, 0);
+  const today = tourDay.format(now);
   let hasPastOrToday = false;
   let hasTodayOrFuture = false;
   for (const s of dates) {
     for (const m of s?.match(/\d{4}-\d{2}-\d{2}/g) ?? []) {
-      const d = new Date(m);
-      if (isNaN(d.getTime())) continue;
-      if (d.getTime() <= today.getTime()) hasPastOrToday = true;
-      if (d.getTime() >= today.getTime()) hasTodayOrFuture = true;
+      if (Number.isNaN(Date.parse(m))) continue;
+      if (m <= today) hasPastOrToday = true;
+      if (m >= today) hasTodayOrFuture = true;
     }
   }
   return hasPastOrToday && hasTodayOrFuture;

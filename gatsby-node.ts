@@ -19,6 +19,8 @@ import {
   buildCanonicalUuidMap,
   resolveTrustedSongUuid,
 } from "./src/utils/songMatcher";
+import { isOngoing } from "./src/utils/liveTour";
+import { ongoingItemIds, tourDates } from "./src/utils/tourSetlists";
 import { shiftMonthDay } from "./src/utils/monthDay";
 import { isLocalizedRoute, localizePath } from "./src/utils/i18nRoutes";
 import { ENABLED_LANGS } from "./src/i18n/site/langs";
@@ -485,7 +487,7 @@ const createSongStatsNodes = async (
   { actions, createNodeId, createContentDigest }: SourceNodesArgs
 ) => {
   const { createNode } = actions;
-  const [songs, lives, liveItems, liveItemSongs, discographies] =
+  const [songs, lives, liveItems, allLiveItemSongs, discographies] =
     await Promise.all([
       sheet.getSongs(),
       sheet.getLives(),
@@ -493,6 +495,8 @@ const createSongStatsNodes = async (
       sheet.getLiveItemSongs(),
       sheet.getDiscography(),
     ]);
+  const ongoing = ongoingItemIds(lives, liveItems, new Date(BUILT_AT));
+  const liveItemSongs = allLiveItemSongs.filter((row) => !ongoing.has(row.liveItemUuid));
   const liveByUuid = new Map(lives.map((l) => [l.liveUuid, l]));
   // discographyUuid → slug (ディスコグラフィのディープリンク用)
   const discSlugByUuid = new Map(
@@ -2699,6 +2703,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
             liveUuid: live.liveUuid,
             liveSlug: live.slug,
             liveTitle: live.title,
+            liveDate: live.date,
             liveItemName: item.liveItemName,
             date: item.date,
             place: item.place,
@@ -2819,6 +2824,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
       live: {
         liveInfos: {
           title: string;
+          date: string | null;
           type: string;
           items: {
             slug: string;
@@ -2851,6 +2857,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
         live {
           liveInfos {
             title
+            date
             type
             items {
               slug
@@ -2943,6 +2950,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
       });
     }
     for (const live of onThisDayResult.data?.live?.liveInfos ?? []) {
+      const hideSetlist = isOngoing(tourDates(live), new Date(BUILT_AT));
       for (const item of live.items ?? []) {
         const d = parseMonthDay(item.date);
         if (!d) continue;
@@ -2965,7 +2973,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
           songCount: songs.length,
           mcCount,
           musicVideos: [],
-          setlist: songs.map((s) => ({
+          setlist: hideSetlist ? [] : songs.map((s) => ({
             name: s.liveItemSongName,
             slug: songSlugByName.get(s.liveItemSongName) ?? null,
           })),

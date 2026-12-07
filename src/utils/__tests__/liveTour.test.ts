@@ -35,6 +35,13 @@ describe("isOngoing", () => {
     expect(isOngoing(["2026-01-01", "2026-02-01"], now)).toBe(false);
     expect(isOngoing(["2026-04-01", "2026-05-01"], now)).toBe(false);
   });
+  it("日本時間の初日から最終日が終わるまで注意を出す", () => {
+    const dates = ["2030-06-11", "2030-06-13"];
+    expect(isOngoing(dates, new Date("2030-06-10T14:59:59Z"))).toBe(false);
+    expect(isOngoing(dates, new Date("2030-06-10T15:00:00Z"))).toBe(true);
+    expect(isOngoing(dates, new Date("2030-06-13T14:59:59Z"))).toBe(true);
+    expect(isOngoing(dates, new Date("2030-06-13T15:00:00Z"))).toBe(false);
+  });
   it("複数日にまたがる表記も読む", () => {
     expect(isOngoing(["2026-03-14〜2026-07-26"], now)).toBe(true);
     expect(isOngoing([null, undefined], now)).toBe(false);
