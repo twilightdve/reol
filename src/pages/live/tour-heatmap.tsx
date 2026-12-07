@@ -8,6 +8,9 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { graphql, HeadFC, PageProps, navigate } from "gatsby";
 import { ArrowLeft } from "lucide-react";
+import TourSpoilerNotice from "../../components/index/live/TourSpoilerNotice";
+import { useTourSpoilers } from "../../hooks/useTourSpoilers";
+import { tourDates } from "../../utils/tourSetlists";
 import SEO from "../../components/SEO";
 import { buildTourHeatmap, type TourHeatmapRow } from "../../utils/tourHeatmap";
 import { extractPrefecture } from "../../utils/extractPrefecture";
@@ -44,6 +47,7 @@ type LiveItemQuery = {
 
 type LiveQuery = {
   liveUuid: string;
+  date: string;
   title: string;
   type: string;
   items: LiveItemQuery[];
@@ -143,6 +147,8 @@ const TourHeatmapPage: React.FC<PageProps<TourHeatmapQuery>> = ({ data, location
     ? tours.find((tour) => tour.liveUuid === selectedLiveUuid)
     : undefined;
 
+  const { hideSpoilers, acceptSpoilers } = useTourSpoilers(selectedTour?.liveUuid ?? "", tourDates(selectedTour ?? undefined));
+
   const heatmap = useMemo(() => {
     if (!selectedTour) return null;
     return buildTourHeatmap(
@@ -199,7 +205,9 @@ const TourHeatmapPage: React.FC<PageProps<TourHeatmapQuery>> = ({ data, location
           </select>
         </div>
 
-        {!heatmap || heatmap.rows.length === 0 ? (
+        {hideSpoilers && heatmap && heatmap.rows.length > 0 ? (
+          <TourSpoilerNotice onAccept={acceptSpoilers} />
+        ) : !heatmap || heatmap.rows.length === 0 ? (
           <p className="text-sm text-bx-ink3 py-8 text-center">
             {t.noSetlist}
           </p>
@@ -301,6 +309,7 @@ export const query = graphql`
     live {
       liveInfos {
         liveUuid
+        date
         title
         type
         items {

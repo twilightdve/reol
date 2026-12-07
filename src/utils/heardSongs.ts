@@ -9,6 +9,8 @@
  * セトリ比較(setlistCompare.ts)と同じ基準で、MC等の segment と空欄を除き、
  * songUuid(なければ正規化した曲名)で同じ曲をまとめる。
  */
+import { isOngoing } from "./liveTour";
+import { tourDates } from "./tourSetlists";
 import { normalizeSongName } from "./songMatcher";
 
 // ページごとにクエリの項目が違うので、集計に要る項目だけの型で受ける
@@ -26,6 +28,7 @@ export type TallyLiveItem = {
 };
 
 export type TallyLive = {
+  date?: string | null;
   title?: string | null;
   items?: TallyLiveItem[] | null;
 };
@@ -73,15 +76,16 @@ const lastDateOf = (s: string | null | undefined): string | null => {
   return dates ? dates.sort()[dates.length - 1] : null;
 };
 
-export const tallyLiveSongs = (liveInfos: TallyLive[]): LiveSongTally => {
+export const tallyLiveSongs = (liveInfos: TallyLive[], now = new Date()): LiveSongTally => {
   const songs = new Map<string, SongTally>();
   const keysByItem = new Map<string, Set<string>>();
   const yearByItem = new Map<string, number>();
   for (const live of liveInfos) {
+    const hideSetlist = isOngoing(tourDates(live), now);
     for (const item of live.items ?? []) {
       const keys = new Set<string>();
       const date = lastDateOf(item.date);
-      for (const s of item.setList ?? []) {
+      for (const s of hideSetlist ? [] : item.setList ?? []) {
         const name = s.liveItemSongName?.trim();
         if (!name || name === "-" || s.type === "segment" || isNonSongEntry(name)) continue;
         const key = s.songUuid ? `song:${s.songUuid}` : `name:${normalizeSongName(name)}`;

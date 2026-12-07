@@ -11,6 +11,9 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { graphql, HeadFC, PageProps, navigate } from "gatsby";
 import { ArrowLeft, ArrowUpRight, ArrowDownRight, Minus } from "lucide-react";
+import TourSpoilerNotice from "../../components/index/live/TourSpoilerNotice";
+import { useTourSpoilers } from "../../hooks/useTourSpoilers";
+import { tourDates } from "../../utils/tourSetlists";
 import SEO from "../../components/SEO";
 import {
   compareSetlists,
@@ -97,6 +100,7 @@ interface CompareQuery {
 }
 
 type LiveItemOption = {
+  tour: LiveQuery;
   liveItemUuid: string;
   slug: string;
   liveTitle: string;
@@ -162,6 +166,7 @@ const SetlistComparePage: React.FC<PageProps<CompareQuery>> = ({ data, location 
     for (const live of data.live.liveInfos) {
       for (const item of live.items) {
         out.push({
+          tour: live,
           liveItemUuid: item.liveItemUuid,
           slug: item.slug,
           liveTitle: live.title,
@@ -234,6 +239,11 @@ const SetlistComparePage: React.FC<PageProps<CompareQuery>> = ({ data, location 
 
   const fromItem = fromUuid ? byUuid.get(fromUuid) : undefined;
   const toItem = toUuid ? byUuid.get(toUuid) : undefined;
+
+  const gateA = useTourSpoilers(fromItem?.tour.liveUuid ?? "", tourDates(fromItem?.tour));
+  const gateB = useTourSpoilers(toItem?.tour.liveUuid ?? "", tourDates(toItem?.tour));
+  const blockedA = !!fromItem?.setList.length && gateA.hideSpoilers;
+  const blockedB = !!toItem?.setList.length && gateB.hideSpoilers;
 
   // 公演Aに似ている公演(ビルド時集計)を提案として表示する
   const [similarityMap, setSimilarityMap] = useState<Record<string, SimilarPerformance[]> | null>(
@@ -368,6 +378,16 @@ const SetlistComparePage: React.FC<PageProps<CompareQuery>> = ({ data, location 
           <p className="text-sm text-bx-ink3 py-8 text-center">
             {t.selectTwo}
           </p>
+        ) : blockedA || blockedB ? (
+          <section>
+            <p className="text-sm font-bold">{blockedA ? fromItem.liveTitle : toItem.liveTitle}</p>
+            <TourSpoilerNotice onAccept={() => {
+              if (blockedA) gateA.acceptSpoilers();
+              if (blockedB && (!blockedA || fromItem.tour.liveUuid === toItem.tour.liveUuid)) {
+                gateB.acceptSpoilers();
+              }
+            }} />
+          </section>
         ) : !result || (fromItem.setList.length === 0 && toItem.setList.length === 0) ? (
           <p className="text-sm text-bx-ink3 py-8 text-center">
             {t.bothEmpty}

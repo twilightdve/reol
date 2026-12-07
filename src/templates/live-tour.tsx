@@ -7,7 +7,7 @@
  * 見た目は公演ページ(live-item.tsx)と同じ並び(ヒーロー→本編→回遊)。箱は使わず、行と罫線で組む(plan/71)。
  * 演奏された曲は、セットリストが登録されている公演だけから数える(全公演とは書かない)。
  */
-import React, { useEffect, useState } from "react";
+import React from "react";
 import { HeadFC, PageProps } from "gatsby";
 import { GoLinkExternal } from "react-icons/go";
 import Layout from "../components/modules/layout";
@@ -28,7 +28,9 @@ import { shareUrlFor } from "../utils/share";
 import ShareButtons from "../components/modules/ShareButtons";
 import { buildBreadcrumbList } from "../utils/jsonLd";
 import { useTheme } from "../hooks/useTheme";
-import { isOngoing, spoilerStorageKey, tourTitleColor } from "../utils/liveTour";
+import { tourTitleColor } from "../utils/liveTour";
+import { useTourSpoilers } from "../hooks/useTourSpoilers";
+import TourSpoilerNotice from "../components/index/live/TourSpoilerNotice";
 
 // live の「youtube」列は動画IDとプレイリストIDを共存させている(動画IDは常に11文字)
 const isYoutubePlaylistId = (id: string | null | undefined): boolean => !!id && id.length !== 11;
@@ -88,26 +90,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
 
   // 開催中のツアーは、LIVE 一覧と同じく、演奏された曲を同意してから出す(同意は一覧と共有)
   const dates = [date, ...items.map((it) => it.date)];
-  const [ongoing, setOngoing] = useState(() => isOngoing(dates));
-  const [spoilerAck, setSpoilerAck] = useState(false);
-  useEffect(() => {
-    setOngoing(isOngoing(dates));
-    try {
-      if (window.sessionStorage.getItem(spoilerStorageKey(liveUuid)) === "1") setSpoilerAck(true);
-    } catch {
-      // 読めない時は同意していない扱い
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveUuid]);
-  const acceptSpoiler = () => {
-    setSpoilerAck(true);
-    try {
-      window.sessionStorage.setItem(spoilerStorageKey(liveUuid), "1");
-    } catch {
-      // 覚えられなくても、このページでは出す
-    }
-  };
-  const hideSongs = ongoing && !spoilerAck;
+  const { hideSpoilers, acceptSpoilers } = useTourSpoilers(liveUuid, dates);
 
   // 公演ページのセトリ(SetlistRows)・DISCOGRAPHY の収録曲と同じ行。番号の位置に演奏した公演数を置く
   const songRow = (s: { name: string; slug: string | null; count: number }) => (
@@ -216,24 +199,8 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
           <Kicker className="mb-4">{t.songsKicker}</Kicker>
           {setlistShowCount === 0 ? (
             <p className="text-sm text-bx-ink3">{t.noSetlist}</p>
-          ) : hideSongs ? (
-            <div className="border-y border-bx-line py-5">
-              <p className="text-sm font-bold text-bx-ink">{tLive.spoilerNoticeTitle}</p>
-              <p className="mt-2 text-xs leading-relaxed text-bx-ink2">
-                {tLive.spoilerNotice1}
-                <br />
-                {tLive.spoilerNotice2}
-                <br />
-                {tLive.spoilerNotice3}
-              </p>
-              <button
-                type="button"
-                onClick={acceptSpoiler}
-                className="mt-4 rounded-full border border-bx-yellow px-4 py-2 text-xs font-bold text-bx-yellow transition-colors hover:bg-bx-yellow hover:text-bx-bg"
-              >
-                {tLive.showSpoiler}
-              </button>
-            </div>
+          ) : hideSpoilers ? (
+            <TourSpoilerNotice onAccept={acceptSpoilers} />
           ) : onlySetlistItem ? (
             <>
               <p className="mb-3 text-sm text-bx-ink2">{t.oneSetlist}</p>
