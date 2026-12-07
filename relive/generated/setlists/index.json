@@ -166,12 +166,12 @@
       "venueName": "GORILLA HALL OSAKA",
       "venueId": "venue_gorilla_hall_osaka",
       "type": "oneman",
-      "songCount": 0,
+      "songCount": 16,
       "playablePolicySummary": {
-        "required": 0,
+        "required": 15,
         "special": 0,
         "medley": 0,
-        "cover": 0,
+        "cover": 1,
         "se": 0,
         "unknown": 0
       }

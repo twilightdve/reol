@@ -1,10 +1,10 @@
 {
   "summary": {
-    "totalSetlistInstances": 2390,
-    "matchedInstances": 2091,
-    "unmatchedInstances": 288,
+    "totalSetlistInstances": 2406,
+    "matchedInstances": 2105,
+    "unmatchedInstances": 290,
     "uniqueSongsPlayed": 113,
-    "uniqueUnmatched": 142
+    "uniqueUnmatched": 144
   },
   "unmatched": [
     {
@@ -1903,6 +1903,30 @@
           "date": "2021-02-28",
           "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
           "liveItemName": "YouTube"
+        }
+      ]
+    },
+    {
+      "name": "DEAD CENTER",
+      "count": 1,
+      "type": "song",
+      "samples": [
+        {
+          "date": "2026-11-29",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "大阪"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Devil",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2026-11-29",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "大阪"
         }
       ]
     }

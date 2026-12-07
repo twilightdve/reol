@@ -511,7 +511,152 @@
         "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.699511116408!2d135.46946069999998!3d34.6117592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000ddec28705ebb%3A0x8aecafd8ec034127!2sGORILLA%20HALL%20OSAKA!5e0!3m2!1sja!2sjp!4v1783826624158!5m2!1sja!2sjp",
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
-        "setList": [],
+        "setList": [
+          {
+            "liveItemSongUuid": "01a24f2f-4937-7345-bed0-cb4ac80cb82b",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "綺羅綺羅(Glitter)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4938-7669-b563-9b0d356d738a",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "SCORPION",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4939-72b8-979e-eec44d17e241",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "DetaramE KiddinG",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-979d-7961-bd68-1a04724184bb",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-493a-7eca-a51c-686749e9a22f",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "B12",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-493b-76b1-b465-b0d058eb35da",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "金字塔",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-493c-7370-934d-aac276470dc7",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "ウテナ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-493d-7d55-9e65-125058970686",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "404 not found",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-493e-7050-b513-d87674e70a5f",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "ラ・タタン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-493f-7da2-acab-eb107cbd59a4",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "ちるちる",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4940-71f0-bb1e-e523c0f11d58",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "ミラージュ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4941-7071-a638-e5f8186fbceb",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "Behind The Night",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4942-74a6-92d4-9fee554bf049",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4943-781d-bc93-da9819a7f579",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4944-7e96-9843-50f4e4b51c2d",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "DEAD CENTER",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4945-7543-8c52-4c455dd86406",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "Sweet Devil",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a24f2f-4946-7f24-ad92-bc38d192afd8",
+            "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+            "liveItemSongName": "おとめの肖像 (Portrait of Her)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee94-77a8-b274-270d4d301d22",
+            "matchSource": "sheet"
+          }
+        ],
         "posts": [
           {
             "liveItemPostUuid": "01a21f00-0000-7000-8000-212682806065",
@@ -1005,6 +1150,16 @@
         "ogImageWidth": null,
         "ogImageHeight": null,
         "ogSiteName": "WEBザテレビジョン"
+      },
+      {
+        "liveReportUuid": "01a23e7d-12d4-78f3-8ff3-d089552db0b7",
+        "liveUuid": "01a1afd0-12e0-7914-ad96-9c2725a2f1ec",
+        "liveReportName": "ANIMAX MUSIX 2026 DAY1｜Reolの白いステージ演出と7曲を追うライブレポート",
+        "liveReportUrl": "https://spice.eplus.jp/articles/350892",
+        "ogImage": "https://spice.eplus.jp/images/oY1ITccvrLlZVHv2MrbmuxzDjlIO4xMFHzY9sFH2xSAmQoCAoYiniSCMRSVlefFo",
+        "ogImageWidth": null,
+        "ogImageHeight": null,
+        "ogSiteName": "spice.eplus.jp"
       }
     ]
   },
@@ -8402,6 +8557,78 @@
         "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
         "livePostId": "1997308971305312744",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://twitter.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> Bandstival 新世紀的決心 <br>ありがとうございました、我很开心！<br>我們以後會回來的❤️‍🔥❤️‍🔥<br><br>01. 美辞目録(新曲)<br>02. 赤裸裸<br>03. 煩悩遊戯<br>04. 切っ先<br>05. No title -sea side remix-<br>06. 第六感<br>07. ギミアブレスタッナウ<br>08. 白夜<br>09. 平面鏡<br>10. うつくしじごく(新曲) <a href=\"https://t.co/RJceRs7vTc\">pic.twitter.com/RJceRs7vTc</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1997308971305312744?ref_src=twsrc%5Etfw\">December 6, 2025</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a23cb0-c7cb-7660-9263-0e6f39000211",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1993629849538404856",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹出演情報🔹<br><br>新北市にて開催される台湾人気音楽番組「樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹」が主催する音楽フェス「樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心」に <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の出演が決定！<br><br>🗓️2025/12/06(SAT),12/07(SUN)  ※出演日は後日発表！<br>📍親北市・新北大都会公園<br>🎫<a href=\"https://t.co/gTsoZwgi2C\">https://t.co/gTsoZwgi2C</a> <a href=\"https://t.co/b0NbR0iM9d\">pic.twitter.com/b0NbR0iM9d</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1993629849538404856?ref_src=twsrc%5Etfw\">November 26, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a23ce0-e5cb-707c-9932-7029a1f4fdca",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997309209474707552",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"in\" dir=\"ltr\">gt <a href=\"https://x.com/Yuya_Komoguchi?ref_src=twsrc%5Etfw\">@Yuya_Komoguchi</a> <br>ba <a href=\"https://x.com/chan_nika116?ref_src=twsrc%5Etfw\">@chan_nika116</a> <br>dr <a href=\"https://x.com/shunsukedrums?ref_src=twsrc%5Etfw\">@shunsukedrums</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1997309209474707552?ref_src=twsrc%5Etfw\">December 6, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a23ce0-e5cb-758d-bfa7-2ec36c037308",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997137267199230299",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"zh\" dir=\"ltr\">TODAY!!<br><br>「樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心」<br>MAX STAGE 20:50-21:30🎤<br><br>商品會場販售🛒11:00-20:00 ※售完即止<br><br>現場票🎫 <a href=\"https://t.co/gTsoZwgi2C\">https://t.co/gTsoZwgi2C</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> <a href=\"https://x.com/hashtag/Bandstival?src=hash&amp;ref_src=twsrc%5Etfw\">#Bandstival</a> <a href=\"https://x.com/hashtag/%E6%96%B0%E4%B8%96%E7%B4%80%E7%9A%84%E6%B1%BA%E5%BF%83?src=hash&amp;ref_src=twsrc%5Etfw\">#新世紀的決心</a> <a href=\"https://t.co/LxzytrKl5w\">https://t.co/LxzytrKl5w</a> <a href=\"https://t.co/ExmkP7Kls7\">pic.twitter.com/ExmkP7Kls7</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1997137267199230299?ref_src=twsrc%5Etfw\">December 6, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a23ce0-e5cb-7b2f-8d72-85f6aaaf98ae",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1993987700693799334",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">12月6日,7日<br>台湾・親北で開催の音楽フェス<br>「樂團祭 Bandstival 新世紀的決心」<br>出演させていただきます🙏<br><br>UNBOX以来！我很期待💞💞 <a href=\"https://t.co/lz3hO6x5xc\">https://t.co/lz3hO6x5xc</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1993987700693799334?ref_src=twsrc%5Etfw\">November 27, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a23ce0-e5cb-7b33-8b9a-4719e29da13c",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997307325632442478",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心<br><br>約2年半ぶりの台北でのライヴ。温かく迎えてくださりありがとうございました！クールにホットに進化する最新Reolバンド、海外進出です😎<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> <a href=\"https://x.com/hashtag/Bandstival?src=hash&amp;ref_src=twsrc%5Etfw\">#Bandstival</a> <a href=\"https://x.com/hashtag/%E6%96%B0%E4%B8%96%E7%B4%80%E7%9A%84%E6%B1%BA%E5%BF%83?src=hash&amp;ref_src=twsrc%5Etfw\">#新世紀的決心</a> <a href=\"https://t.co/OmeLmGAvvi\">pic.twitter.com/OmeLmGAvvi</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1997307325632442478?ref_src=twsrc%5Etfw\">December 6, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a23d54-ce74-7b10-899e-861abedd0f9e",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "2001532881123106873",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<br><br>「樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心」の様子が、番組YouTubeで公開されました！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> のLIVEは01:34:57ごろからご覧いただけます🎙️<a href=\"https://t.co/7kz2uzCtfj\">https://t.co/7kz2uzCtfj</a><a href=\"https://x.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> <a href=\"https://x.com/hashtag/Bandstival?src=hash&amp;ref_src=twsrc%5Etfw\">#Bandstival</a> <a href=\"https://x.com/hashtag/%E6%96%B0%E4%B8%96%E7%B4%80%E7%9A%84%E6%B1%BA%E5%BF%83?src=hash&amp;ref_src=twsrc%5Etfw\">#新世紀的決心</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2001532881123106873?ref_src=twsrc%5Etfw\">December 18, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24b65-e07b-7b4f-9684-0266ecf77f01",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997314503902646475",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol <a href=\"https://x.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> Bandstival 新世紀的決心<br>昨日の前夜祭、そして本日と出演させて頂きました！Reolバンド参加は横アリに続き2回目！台北の野外ステージは緊張感ありつつ、最強の歌声で演奏もぶち上がりました！<br>Reol ちゃん、バンドメンバー、最高のスタッフ達と楽しい旅になりました。ありがとう！ <a href=\"https://t.co/C4vWB86ZYZ\">pic.twitter.com/C4vWB86ZYZ</a></p>&mdash; 菰口雄矢 (@Yuya_Komoguchi) <a href=\"https://x.com/Yuya_Komoguchi/status/1997314503902646475?ref_src=twsrc%5Etfw\">December 6, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24b65-e07c-768d-bb8a-f548aa686e7e",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997383654499353060",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"zh\" dir=\"ltr\">Reol <a href=\"https://x.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> Bandstival 新世紀的決心<br><br>Thank you Taiwan for these 2 days! <a href=\"https://t.co/5RtZYeccNW\">pic.twitter.com/5RtZYeccNW</a></p>&mdash; 上原俊亮 Shunsuke Uehara (@shunsukedrums) <a href=\"https://x.com/shunsukedrums/status/1997383654499353060?ref_src=twsrc%5Etfw\">December 6, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24cfe-fb85-7000-a4f3-d0817461314b",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997520517813903428",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🆕タピレコ更新<br><br>Reol（れをる）が台湾音楽番組『樂團祭 Bandstival』最終回＆野外フェスにフルバンドで出演<br><br>▼台湾音楽番組『樂團祭 Bandstival』とは？<a href=\"https://t.co/Zj9NXNxTma\">https://t.co/Zj9NXNxTma</a></p>&mdash; 中村めぐみ🐉 Megumi Nakamura (@Tapitea_rec) <a href=\"https://x.com/Tapitea_rec/status/1997520517813903428?ref_src=twsrc%5Etfw\">December 7, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24cfe-fb85-7000-b85b-059d4a9d52ba",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "1997925139955236913",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">2025.12.05,06<br>樂團祭 Bandstival 新世紀的決心<br><br>これにて今年の海外篇は幕閉じ！<br>二〇二五は海を越えたステージでたくさん歌わせていただきました　音楽は時に言語よりも雄弁である　いつもたくさんの愛をありがとうございます、また逢いにいくよ<br><br>THANK U and LOVE U ALL🤍 <a href=\"https://t.co/wAE6COxvXl\">pic.twitter.com/wAE6COxvXl</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1997925139955236913?ref_src=twsrc%5Etfw\">December 8, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eea-ee02-7000-9724-a0592be293c2",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "2004435770879496519",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<br><br>「樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心」で披露したライヴ映像が、YouTubeで公開されました！<br><br>第六感🧊<a href=\"https://t.co/Yh4c6VTJRm\">https://t.co/Yh4c6VTJRm</a><br><br>うつくしじごく🪷<a href=\"https://t.co/GLm5JhWpfB\">https://t.co/GLm5JhWpfB</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E6%A8%82%E5%9C%98%E7%A5%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#樂團祭</a> <a href=\"https://x.com/hashtag/Bandstival?src=hash&amp;ref_src=twsrc%5Etfw\">#Bandstival</a> <a href=\"https://x.com/hashtag/%E6%96%B0%E4%B8%96%E7%B4%80%E7%9A%84%E6%B1%BA%E5%BF%83?src=hash&amp;ref_src=twsrc%5Etfw\">#新世紀的決心</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2004435770879496519?ref_src=twsrc%5Etfw\">December 26, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eea-ee03-7000-b7ca-5b5c0e449c56",
+        "liveUuid": "019e8284-9071-7d43-8734-eed95e90a1bc",
+        "livePostId": "2004438392956960824",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">12.05 台湾・新北<br>&quot;樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心&quot;<br>でのライヴ映像公開です、是非！<br><br>●第六感<a href=\"https://t.co/lH3Ltws74h\">https://t.co/lH3Ltws74h</a><br><br>●うつくしじごく(new song)<a href=\"https://t.co/8i9Dzh7eKg\">https://t.co/8i9Dzh7eKg</a><br><br>I was happy to be able to sing a lot across the ocean this year, it was a dream come true🙏✨💫 <a href=\"https://t.co/clPBiDWen3\">pic.twitter.com/clPBiDWen3</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/2004438392956960824?ref_src=twsrc%5Etfw\">December 26, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -9369,6 +9596,24 @@
         "liveUuid": "019e8284-8f1f-7d9d-85bb-a47e9600de25",
         "livePostId": "1951553562200191165",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">✨️Thank you✨️<br><br>2025.08.02(Sat) ＠幕張メッセ<br>Reol(<a href=\"https://twitter.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)<br> Live at NEWHORIZONFEST <br><br>photo by <a href=\"https://twitter.com/kawado_photo?ref_src=twsrc%5Etfw\">@kawado_photo</a><a href=\"https://twitter.com/hashtag/Sammy?src=hash&amp;ref_src=twsrc%5Etfw\">#Sammy</a> <a href=\"https://twitter.com/hashtag/NEWHORIZONFEST?src=hash&amp;ref_src=twsrc%5Etfw\">#NEWHORIZONFEST</a> <a href=\"https://twitter.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/Ou7Qh8nMkp\">pic.twitter.com/Ou7Qh8nMkp</a></p>&mdash; NEW HORIZON FEST (@NEWH0RIZ0NFEST) <a href=\"https://twitter.com/NEWH0RIZ0NFEST/status/1951553562200191165?ref_src=twsrc%5Etfw\">August 2, 2025</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24cfe-fb6f-7000-84a6-fe5e6e45c053",
+        "liveUuid": "019e8284-8f1f-7d9d-85bb-a47e9600de25",
+        "livePostId": "1951524679895887893",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Thank you NEW HORIZON FEST.<br><br>at. MAKUHARI MESSE<br><br>熱い8月の幕開け、ニューホラ初開催おめでとうございます<br>本日はパンクReol＆icyで祝砲を。出会ってくれた皆さま、ありがとうございます！<br><br>▼11/9横浜アリーナ公演「無題」チケット<a href=\"https://t.co/mRUZoN5BjB\">https://t.co/mRUZoN5BjB</a><br><br>1. 赤裸裸<br>2. 劣等上等<br>3. 十中八九<br>4.… <a href=\"https://t.co/M6TEErL8dT\">pic.twitter.com/M6TEErL8dT</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1951524679895887893?ref_src=twsrc%5Etfw\">August 2, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d3a-f2f6-7000-8527-fd8e6b810416",
+        "liveUuid": "019e8284-8f1f-7d9d-85bb-a47e9600de25",
+        "livePostId": "1929449154125959325",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹出演情報🔹<br><br>『Sammy presents NEW HORIZON FEST』に <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の出演が決定！<br><br>🗓️2025.8.2(sat).3(sun) ※Reolは8/2の出演<br>📍幕張メッセ 国際展示場 9-11ホール<br>🕐OPEN 9:30 / START 11:00<br><br>🎫チケットのお申し込みはこちら!!<a href=\"https://t.co/xaUtZonDGc\">https://t.co/xaUtZonDGc</a><br>🔗イベント公式サイト<a href=\"https://t.co/NQQ8MEWraq\">https://t.co/NQQ8MEWraq</a>… <a href=\"https://t.co/h0V3CmYrHc\">pic.twitter.com/h0V3CmYrHc</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1929449154125959325?ref_src=twsrc%5Etfw\">June 2, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24da5-8089-7f6e-abc9-d55cfece503f",
+        "liveUuid": "019e8284-8f1f-7d9d-85bb-a47e9600de25",
+        "livePostId": "1929487271645884797",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">08.02(sat) 幕張メッセ<br>NEW HORIZON FEST出演します🔥🔥🔥<a href=\"https://x.com/hashtag/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%9B%E3%83%A9?src=hash&amp;ref_src=twsrc%5Etfw\">#ニューホラ</a> <a href=\"https://t.co/U05DWeoH8j\">https://t.co/U05DWeoH8j</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1929487271645884797?ref_src=twsrc%5Etfw\">June 2, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -9565,6 +9810,36 @@
         "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
         "livePostId": "1950451598574178424",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【ライブレポート】須田景凪×Reol×Chevon大阪三つ巴対バン、互いの曲をカバーしラストは「シャルル」でコラボ（写真21枚）<a href=\"https://t.co/2oBYd204NL\">https://t.co/2oBYd204NL</a><a href=\"https://twitter.com/hashtag/%E9%A0%88%E7%94%B0%E6%99%AF%E5%87%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#須田景凪</a> <a href=\"https://twitter.com/hashtag/MINGLE?src=hash&amp;ref_src=twsrc%5Etfw\">#MINGLE</a> <a href=\"https://t.co/PhkXn2elQ0\">pic.twitter.com/PhkXn2elQ0</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://twitter.com/natalie_mu/status/1950451598574178424?ref_src=twsrc%5Etfw\">July 30, 2025</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24cfe-fb70-7000-b66c-99f8960aa4f9",
+        "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
+        "livePostId": "1952355732676120808",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">景凪くんとシェボンと三巴でシャルル<br>ステージから見たフロアがそれはそれは素敵な表情をしていた、あの多幸感は他にないね<br>ありがとう🎈🎈🎈 <a href=\"https://t.co/fNoF8lqwJJ\">https://t.co/fNoF8lqwJJ</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1952355732676120808?ref_src=twsrc%5Etfw\">August 4, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d09-9483-7000-819f-12bce6b39f79",
+        "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
+        "livePostId": "1896848713328570444",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<br><br>「須田景凪 presents &quot;MINGLE -三面鏡-“」に <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の出演が決定！<a href=\"https://x.com/hashtag/%E9%A0%88%E7%94%B0%E6%99%AF%E5%87%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#須田景凪</a> さん(<a href=\"https://x.com/balloon0120?ref_src=twsrc%5Etfw\">@balloon0120</a>) 、 <a href=\"https://x.com/hashtag/Chevon?src=hash&amp;ref_src=twsrc%5Etfw\">#Chevon</a> さん (<a href=\"https://x.com/Chev0n?ref_src=twsrc%5Etfw\">@chev0n</a>)との3マンイベントです🔥<br><br>ただいまよりReol FC会員チケット先行も受付開始しました！<br><br>🗓️025年7月26日(土)<br>📍須田景凪 presents &quot;MINGLE -三面鏡-&quot;<br>🕕開場17:00 /… <a href=\"https://t.co/PbXCwX9JFl\">pic.twitter.com/PbXCwX9JFl</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1896848713328570444?ref_src=twsrc%5Etfw\">March 4, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d09-9483-7000-b577-dd277461e147",
+        "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
+        "livePostId": "1901106149132472728",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">&lt; LIVE &gt;<br><br>「須田景凪 presents &quot;MINGLE -三面鏡-&quot;」<br>大阪にて開催🎸<br><br>公式アプリ「<a href=\"https://x.com/hashtag/yawn?src=hash&amp;ref_src=twsrc%5Etfw\">#yawn</a>」会員先行受付は<br>本日3/16(日)23:59まで<br>※無料会員含む<br><br>7/26(土)w/ <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Chevon?src=hash&amp;ref_src=twsrc%5Etfw\">#Chevon</a><br>会場：Zeep Namba (OSAKA)<br><br>▽受付期間<br>～ 3/16(日)23:59<a href=\"https://t.co/URn1KCaqVd\">https://t.co/URn1KCaqVd</a><br><br>▽LIVE詳細はこちら… <a href=\"https://t.co/tnb2heJSnq\">pic.twitter.com/tnb2heJSnq</a></p>&mdash; 須田景凪 / バルーン「Tabloid」 (@__tabloid) <a href=\"https://x.com/__tabloid/status/1901106149132472728?ref_src=twsrc%5Etfw\">March 16, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d12-191f-7000-bab0-f3ce251e3463",
+        "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
+        "livePostId": "1911715174647808495",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が出演する「須田景凪 presents &quot;MINGLE -三面鏡-&quot;」のX先行が開始しました！<br>どなた様もお申し込みいただけます。<br><br>🗓️2025年7月26日(土)<br>📍Zepp Namba(OSAKA)<br>🕕開場17:00 / 開演18:00<br>🎫￥7,500(D代別)<br><br>w/ 須田景凪 <a href=\"https://x.com/balloon0120?ref_src=twsrc%5Etfw\">@balloon0120</a><br>Chevon <a href=\"https://x.com/chev0n?ref_src=twsrc%5Etfw\">@chev0n</a> <br><br>チケットのお申し込みはこちら⇩… <a href=\"https://t.co/rwowwLHlbD\">pic.twitter.com/rwowwLHlbD</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1911715174647808495?ref_src=twsrc%5Etfw\">April 14, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24da5-808a-7607-97c9-a8f5eb57ed03",
+        "liveUuid": "019e8284-8eb6-7fbd-99fd-83a8b1f63378",
+        "livePostId": "1935909849856196998",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">7/26(土)大阪・Zepp Namba<br>須田景凪 presents &quot;MINGLE -三面鏡-&quot;<br><br>明日10:00よりチケット一般発売開始🙌<a href=\"https://x.com/hashtag/%E9%A0%88%E7%94%B0%E6%99%AF%E5%87%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#須田景凪</a> さん <a href=\"https://x.com/hashtag/Chevon?src=hash&amp;ref_src=twsrc%5Etfw\">#Chevon</a> さんとの3マン⚡️<br><br>ぴあ：<a href=\"https://t.co/fi1uxNY2cw\">https://t.co/fi1uxNY2cw</a><br>ローチケ：<a href=\"https://t.co/Bf1Ra6NkOi\">https://t.co/Bf1Ra6NkOi</a><br>イープラス：<a href=\"https://t.co/CKf2N1pnVw\">https://t.co/CKf2N1pnVw</a><br>※先着順の受付 <a href=\"https://t.co/vwkh72AaEb\">https://t.co/vwkh72AaEb</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1935909849856196998?ref_src=twsrc%5Etfw\">June 20, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -9888,6 +10163,36 @@
         "liveUuid": "019e8284-8df4-78ef-b518-cc18e3fd346f",
         "livePostId": "1893899907083223146",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">This is Reol.<br>My live show in Boston has been confirmed! I look forward to spending time with you all.<br><br>Anime Boston 2025<br>Date：2025/5/23(Fri)-25(Sun)<br>Venue：Hynes Convention Center in Boston<br><br>▽Check the event website for more details.<a href=\"https://t.co/L68X4vKIp4\">https://t.co/L68X4vKIp4</a> <a href=\"https://t.co/1rGkEKftlm\">pic.twitter.com/1rGkEKftlm</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1893899907083223146?ref_src=twsrc%5Etfw\">February 24, 2025</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24d09-9479-7000-a899-495a72105e7f",
+        "liveUuid": "019e8284-8df4-78ef-b518-cc18e3fd346f",
+        "livePostId": "1893813278138380466",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">2025年5月、アメリカボストンで開催される「Anime Boston」に <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の出演が決定！<br>Reol will perform at another US anime convention “Anime Boston 2025”!<br>Anime Boston will take place at the Hynes Convention Center in Boston, MA from May 23-25.<br><br>Anime Boston 2025🇺🇸… <a href=\"https://t.co/kX2wZX9J9D\">pic.twitter.com/kX2wZX9J9D</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1893813278138380466?ref_src=twsrc%5Etfw\">February 24, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d09-9479-7000-b507-1f9488271e07",
+        "liveUuid": "019e8284-8df4-78ef-b518-cc18e3fd346f",
+        "livePostId": "1893928383920119948",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「未だ見ぬ宛先に会いに行く」を続行中<br>横浜もシアトルもボストンもたのしみ🌟 <a href=\"https://t.co/cAdrGDPv7v\">https://t.co/cAdrGDPv7v</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1893928383920119948?ref_src=twsrc%5Etfw\">February 24, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d3a-f2f5-7000-90fa-a6cd9c3406f2",
+        "liveUuid": "019e8284-8df4-78ef-b518-cc18e3fd346f",
+        "livePostId": "1925946907743998158",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">I&#39;M IN BOSTON🛬~~<br>寒すぎる！！アニメボストン宜しく！ <a href=\"https://t.co/AUaaWm5zK3\">pic.twitter.com/AUaaWm5zK3</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1925946907743998158?ref_src=twsrc%5Etfw\">May 23, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d3a-f2f6-7000-92d3-67472d7e4dab",
+        "liveUuid": "019e8284-8df4-78ef-b518-cc18e3fd346f",
+        "livePostId": "1925968936270434802",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">『Anime Boston』<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> Merchandising Information🛒<br><br>Please check the images for items for sale. <a href=\"https://t.co/ptoPDYDrRD\">pic.twitter.com/ptoPDYDrRD</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1925968936270434802?ref_src=twsrc%5Etfw\">May 23, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d3a-f2f7-7000-a4c6-a8394d42b5ed",
+        "liveUuid": "019e8284-8df4-78ef-b518-cc18e3fd346f",
+        "livePostId": "1926143707356536930",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Thank you for coming my live show, ANIME BOSTON!!<br>We link up. See ya tomorrow🌙 <a href=\"https://t.co/PZieGz9EhJ\">pic.twitter.com/PZieGz9EhJ</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1926143707356536930?ref_src=twsrc%5Etfw\">May 24, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -10045,6 +10350,36 @@
         "liveUuid": "019e8284-8d78-79c0-9801-bcfa308eca6c",
         "livePostId": "1890553179818885337",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">The day has finally come when I can meet you. ARE YOU READY? I&#39;M READY!<br><br>Reol’s first U.S. show<br>Musical guest at Sakura-Con 2025!<br>Date：April 18th - 20th<br>Venue：Seattle Convention Center<br> <br>▽Check the event website for more details.<a href=\"https://t.co/uRJ0ijRejd\">https://t.co/uRJ0ijRejd</a> <a href=\"https://t.co/bKeUlZMkTN\">pic.twitter.com/bKeUlZMkTN</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1890553179818885337?ref_src=twsrc%5Etfw\">February 15, 2025</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24b66-e6c8-732d-8b6f-aa66d3b34614",
+        "liveUuid": "019e8284-8d78-79c0-9801-bcfa308eca6c",
+        "livePostId": "1890551767747989809",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">初のアメリカでのライヴが決定🇺🇸<br><br>2025年4月、ワシントン州にて開催される「Sakura-Con 2025」に <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が出演します！<br><br>Reol’s first U.S. show<br>Musical guest at Sakura-Con 2025!<br>Date：April 18th - 20th<br>Venue：Seattle Convention Center<br> <br>▽Check the event website for more details.… <a href=\"https://t.co/pP6Pg8eMYf\">pic.twitter.com/pP6Pg8eMYf</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1890551767747989809?ref_src=twsrc%5Etfw\">February 15, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d09-947b-7000-9f10-852ba4b992fb",
+        "liveUuid": "019e8284-8d78-79c0-9801-bcfa308eca6c",
+        "livePostId": "1893928383920119948",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「未だ見ぬ宛先に会いに行く」を続行中<br>横浜もシアトルもボストンもたのしみ🌟 <a href=\"https://t.co/cAdrGDPv7v\">https://t.co/cAdrGDPv7v</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1893928383920119948?ref_src=twsrc%5Etfw\">February 24, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d12-1920-7000-87e6-72dee3282386",
+        "liveUuid": "019e8284-8d78-79c0-9801-bcfa308eca6c",
+        "livePostId": "1913414893375750593",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Finally<br>My First Show in Seattle, Tomorrow!!<br>I&#39;VE BEEN WAITING FOR THIS MOMENT FOREVER🥲🌎🩷 <a href=\"https://t.co/fN1XJyVmYi\">https://t.co/fN1XJyVmYi</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1913414893375750593?ref_src=twsrc%5Etfw\">April 19, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d12-1920-7000-b0ba-c9e9462264f2",
+        "liveUuid": "019e8284-8d78-79c0-9801-bcfa308eca6c",
+        "livePostId": "1913283048868921747",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">『Sakura-Con 2025』<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> Merchandising Information🛒<br><br>📅2025/4/18(fri),19(sat)<br>📍Seattle Convention Center<br>JHouse Rock corner booth <br>[SUMMIT - Lower Level booth 811]<br> 🕒10:00 open<br><br>Please check the images for items for sale. <a href=\"https://t.co/RH8sgS24KA\">pic.twitter.com/RH8sgS24KA</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1913283048868921747?ref_src=twsrc%5Etfw\">April 18, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24d12-1920-7000-b274-81375c38b9aa",
+        "liveUuid": "019e8284-8d78-79c0-9801-bcfa308eca6c",
+        "livePostId": "1913840275518296128",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">THX Seattle, SakuraCon!!<br><br>Thank you for waiting so long far my first live show. We had such an AMAZING TIME that it didn&#39;t feel like we had met for the first time!<br><br>I&#39;ll definitely see you again.<br>LOVE YOU ALL🌲🌊🩵 <a href=\"https://t.co/YTnxL1Yyxx\">pic.twitter.com/YTnxL1Yyxx</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1913840275518296128?ref_src=twsrc%5Etfw\">April 20, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -11395,6 +11730,114 @@
             "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
             "liveItemPostId": "1886387378048188914",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">昨晩は <a href=\"https://twitter.com/hashtag/%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A5%E3%82%A2%E3%82%AB%E3%83%AA%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%A0?src=hash&amp;ref_src=twsrc%5Etfw\">#カルチュアカリキュラム</a> <br>ファイナル東京公演、ありがとう🪑<br><br>そして11.09横浜アリーナ公演の<br>チケット一般発売がはじまりました<br>カルチュア・カリキュラムを経て<br>学びの章がはじまっています<br>このカルチュアの宛先お見逃しなく<a href=\"https://t.co/LH6Bztl5z7\">https://t.co/LH6Bztl5z7</a><a href=\"https://twitter.com/hashtag/Reol%E6%A8%AA%E3%82%A2%E3%83%AA%E7%84%A1%E9%A1%8C?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol横アリ無題</a> 📨 <a href=\"https://t.co/YEypNFpSJV\">pic.twitter.com/YEypNFpSJV</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1886387378048188914?ref_src=twsrc%5Etfw\">February 3, 2025</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a23ce0-e5cb-701e-9eba-19b6cf8b6614",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1996912451237945483",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<br>Reol - MONSTER<br>⠀<br>　　Live at カルチュア・カリキュラム Tokyo<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<br>🔗<a href=\"https://t.co/Zd83POko4R\">https://t.co/Zd83POko4R</a><br><br>今年2月に行われたZepp DiverCity公演より「MONSTER」のライヴ映像を公開！<br><br>1月21日発売4th Full Album「美辞学」の初回限定盤に収録されます💿… <a href=\"https://t.co/60gBZa1vUt\">pic.twitter.com/60gBZa1vUt</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1996912451237945483?ref_src=twsrc%5Etfw\">December 5, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23ce0-e5cb-7bb2-95f8-bce1d15d7522",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1996912721380708640",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバム『美辞学』リリース記念で初サイン会を開催　最新ライブ映像「MONSTER」も公開（写真 全6枚）<a href=\"https://t.co/Pesp5jNv8C\">https://t.co/Pesp5jNv8C</a><br><br> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E7%BE%8E%E8%BE%9E%E5%AD%A6?src=hash&amp;ref_src=twsrc%5Etfw\">#美辞学</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a></p>&mdash; オリコンニュース (@oricon) <a href=\"https://x.com/oricon/status/1996912721380708640?ref_src=twsrc%5Etfw\">December 5, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23ce0-e5cb-7d12-8ac5-bee5dd954732",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1996964506723913934",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol - MONSTER<a href=\"https://t.co/BOZLL6dAYD\">https://t.co/BOZLL6dAYD</a><br><br>1月21日リリースの4th AL <a href=\"https://x.com/hashtag/%E7%BE%8E%E8%BE%9E%E5%AD%A6?src=hash&amp;ref_src=twsrc%5Etfw\">#美辞学</a> 映像盤収録📀<br><br>ライヴツアー&#39;カルチュア・カリキュラム&#39;東京公演より、MONSTERのライヴ映像を公開しました！梅とら <a href=\"https://x.com/umetorara?ref_src=twsrc%5Etfw\">@umetorara</a> さんにお預けいただいた大切な一曲です　学びは今もつづく、是非ご覧ください <a href=\"https://t.co/6sMrgyKVu6\">pic.twitter.com/6sMrgyKVu6</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1996964506723913934?ref_src=twsrc%5Etfw\">December 5, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23ce0-e5cb-7d1c-9755-e7a1db7a404f",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1996918812424511788",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol「MONSTER」のライブ映像公開、初のサイン会開催も決定（動画あり）<a href=\"https://t.co/CWtuT1Lw6s\">https://t.co/CWtuT1Lw6s</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/WEJlaxeu7G\">pic.twitter.com/WEJlaxeu7G</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1996918812424511788?ref_src=twsrc%5Etfw\">December 5, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7749-bd12-53f65bdd1516",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2001521588345409689",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🎥Tomorrow, 9:00 PM🎥<br><br>???[Live at カルチュア・カリキュラム Tokyo]<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A5%E3%82%A2%E3%82%AB%E3%83%AA%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%A0?src=hash&amp;ref_src=twsrc%5Etfw\">#カルチュアカリキュラム</a><a href=\"https://x.com/hashtag/%E7%BE%8E%E8%BE%9E%E5%AD%A6?src=hash&amp;ref_src=twsrc%5Etfw\">#美辞学</a> <a href=\"https://t.co/UHqg2RbPXW\">pic.twitter.com/UHqg2RbPXW</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2001521588345409689?ref_src=twsrc%5Etfw\">December 18, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7764-89a9-0198510f1a61",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2001994097779945877",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今年初頭に開催したカルチュア・カリキュラム東京公演からRE RESCUEのライヴ映像を公開しました🦋🦋<br><br>リリースをしてから今年も色んな場面で歌い、リスナーのみんなとともに育んだ一曲です　カルチュア最後の光景は個人的に大切な景色のひとつになっていたのでアップできて嬉しい　是非！ <a href=\"https://t.co/JZgj7c35BC\">https://t.co/JZgj7c35BC</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/2001994097779945877?ref_src=twsrc%5Etfw\">December 19, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7a60-87b3-429750e4ce05",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2002237056614051894",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolが白い紙が降り注ぐ中で絶唱<br>「RE RESCUE」ライブ映像公開<a href=\"https://t.co/fJuXJJUCbx\">https://t.co/fJuXJJUCbx</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/2002237056614051894?ref_src=twsrc%5Etfw\">December 20, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7bc6-8b40-50e7ac2158dc",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2002023879431381459",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、アニメ『青の祓魔師 雪ノ果篇』OPテーマ「RE RESCUE」最新ツアーライブ映像公開 <a href=\"https://t.co/OloSQnTIeF\">https://t.co/OloSQnTIeF</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/2002023879431381459?ref_src=twsrc%5Etfw\">December 19, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7bcd-8a33-253e5454e83c",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2001980027882422750",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">RE RESCUE Live<br>at カルチュア・カリキュラム東京<a href=\"https://t.co/EamCcBFx5I\">https://t.co/EamCcBFx5I</a> <a href=\"https://t.co/26ZjxTWgCN\">pic.twitter.com/26ZjxTWgCN</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/2001980027882422750?ref_src=twsrc%5Etfw\">December 19, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7c49-9799-012b22100cc2",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2002906935067308080",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、最新ツアーより特別な演出が蘇る「RE RESCUE」ライヴ映像を公開！アニメ『青の祓魔師 雪ノ果篇』OPテーマ | アイドル・ガールズポップ＆ロック専門情報サイト「ガルポ！」 <a href=\"https://t.co/IhKenKwE7F\">https://t.co/IhKenKwE7F</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; ガルポ！（アイドル・ガールズロック&amp;ポップ情報専門サイト） (@galpo_info) <a href=\"https://x.com/galpo_info/status/2002906935067308080?ref_src=twsrc%5Etfw\">December 22, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7c77-a4f5-d862ba76e16a",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2001985866223481207",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<br>Reol - RE RESCUE<br>⠀<br>　　Live at カルチュア・カリキュラム Tokyo<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<br>🔗<a href=\"https://t.co/5zIPHzuEo8\">https://t.co/5zIPHzuEo8</a><br><br>今年2月に行われたZepp DiverCity公演より「RE RESCUE」のライヴ映像を公開！<br><br>1月21日発売4th Full… <a href=\"https://t.co/X0rImg6VLY\">pic.twitter.com/X0rImg6VLY</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2001985866223481207?ref_src=twsrc%5Etfw\">December 19, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a23d54-ce76-7ca5-829d-0b5068a004a5",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2002325606730486120",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、最新ツアーより特別な演出が蘇る「RE RESCUE」ライヴ映像を公開！ アニメ『青の祓魔師 雪ノ果篇』OPテーマ<a href=\"https://t.co/kYvgyXZu1n\">https://t.co/kYvgyXZu1n</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/YTV3M4HVBt\">pic.twitter.com/YTV3M4HVBt</a></p>&mdash; USENの音楽情報サイト「encore（アンコール）」 (@encore_inf) <a href=\"https://x.com/encore_inf/status/2002325606730486120?ref_src=twsrc%5Etfw\">December 20, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24b67-ae7e-7213-a658-095a6a1a7271",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1966810763021988173",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">そして今夜20:00は！<br>本日はカルチュア・カリキュラム東京公演からの復習です、どの曲が来るでしょう(わたくしフライトなので出遅れますなみだ) <a href=\"https://t.co/wnswoLN63y\">pic.twitter.com/wnswoLN63y</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1966810763021988173?ref_src=twsrc%5Etfw\">September 13, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24cfe-fb7e-7000-952e-9ede71cfc178",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1966819144990384311",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> No.3<br>⠀<br>　Reol - 綺羅綺羅<br>⠀<br>　　Live at カルチュア・カリキュラム Tokyo<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://t.co/aa3D9UYPaq\">https://t.co/aa3D9UYPaq</a> <a href=\"https://t.co/LqbvjFiKDb\">pic.twitter.com/LqbvjFiKDb</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1966819144990384311?ref_src=twsrc%5Etfw\">September 13, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24cfe-fb7e-7000-b552-4826685eab2c",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1997927876927361366",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、最新ツアーより1stアルバム収録曲の「MONSTER」ライヴ映像を公開！<a href=\"https://t.co/hKL7cfk1H4\">https://t.co/hKL7cfk1H4</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/MONSTER?src=hash&amp;ref_src=twsrc%5Etfw\">#MONSTER</a> <a href=\"https://t.co/KFyOnj7cT3\">pic.twitter.com/KFyOnj7cT3</a></p>&mdash; USENの音楽情報サイト「encore（アンコール）」 (@encore_inf) <a href=\"https://x.com/encore_inf/status/1997927876927361366?ref_src=twsrc%5Etfw\">December 8, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24d12-1915-7000-aaa5-b68d6133a898",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1908507994499014808",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<br><br>M-ON!「Reol Oneman Live 2025 カルチュア・カリキュラム」の放送日時が4/16(水)22:00～23:30に決定！<br><br>ツアーファイナル Zepp DiverCity公演の様子を独占放送✨<br>ぜひご覧ください📺⚡️<br><br>▼番組詳細<a href=\"https://t.co/YgrNURN3CY\">https://t.co/YgrNURN3CY</a><a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://x.com/MUSIC_ON_TV_PR?ref_src=twsrc%5Etfw\">@MUSIC_ON_TV_PR</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1908507994499014808?ref_src=twsrc%5Etfw\">April 5, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24d12-1915-7000-adbe-db74f4991a26",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "1912457002292507052",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今夜22時<br>カルチュア・カリキュラムOAです<br>宜しくお願いします🪑🪑 <a href=\"https://t.co/z0C1uBIBP6\">https://t.co/z0C1uBIBP6</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1912457002292507052?ref_src=twsrc%5Etfw\">April 16, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24eea-ee08-7000-8750-12865f858f77",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "2004131923720089729",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ReolとKOTONOHOUSE(<a href=\"https://x.com/KOTONOHOUSE?ref_src=twsrc%5Etfw\">@KOTONOHOUSE</a>)さんからNew Album「美辞学」収録曲『RE RESCUE』に寄せてコメントが到着📝<br><br>▼RE RESCUE[Live at カルチュア･カリキュラム Tokyo]<a href=\"https://t.co/5zIPHzuEo8\">https://t.co/5zIPHzuEo8</a><br><br>▼4th Full Album「美辞学」ご予約<br> <a href=\"https://t.co/OQK8vV4tIw\">https://t.co/OQK8vV4tIw</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/RERESCUE?src=hash&amp;ref_src=twsrc%5Etfw\">#RERESCUE</a> <a href=\"https://t.co/Fih3QbcOgF\">pic.twitter.com/Fih3QbcOgF</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2004131923720089729?ref_src=twsrc%5Etfw\">December 25, 2025</a></blockquote>\n\n"
           }
         ]
       },
@@ -12144,6 +12587,24 @@
         "liveUuid": "019e8284-8598-78a5-b9d6-073d38283314",
         "livePostId": "1837115068410122290",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">yama 対バンツアー『軌道共鳴2024』<br><br>at NAMBA HATCH<br><br>yamaさん対バンツアー初日にお邪魔しました。時期は違えど、お互い動画サイトで音楽活動を深めた同士。このような場でエネルギーを送り合える奇跡をただ噛み締める一夜です<a href=\"https://twitter.com/hashtag/%E8%BB%8C%E9%81%93%E5%85%B1%E9%B3%B42024?src=hash&amp;ref_src=twsrc%5Etfw\">#軌道共鳴2024</a> この後も素敵な旅を💐<br><br>次回ライブは10/26、「Namba… <a href=\"https://t.co/QsyXSR1sNx\">pic.twitter.com/QsyXSR1sNx</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://twitter.com/RRReol_official/status/1837115068410122290?ref_src=twsrc%5Etfw\">September 20, 2024</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24f23-4762-7000-85ae-ab2142a88cee",
+        "liveUuid": "019e8284-8598-78a5-b9d6-073d38283314",
+        "livePostId": "1829739453918953692",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">／<br>yama 対バンツアー『軌道共鳴2024』<br>＼<br><br>一般発売開始しました！🏃<br>・ぴあ：<a href=\"https://t.co/d8R0KN1P7d\">https://t.co/d8R0KN1P7d</a><br><br>・イープラス：<a href=\"https://t.co/vIpK5sVQ0t\">https://t.co/vIpK5sVQ0t</a><br><br>・ローチケ：<a href=\"https://t.co/S5GXkrZJyL\">https://t.co/S5GXkrZJyL</a><br><br>9/20(金） なんばHatch▶︎<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <br>9/22(日)  Zepp Nagoya▶︎<a href=\"https://x.com/hashtag/imase?src=hash&amp;ref_src=twsrc%5Etfw\">#imase</a><br>10/17(木) Zepp Haneda▶︎<a href=\"https://x.com/hashtag/PEDRO?src=hash&amp;ref_src=twsrc%5Etfw\">#PEDRO</a>… <a href=\"https://t.co/OBBvYXQohX\">pic.twitter.com/OBBvYXQohX</a></p>&mdash; yama official (@yama_official0) <a href=\"https://x.com/yama_official0/status/1829739453918953692?ref_src=twsrc%5Etfw\">August 31, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24f23-4762-7000-8c77-a75c995a861a",
+        "liveUuid": "019e8284-8598-78a5-b9d6-073d38283314",
+        "livePostId": "1834498254375190655",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">昨日 <a href=\"https://x.com/hashtag/yama?src=hash&amp;ref_src=twsrc%5Etfw\">#yama</a> との対バンのためのリハーサルしてきました、いい感じです　結果武道館とはセットリスト全然違うことになっておりますゆえ、西の民たちはどうぞ振り落とされず食らいついてきてください　秋の大阪出張編二本立て　東とは相反する企みでいかせていただきます✦✦</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1834498254375190655?ref_src=twsrc%5Etfw\">September 13, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24f23-4762-7000-9369-c2b7bf2520cc",
+        "liveUuid": "019e8284-8598-78a5-b9d6-073d38283314",
+        "livePostId": "1837121823319937132",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">yama 2man tour <a href=\"https://x.com/hashtag/%E8%BB%8C%E9%81%93%E5%85%B1%E9%B3%B4?src=hash&amp;ref_src=twsrc%5Etfw\">#軌道共鳴</a> 2024<br>at OSAKA namba hatch<br><br>yamaの音楽と、わたしの音楽と、みなさんがいっしょにつくってくれる軌道に乗って、とっても心地良い夜でした　新しいギターで僭越ながら&quot;春を告げる&quot;も歌わせていただきました　これからも同志でありたいな　今日は本当にありがとう… <a href=\"https://t.co/XIZ8fZTZaE\">pic.twitter.com/XIZ8fZTZaE</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1837121823319937132?ref_src=twsrc%5Etfw\">September 20, 2024</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -12758,6 +13219,12 @@
         "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
         "livePostId": "1818254258506260620",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ヨーソロー <a href=\"https://twitter.com/hashtag/%E5%AE%9D%E9%90%98%E3%83%9E%E3%83%AA%E3%83%B3%E7%94%9F%E8%AA%95%E7%A5%AD2024?src=hash&amp;ref_src=twsrc%5Etfw\">#宝鐘マリン生誕祭2024</a> <a href=\"https://t.co/OO9DZIOMgR\">pic.twitter.com/OO9DZIOMgR</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1818254258506260620?ref_src=twsrc%5Etfw\">July 30, 2024</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24eea-edf3-7000-b769-5996a44a105b",
+        "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
+        "livePostId": "1817483320349073657",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が 宝鐘マリンさん(<a href=\"https://x.com/houshoumarine?ref_src=twsrc%5Etfw\">@houshoumarine</a>)生誕祭3Dライブに出演します🏴‍☠️<br><br>待望の初コラボ！7/30(火)20:00をお楽しみに🫶<a href=\"https://x.com/hashtag/%E5%AE%9D%E9%90%98%E3%83%9E%E3%83%AA%E3%83%B3%E7%94%9F%E8%AA%95%E7%A5%AD2024?src=hash&amp;ref_src=twsrc%5Etfw\">#宝鐘マリン生誕祭2024</a> <a href=\"https://t.co/vvhcqNEZdz\">https://t.co/vvhcqNEZdz</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1817483320349073657?ref_src=twsrc%5Etfw\">July 28, 2024</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -12933,6 +13400,18 @@
         "liveUuid": "019e8284-83a3-7078-a347-a1dd9298e757",
         "livePostId": "1804481972267561439",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">6/22（土）福岡スカラエスパシオ<br>「UMIMOYASU 2024 -WAVE-｣<br><br>対バンツアー2日目🚩<a href=\"https://twitter.com/hashtag/%E3%83%95%E3%83%AC%E3%83%87%E3%83%AA%E3%83%83%E3%82%AF?src=hash&amp;ref_src=twsrc%5Etfw\">#フレデリック</a> × <a href=\"https://twitter.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <br>音楽で繋がる熱い夜でした🌙<br>&quot;はじまりの日&quot;を共に過ごしてくれてありがとうございました！<a href=\"https://twitter.com/hashtag/%E7%A9%BA%E4%B8%AD%E3%83%97%E3%83%A9%E3%83%B3%E3%82%AF?src=hash&amp;ref_src=twsrc%5Etfw\">#空中プランク</a> <a href=\"https://twitter.com/hashtag/%E4%BA%BA%E9%96%93%E3%81%A0%E3%82%82%E3%81%AE?src=hash&amp;ref_src=twsrc%5Etfw\">#人間だもの</a> <a href=\"https://twitter.com/hashtag/%E5%BD%AB%E5%88%BB%E5%88%80?src=hash&amp;ref_src=twsrc%5Etfw\">#彫刻刀</a><br>📸 <a href=\"https://twitter.com/masound?ref_src=twsrc%5Etfw\">@masound</a> <a href=\"https://t.co/yMy2VLj5dL\">pic.twitter.com/yMy2VLj5dL</a></p>&mdash; フレデリックOfficial (@frederitter) <a href=\"https://twitter.com/frederitter/status/1804481972267561439?ref_src=twsrc%5Etfw\">June 22, 2024</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24eb8-190c-7000-ad66-1c0471d50b3e",
+        "liveUuid": "019e8284-83a3-7078-a347-a1dd9298e757",
+        "livePostId": "1804512538694144236",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">フレデリック「UMIMOYASU 2024 -WAVE-」<br><br>at SchlorEscapacio<br><br>福岡にて初の対バンライヴ with フレデリック<a href=\"https://x.com/frederitter?ref_src=twsrc%5Etfw\">@frederitter</a> ！ダンスミュージックを奏でる同士(先輩)の胸を借りて素晴らしい夜になりました。またミュージックラバーの皆様にお会いできますことを！<br><br>(Photo by 藤川正典) <a href=\"https://t.co/nAuFAdnjFm\">pic.twitter.com/nAuFAdnjFm</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1804512538694144236?ref_src=twsrc%5Etfw\">June 22, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-190c-7000-b6a3-a17e12cb12bf",
+        "liveUuid": "019e8284-83a3-7078-a347-a1dd9298e757",
+        "livePostId": "1804003554828652912",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">6/22(土)福岡・スカラエスパシオ<br>フレデリック「UMIMOYASU 2024 -WAVE-」<br>Reol物販ラインナップを公開🛒<br><br>GOODS先行販売は15:00~予定です🕒<br><br>TOUR SITE⇨<a href=\"https://t.co/y5TQzOLJR3\">https://t.co/y5TQzOLJR3</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/LfHIFOwXPu\">pic.twitter.com/LfHIFOwXPu</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1804003554828652912?ref_src=twsrc%5Etfw\">June 21, 2024</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -13069,6 +13548,18 @@
         "liveUuid": "019e8284-8332-795c-8108-36792fad7e31",
         "livePostId": "1777623124181213381",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸NEWS🔸<a href=\"https://twitter.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が <a href=\"https://twitter.com/hashtag/%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B3%E8%B6%85%E4%BC%9A%E8%AD%B02024?src=hash&amp;ref_src=twsrc%5Etfw\">#ニコニコ超会議2024</a> 超音楽祭 に出演することが決定しました。<br><br>日時 4/27(土)17:00〜<br>場所 幕張メッセHALL9-11<br><br>チケットのご購入・料金等の詳細はリンクからご確認ください<br>🔗 <a href=\"https://t.co/B5Y4SdL85B\">https://t.co/B5Y4SdL85B</a> <a href=\"https://t.co/zdzNb1dpm8\">https://t.co/zdzNb1dpm8</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://twitter.com/RRReol_official/status/1777623124181213381?ref_src=twsrc%5Etfw\">April 9, 2024</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f5-7000-8df8-57b71a58f0c1",
+        "liveUuid": "019e8284-8332-795c-8108-36792fad7e31",
+        "livePostId": "1784023214521516089",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹出演情報🔹<br><br>本日は <a href=\"https://x.com/hashtag/%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B3%E8%B6%85%E4%BC%9A%E8%AD%B0?src=hash&amp;ref_src=twsrc%5Etfw\">#ニコニコ超会議</a> ！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> は20:30〜超音楽祭ステージに出演💫<br><br>超音楽祭 in ニコニコ超会議2024 <br>📍幕張メッセ国際展示場9-11<br>🔗<a href=\"https://t.co/M7ot70l1Zm\">https://t.co/M7ot70l1Zm</a><br><br>Reol Official Goodsグッズは2日間HALL11にて販売しています🛒<br>4/27(土)14:00-18:00<br>4/28(日)12:30-16:30… <a href=\"https://t.co/PeD4dDVXAN\">pic.twitter.com/PeD4dDVXAN</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1784023214521516089?ref_src=twsrc%5Etfw\">April 27, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f5-7000-a860-c7496135957b",
+        "liveUuid": "019e8284-8332-795c-8108-36792fad7e31",
+        "livePostId": "1783868892022235363",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日、4月27日は幕張メッセにて<a href=\"https://x.com/hashtag/%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B3%E8%B6%85%E4%BC%9A%E8%AD%B02024?src=hash&amp;ref_src=twsrc%5Etfw\">#ニコニコ超会議2024</a> 超音楽祭<br>プレ垢課金12年生、トリでかちこみます<br>超会議のステージに上がる日が来ようとは！現地も配信組もよしなにー❤️‍🔥 <a href=\"https://t.co/3godUN4ww4\">pic.twitter.com/3godUN4ww4</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1783868892022235363?ref_src=twsrc%5Etfw\">April 26, 2024</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -13438,6 +13929,12 @@
             "liveItemUuid": "019e8284-d8b1-724c-b430-ca48389886e9",
             "liveItemPostId": "1776591919725891869",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">開梱ロスしてたけど極秘を拾いました🆕<br>ライヴ後のご飯がいちばん美味、東の宴がもっと楽しみになりました　家帰って練習します　大阪また、来る、！</p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1776591919725891869?ref_src=twsrc%5Etfw\">April 6, 2024</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24e7c-c1e3-7000-ad30-d915fa155b97",
+            "liveItemUuid": "019e8284-d8b1-724c-b430-ca48389886e9",
+            "liveItemPostId": "1795032201291313219",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a><br><br>&quot;Camera Roll:Photo&quot;が更新されました🕊<a href=\"https://t.co/vWhDPh2xZb\">https://t.co/vWhDPh2xZb</a><br><br>極秘LEGIT 西の宴の模様をUPしました📸<br><br>⚠️FC会員限定コンテンツです(FC Member Limited)</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1795032201291313219?ref_src=twsrc%5Etfw\">May 27, 2024</a></blockquote>\n\n"
           }
         ]
       },
@@ -13617,7 +14114,20 @@
             "matchSource": "none"
           }
         ],
-        "posts": []
+        "posts": [
+          {
+            "liveItemPostUuid": "01a24e7c-c1e4-7000-be15-816a38306731",
+            "liveItemUuid": "019e8284-d90e-715d-8ca3-5bb5c3855258",
+            "liveItemPostId": "1796481748064481372",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a><br><br>&quot;Camera Roll:Photo&quot;が更新されました🕊<a href=\"https://t.co/vWhDPh2xZb\">https://t.co/vWhDPh2xZb</a><br><br>極秘LEGIT 東の宴の模様をUPしました📸<br><br>⚠️FC会員限定コンテンツです(FC Member Limited)</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1796481748064481372?ref_src=twsrc%5Etfw\">May 31, 2024</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24eb8-190e-7000-826c-6d8a5f7a4930",
+            "liveItemUuid": "019e8284-d90e-715d-8ca3-5bb5c3855258",
+            "liveItemPostId": "1813151601093206128",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a><br><br>&quot;CameraRoll:Movie&quot;が更新されました🕊<a href=\"https://t.co/PFQSYaNJHB\">https://t.co/PFQSYaNJHB</a><br> <br>FC LIVE”極秘LEGIT”東京公演のメイキング映像をLegit特別公開!!ぜひご覧ください✧<br><br>⚠️FC会員限定コンテンツです(FC Member Limited)</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1813151601093206128?ref_src=twsrc%5Etfw\">July 16, 2024</a></blockquote>\n\n"
+          }
+        ]
       }
     ],
     "reports": []
@@ -13634,7 +14144,14 @@
     "spotifyPlaylistId": "3JDPzO8M5PRCHKreXoBmbA",
     "themeColorPrimary": "#E85920",
     "themeColorSecondary": "#B9B9B9",
-    "posts": [],
+    "posts": [
+      {
+        "livePostUuid": "01a24eb8-1904-7000-952c-1a7df2057931",
+        "liveUuid": "019e8284-825f-70e6-a02e-a13ba8fa9c23",
+        "livePostId": "1801932675738947904",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🛫UNBOX black🛫<br><br>アジアツアードキュメンタリー「NAKED &quot;UNBOX&quot; in ASIA」の一コマ🎞<br>果たしてMCは成功するのか…🔥🤫<br><br>6月19日発売Blu-ray,DVD「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black」に収録！<br><br>ご予約<br>▶<a href=\"https://t.co/ijOpGrLVyA\">https://t.co/ijOpGrLVyA</a><a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> <a href=\"https://t.co/iYUEDazaMy\">pic.twitter.com/iYUEDazaMy</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1801932675738947904?ref_src=twsrc%5Etfw\">June 15, 2024</a></blockquote>\n\n"
+      }
+    ],
     "items": [
       {
         "liveItemUuid": "019e8284-d643-71d2-aceb-15d61dba4622",
@@ -14020,6 +14537,16 @@
         "ogImageWidth": 1600,
         "ogImageHeight": 1200,
         "ogSiteName": "ysolife.com"
+      },
+      {
+        "liveReportUuid": "01a2483f-07a0-71cf-92c5-3c81f18d5b9d",
+        "liveUuid": "019e8284-825f-70e6-a02e-a13ba8fa9c23",
+        "liveReportName": "Reol ASIA TOUR “UNBOX” SEOUL｜公演前インタビュー（Electronic Times）",
+        "liveReportUrl": "https://m.etnews.com/20240322000269",
+        "ogImage": "https://img.etnews.com/news/article/2024/03/22/cms_temp_article_22224558539071.jpg",
+        "ogImageWidth": 2000,
+        "ogImageHeight": 1308,
+        "ogSiteName": "미래를 보는 신문 - 전자신문"
       }
     ]
   },
@@ -14297,6 +14824,150 @@
         "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
         "livePostId": "1759405406840078464",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Thank you team UNBOX black🗃️<br><br>See you at Nippon Budokan this summer💖<a href=\"https://twitter.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/WKj6u3xGNM\">pic.twitter.com/WKj6u3xGNM</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://twitter.com/RRReol_official/status/1759405406840078464?ref_src=twsrc%5Etfw\">February 19, 2024</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24b65-f13a-72ba-8928-da8dc04dde5b",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1969362928953672036",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> - 切っ先<br><br>2023/24年開催の全国ツアー<br>&quot;UNBOX black&quot;より<br><br>さよならだけが人生だ、という言葉があります　自分の身が裂かれるような別れの後であっても無情にもわたしたちの人生は続いていく　そうして独り歩いていく先にもどうか夜明けがあることを願いたい、です<br> <a href=\"https://t.co/Q6fmOJF7Ul\">pic.twitter.com/Q6fmOJF7Ul</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1969362928953672036?ref_src=twsrc%5Etfw\">September 20, 2025</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f7-7000-8695-354bc8e8d743",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1786733909629432130",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Reol / Secret Live &quot;極秘LEGIT&quot; &amp; Oneman Live &quot;UNBOX&quot;<br>Goods Design <a href=\"https://t.co/4FD5Y7ySgT\">pic.twitter.com/4FD5Y7ySgT</a></p>&mdash; パンチ (@punch6789) <a href=\"https://x.com/punch6789/status/1786733909629432130?ref_src=twsrc%5Etfw\">May 4, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f7-7000-88d4-a70748a3856c",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1787050110901526653",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolです<br>来月19日発売のUNBOX black<br>FC限定のLegit BOX付属品ご紹介🔮<br><br>・UNBOX特製フォトフレーム<br>ロゴのシルクプリントはタテヨコ対応　マグネットで挟み込むタイプです　付属のライヴフォト(六種)はもちろんお好きな写真でカスタマイズ宜しゅう<br><br>・UNBOXメタルチャーム… <a href=\"https://t.co/7K9OaZfYNt\">pic.twitter.com/7K9OaZfYNt</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1787050110901526653?ref_src=twsrc%5Etfw\">May 5, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f7-7000-9134-a80f42935f98",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1785595651897831459",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆UNBOX Photo Frame / Metal Charm◆<br><br>6/19発売「Reol Oneman Live 2023/24&quot;UNBOX&quot; black」Legit BOXに付属する&quot;UNBOX Photo Frame / Metal Charm&quot;のデザインを公開！<br><br>Legit BOXは数量限定生産です。お早めにご予約ください🔥<br><br>▷ご予約（FC会員限定）<a href=\"https://t.co/rLFz5kJAO3\">https://t.co/rLFz5kJAO3</a><br><br>▷Legit入会ページ… <a href=\"https://t.co/4XE7aFEEaz\">pic.twitter.com/4XE7aFEEaz</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1785595651897831459?ref_src=twsrc%5Etfw\">May 1, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f7-7000-a6ba-aff62c618dc1",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1788853761706008636",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日夜、YouTubeにUNBOXから一曲開梱します✦<br>何の曲が来るでしょうか？？？<br>ヒントは初・円盤収録楽曲　予測せよ！乞うご期待<a href=\"https://x.com/hashtag/UNBOX?src=hash&amp;ref_src=twsrc%5Etfw\">#UNBOX</a> <a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1788853761706008636?ref_src=twsrc%5Etfw\">May 10, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e4b-d2f7-7000-b143-865adef92522",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1785906097888608561",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman Live 2023/24 &quot;UNBOX&quot; black<br>ライヴ・フィルムの先行予約は5/12(日)23:59まで🎦<br><br>日時🗓️<br>2024年6月11日(火)19:00 開映<br>Ticket🎫<br>前売 3,300円 (税込)　 <br>当日4,000円(税込)※劇場のみ販売<br><br>お申し込み🔗<a href=\"https://t.co/9VCB1LUMtF\">https://t.co/9VCB1LUMtF</a><br>上映劇場一覧等の詳細🔗<a href=\"https://t.co/XNkeEZbCDL\">https://t.co/XNkeEZbCDL</a> <a href=\"https://t.co/bL9Wkhmprx\">https://t.co/bL9Wkhmprx</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1785906097888608561?ref_src=twsrc%5Etfw\">May 2, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-8b4f-eea282cf520d",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1796149760556241018",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">―<br>Reol Oneman Live 2023/24&quot;UNBOX&quot; black XFD Movie公開<a href=\"https://t.co/tTjbIFX6fY\">https://t.co/tTjbIFX6fY</a><br>―<br><br>6月19日発売「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black」のクロスフェード映像が公開🎞<br>名シーンの数々を名編集してくださったのは野良いぬ(<a href=\"https://x.com/norainu03019?ref_src=twsrc%5Etfw\">@norainu03019</a>)様<br>是非ご覧ください🔥<br><br>円盤ご予約… <a href=\"https://t.co/4rbCZ3zSQT\">pic.twitter.com/4rbCZ3zSQT</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1796149760556241018?ref_src=twsrc%5Etfw\">May 30, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-9c48-c78f6e3930b3",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1796150659819168011",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> Oneman Live 2023/24<br>&quot;UNBOX&quot; black XFD Movie<a href=\"https://t.co/PLZhdb2Rpg\">https://t.co/PLZhdb2Rpg</a><br><br>06.19にリリースするライヴ映像作品UNBOX blackの視聴用XFDを公開しました🗃️<br>秘密の夜行、よろしくお願いします🪄 <a href=\"https://t.co/jymIIs04jQ\">pic.twitter.com/jymIIs04jQ</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1796150659819168011?ref_src=twsrc%5Etfw\">May 30, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-a786-93202579ea9a",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1795651431564968031",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🎉Legi BOXプレゼント・キャンペーン開催🎉<br><br>6月19日発売Blu-ray「Reol Oneman Live 2023/24&quot;UNBOX&quot; black」Legit BOXのご購入者を対象に<br>「Reol直筆サイン&amp;宛名入りポストカード（ランダム絵柄）」を抽選でプレゼントいたします🔥<br>※既にご予約いただいた方も抽選の対象となります<br><br>Legit… <a href=\"https://t.co/0KwPcCi5Zy\">pic.twitter.com/0KwPcCi5Zy</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1795651431564968031?ref_src=twsrc%5Etfw\">May 29, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-a880-f319128d257f",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1800504660354298186",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">感想読むの嬉しい、ありがたい <a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1800504660354298186?ref_src=twsrc%5Etfw\">June 11, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-aa2c-9e04acd2a83d",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1799296951617552798",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日最終！【<a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a>】<br><br>📷6/11(火)Reolライヴ・フィルム上映<br>📷️前売券の販売は、明日6/9(日)23:59まで<a href=\"https://t.co/9VCB1LUMtF\">https://t.co/9VCB1LUMtF</a><br><br>映画館の大スクリーンで、是非UNBOXの世界を楽しんでください🎞 <a href=\"https://t.co/7KSLQCoukk\">https://t.co/7KSLQCoukk</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1799296951617552798?ref_src=twsrc%5Etfw\">June 8, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-ad53-2c56629901da",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1789490688612032792",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「&quot;UNBOX&quot; black」一夜限りの劇場上映🎞本日23:59<br>先行申し込みの〆切🎟<br><br>「Reol Oneman Live 2023/24&quot;UNBOX&quot; black」ライヴフィルム、6月11日に一夜限りのプレミアム公開決定！<br>&quot;UNBOX&quot;の世界を劇場でお楽しみください🎭<br><br>チケット先行申し込み<br>▶<a href=\"https://t.co/9VCB1LUeE7\">https://t.co/9VCB1LUeE7</a><a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1789490688612032792?ref_src=twsrc%5Etfw\">May 12, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-ade7-153fbb15b119",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1789269174038171660",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">0611 劇場版 <a href=\"https://x.com/hashtag/UNBOX?src=hash&amp;ref_src=twsrc%5Etfw\">#UNBOX</a> black<br><br>6月19日ライヴBD/DVD作品「UNBOX black」のリリースに先駆け、全国五都市の劇場で上映されます🎬<br><br>埼玉・東京・神奈川・愛知・大阪📍<br>映画館で最速開梱をぜひ、日曜〆切！<a href=\"https://t.co/GwDwcBXnBG\">https://t.co/GwDwcBXnBG</a> <a href=\"https://t.co/frqc9dCkhT\">pic.twitter.com/frqc9dCkhT</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1789269174038171660?ref_src=twsrc%5Etfw\">May 11, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-b24e-dd7b0148e9d3",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1799388138223411494",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">劇場版UNBOX black前売りチケット明日までです　わたくし既に編集作業で何度も視聴済みですがとーーーっても最高のイリュージョンに仕上がってますので大きいスクリーン&amp;良い音響で味わってくださいまし🪄🎫 <a href=\"https://x.com/hashtag/ReolUB?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolUB</a> <a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1799388138223411494?ref_src=twsrc%5Etfw\">June 8, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-b263-dffd4d365a7c",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1796104401905733648",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「&quot;UNBOX&quot; black」一夜限りの劇場上映🎞<br>チケット一般発売開始🎟<br><br>「Reol Oneman Live 2023/24&quot;UNBOX&quot; black」ライヴフィルム、全国5箇所の映画館にて6月11日に一夜限りのプレミアム公開！<br>&quot;UNBOX&quot;の世界を劇場でお楽しみください🎭<br>ご来場の皆様にはオリジナルステッカーもプレゼント🎁… <a href=\"https://t.co/AGSWA5ZkUN\">pic.twitter.com/AGSWA5ZkUN</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1796104401905733648?ref_src=twsrc%5Etfw\">May 30, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-b63a-f46488b40b01",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1800087331116122212",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日上映！【<a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a>】<br><br>📷6/11(火)Reol UNBOX black ライヴ・フィルム上映<br>劇場販売は明日6/11(火)より。チケットの情報は各劇場のサイトをチェック✨<br><br>上映劇場一覧<br>｜埼玉｜ユナイテッド・シネマ浦和     <a href=\"https://t.co/xeISlDUC7r\">https://t.co/xeISlDUC7r</a> <br>｜東京｜新宿バルト９<a href=\"https://t.co/wcN0eEsZrV\">https://t.co/wcN0eEsZrV</a>… <a href=\"https://t.co/4tg5KRBXDE\">pic.twitter.com/4tg5KRBXDE</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1800087331116122212?ref_src=twsrc%5Etfw\">June 10, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24e7c-c1da-7000-b867-9e9409b78ada",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1800394842562052316",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">遂に本日ライヴフィルム <a href=\"https://x.com/hashtag/UNBOX?src=hash&amp;ref_src=twsrc%5Etfw\">#UNBOX</a> black 劇場上映日🎬️<br>大画面でじっくり黒箱の追憶、どうぞたのしんで🖤<br>ご感想どしどしお待ちしています⇢ <a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1800394842562052316?ref_src=twsrc%5Etfw\">June 11, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-91da-71d67f2e12ca",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1802536791343595545",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">⚡〆切まであと2日⚡<br><br>6月19日発売Blu-ray「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black」Legit BOXのご購入者を対象に<br>「Reol直筆サイン&amp;宛名入りポストカード」を抽選でプレゼントいたします🔥<br>※既にご予約いただいた方も抽選の対象となります<br><br>詳細<br>▶<a href=\"https://t.co/Wb4wtm1LSa\">https://t.co/Wb4wtm1LSa</a><br><br>ご予約（FC会員限定）… <a href=\"https://t.co/7JBUcogjDX\">pic.twitter.com/7JBUcogjDX</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1802536791343595545?ref_src=twsrc%5Etfw\">June 17, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-9cce-56959faa69d0",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1804318086205706619",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">タワレコ渋谷では <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 初めての衣装展とパネル展を開催中！<br><br>パネルプレゼント抽選も実施中みたいなので、この週末はタワレコ渋谷に是非ー✨<a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> <a href=\"https://t.co/WPfWHZ5W9b\">https://t.co/WPfWHZ5W9b</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1804318086205706619?ref_src=twsrc%5Etfw\">June 22, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-9d21-a94a050feb82",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1803411121686323256",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">UNBOX black発売記念<br>幻影の館・開梱の儀にお立ち合いいただいた皆様ありがとうございました🔮<br>中華街ゆかりの母と横浜開梱、いかがでしたか？ジョー家にまた会える日をたのしみに…✨✨ <a href=\"https://t.co/vqeZBMKtAE\">pic.twitter.com/vqeZBMKtAE</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1803411121686323256?ref_src=twsrc%5Etfw\">June 19, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-a214-770191ff087a",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1805139399631650862",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">衣装展示嬉しくて最終日も行った人🔮<br>発売日に行きそびれたので売場ブースに行ったら店頭分のUNBOXがソールドアウトしていてびっくりアンド喜び！受け取ってくれたみんなありがとう~~愛が凄い！<br>THX TOWER RECORD SHIBUYA💜🖤 <a href=\"https://t.co/NKV4lEBGJm\">pic.twitter.com/NKV4lEBGJm</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1805139399631650862?ref_src=twsrc%5Etfw\">June 24, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-ac7e-25fc723af4d9",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1801207900620111942",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">📀UNBOX black📀<br>特典映像の密着ドキュメンタリー「NAKED &quot;UNBOX&quot;」より、あの日あの時の映像を少しだけ…✨<br><br>6月19日発売Blu-ray,DVD「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black」に収録！<br><br>ご予約<br>▶<a href=\"https://t.co/ijOpGrLVyA\">https://t.co/ijOpGrLVyA</a><a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> <a href=\"https://t.co/FqZT7EEskb\">pic.twitter.com/FqZT7EEskb</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1801207900620111942?ref_src=twsrc%5Etfw\">June 13, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-ad8e-d68504cb9d65",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1807707073091879220",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Live Blu-ray/DVD<br>「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black」<br><br>沢山のご愛顧ありがとうございます🎉㊗️🍻🎈🍾<br><br>是非たくさん観て聴いていただけると嬉しいです！感想も <a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> で、お待ちしてます✨<br><br>ご購入<br>▶<a href=\"https://t.co/ijOpGrMto8\">https://t.co/ijOpGrMto8</a> <a href=\"https://t.co/zLM5PtERgg\">pic.twitter.com/zLM5PtERgg</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1807707073091879220?ref_src=twsrc%5Etfw\">July 1, 2024</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a24eb8-1900-7000-b463-a5eed428e65c",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1800516216530076036",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">エリナ「…アイマメイカーッ」<br>客席「＼キャー！／」笑う <a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1800516216530076036?ref_src=twsrc%5Etfw\">June 11, 2024</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -14578,6 +15249,12 @@
             "liveItemUuid": "019e8284-c98c-76af-8d99-c0380da22a1d",
             "liveItemPostId": "1726798028013793717",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman LIVE 2023/24<br>UNBOX black 始まりました🗃️🗃️🗃️<br><br>待ちに待った声出し解禁‼️<br>大きな歓声...凄かったな。<br>素敵な夜でした🌛<br><br>まだまだ味わい足りない。<br>もっともっと。<br><br>次は、福岡。<a href=\"https://twitter.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> <a href=\"https://t.co/9PT6EL1Lyw\">https://t.co/9PT6EL1Lyw</a></p>&mdash; 中川絢音(水中めがね∞) (@aoooooooooo6) <a href=\"https://twitter.com/aoooooooooo6/status/1726798028013793717?ref_src=twsrc%5Etfw\">November 21, 2023</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24eb8-1906-7000-a049-3a53e5bc7a07",
+            "liveItemUuid": "019e8284-c98c-76af-8d99-c0380da22a1d",
+            "liveItemPostId": "1803729710771573092",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a><br><br>&quot;Camera Roll:Photo&quot;が更新されました🕊<a href=\"https://t.co/vWhDPh2xZb\">https://t.co/vWhDPh2xZb</a>⁰<br>円盤発売記念♪black初日・大阪公演の模様を公開中📸<br><br>⚠️FC会員限定コンテンツです(FC Member Limited)</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1803729710771573092?ref_src=twsrc%5Etfw\">June 20, 2024</a></blockquote>\n\n"
           }
         ]
       },
@@ -16149,6 +16826,12 @@
             "liveItemUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
             "liveItemPostId": "1738881547602960510",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">な 其の四(メリクリイヴ) <a href=\"https://t.co/qeNj5r56S3\">pic.twitter.com/qeNj5r56S3</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1738881547602960510?ref_src=twsrc%5Etfw\">December 24, 2023</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24eb8-1905-7000-b235-9cfef9bff1ac",
+            "liveItemUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+            "liveItemPostId": "1802632968370114988",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">❕tiktok更新❕<br><br>ライヴ映像作品「UNBOX black」<br>リリースまであと二日💿📀<br><br>本日は名古屋公演アンコール時の動画をアップロードしました🪽<a href=\"https://t.co/Vx6t6zHdBg\">https://t.co/Vx6t6zHdBg</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1802632968370114988?ref_src=twsrc%5Etfw\">June 17, 2024</a></blockquote>\n\n"
           }
         ]
       },
@@ -16406,6 +17089,12 @@
             "liveItemUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
             "liveItemPostId": "1739260652827619516",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://twitter.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> 004便東京開梱🎁<br>UNBOX black東京公演、特別な今日に立ち会ってくれた君たち、中継から参加してくれた君もありがと！<br><br>年内ラストフライトUNBOX<br>2024年は1/13金沢、1/14新潟のツーデイズver pureよりはじめます！十周年イヤーのReolもどうぞよろしくお願いします　メリークリスマス🎄🪅🪅 <a href=\"https://t.co/H0TWKdx9yH\">pic.twitter.com/H0TWKdx9yH</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1739260652827619516?ref_src=twsrc%5Etfw\">December 25, 2023</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24eb8-1907-7000-8ee3-ae18f235998b",
+            "liveItemUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+            "liveItemPostId": "1805179895506751717",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a><br><br>&quot;Camera Roll:Photo&quot;が更新されました🕊<a href=\"https://t.co/vWhDPh2xZb\">https://t.co/vWhDPh2xZb</a><br><br>UNBOX black東京公演の様子を公開！<br><br>⚠️FC会員限定コンテンツです(FC Member Limited)</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1805179895506751717?ref_src=twsrc%5Etfw\">June 24, 2024</a></blockquote>\n\n"
           }
         ]
       },
@@ -17801,6 +18490,36 @@
             "liveItemUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
             "liveItemPostId": "1763041498994758090",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol <a href=\"https://twitter.com/hashtag/UNBOOX?src=hash&amp;ref_src=twsrc%5Etfw\">#UNBOOX</a> TOUR/ver black🗃️✨<br>at 神奈川県民ホール　 <a href=\"https://twitter.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a><br><br>ツアー最終地の横浜公演を持ちまして無事完走できました🏃‍♂️💨<br>念願のダンサー増員を果たし、MVの再現度が上がったり、空間演出に幅が増え振付作業もより一層楽しむことができました🩷<br><br>ありがとうございました🙇‍♀️ <a href=\"https://t.co/zs6dBERVTZ\">pic.twitter.com/zs6dBERVTZ</a></p>&mdash; 水中めがね∞ (@suimega8) <a href=\"https://twitter.com/suimega8/status/1763041498994758090?ref_src=twsrc%5Etfw\">February 29, 2024</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24b65-f137-7fd7-8b1a-0d623397930d",
+            "liveItemUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+            "liveItemPostId": "1969355859848540481",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> No.4<br>⠀<br>　Reol - 切っ先<br>⠀<br>　　Live at &quot;UNBOX&quot; black Yokohama<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://t.co/ObmaXzgatZ\">https://t.co/ObmaXzgatZ</a> <a href=\"https://t.co/OO1sIyAMOh\">pic.twitter.com/OO1sIyAMOh</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1969355859848540481?ref_src=twsrc%5Etfw\">September 20, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24b65-f138-789e-9b7d-90aee9ee8c76",
+            "liveItemUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+            "liveItemPostId": "1969359633879089556",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<br>⠀<a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> - 切っ先<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://t.co/ObmaXzgatZ\">https://t.co/ObmaXzgatZ</a> <a href=\"https://t.co/JB9aXgM9go\">pic.twitter.com/JB9aXgM9go</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1969359633879089556?ref_src=twsrc%5Etfw\">September 20, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24e7c-c1d8-7000-8922-18267a741379",
+            "liveItemUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+            "liveItemPostId": "1800514855566463285",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol - DDD[Live at &quot;UNBOX&quot; black Yokohama]<a href=\"https://t.co/KmyqaHYcdw\">https://t.co/KmyqaHYcdw</a><br><br>スペシャルゲスト・エリナ🩷<br>踊るだけ全部風任せ〜<br>めちゃくちゃふざけて生きていこうぜ <a href=\"https://t.co/PPpsiNFDnp\">pic.twitter.com/PPpsiNFDnp</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1800514855566463285?ref_src=twsrc%5Etfw\">June 11, 2024</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24e7c-c1d8-7000-8fd8-ee7cc0c4d638",
+            "liveItemUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+            "liveItemPostId": "1789265447553990996",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">&quot;VIP KID&quot; Live at &quot;UNBOX&quot; black Yokohama公開<br><br>&quot;UNBOX&quot; black ファイナル公演より「VIP KID」のライヴ映像を公開！<br><br>🔗<a href=\"https://t.co/sYNO3MNXxH\">https://t.co/sYNO3MNXxH</a><br><br>6月19日発売Blu-ray,DVD「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black」に収録！<br><br>ご予約<br>▶<a href=\"https://t.co/ijOpGrLVyA\">https://t.co/ijOpGrLVyA</a><a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a><a href=\"https://x.com/hashtag/VIPKID?src=hash&amp;ref_src=twsrc%5Etfw\">#VIPKID</a> <a href=\"https://t.co/sasD97fmuY\">pic.twitter.com/sasD97fmuY</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1789265447553990996?ref_src=twsrc%5Etfw\">May 11, 2024</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24e7c-c1d8-7000-be9e-64a3b318461d",
+            "liveItemUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+            "liveItemPostId": "1789266886418665750",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">プレミア公開で観てくれたみんなありがと<br>というわけで、REOL期の楽曲より<br><br>Reol - &quot;VIP KID&quot; Live at UNBOX black<a href=\"https://t.co/xGCxNvjYvh\">https://t.co/xGCxNvjYvh</a><br><br>VIP KIDを開梱しました🗃️🖤<br>傷付き傷付けて生きてしまう僕たちの歌<br>ライヴイントロはギガがこの為にアレンジしてくれました、宜しゅうに🐦‍⬛✨ <a href=\"https://t.co/VBMD4OkG0a\">pic.twitter.com/VBMD4OkG0a</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1789266886418665750?ref_src=twsrc%5Etfw\">May 11, 2024</a></blockquote>\n\n"
           }
         ]
       },
@@ -18236,6 +18955,16 @@
         "ogImageWidth": 1200,
         "ogImageHeight": 630,
         "ogSiteName": "音楽ナタリー"
+      },
+      {
+        "liveReportUuid": "01a2488a-1a60-7264-82e2-47ede5dceb15",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "liveReportName": "UNBOX black 神奈川｜開催後ライブレポート（HOMINIS）",
+        "liveReportUrl": "https://hominis.media/category/musician/post12017/",
+        "ogImage": "https://hominis.media/2024/03/images/01reol.jpg",
+        "ogImageWidth": null,
+        "ogImageHeight": null,
+        "ogSiteName": "ホミニス"
       }
     ]
   },
@@ -19620,6 +20349,12 @@
         "liveUuid": "019e8284-7c76-7696-a0b5-ce0f4f776156",
         "livePostId": "1634803709590011904",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">新式浪漫 Neo Nostalgia <br><br>Bass <a href=\"https://twitter.com/chan_nika116?ref_src=twsrc%5Etfw\">@chan_nika116</a> <br>Drums <a href=\"https://twitter.com/shunsukedrums?ref_src=twsrc%5Etfw\">@shunsukedrums</a> <br>Dancer <a href=\"https://twitter.com/aoooooooooo6?ref_src=twsrc%5Etfw\">@aoooooooooo6</a> <br>Dancer <a href=\"https://twitter.com/shimp_mn?ref_src=twsrc%5Etfw\">@shimp_mn</a> <br><br>Movie <a href=\"https://twitter.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a> <a href=\"https://twitter.com/ohissya?ref_src=twsrc%5Etfw\">@ohissya</a> <br>SE for Neo Nostalgia <a href=\"https://twitter.com/monjoe_?ref_src=twsrc%5Etfw\">@monjoe_</a> <a href=\"https://t.co/nCr9QyiFKt\">pic.twitter.com/nCr9QyiFKt</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1634803709590011904?ref_src=twsrc%5Etfw\">March 12, 2023</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24cfe-fb83-7000-b2da-87fef0fab365",
+        "liveUuid": "019e8284-7c76-7696-a0b5-ce0f4f776156",
+        "livePostId": "1971897038423171159",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> - ゆーれいずみー<br><br>2023年開催の全国ツアー<br>&quot;新式浪漫 Neo Nostalgia&quot;より<br><br>ニッポン特有の、湿り気ある夏の原風景にインスパイアされながらつくったお盆ソング　夏の終わり　ゆーれい・いず・みー？<br>生きてる人間が、いちばんこわい！<br> <a href=\"https://t.co/dkD2dv5gnO\">pic.twitter.com/dkD2dv5gnO</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1971897038423171159?ref_src=twsrc%5Etfw\">September 27, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -20182,6 +20917,12 @@
             "liveItemUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
             "liveItemPostId": "1619663523533176832",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://twitter.com/hashtag/%E6%96%B0%E5%BC%8F%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#新式浪漫</a> 東京上映🎬<br>ご来場いただき誠にありがとうございました！今やりたい浪漫を全部盛り、ふっと懐かしんだ時今日が皆様の背中を押す記憶になってくれたら嬉しいです　またすぐに逢えますように！<br><br>浪漫なる旅路は仙台へつづく💨<a href=\"https://twitter.com/hashtag/Reol%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol浪漫</a> <a href=\"https://t.co/IFBYRXuLtS\">pic.twitter.com/IFBYRXuLtS</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1619663523533176832?ref_src=twsrc%5Etfw\">January 29, 2023</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24cfe-fb83-7000-a789-7cdc1bffe7e6",
+            "liveItemUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+            "liveItemPostId": "1971892579219526145",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> No.5<br>⠀<br>　Reol - ゆーれいずみー<br>⠀<br>　　Live at 新式浪漫 Neo Nostalgia Tokyo<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://t.co/4djFWFVRUA\">https://t.co/4djFWFVRUA</a> <a href=\"https://t.co/62nLq9v7Ju\">pic.twitter.com/62nLq9v7Ju</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1971892579219526145?ref_src=twsrc%5Etfw\">September 27, 2025</a></blockquote>\n\n"
           }
         ]
       },
@@ -24260,6 +25001,18 @@
             "liveItemUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
             "liveItemPostId": "1550044326902005762",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今週末のジャイガへの出演を楽しみにしてくださっていた皆様、並びに出演に向けともに準備してくださっていた皆様、直前でのお知らせになってしまい本当にすみません。<br><br>出演の辞退私自身とても悔しく残念ですが、一日もはやく本調子に戻し健康な姿でパフォーマンスをお見せできるよう療養に努めます🙏 <a href=\"https://t.co/cYhCM3xFJB\">https://t.co/cYhCM3xFJB</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1550044326902005762?ref_src=twsrc%5Etfw\">July 21, 2022</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24b65-f13c-744f-a647-27f06bfdf6ac",
+            "liveItemUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
+            "liveItemPostId": "1974429302604059044",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> No.6<br>⠀<br>　Reol - Q?<br>⠀<br>　　Live at 激情アラート Tokyo<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://t.co/g2EmwlJKQr\">https://t.co/g2EmwlJKQr</a> <a href=\"https://t.co/G8ejvwRWqB\">pic.twitter.com/G8ejvwRWqB</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1974429302604059044?ref_src=twsrc%5Etfw\">October 4, 2025</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a24b65-f13d-78a5-9244-ceb2624c712f",
+            "liveItemUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
+            "liveItemPostId": "1974442447150502038",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"und\" dir=\"ltr\">￣￣￣￣￣￣￣￣￣￣￣￣￣<br>⠀<a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> - Q?<br><br>￣￣￣￣￣￣￣￣￣￣￣￣￣<a href=\"https://t.co/GDj7khf0PL\">https://t.co/GDj7khf0PL</a> <a href=\"https://t.co/tCGbX36HN2\">pic.twitter.com/tCGbX36HN2</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1974442447150502038?ref_src=twsrc%5Etfw\">October 4, 2025</a></blockquote>\n\n"
           }
         ]
       }
@@ -27287,6 +28040,12 @@
             "liveItemUuid": "019e8284-acc2-7e20-8699-e0223343a086",
             "liveItemPostId": "1185562980773064704",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">愛すべき東京、ありがとう <a href=\"https://t.co/jWnvK2J3Kw\">pic.twitter.com/jWnvK2J3Kw</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1185562980773064704?ref_src=twsrc%5Etfw\">October 19, 2019</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24d09-9477-7000-a5aa-963dbd0d96cf",
+            "liveItemUuid": "019e8284-acc2-7e20-8699-e0223343a086",
+            "liveItemPostId": "1982042892299563490",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> ついに2019まで辿り着いた！<br>今夜は2019年に開催のライヴツアー侵攻アップグレード 東京公演から「たい」をお届けします<br><br>侵攻のプレライヴだった文明ココロミー、そして侵攻アップグレードで育ててきた「たい」この日の新木場の盛り上がりは圧巻でした　全部欲しがりたいその気持ち解放 <a href=\"https://t.co/ag9dA0e1HN\">https://t.co/ag9dA0e1HN</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1982042892299563490?ref_src=twsrc%5Etfw\">October 25, 2025</a></blockquote>\n\n"
           }
         ]
       }
@@ -27332,6 +28091,12 @@
         "liveUuid": "019e8284-7401-7fdb-a8b3-6ad9c08e61eb",
         "livePostId": "1159766847488577536",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">宗像フェス  9/22  13:25集合❕<a href=\"https://t.co/gj8FvrUvT6\">https://t.co/gj8FvrUvT6</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1159766847488577536?ref_src=twsrc%5Etfw\">August 9, 2019</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24b65-a5d4-7ca4-b173-647be956f9d0",
+        "liveUuid": "019e8284-7401-7fdb-a8b3-6ad9c08e61eb",
+        "livePostId": "1154694609764679680",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">福岡県宗像市にて開催される&quot;宗像フェス&quot;に初出演させていただくことになりました！二日目 9/22、です。夏の終わりを一緒につくろ～、宜しくお願い致します！<a href=\"https://x.com/hashtag/%E5%AE%97%E5%83%8F%E3%83%95%E3%82%A7%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#宗像フェス</a> <a href=\"https://t.co/wHwtNHD1eR\">pic.twitter.com/wHwtNHD1eR</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1154694609764679680?ref_src=twsrc%5Etfw\">July 26, 2019</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -27574,6 +28339,12 @@
         "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
         "livePostId": "1153617674104004608",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ココロミーそのに  秋さんとお菊の試みによりハーバリウムに入ったれをる<br><br>(写真：Shusei.) <a href=\"https://t.co/QnpcxFPhNJ\">pic.twitter.com/QnpcxFPhNJ</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1153617674104004608?ref_src=twsrc%5Etfw\">July 23, 2019</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a24d09-9478-7000-86bb-08c43dfbf848",
+        "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+        "livePostId": "1982042892299563490",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol11th?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol11th</a> ついに2019まで辿り着いた！<br>今夜は2019年に開催のライヴツアー侵攻アップグレード 東京公演から「たい」をお届けします<br><br>侵攻のプレライヴだった文明ココロミー、そして侵攻アップグレードで育ててきた「たい」この日の新木場の盛り上がりは圧巻でした　全部欲しがりたいその気持ち解放 <a href=\"https://t.co/ag9dA0e1HN\">https://t.co/ag9dA0e1HN</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1982042892299563490?ref_src=twsrc%5Etfw\">October 25, 2025</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -30106,6 +30877,12 @@
             "liveItemUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
             "liveItemPostId": "922482383479123968",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🎴’17/10/22 REOL LAST LIVE🎴<br> 「終楽章」at 豊洲PIT<br>「終楽章」東京公演、ご来場いただき誠にありがとうございました！お足元悪い中、沢山の皆様に見守られ、REOLは発展的解散を致しました。これからも、れをる、ギガ、お菊の個々の飛躍にご期待ください！ <a href=\"https://t.co/yWYcwAWVVI\">pic.twitter.com/yWYcwAWVVI</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://twitter.com/REOL_INFO/status/922482383479123968?ref_src=twsrc%5Etfw\">October 23, 2017</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a24b66-e6be-7e35-9697-df9fe8296ebb",
+            "liveItemUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+            "liveItemPostId": "921909838971412480",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日10/22（日）のREOL LAST LIVE「終楽章」の東京公演は予定どおり開催致します。台風の影響で東京は雨が降っております。交通機関に影響がでる可能性もございます。足元が悪いので、気をつけてお越しくださいませ。 byマネ</p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/921909838971412480?ref_src=twsrc%5Etfw\">October 22, 2017</a></blockquote>\n\n"
           }
         ]
       }

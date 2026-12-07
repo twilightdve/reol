@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:02:17.466Z",
+  "generatedAt": "2026-12-07T09:01:55.644Z",
   "counts": {
     "sourceLives": 81,
     "sourceLiveItems": 177,
-    "sourceSetlistEntries": 2388,
+    "sourceSetlistEntries": 2404,
     "sourceDiscographies": 96,
     "sourceSongs": 253,
     "generatedTracks": 253,
@@ -12,10 +12,10 @@
     "generatedVenues": 121,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 100,
-    "matchedEntries": 2083,
-    "candidateEntries": 18,
+    "matchedEntries": 2097,
+    "candidateEntries": 19,
     "specialEntries": 120,
-    "unmatchedEntries": 167
+    "unmatchedEntries": 168
   },
   "unmatchedRawTitles": [
     {
@@ -389,6 +389,15 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
+      ],
+      "reason": "no_discography_match"
+    },
+    {
+      "rawTitle": "Sweet Devil",
+      "normalizedTitle": "sweetdevil",
+      "count": 1,
+      "exampleSetlistIds": [
+        "live_item_019f545f-888f-7d58-9a33-aafb2fd8747d"
       ],
       "reason": "no_discography_match"
     },
