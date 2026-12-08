@@ -34,7 +34,7 @@
     "items": [
       {
         "liveItemUuid": "01a1afd0-172a-71ea-bc0d-585982729ed6",
-        "slug": "585982729ed6-2",
+        "slug": "mikirock",
         "liveUuid": "01a1afd0-1339-7779-b46d-6a9c119a4798",
         "liveItemName": null,
         "date": "2027-02-11",
@@ -103,7 +103,7 @@
     "items": [
       {
         "liveItemUuid": "01a1d88f-c086-7348-a8e9-a74853e5c609",
-        "slug": "585982729ed6",
+        "slug": "otosata-yokohama-1",
         "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
         "liveItemName": "神奈川 1st",
         "date": "2027-01-13",
@@ -137,7 +137,7 @@
       },
       {
         "liveItemUuid": "01a1d88f-c0f5-7db2-9711-285067fc5855",
-        "slug": "285067fc5855",
+        "slug": "otosata-yokohama-2",
         "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
         "liveItemName": "神奈川 2nd",
         "date": "2027-01-13",
@@ -165,7 +165,7 @@
       },
       {
         "liveItemUuid": "01a1d88f-c165-7c78-bc29-d098fa8f90d0",
-        "slug": "d098fa8f90d0",
+        "slug": "otosata-osaka-1",
         "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
         "liveItemName": "大阪 1st",
         "date": "2027-01-20",
@@ -199,7 +199,7 @@
       },
       {
         "liveItemUuid": "01a254c3-a0a8-72b1-8bcc-a6a637de8087",
-        "slug": "2nd",
+        "slug": "otosata-osaka-2",
         "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
         "liveItemName": "大阪 2nd",
         "date": "2027-01-20",
@@ -214,7 +214,7 @@
       },
       {
         "liveItemUuid": "01a254c3-a0e5-7d27-85b3-f477cc28f3b3",
-        "slug": "1st",
+        "slug": "otosata-tokyo-1",
         "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
         "liveItemName": "東京 1st",
         "date": "2027-01-25",
@@ -229,7 +229,7 @@
       },
       {
         "liveItemUuid": "01a254c3-a123-7a77-8c25-317fdf145b4b",
-        "slug": "2nd-2",
+        "slug": "otosata-tokyo-2",
         "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
         "liveItemName": "東京 2nd",
         "date": "2027-01-25",
