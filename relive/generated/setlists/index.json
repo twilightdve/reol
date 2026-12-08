@@ -2547,11 +2547,62 @@
       }
     },
     {
+      "setlistId": "live_item_01a24731-7e88-79f8-829f-3cf21ccbce24",
+      "liveUuid": "01a24731-7e85-7116-9129-5484ddf0f44b",
+      "liveItemUuid": "01a24731-7e88-79f8-829f-3cf21ccbce24",
+      "title": "プレミアMelodiX!",
+      "date": "2020-10-19",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
       "setlistId": "live_item_019e8284-b450-7304-88a4-ef4a5d9b8cdc",
       "liveUuid": "019e8284-7703-7330-9415-c4d4bb6e4cd0",
       "liveItemUuid": "019e8284-b450-7304-88a4-ef4a5d9b8cdc",
       "title": "YouTube FanFest Japan 2020 オープニングパフォーマンス YouTube",
       "date": "2020-10-11",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a24731-7e7c-7d6f-9861-f58f6ff53e0e",
+      "liveUuid": "01a24731-7e79-7fbc-9dc3-5dbf020f2eef",
+      "liveItemUuid": "01a24731-7e7c-7d6f-9861-f58f6ff53e0e",
+      "title": "シブヤノオト and more FES.2020",
+      "date": "2020-10-10",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "liveUuid": "01a24731-7e6c-78da-8d63-b3f557dd549b",
+      "liveItemUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "title": "バズリズム02",
+      "date": "2020-09-25",
       "type": "event",
       "songCount": 1,
       "playablePolicySummary": {

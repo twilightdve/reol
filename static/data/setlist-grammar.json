@@ -458,8 +458,8 @@
       "from": "第六感",
       "to": "煽げや尊し(Agitate)",
       "count": 3,
-      "total": 50,
-      "rate": 0.06,
+      "total": 53,
+      "rate": 0.05660377358490566,
       "sources": [
         {
           "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
@@ -482,8 +482,8 @@
       "from": "第六感",
       "to": "No title",
       "count": 3,
-      "total": 50,
-      "rate": 0.06,
+      "total": 53,
+      "rate": 0.05660377358490566,
       "sources": [
         {
           "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
@@ -506,7 +506,7 @@
   "topOpeners": [
     {
       "name": "第六感",
-      "count": 12,
+      "count": 15,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -567,6 +567,21 @@
           "liveTitle": "SOUND PLANET FESTIVAL 2025",
           "liveSlug": "sound-planet-festival-2025",
           "date": "2025-09-13"
+        },
+        {
+          "liveTitle": "バズリズム02",
+          "liveSlug": "buzzrhythm02-20200925",
+          "date": "2020-09-25"
+        },
+        {
+          "liveTitle": "プレミアMelodiX!",
+          "liveSlug": "premier-melodix-20201019",
+          "date": "2020-10-19"
+        },
+        {
+          "liveTitle": "シブヤノオト and more FES.2020",
+          "liveSlug": "shibuyanooto-and-more-fes-2020",
+          "date": "2020-10-10"
         }
       ]
     },
@@ -773,7 +788,7 @@
   "topClosers": [
     {
       "name": "第六感",
-      "count": 21,
+      "count": 24,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -879,6 +894,21 @@
           "liveTitle": "THE FIRST TAKE 第351回（Reol）",
           "liveSlug": "the-first-take-351",
           "date": "2023-08-18"
+        },
+        {
+          "liveTitle": "バズリズム02",
+          "liveSlug": "buzzrhythm02-20200925",
+          "date": "2020-09-25"
+        },
+        {
+          "liveTitle": "プレミアMelodiX!",
+          "liveSlug": "premier-melodix-20201019",
+          "date": "2020-10-19"
+        },
+        {
+          "liveTitle": "シブヤノオト and more FES.2020",
+          "liveSlug": "shibuyanooto-and-more-fes-2020",
+          "date": "2020-10-10"
         }
       ]
     },
@@ -1196,7 +1226,7 @@
     {
       "year": "2020",
       "topSong": "第六感",
-      "count": 2,
+      "count": 5,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -1207,6 +1237,21 @@
           "liveTitle": "第4回 ももいろ歌合戦～ニッポンの底力～",
           "liveSlug": "momoiro-utagassen-4",
           "date": "2020-12-31"
+        },
+        {
+          "liveTitle": "バズリズム02",
+          "liveSlug": "buzzrhythm02-20200925",
+          "date": "2020-09-25"
+        },
+        {
+          "liveTitle": "プレミアMelodiX!",
+          "liveSlug": "premier-melodix-20201019",
+          "date": "2020-10-19"
+        },
+        {
+          "liveTitle": "シブヤノオト and more FES.2020",
+          "liveSlug": "shibuyanooto-and-more-fes-2020",
+          "date": "2020-10-10"
         }
       ]
     },
@@ -1694,7 +1739,7 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 106,
+      "totalPlays": 109,
       "firstPlayedDate": "2020-08-16",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1

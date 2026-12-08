@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a24731-7e88-79f8-829f-3cf21ccbce24",
+  "tourName": "プレミアMelodiX!",
+  "liveTitle": "プレミアMelodiX!",
+  "date": "2020-10-19",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a24731-7e85-7116-9129-5484ddf0f44b",
+    "liveItemUuid": "01a24731-7e88-79f8-829f-3cf21ccbce24",
+    "sourceId": "live_item_01a24731-7e88-79f8-829f-3cf21ccbce24"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a24731-7e88-79f8-829f-3cf21ccbce24_entry_01a24731-7e8c-7356-a738-2c4bad2123bd",
+      "order": 1,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

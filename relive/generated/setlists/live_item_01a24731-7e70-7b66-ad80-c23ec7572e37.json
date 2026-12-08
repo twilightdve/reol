@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a24731-7e70-7b66-ad80-c23ec7572e37",
+  "tourName": "バズリズム02",
+  "liveTitle": "バズリズム02",
+  "date": "2020-09-25",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a24731-7e6c-78da-8d63-b3f557dd549b",
+    "liveItemUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+    "sourceId": "live_item_01a24731-7e70-7b66-ad80-c23ec7572e37"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a24731-7e70-7b66-ad80-c23ec7572e37_entry_01a24731-7e74-7d1f-80fb-a19bfd71cc94",
+      "order": 1,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

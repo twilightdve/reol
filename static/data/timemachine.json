@@ -1766,11 +1766,11 @@
         "releaseDate": "2020-07-29"
       },
       "nextLive": {
-        "title": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
-        "itemName": "YouTube",
-        "date": "2020-10-11",
+        "title": "バズリズム02",
+        "itemName": null,
+        "date": "2020-09-25",
         "place": null,
-        "liveSlug": "youtube-fanfest-japan-2020"
+        "liveSlug": "buzzrhythm02-20200925"
       },
       "releases": [],
       "lives": [
@@ -1819,10 +1819,40 @@
       ]
     },
     {
-      "month": "2020-10",
+      "month": "2020-09",
       "songCount": 75,
       "liveItemCount": 54,
       "performanceCount": 464,
+      "latestRelease": {
+        "title": "第六感",
+        "slug": "dairokkan",
+        "releaseDate": "2020-07-29"
+      },
+      "nextLive": {
+        "title": "シブヤノオト and more FES.2020",
+        "itemName": null,
+        "date": "2020-10-10",
+        "place": null,
+        "liveSlug": "shibuyanooto-and-more-fes-2020"
+      },
+      "releases": [],
+      "lives": [
+        {
+          "title": "バズリズム02",
+          "itemName": null,
+          "date": "2020-09-25",
+          "place": null,
+          "liveSlug": "buzzrhythm02-20200925",
+          "liveItemSlug": "buzzrhythm02-20200925"
+        }
+      ],
+      "newSongs": []
+    },
+    {
+      "month": "2020-10",
+      "songCount": 75,
+      "liveItemCount": 57,
+      "performanceCount": 467,
       "latestRelease": {
         "title": "第六感",
         "slug": "dairokkan",
@@ -1838,12 +1868,28 @@
       "releases": [],
       "lives": [
         {
+          "title": "シブヤノオト and more FES.2020",
+          "itemName": null,
+          "date": "2020-10-10",
+          "place": null,
+          "liveSlug": "shibuyanooto-and-more-fes-2020",
+          "liveItemSlug": "shibuyanooto-and-more-fes-2020"
+        },
+        {
           "title": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
           "itemName": "YouTube",
           "date": "2020-10-11",
           "place": null,
           "liveSlug": "youtube-fanfest-japan-2020",
           "liveItemSlug": "youtube"
+        },
+        {
+          "title": "プレミアMelodiX!",
+          "itemName": null,
+          "date": "2020-10-19",
+          "place": null,
+          "liveSlug": "premier-melodix-20201019",
+          "liveItemSlug": "premier-melodix-20201019"
         }
       ],
       "newSongs": []
@@ -1851,8 +1897,8 @@
     {
       "month": "2020-11",
       "songCount": 76,
-      "liveItemCount": 55,
-      "performanceCount": 472,
+      "liveItemCount": 58,
+      "performanceCount": 475,
       "latestRelease": {
         "title": "Q?",
         "slug": "q-question",
@@ -1892,8 +1938,8 @@
     {
       "month": "2020-12",
       "songCount": 76,
-      "liveItemCount": 58,
-      "performanceCount": 481,
+      "liveItemCount": 61,
+      "performanceCount": 484,
       "latestRelease": {
         "title": "Reol LIVE 2019-2020\n-ハーメルンの大号令 / 侵攻アップグレード‐",
         "slug": "reol-live-2019-2020",
@@ -1944,8 +1990,8 @@
     {
       "month": "2021-01",
       "songCount": 76,
-      "liveItemCount": 59,
-      "performanceCount": 482,
+      "liveItemCount": 62,
+      "performanceCount": 485,
       "latestRelease": {
         "title": "Reol LIVE 2019-2020\n-ハーメルンの大号令 / 侵攻アップグレード‐",
         "slug": "reol-live-2019-2020",
@@ -1974,8 +2020,8 @@
     {
       "month": "2021-02",
       "songCount": 76,
-      "liveItemCount": 60,
-      "performanceCount": 491,
+      "liveItemCount": 63,
+      "performanceCount": 494,
       "latestRelease": {
         "title": "Reol LIVE 2019-2020\n-ハーメルンの大号令 / 侵攻アップグレード‐",
         "slug": "reol-live-2019-2020",
@@ -2004,8 +2050,8 @@
     {
       "month": "2021-03",
       "songCount": 76,
-      "liveItemCount": 61,
-      "performanceCount": 496,
+      "liveItemCount": 64,
+      "performanceCount": 499,
       "latestRelease": {
         "title": "Reol LIVE 2019-2020\n-ハーメルンの大号令 / 侵攻アップグレード‐",
         "slug": "reol-live-2019-2020",
@@ -2034,8 +2080,8 @@
     {
       "month": "2021-06",
       "songCount": 77,
-      "liveItemCount": 63,
-      "performanceCount": 542,
+      "liveItemCount": 66,
+      "performanceCount": 545,
       "latestRelease": {
         "title": "Reol LIVE 2019-2020\n-ハーメルンの大号令 / 侵攻アップグレード‐",
         "slug": "reol-live-2019-2020",
@@ -2077,8 +2123,8 @@
     {
       "month": "2021-07",
       "songCount": 77,
-      "liveItemCount": 63,
-      "performanceCount": 542,
+      "liveItemCount": 66,
+      "performanceCount": 545,
       "latestRelease": {
         "title": "白夜(White Midnight)",
         "slug": "white-midnight",
@@ -2104,8 +2150,8 @@
     {
       "month": "2021-08",
       "songCount": 77,
-      "liveItemCount": 64,
-      "performanceCount": 544,
+      "liveItemCount": 67,
+      "performanceCount": 547,
       "latestRelease": {
         "title": "白夜(White Midnight)",
         "slug": "white-midnight",
@@ -2134,8 +2180,8 @@
     {
       "month": "2021-10",
       "songCount": 77,
-      "liveItemCount": 64,
-      "performanceCount": 544,
+      "liveItemCount": 67,
+      "performanceCount": 547,
       "latestRelease": {
         "title": "Boy",
         "slug": "boy",
@@ -2166,8 +2212,8 @@
     {
       "month": "2021-12",
       "songCount": 77,
-      "liveItemCount": 64,
-      "performanceCount": 544,
+      "liveItemCount": 67,
+      "performanceCount": 547,
       "latestRelease": {
         "title": "第六感",
         "slug": "dairokkan-2",
@@ -2193,8 +2239,8 @@
     {
       "month": "2022-04",
       "songCount": 82,
-      "liveItemCount": 66,
-      "performanceCount": 586,
+      "liveItemCount": 69,
+      "performanceCount": 589,
       "latestRelease": {
         "title": "第六感",
         "slug": "dairokkan-2",
@@ -2252,8 +2298,8 @@
     {
       "month": "2022-05",
       "songCount": 83,
-      "liveItemCount": 70,
-      "performanceCount": 675,
+      "liveItemCount": 73,
+      "performanceCount": 678,
       "latestRelease": {
         "title": "赤裸裸(NAKED)",
         "slug": "naked",
@@ -2317,8 +2363,8 @@
     {
       "month": "2022-07",
       "songCount": 83,
-      "liveItemCount": 71,
-      "performanceCount": 676,
+      "liveItemCount": 74,
+      "performanceCount": 679,
       "latestRelease": {
         "title": "煽げや尊し(Agitate)",
         "slug": "agitate",
@@ -2353,8 +2399,8 @@
     {
       "month": "2022-08",
       "songCount": 84,
-      "liveItemCount": 72,
-      "performanceCount": 684,
+      "liveItemCount": 75,
+      "performanceCount": 687,
       "latestRelease": {
         "title": "No title - Seaside Remix",
         "slug": "no-title-seaside-remix",
@@ -2394,8 +2440,8 @@
     {
       "month": "2022-10",
       "songCount": 84,
-      "liveItemCount": 73,
-      "performanceCount": 693,
+      "liveItemCount": 76,
+      "performanceCount": 696,
       "latestRelease": {
         "title": "SCORPION",
         "slug": "scorpion",
@@ -2430,8 +2476,8 @@
     {
       "month": "2022-11",
       "songCount": 84,
-      "liveItemCount": 73,
-      "performanceCount": 693,
+      "liveItemCount": 76,
+      "performanceCount": 696,
       "latestRelease": {
         "title": "COLORED DISC",
         "slug": "colored-disc",
@@ -2457,8 +2503,8 @@
     {
       "month": "2022-12",
       "songCount": 86,
-      "liveItemCount": 75,
-      "performanceCount": 704,
+      "liveItemCount": 78,
+      "performanceCount": 707,
       "latestRelease": {
         "title": "COLORED DISC",
         "slug": "colored-disc",
@@ -2504,8 +2550,8 @@
     {
       "month": "2023-01",
       "songCount": 88,
-      "liveItemCount": 77,
-      "performanceCount": 756,
+      "liveItemCount": 80,
+      "performanceCount": 759,
       "latestRelease": {
         "title": "COLORED DISC",
         "slug": "colored-disc",
@@ -2551,8 +2597,8 @@
     {
       "month": "2023-02",
       "songCount": 88,
-      "liveItemCount": 83,
-      "performanceCount": 912,
+      "liveItemCount": 86,
+      "performanceCount": 915,
       "latestRelease": {
         "title": "COLORED DISC",
         "slug": "colored-disc",
@@ -2621,8 +2667,8 @@
     {
       "month": "2023-03",
       "songCount": 88,
-      "liveItemCount": 84,
-      "performanceCount": 940,
+      "liveItemCount": 87,
+      "performanceCount": 943,
       "latestRelease": {
         "title": "COLORED DISC",
         "slug": "colored-disc",
@@ -2651,8 +2697,8 @@
     {
       "month": "2023-04",
       "songCount": 89,
-      "liveItemCount": 85,
-      "performanceCount": 948,
+      "liveItemCount": 88,
+      "performanceCount": 951,
       "latestRelease": {
         "title": "COLORED DISC",
         "slug": "colored-disc",
@@ -2686,8 +2732,8 @@
     {
       "month": "2023-05",
       "songCount": 89,
-      "liveItemCount": 87,
-      "performanceCount": 967,
+      "liveItemCount": 90,
+      "performanceCount": 970,
       "latestRelease": {
         "title": "綺羅綺羅(Glitter)",
         "slug": "glitter",
@@ -2730,8 +2776,8 @@
     {
       "month": "2023-07",
       "songCount": 90,
-      "liveItemCount": 90,
-      "performanceCount": 995,
+      "liveItemCount": 93,
+      "performanceCount": 998,
       "latestRelease": {
         "title": "切っ先(Edge)",
         "slug": "edge",
@@ -2787,8 +2833,8 @@
     {
       "month": "2023-08",
       "songCount": 90,
-      "liveItemCount": 93,
-      "performanceCount": 1004,
+      "liveItemCount": 96,
+      "performanceCount": 1007,
       "latestRelease": {
         "title": "切っ先(Edge)",
         "slug": "edge-2",
@@ -2839,8 +2885,8 @@
     {
       "month": "2023-09",
       "songCount": 90,
-      "liveItemCount": 94,
-      "performanceCount": 1014,
+      "liveItemCount": 97,
+      "performanceCount": 1017,
       "latestRelease": {
         "title": "切っ先(Edge)",
         "slug": "edge-2",
@@ -2869,8 +2915,8 @@
     {
       "month": "2023-10",
       "songCount": 90,
-      "liveItemCount": 95,
-      "performanceCount": 1023,
+      "liveItemCount": 98,
+      "performanceCount": 1026,
       "latestRelease": {
         "title": "BLACK BOX",
         "slug": "black-box",
@@ -2905,8 +2951,8 @@
     {
       "month": "2023-11",
       "songCount": 95,
-      "liveItemCount": 96,
-      "performanceCount": 1047,
+      "liveItemCount": 99,
+      "performanceCount": 1050,
       "latestRelease": {
         "title": "BLACK BOX",
         "slug": "black-box",
@@ -2956,8 +3002,8 @@
     {
       "month": "2023-12",
       "songCount": 95,
-      "liveItemCount": 105,
-      "performanceCount": 1227,
+      "liveItemCount": 108,
+      "performanceCount": 1230,
       "latestRelease": {
         "title": "BLACK BOX",
         "slug": "black-box",
@@ -3050,8 +3096,8 @@
     {
       "month": "2024-01",
       "songCount": 95,
-      "liveItemCount": 108,
-      "performanceCount": 1271,
+      "liveItemCount": 111,
+      "performanceCount": 1274,
       "latestRelease": {
         "title": "BLACK BOX",
         "slug": "black-box",
@@ -3096,8 +3142,8 @@
     {
       "month": "2024-02",
       "songCount": 96,
-      "liveItemCount": 113,
-      "performanceCount": 1360,
+      "liveItemCount": 116,
+      "performanceCount": 1363,
       "latestRelease": {
         "title": "Danger Danger",
         "slug": "danger-danger",
@@ -3174,8 +3220,8 @@
     {
       "month": "2024-03",
       "songCount": 97,
-      "liveItemCount": 121,
-      "performanceCount": 1426,
+      "liveItemCount": 124,
+      "performanceCount": 1429,
       "latestRelease": {
         "title": "感情御中 -WANT U LUV IT",
         "slug": "want-u-luv-it",
@@ -3271,8 +3317,8 @@
     {
       "month": "2024-04",
       "songCount": 97,
-      "liveItemCount": 124,
-      "performanceCount": 1470,
+      "liveItemCount": 127,
+      "performanceCount": 1473,
       "latestRelease": {
         "title": "感情御中 -WANT U LUV IT",
         "slug": "want-u-luv-it",
@@ -3317,8 +3363,8 @@
     {
       "month": "2024-06",
       "songCount": 97,
-      "liveItemCount": 125,
-      "performanceCount": 1480,
+      "liveItemCount": 128,
+      "performanceCount": 1483,
       "latestRelease": {
         "title": "感情御中 -WANT U LUV IT",
         "slug": "want-u-luv-it",
@@ -3347,8 +3393,8 @@
     {
       "month": "2024-07",
       "songCount": 98,
-      "liveItemCount": 127,
-      "performanceCount": 1484,
+      "liveItemCount": 130,
+      "performanceCount": 1487,
       "latestRelease": {
         "title": "感情御中 -WANT U LUV IT",
         "slug": "want-u-luv-it",
@@ -3390,8 +3436,8 @@
     {
       "month": "2024-08",
       "songCount": 101,
-      "liveItemCount": 128,
-      "performanceCount": 1513,
+      "liveItemCount": 131,
+      "performanceCount": 1516,
       "latestRelease": {
         "title": "ディア",
         "slug": "dia",
@@ -3449,8 +3495,8 @@
     {
       "month": "2024-09",
       "songCount": 101,
-      "liveItemCount": 129,
-      "performanceCount": 1526,
+      "liveItemCount": 132,
+      "performanceCount": 1529,
       "latestRelease": {
         "title": "ULTRA C",
         "slug": "ultra-c",
@@ -3485,8 +3531,8 @@
     {
       "month": "2024-10",
       "songCount": 101,
-      "liveItemCount": 130,
-      "performanceCount": 1541,
+      "liveItemCount": 133,
+      "performanceCount": 1544,
       "latestRelease": {
         "title": "RE RESCUE",
         "slug": "re-rescue",
@@ -3521,8 +3567,8 @@
     {
       "month": "2024-11",
       "songCount": 101,
-      "liveItemCount": 132,
-      "performanceCount": 1563,
+      "liveItemCount": 135,
+      "performanceCount": 1566,
       "latestRelease": {
         "title": "秘色録",
         "slug": "hiiro-roku",
@@ -3565,8 +3611,8 @@
     {
       "month": "2024-12",
       "songCount": 101,
-      "liveItemCount": 132,
-      "performanceCount": 1563,
+      "liveItemCount": 135,
+      "performanceCount": 1566,
       "latestRelease": {
         "title": "SHINOBI",
         "slug": "shinobi",
@@ -3592,8 +3638,8 @@
     {
       "month": "2025-01",
       "songCount": 105,
-      "liveItemCount": 134,
-      "performanceCount": 1611,
+      "liveItemCount": 137,
+      "performanceCount": 1614,
       "latestRelease": {
         "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
         "slug": "reol-oneman-live-no-title-in-nippon-budokan",
@@ -3653,8 +3699,8 @@
     {
       "month": "2025-02",
       "songCount": 105,
-      "liveItemCount": 136,
-      "performanceCount": 1646,
+      "liveItemCount": 139,
+      "performanceCount": 1649,
       "latestRelease": {
         "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
         "slug": "reol-oneman-live-no-title-in-nippon-budokan",
@@ -3691,8 +3737,8 @@
     {
       "month": "2025-04",
       "songCount": 105,
-      "liveItemCount": 138,
-      "performanceCount": 1666,
+      "liveItemCount": 141,
+      "performanceCount": 1669,
       "latestRelease": {
         "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
         "slug": "reol-oneman-live-no-title-in-nippon-budokan",
@@ -3729,8 +3775,8 @@
     {
       "month": "2025-05",
       "songCount": 105,
-      "liveItemCount": 139,
-      "performanceCount": 1679,
+      "liveItemCount": 142,
+      "performanceCount": 1682,
       "latestRelease": {
         "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
         "slug": "reol-oneman-live-no-title-in-nippon-budokan",
@@ -3759,8 +3805,8 @@
     {
       "month": "2025-06",
       "songCount": 105,
-      "liveItemCount": 143,
-      "performanceCount": 1687,
+      "liveItemCount": 146,
+      "performanceCount": 1690,
       "latestRelease": {
         "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
         "slug": "reol-oneman-live-no-title-in-nippon-budokan",
@@ -3813,8 +3859,8 @@
     {
       "month": "2025-07",
       "songCount": 105,
-      "liveItemCount": 144,
-      "performanceCount": 1696,
+      "liveItemCount": 147,
+      "performanceCount": 1699,
       "latestRelease": {
         "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
         "slug": "reol-oneman-live-no-title-in-nippon-budokan",
@@ -3843,8 +3889,8 @@
     {
       "month": "2025-08",
       "songCount": 106,
-      "liveItemCount": 146,
-      "performanceCount": 1734,
+      "liveItemCount": 149,
+      "performanceCount": 1737,
       "latestRelease": {
         "title": "No title' in NIPPON BUDOKAN",
         "slug": "no-title-in-nippon-budokan",
@@ -3892,8 +3938,8 @@
     {
       "month": "2025-09",
       "songCount": 106,
-      "liveItemCount": 147,
-      "performanceCount": 1746,
+      "liveItemCount": 150,
+      "performanceCount": 1749,
       "latestRelease": {
         "title": "No title' in NIPPON BUDOKAN",
         "slug": "no-title-in-nippon-budokan",
@@ -3922,8 +3968,8 @@
     {
       "month": "2025-11",
       "songCount": 111,
-      "liveItemCount": 148,
-      "performanceCount": 1772,
+      "liveItemCount": 151,
+      "performanceCount": 1775,
       "latestRelease": {
         "title": "オオエドランヴ feat. nqrse -十年物 Edition-",
         "slug": "feat-nqrse-edition",
@@ -3979,8 +4025,8 @@
     {
       "month": "2025-12",
       "songCount": 111,
-      "liveItemCount": 151,
-      "performanceCount": 1791,
+      "liveItemCount": 154,
+      "performanceCount": 1794,
       "latestRelease": {
         "title": "オオエドランヴ feat. nqrse -十年物 Edition-",
         "slug": "feat-nqrse-edition",
@@ -4025,8 +4071,8 @@
     {
       "month": "2026-01",
       "songCount": 111,
-      "liveItemCount": 151,
-      "performanceCount": 1791,
+      "liveItemCount": 154,
+      "performanceCount": 1794,
       "latestRelease": {
         "title": "美辞学 (Rhetoric) ",
         "slug": "rhetoric",
@@ -4052,8 +4098,8 @@
     {
       "month": "2026-03",
       "songCount": 113,
-      "liveItemCount": 155,
-      "performanceCount": 1883,
+      "liveItemCount": 158,
+      "performanceCount": 1886,
       "latestRelease": {
         "title": "美辞学 (Rhetoric) ",
         "slug": "rhetoric",
@@ -4115,8 +4161,8 @@
     {
       "month": "2026-04",
       "songCount": 113,
-      "liveItemCount": 160,
-      "performanceCount": 2001,
+      "liveItemCount": 163,
+      "performanceCount": 2004,
       "latestRelease": {
         "title": "Play On！",
         "slug": "play-on",
@@ -4183,8 +4229,8 @@
     {
       "month": "2026-05",
       "songCount": 113,
-      "liveItemCount": 167,
-      "performanceCount": 2166,
+      "liveItemCount": 170,
+      "performanceCount": 2169,
       "latestRelease": {
         "title": "Play On！",
         "slug": "play-on",
@@ -4261,8 +4307,8 @@
     {
       "month": "2026-06",
       "songCount": 114,
-      "liveItemCount": 170,
-      "performanceCount": 2238,
+      "liveItemCount": 173,
+      "performanceCount": 2241,
       "latestRelease": {
         "title": "Reol Oneman Live '美辞学' in YOKOHAMA ARENA",
         "slug": "reol-oneman-live-in-yokohama-arena",
@@ -4318,8 +4364,8 @@
     {
       "month": "2026-07",
       "songCount": 114,
-      "liveItemCount": 175,
-      "performanceCount": 2364,
+      "liveItemCount": 178,
+      "performanceCount": 2367,
       "latestRelease": {
         "title": "COCOON",
         "slug": "cocoon",
@@ -4386,8 +4432,8 @@
     {
       "month": "2026-08",
       "songCount": 114,
-      "liveItemCount": 176,
-      "performanceCount": 2374,
+      "liveItemCount": 179,
+      "performanceCount": 2377,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",
@@ -4422,8 +4468,8 @@
     {
       "month": "2026-11",
       "songCount": 114,
-      "liveItemCount": 178,
-      "performanceCount": 2381,
+      "liveItemCount": 181,
+      "performanceCount": 2384,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",
@@ -4460,8 +4506,8 @@
     {
       "month": "2026-12",
       "songCount": 114,
-      "liveItemCount": 180,
-      "performanceCount": 2411,
+      "liveItemCount": 183,
+      "performanceCount": 2414,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",
