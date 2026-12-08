@@ -214,30 +214,6 @@
       ]
     },
     {
-      "from": "極彩色",
-      "to": "感情御中 -WANT U LUV IT-",
-      "count": 3,
-      "total": 13,
-      "rate": 0.23076923076923078,
-      "sources": [
-        {
-          "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
-          "liveSlug": "namba-culture-terminal-2024-1st-anniversary",
-          "date": "2024-10-26"
-        },
-        {
-          "liveTitle": "XIHU MUSIC FESTIVAL",
-          "liveSlug": "xihu-music-festival",
-          "date": "2024-11-02"
-        },
-        {
-          "liveTitle": "WONDERLIVET2024",
-          "liveSlug": "wonderlivet2024",
-          "date": "2024-11-10"
-        }
-      ]
-    },
-    {
       "from": "サイサキ",
       "to": "白夜(White Midnight)",
       "count": 3,
@@ -262,11 +238,35 @@
       ]
     },
     {
+      "from": "極彩色",
+      "to": "感情御中 -WANT U LUV IT-",
+      "count": 3,
+      "total": 14,
+      "rate": 0.21428571428571427,
+      "sources": [
+        {
+          "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
+          "liveSlug": "namba-culture-terminal-2024-1st-anniversary",
+          "date": "2024-10-26"
+        },
+        {
+          "liveTitle": "XIHU MUSIC FESTIVAL",
+          "liveSlug": "xihu-music-festival",
+          "date": "2024-11-02"
+        },
+        {
+          "liveTitle": "WONDERLIVET2024",
+          "liveSlug": "wonderlivet2024",
+          "date": "2024-11-10"
+        }
+      ]
+    },
+    {
       "from": "劣等上等",
       "to": "十中八九",
       "count": 4,
-      "total": 19,
-      "rate": 0.21052631578947367,
+      "total": 20,
+      "rate": 0.2,
       "sources": [
         {
           "liveTitle": "SUMMER SONIC 2023",
@@ -352,8 +352,8 @@
       "from": "切っ先(Edge)",
       "to": "SCORPION",
       "count": 3,
-      "total": 18,
-      "rate": 0.16666666666666666,
+      "total": 19,
+      "rate": 0.15789473684210525,
       "sources": [
         {
           "liveTitle": "超音楽祭 in ニコニコ超会議2024",
@@ -376,8 +376,8 @@
       "from": "劣等上等",
       "to": "サイサキ",
       "count": 3,
-      "total": 19,
-      "rate": 0.15789473684210525,
+      "total": 20,
+      "rate": 0.15,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live 2019「侵攻アップグレード」",
@@ -448,8 +448,8 @@
       "from": "第六感",
       "to": "煽げや尊し(Agitate)",
       "count": 3,
-      "total": 47,
-      "rate": 0.06382978723404255,
+      "total": 48,
+      "rate": 0.0625,
       "sources": [
         {
           "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
@@ -472,8 +472,8 @@
       "from": "第六感",
       "to": "No title",
       "count": 3,
-      "total": 47,
-      "rate": 0.06382978723404255,
+      "total": 48,
+      "rate": 0.0625,
       "sources": [
         {
           "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
@@ -608,6 +608,32 @@
       ]
     },
     {
+      "name": "切っ先(Edge)",
+      "count": 4,
+      "sources": [
+        {
+          "liveTitle": "ANIPLEX 20th Anniversary Event -THANX-",
+          "liveSlug": "aniplex-20th-anniversary-event-thanx",
+          "date": "2024-01-07"
+        },
+        {
+          "liveTitle": "東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino",
+          "liveSlug": "presents-animax-musix-2026-supported-by-lemino",
+          "date": "2026-11-20"
+        },
+        {
+          "liveTitle": "THE FIRST TAKE 第354回（Reol）",
+          "liveSlug": "the-first-take-354",
+          "date": "2023-08-30"
+        },
+        {
+          "liveTitle": "Manga Barcelona 2026",
+          "liveSlug": "manga-barcelona-2026",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "name": "激白",
       "count": 3,
       "sources": [
@@ -667,27 +693,6 @@
           "liveTitle": "軌道共鳴2024",
           "liveSlug": "2024",
           "date": "2024-09-20"
-        }
-      ]
-    },
-    {
-      "name": "切っ先(Edge)",
-      "count": 3,
-      "sources": [
-        {
-          "liveTitle": "ANIPLEX 20th Anniversary Event -THANX-",
-          "liveSlug": "aniplex-20th-anniversary-event-thanx",
-          "date": "2024-01-07"
-        },
-        {
-          "liveTitle": "東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino",
-          "liveSlug": "presents-animax-musix-2026-supported-by-lemino",
-          "date": "2026-11-20"
-        },
-        {
-          "liveTitle": "THE FIRST TAKE 第354回（Reol）",
-          "liveSlug": "the-first-take-354",
-          "date": "2023-08-30"
         }
       ]
     },
@@ -859,7 +864,7 @@
     },
     {
       "name": "No title",
-      "count": 8,
+      "count": 9,
       "sources": [
         {
           "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
@@ -900,6 +905,11 @@
           "liveTitle": "Anime Boston",
           "liveSlug": "anime-boston",
           "date": "2025-05-23-2025-05-25"
+        },
+        {
+          "liveTitle": "Manga Barcelona 2026",
+          "liveSlug": "manga-barcelona-2026",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -1555,9 +1565,9 @@
       "releaseDate": "2015-07-29",
       "songCount": 16,
       "playedSongCount": 16,
-      "totalPlays": 170,
+      "totalPlays": 172,
       "firstPlayedDate": "2015-11-26",
-      "lastPlayedDate": "2026-07-26",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {
@@ -1567,9 +1577,9 @@
       "releaseDate": "2014-08-17",
       "songCount": 11,
       "playedSongCount": 10,
-      "totalPlays": 163,
+      "totalPlays": 167,
       "firstPlayedDate": "2015-11-26",
-      "lastPlayedDate": "2026-05-31",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.909
     },
     {
@@ -1591,9 +1601,9 @@
       "releaseDate": "2016-10-19",
       "songCount": 13,
       "playedSongCount": 13,
-      "totalPlays": 150,
+      "totalPlays": 152,
       "firstPlayedDate": "2017-02-26",
-      "lastPlayedDate": "2026-08-01",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {
@@ -1615,9 +1625,9 @@
       "releaseDate": "2026-01-21",
       "songCount": 6,
       "playedSongCount": 5,
-      "totalPlays": 132,
+      "totalPlays": 138,
       "firstPlayedDate": "2025-11-09",
-      "lastPlayedDate": "2026-11-20",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.833
     },
     {
@@ -1639,9 +1649,9 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 102,
+      "totalPlays": 104,
       "firstPlayedDate": "2020-08-16",
-      "lastPlayedDate": "2026-11-20",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {
@@ -1651,9 +1661,9 @@
       "releaseDate": "2019-03-20",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 73,
+      "totalPlays": 75,
       "firstPlayedDate": "2019-07-13",
-      "lastPlayedDate": "2025-11-09",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {
@@ -1663,10 +1673,22 @@
       "releaseDate": "2025-01-15",
       "songCount": 3,
       "playedSongCount": 2,
-      "totalPlays": 61,
+      "totalPlays": 63,
       "firstPlayedDate": "2013-09-23",
-      "lastPlayedDate": "2026-08-01",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.667
+    },
+    {
+      "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+      "discographyTitle": "エンドレスEP",
+      "discographySlug": "ep",
+      "releaseDate": "2017-10-11",
+      "songCount": 4,
+      "playedSongCount": 4,
+      "totalPlays": 60,
+      "firstPlayedDate": "2016-01-09",
+      "lastPlayedDate": "2026-12-07",
+      "coverageRate": 1
     },
     {
       "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -1678,18 +1700,6 @@
       "totalPlays": 59,
       "firstPlayedDate": "2022-04-27",
       "lastPlayedDate": "2026-05-31",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
-      "discographyTitle": "エンドレスEP",
-      "discographySlug": "ep",
-      "releaseDate": "2017-10-11",
-      "songCount": 4,
-      "playedSongCount": 4,
-      "totalPlays": 58,
-      "firstPlayedDate": "2016-01-09",
-      "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
     },
     {
@@ -1807,9 +1817,9 @@
       "releaseDate": "2024-10-06",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 38,
+      "totalPlays": 40,
       "firstPlayedDate": "2024-08-17",
-      "lastPlayedDate": "2026-11-20",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {
@@ -1819,9 +1829,9 @@
       "releaseDate": "2023-07-07",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 37,
+      "totalPlays": 39,
       "firstPlayedDate": "2023-07-22",
-      "lastPlayedDate": "2026-11-20",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {
@@ -1915,9 +1925,9 @@
       "releaseDate": "2020-11-04",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 13,
+      "totalPlays": 15,
       "firstPlayedDate": "2020-11-07",
-      "lastPlayedDate": "2026-11-20",
+      "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
     },
     {

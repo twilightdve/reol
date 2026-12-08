@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T17:02:09.926Z",
+  "generatedAt": "2026-12-08T18:02:23.520Z",
   "counts": {
     "sourceLives": 85,
     "sourceLiveItems": 184,
-    "sourceSetlistEntries": 2408,
+    "sourceSetlistEntries": 2438,
     "sourceDiscographies": 96,
     "sourceSongs": 253,
     "generatedTracks": 253,
@@ -12,8 +12,8 @@
     "generatedVenues": 122,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 101,
-    "matchedEntries": 2101,
-    "candidateEntries": 19,
+    "matchedEntries": 2129,
+    "candidateEntries": 21,
     "specialEntries": 120,
     "unmatchedEntries": 168
   },

@@ -185,9 +185,9 @@
       "venueName": "フィラ・バルセロナ・グラン・ビア",
       "venueId": "venue_フィラ_バルセロナ_グラン_ビア",
       "type": "event",
-      "songCount": 0,
+      "songCount": 15,
       "playablePolicySummary": {
-        "required": 0,
+        "required": 15,
         "special": 0,
         "medley": 0,
         "cover": 0,
@@ -204,9 +204,9 @@
       "venueName": "フィラ・バルセロナ・グラン・ビア",
       "venueId": "venue_フィラ_バルセロナ_グラン_ビア",
       "type": "event",
-      "songCount": 0,
+      "songCount": 15,
       "playablePolicySummary": {
-        "required": 0,
+        "required": 15,
         "special": 0,
         "medley": 0,
         "cover": 0,

@@ -681,6 +681,86 @@
   },
   {
     "a": {
+      "liveItemUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
+      "liveItemSlug": "shiatoru",
+      "liveTitle": "Sakura-Con 2025",
+      "liveItemName": "シアトル",
+      "date": "2025-04-18〜2025-04-20",
+      "place": "Seattle Convention Center"
+    },
+    "b": {
+      "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+      "liveItemSlug": "spain",
+      "liveTitle": "Manga Barcelona 2026",
+      "liveItemName": "Spain",
+      "date": "2026-12-06",
+      "place": "フィラ・バルセロナ・グラン・ビア"
+    },
+    "sharedCount": 8,
+    "score": 0.421
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
+      "liveItemSlug": "shiatoru",
+      "liveTitle": "Sakura-Con 2025",
+      "liveItemName": "シアトル",
+      "date": "2025-04-18〜2025-04-20",
+      "place": "Seattle Convention Center"
+    },
+    "b": {
+      "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+      "liveItemSlug": "spain-2",
+      "liveTitle": "Manga Barcelona 2026",
+      "liveItemName": "Spain",
+      "date": "2026-12-07",
+      "place": "フィラ・バルセロナ・グラン・ビア"
+    },
+    "sharedCount": 8,
+    "score": 0.421
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-e297-7eeb-bcf2-529cdbb8896c",
+      "liveItemSlug": "bosuton",
+      "liveTitle": "Anime Boston",
+      "liveItemName": "ボストン",
+      "date": "2025-05-23-2025-05-25",
+      "place": "Hynes Convention Center in Boston"
+    },
+    "b": {
+      "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+      "liveItemSlug": "spain",
+      "liveTitle": "Manga Barcelona 2026",
+      "liveItemName": "Spain",
+      "date": "2026-12-06",
+      "place": "フィラ・バルセロナ・グラン・ビア"
+    },
+    "sharedCount": 8,
+    "score": 0.421
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-e297-7eeb-bcf2-529cdbb8896c",
+      "liveItemSlug": "bosuton",
+      "liveTitle": "Anime Boston",
+      "liveItemName": "ボストン",
+      "date": "2025-05-23-2025-05-25",
+      "place": "Hynes Convention Center in Boston"
+    },
+    "b": {
+      "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+      "liveItemSlug": "spain-2",
+      "liveTitle": "Manga Barcelona 2026",
+      "liveItemName": "Spain",
+      "date": "2026-12-07",
+      "place": "フィラ・バルセロナ・グラン・ビア"
+    },
+    "sharedCount": 8,
+    "score": 0.421
+  },
+  {
+    "a": {
       "liveItemUuid": "019e8284-c6bf-790d-bda0-a7a4977b1503",
       "liveItemSlug": "osaka-3",
       "liveTitle": "OSAKA METROPOLITAN ROCK FESTIVAL 2023",
@@ -821,26 +901,6 @@
   },
   {
     "a": {
-      "liveItemUuid": "019e8284-e297-7eeb-bcf2-529cdbb8896c",
-      "liveItemSlug": "bosuton",
-      "liveTitle": "Anime Boston",
-      "liveItemName": "ボストン",
-      "date": "2025-05-23-2025-05-25",
-      "place": "Hynes Convention Center in Boston"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
-      "liveItemSlug": "luckyfes23",
-      "liveTitle": "LuckyFes'23",
-      "liveItemName": null,
-      "date": "2023-07-16",
-      "place": "国営ひたち海浜公園"
-    },
-    "sharedCount": 6,
-    "score": 0.4
-  },
-  {
-    "a": {
       "liveItemUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
       "liveItemSlug": "yokohama",
       "liveTitle": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
@@ -935,66 +995,6 @@
       "liveItemName": "中国",
       "date": "2024-11-02",
       "place": "中杭州太子湾公園（中国）"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
-      "liveItemSlug": "impactnation",
-      "liveTitle": "Impactnation Japan Festival 2023",
-      "liveItemName": null,
-      "date": "2023-07-30",
-      "place": "Istora Gelora Bung Karno Jakarta, Indonesia."
-    },
-    "b": {
-      "liveItemUuid": "019e8284-c84c-7b17-b592-fc88201ab426",
-      "liveItemSlug": "summer-sonic",
-      "liveTitle": "SUMMER SONIC 2023",
-      "liveItemName": null,
-      "date": "2023-08-19",
-      "place": "幕張メッセ"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
-      "liveItemSlug": "mirrorball",
-      "liveTitle": "MIRRORBALL PARADE vol.3",
-      "liveItemName": null,
-      "date": "2023-09-10",
-      "place": "新潟テルサ"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
-      "liveItemSlug": "luckyfes23",
-      "liveTitle": "LuckyFes'23",
-      "liveItemName": null,
-      "date": "2023-07-16",
-      "place": "国営ひたち海浜公園"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
-      "liveItemSlug": "countdown-japan-3",
-      "liveTitle": "COUNTDOWN JAPAN 23/24",
-      "liveItemName": null,
-      "date": "2023-12-29",
-      "place": "幕張メッセ"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-d9da-7681-9fb4-337a29b66f3d",
-      "liveItemSlug": "furederikku",
-      "liveTitle": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
-      "liveItemName": null,
-      "date": "2024-06-22",
-      "place": "福岡　スカラエスパシオ"
     },
     "sharedCount": 5,
     "score": 0.385

@@ -383,7 +383,143 @@
         "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2994.991522005826!2d2.1318094!3d41.352537999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a498ba6bd15b2f%3A0x51e1e9e65335f92a!2sCarrer%20de%20la%20Bot%C3%A0nica%2C%2060%2C%2008908%20L%27Hospitalet%20de%20Llobregat%2C%20Barcelona!5e0!3m2!1sca!2ses!4v1782911534488!5m2!1sca!2ses",
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
-        "setList": [],
+        "setList": [
+          {
+            "liveItemSongUuid": "01a2550b-faf3-71ff-8381-e9cc0c562db4",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "切っ先(Edge)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faf4-7c78-8445-250d5912b73d",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "極彩色",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8933-7d04-8788-b26cdc9183a6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faf5-7fe7-8b8f-2cc48f3f950f",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "宵々古今",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-91d8-7397-a5fd-4aa163c238ca",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faf6-7b57-81e2-166b78d46e25",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "DEAD CENTER",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faf7-7c16-88eb-8804b3bd84ce",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "おとめの肖像 (Portrait of Her)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee94-77a8-b274-270d4d301d22",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faf8-73f9-823d-157fa0e4c9a6",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "LUVORATORRRRRY!",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faf9-7a96-8d17-4d25981ed1b6",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "ヒビカセ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-801f-7552-a1a6-fa5a912a47f8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fafa-7a45-8408-d5f6e11e7201",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "Q?",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fafb-781c-8354-6c60022b4ddb",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "美辞目録 (Rhetoric Index)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fafc-79de-8949-678fd9b8b745",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "ウテナ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fafd-7d91-8127-aa2f9f8979b5",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "うつくしじごく (Utsukushi Jigoku)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+            "matchSource": "exact"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fafe-7678-8e21-c5a484167983",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "劣等上等",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-faff-7d35-8a53-dbb25a370df3",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb00-7702-89d8-c24a92fb973e",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "RE RESCUE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb01-754f-88c7-780a4445cef3",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          }
+        ],
         "posts": [
           {
             "liveItemPostUuid": "01a25484-90f3-7115-ad9d-585453d1045c",
@@ -417,7 +553,143 @@
         "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2994.991522005826!2d2.1318094!3d41.352537999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a498ba6bd15b2f%3A0x51e1e9e65335f92a!2sCarrer%20de%20la%20Bot%C3%A0nica%2C%2060%2C%2008908%20L%27Hospitalet%20de%20Llobregat%2C%20Barcelona!5e0!3m2!1sca!2ses!4v1782911534488!5m2!1sca!2ses",
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
-        "setList": [],
+        "setList": [
+          {
+            "liveItemSongUuid": "01a2550b-fb07-7eed-800d-05f7c3f92ce4",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "切っ先(Edge)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb08-769c-8423-09986cfb9a46",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "極彩色",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8933-7d04-8788-b26cdc9183a6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb09-7ab8-8971-0745505cdd8a",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "宵々古今",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-91d8-7397-a5fd-4aa163c238ca",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb0a-7c0c-8a99-b9825fa07178",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "DEAD CENTER",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb0b-7df9-81b9-d50712e35e57",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "おとめの肖像 (Portrait of Her)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee94-77a8-b274-270d4d301d22",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb0c-75bc-83e9-6619997e2002",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "LUVORATORRRRRY!",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb0d-7854-8644-a5d361e81dc2",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "ヒビカセ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-801f-7552-a1a6-fa5a912a47f8",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb0e-793a-853b-8b3052c2b55f",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "Q?",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb0f-7fde-8b0d-c7fe9d7a210a",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "美辞目録 (Rhetoric Index)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb10-76b1-872b-db00b542b211",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "ウテナ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb11-723d-8fef-1f7d28a3b4f4",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "うつくしじごく (Utsukushi Jigoku)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+            "matchSource": "exact"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb12-7e16-8fd1-d4eb06a3c4b4",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "劣等上等",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb13-755b-876b-4603426568ff",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb14-7360-8708-132558522fee",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "RE RESCUE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a2550b-fb15-7b4d-899c-09552ff8bffd",
+            "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          }
+        ],
         "posts": []
       }
     ],

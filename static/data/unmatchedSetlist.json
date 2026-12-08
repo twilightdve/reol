@@ -1,10 +1,10 @@
 {
   "summary": {
-    "totalSetlistInstances": 2394,
-    "matchedInstances": 2095,
-    "unmatchedInstances": 288,
+    "totalSetlistInstances": 2424,
+    "matchedInstances": 2123,
+    "unmatchedInstances": 290,
     "uniqueSongsPlayed": 113,
-    "uniqueUnmatched": 142
+    "uniqueUnmatched": 143
   },
   "unmatched": [
     {
@@ -499,6 +499,23 @@
           "date": "2026-05-31",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "岐阜"
+        }
+      ]
+    },
+    {
+      "name": "DEAD CENTER",
+      "count": 2,
+      "type": "song",
+      "samples": [
+        {
+          "date": "2026-12-06",
+          "liveTitle": "Manga Barcelona 2026",
+          "liveItemName": "Spain"
+        },
+        {
+          "date": "2026-12-07",
+          "liveTitle": "Manga Barcelona 2026",
+          "liveItemName": "Spain"
         }
       ]
     },
