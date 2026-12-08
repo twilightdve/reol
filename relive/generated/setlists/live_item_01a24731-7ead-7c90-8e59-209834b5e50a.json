@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a24731-7ead-7c90-8e59-209834b5e50a",
+  "tourName": "THE FIRST TAKE 第351回（Reol）",
+  "liveTitle": "THE FIRST TAKE 第351回（Reol）",
+  "date": "2023-08-18",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+    "liveItemUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+    "sourceId": "live_item_01a24731-7ead-7c90-8e59-209834b5e50a"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a24731-7ead-7c90-8e59-209834b5e50a_entry_01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "order": 1,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

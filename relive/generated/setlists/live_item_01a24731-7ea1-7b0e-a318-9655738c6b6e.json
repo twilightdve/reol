@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a24731-7ea1-7b0e-a318-9655738c6b6e",
+  "tourName": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+  "liveTitle": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+  "date": "2021-01-01",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+    "liveItemUuid": "01a24731-7ea1-7b0e-a318-9655738c6b6e",
+    "sourceId": "live_item_01a24731-7ea1-7b0e-a318-9655738c6b6e"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a24731-7ea1-7b0e-a318-9655738c6b6e_entry_01a24731-7ea4-76d2-b1cf-8d2c4608324b",
+      "order": 1,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

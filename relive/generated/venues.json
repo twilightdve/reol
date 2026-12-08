@@ -1310,6 +1310,27 @@
     },
     {
       "schemaVersion": 1,
+      "venueId": "venue_グランドプリンスホテル新高輪_飛天",
+      "name": "グランドプリンスホテル新高輪 飛天",
+      "aliases": [],
+      "type": "unknown",
+      "typeGuessReason": [
+        "no_type_keyword"
+      ],
+      "siteUrl": null,
+      "address": null,
+      "googleMapsUrl": null,
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a24731-7e91-7b91-99a4-46badd00e214"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a24731-7e95-7aa6-be84-d736281999cc"
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "venueId": "venue_ト_クネットホ_ル仙台",
       "name": "トークネットホール仙台",
       "aliases": [],

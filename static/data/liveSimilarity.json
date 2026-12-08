@@ -107,6 +107,39 @@
   ],
   "019e8284-7703-7330-9415-c4d4bb6e4cd0": [
     {
+      "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+      "liveSlug": "momoiro-utagassen-4",
+      "title": "第4回 ももいろ歌合戦～ニッポンの底力～",
+      "date": "2020-12-31",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+      "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+      "title": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+      "date": "2021-01-01",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+      "liveSlug": "the-first-take-351",
+      "title": "THE FIRST TAKE 第351回（Reol）",
+      "date": "2023-08-18",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
       "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
       "liveSlug": "3d-live",
       "title": "【重大発表あり!!!】宝鐘マリン生誕祭 3D LIVE！豪華ゲスト＆新曲お披露目！【ホロライブ/宝鐘マリン】",
@@ -124,39 +157,6 @@
       "date": "2021-08-07",
       "sharedCount": 1,
       "score": 0.5,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
-      "liveSlug": "live-yeah-vol3party",
-      "title": "LIVE YEAH!!! vol.3~みんなで作るサイコーPARTY!!!~",
-      "date": "2021-03-04",
-      "sharedCount": 1,
-      "score": 0.2,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-8a60-7ab0-b760-4ee7014359a6",
-      "liveSlug": "central-music-entertainment-festival-2025vival",
-      "title": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
-      "date": "2025-04-05",
-      "sharedCount": 1,
-      "score": 0.2,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
-      "liveSlug": "reolwodenpatou-acoustic-2021",
-      "title": "Reol「れをるをでんぱとう」アコースティック生配信",
-      "date": "2021-02-28",
-      "sharedCount": 1,
-      "score": 0.167,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36"
       ]
@@ -308,6 +308,120 @@
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-908f-7915-a305-74f7c9d6efcc"
+      ]
+    }
+  ],
+  "01a24731-7e91-7b91-99a4-46badd00e214": [
+    {
+      "liveUuid": "019e8284-7703-7330-9415-c4d4bb6e4cd0",
+      "liveSlug": "youtube-fanfest-japan-2020",
+      "title": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
+      "date": "2020-10-11",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+      "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+      "title": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+      "date": "2021-01-01",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+      "liveSlug": "the-first-take-351",
+      "title": "THE FIRST TAKE 第351回（Reol）",
+      "date": "2023-08-18",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
+      "liveSlug": "3d-live",
+      "title": "【重大発表あり!!!】宝鐘マリン生誕祭 3D LIVE！豪華ゲスト＆新曲お披露目！【ホロライブ/宝鐘マリン】",
+      "date": "2024-07-30",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "liveSlug": "division-rap-battle-7th-livesummit-of-divisions",
+      "title": "ヒプノシスマイク -Division Rap Battle- 7th LIVE\"SUMMIT OF DIVISIONS\"",
+      "date": "2021-08-07",
+      "sharedCount": 1,
+      "score": 0.5,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    }
+  ],
+  "01a24731-7e9d-7232-a419-1e69d9eb276d": [
+    {
+      "liveUuid": "019e8284-7703-7330-9415-c4d4bb6e4cd0",
+      "liveSlug": "youtube-fanfest-japan-2020",
+      "title": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
+      "date": "2020-10-11",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+      "liveSlug": "momoiro-utagassen-4",
+      "title": "第4回 ももいろ歌合戦～ニッポンの底力～",
+      "date": "2020-12-31",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+      "liveSlug": "the-first-take-351",
+      "title": "THE FIRST TAKE 第351回（Reol）",
+      "date": "2023-08-18",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
+      "liveSlug": "3d-live",
+      "title": "【重大発表あり!!!】宝鐘マリン生誕祭 3D LIVE！豪華ゲスト＆新曲お披露目！【ホロライブ/宝鐘マリン】",
+      "date": "2024-07-30",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "liveSlug": "division-rap-battle-7th-livesummit-of-divisions",
+      "title": "ヒプノシスマイク -Division Rap Battle- 7th LIVE\"SUMMIT OF DIVISIONS\"",
+      "date": "2021-08-07",
+      "sharedCount": 1,
+      "score": 0.5,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
       ]
     }
   ],
@@ -558,6 +672,39 @@
       ]
     },
     {
+      "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+      "liveSlug": "momoiro-utagassen-4",
+      "title": "第4回 ももいろ歌合戦～ニッポンの底力～",
+      "date": "2020-12-31",
+      "sharedCount": 1,
+      "score": 0.5,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+      "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+      "title": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+      "date": "2021-01-01",
+      "sharedCount": 1,
+      "score": 0.5,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+      "liveSlug": "the-first-take-351",
+      "title": "THE FIRST TAKE 第351回（Reol）",
+      "date": "2023-08-18",
+      "sharedCount": 1,
+      "score": 0.5,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
       "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
       "liveSlug": "3d-live",
       "title": "【重大発表あり!!!】宝鐘マリン生誕祭 3D LIVE！豪華ゲスト＆新曲お披露目！【ホロライブ/宝鐘マリン】",
@@ -566,42 +713,6 @@
       "score": 0.5,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-8a60-7ab0-b760-4ee7014359a6",
-      "liveSlug": "central-music-entertainment-festival-2025vival",
-      "title": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
-      "date": "2025-04-05",
-      "sharedCount": 2,
-      "score": 0.4,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36",
-        "019e8282-a112-7a3a-9938-28cc87cc9f00"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-7daa-7cff-bf0a-c5af3c54630a",
-      "liveSlug": "osaka-metropolitan-rock-festival-2023",
-      "title": "OSAKA METROPOLITAN ROCK FESTIVAL 2023",
-      "date": "2023-05-14",
-      "sharedCount": 2,
-      "score": 0.286,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36",
-        "019e8282-a112-7a3a-9938-28cc87cc9f00"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-90d7-7b4e-98f3-b4b3e0d08f21",
-      "liveSlug": "countdown-japan-2526",
-      "title": "COUNTDOWN JAPAN 25/26",
-      "date": "2025-12-28",
-      "sharedCount": 2,
-      "score": 0.286,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36",
-        "019e8282-a112-7a3a-9938-28cc87cc9f00"
       ]
     }
   ],
@@ -1517,6 +1628,63 @@
       ]
     }
   ],
+  "01a24731-7ea9-7d10-9a21-88bc2064163a": [
+    {
+      "liveUuid": "019e8284-7703-7330-9415-c4d4bb6e4cd0",
+      "liveSlug": "youtube-fanfest-japan-2020",
+      "title": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
+      "date": "2020-10-11",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+      "liveSlug": "momoiro-utagassen-4",
+      "title": "第4回 ももいろ歌合戦～ニッポンの底力～",
+      "date": "2020-12-31",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+      "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+      "title": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+      "date": "2021-01-01",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-8476-721e-9cc9-8d0f83a80ca6",
+      "liveSlug": "3d-live",
+      "title": "【重大発表あり!!!】宝鐘マリン生誕祭 3D LIVE！豪華ゲスト＆新曲お披露目！【ホロライブ/宝鐘マリン】",
+      "date": "2024-07-30",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "liveSlug": "division-rap-battle-7th-livesummit-of-divisions",
+      "title": "ヒプノシスマイク -Division Rap Battle- 7th LIVE\"SUMMIT OF DIVISIONS\"",
+      "date": "2021-08-07",
+      "sharedCount": 1,
+      "score": 0.5,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    }
+  ],
   "019e8284-7fed-78ad-ad9d-20795e2f7383": [
     {
       "liveUuid": "019e8284-8058-7ca9-9450-058b657d4a33",
@@ -2242,45 +2410,45 @@
       ]
     },
     {
+      "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+      "liveSlug": "momoiro-utagassen-4",
+      "title": "第4回 ももいろ歌合戦～ニッポンの底力～",
+      "date": "2020-12-31",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+      "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+      "title": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+      "date": "2021-01-01",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
+      "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+      "liveSlug": "the-first-take-351",
+      "title": "THE FIRST TAKE 第351回（Reol）",
+      "date": "2023-08-18",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36"
+      ]
+    },
+    {
       "liveUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
       "liveSlug": "division-rap-battle-7th-livesummit-of-divisions",
       "title": "ヒプノシスマイク -Division Rap Battle- 7th LIVE\"SUMMIT OF DIVISIONS\"",
       "date": "2021-08-07",
       "sharedCount": 1,
       "score": 0.5,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
-      "liveSlug": "live-yeah-vol3party",
-      "title": "LIVE YEAH!!! vol.3~みんなで作るサイコーPARTY!!!~",
-      "date": "2021-03-04",
-      "sharedCount": 1,
-      "score": 0.2,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-8a60-7ab0-b760-4ee7014359a6",
-      "liveSlug": "central-music-entertainment-festival-2025vival",
-      "title": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
-      "date": "2025-04-05",
-      "sharedCount": 1,
-      "score": 0.2,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36"
-      ]
-    },
-    {
-      "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
-      "liveSlug": "reolwodenpatou-acoustic-2021",
-      "title": "Reol「れをるをでんぱとう」アコースティック生配信",
-      "date": "2021-02-28",
-      "sharedCount": 1,
-      "score": 0.167,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36"
       ]
@@ -5034,7 +5202,18 @@
       ]
     }
   ],
-  "019e8284-81fd-70ec-b1ce-109ea8bc6939": [
+  "01a24731-7eb5-7a6b-a50d-d432d8b06d43": [
+    {
+      "liveUuid": "019e8284-81fd-70ec-b1ce-109ea8bc6939",
+      "liveSlug": "aniplex-20th-anniversary-event-thanx",
+      "title": "ANIPLEX 20th Anniversary Event -THANX-",
+      "date": "2024-01-07",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-ba7d-7c73-a3f2-34f7120314c8"
+      ]
+    },
     {
       "liveUuid": "01a1afd0-12e0-7914-ad96-9c2725a2f1ec",
       "liveSlug": "presents-animax-musix-2026-supported-by-lemino",
@@ -5078,14 +5257,60 @@
       "sharedSongUuids": [
         "019e8282-ba7d-7c73-a3f2-34f7120314c8"
       ]
+    }
+  ],
+  "019e8284-81fd-70ec-b1ce-109ea8bc6939": [
+    {
+      "liveUuid": "01a24731-7eb5-7a6b-a50d-d432d8b06d43",
+      "liveSlug": "the-first-take-354",
+      "title": "THE FIRST TAKE 第354回（Reol）",
+      "date": "2023-08-30",
+      "sharedCount": 1,
+      "score": 1,
+      "sharedSongUuids": [
+        "019e8282-ba7d-7c73-a3f2-34f7120314c8"
+      ]
     },
     {
-      "liveUuid": "019e8284-8058-7ca9-9450-058b657d4a33",
-      "liveSlug": "mirrorball-parade-vol3",
-      "title": "MIRRORBALL PARADE vol.3",
-      "date": "2023-09-10",
+      "liveUuid": "01a1afd0-12e0-7914-ad96-9c2725a2f1ec",
+      "liveSlug": "presents-animax-musix-2026-supported-by-lemino",
+      "title": "東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino",
+      "date": "2026-11-20",
       "sharedCount": 1,
-      "score": 0.1,
+      "score": 0.167,
+      "sharedSongUuids": [
+        "019e8282-ba7d-7c73-a3f2-34f7120314c8"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-7fed-78ad-ad9d-20795e2f7383",
+      "liveSlug": "summer-sonic-2023",
+      "title": "SUMMER SONIC 2023",
+      "date": "2023-08-19",
+      "sharedCount": 1,
+      "score": 0.143,
+      "sharedSongUuids": [
+        "019e8282-ba7d-7c73-a3f2-34f7120314c8"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-8332-795c-8108-36792fad7e31",
+      "liveSlug": "in-2024",
+      "title": "超音楽祭 in ニコニコ超会議2024",
+      "date": "2024-04-27",
+      "sharedCount": 1,
+      "score": 0.125,
+      "sharedSongUuids": [
+        "019e8282-ba7d-7c73-a3f2-34f7120314c8"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-7e7f-7b86-95f0-fe75d00dbf0a",
+      "liveSlug": "osaka-gigantic-music-festival-2023",
+      "title": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
+      "date": "2023-07-22",
+      "sharedCount": 1,
+      "score": 0.111,
       "sharedSongUuids": [
         "019e8282-ba7d-7c73-a3f2-34f7120314c8"
       ]

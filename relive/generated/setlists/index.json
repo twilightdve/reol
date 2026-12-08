@@ -1708,6 +1708,23 @@
       }
     },
     {
+      "setlistId": "live_item_01a24731-7eb9-71da-b240-49b51a276e57",
+      "liveUuid": "01a24731-7eb5-7a6b-a50d-d432d8b06d43",
+      "liveItemUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "title": "THE FIRST TAKE 第354回（Reol）",
+      "date": "2023-08-30",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
       "setlistId": "live_item_019e8284-c84c-7b17-b592-fc88201ab426",
       "liveUuid": "019e8284-7fed-78ad-ad9d-20795e2f7383",
       "liveItemUuid": "019e8284-c84c-7b17-b592-fc88201ab426",
@@ -1719,6 +1736,23 @@
       "songCount": 7,
       "playablePolicySummary": {
         "required": 7,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a24731-7ead-7c90-8e59-209834b5e50a",
+      "liveUuid": "01a24731-7ea9-7d10-9a21-88bc2064163a",
+      "liveItemUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "title": "THE FIRST TAKE 第351回（Reol）",
+      "date": "2023-08-18",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
         "special": 0,
         "medley": 0,
         "cover": 0,
@@ -2309,6 +2343,42 @@
         "special": 0,
         "medley": 0,
         "cover": 3,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a24731-7ea1-7b0e-a318-9655738c6b6e",
+      "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+      "liveItemUuid": "01a24731-7ea1-7b0e-a318-9655738c6b6e",
+      "title": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+      "date": "2021-01-01",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a24731-7e95-7aa6-be84-d736281999cc",
+      "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+      "liveItemUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
+      "title": "第4回 ももいろ歌合戦～ニッポンの底力～ 白組",
+      "date": "2020-12-31",
+      "venueName": "グランドプリンスホテル新高輪 飛天",
+      "venueId": "venue_グランドプリンスホテル新高輪_飛天",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
         "se": 0,
         "unknown": 0
       }

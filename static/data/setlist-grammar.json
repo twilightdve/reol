@@ -291,30 +291,6 @@
       ]
     },
     {
-      "from": "切っ先(Edge)",
-      "to": "SCORPION",
-      "count": 3,
-      "total": 17,
-      "rate": 0.17647058823529413,
-      "sources": [
-        {
-          "liveTitle": "超音楽祭 in ニコニコ超会議2024",
-          "liveSlug": "in-2024",
-          "date": "2024-04-27"
-        },
-        {
-          "liveTitle": "XIHU MUSIC FESTIVAL",
-          "liveSlug": "xihu-music-festival",
-          "date": "2024-11-02"
-        },
-        {
-          "liveTitle": "WONDERLIVET2024",
-          "liveSlug": "wonderlivet2024",
-          "date": "2024-11-10"
-        }
-      ]
-    },
-    {
       "from": "煽げや尊し(Agitate)",
       "to": "No title",
       "count": 4,
@@ -369,6 +345,30 @@
           "liveTitle": "Anime Boston",
           "liveSlug": "anime-boston",
           "date": "2025-05-23-2025-05-25"
+        }
+      ]
+    },
+    {
+      "from": "切っ先(Edge)",
+      "to": "SCORPION",
+      "count": 3,
+      "total": 18,
+      "rate": 0.16666666666666666,
+      "sources": [
+        {
+          "liveTitle": "超音楽祭 in ニコニコ超会議2024",
+          "liveSlug": "in-2024",
+          "date": "2024-04-27"
+        },
+        {
+          "liveTitle": "XIHU MUSIC FESTIVAL",
+          "liveSlug": "xihu-music-festival",
+          "date": "2024-11-02"
+        },
+        {
+          "liveTitle": "WONDERLIVET2024",
+          "liveSlug": "wonderlivet2024",
+          "date": "2024-11-10"
         }
       ]
     },
@@ -448,8 +448,8 @@
       "from": "第六感",
       "to": "煽げや尊し(Agitate)",
       "count": 3,
-      "total": 44,
-      "rate": 0.06818181818181818,
+      "total": 47,
+      "rate": 0.06382978723404255,
       "sources": [
         {
           "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
@@ -472,8 +472,8 @@
       "from": "第六感",
       "to": "No title",
       "count": 3,
-      "total": 44,
-      "rate": 0.06818181818181818,
+      "total": 47,
+      "rate": 0.06382978723404255,
       "sources": [
         {
           "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
@@ -496,7 +496,7 @@
   "topOpeners": [
     {
       "name": "第六感",
-      "count": 7,
+      "count": 10,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -532,6 +532,21 @@
           "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
           "liveSlug": "reolwodenpatou-acoustic-2021",
           "date": "2021-02-28"
+        },
+        {
+          "liveTitle": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+          "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+          "date": "2021-01-01"
+        },
+        {
+          "liveTitle": "第4回 ももいろ歌合戦～ニッポンの底力～",
+          "liveSlug": "momoiro-utagassen-4",
+          "date": "2020-12-31"
+        },
+        {
+          "liveTitle": "THE FIRST TAKE 第351回（Reol）",
+          "liveSlug": "the-first-take-351",
+          "date": "2023-08-18"
         }
       ]
     },
@@ -656,6 +671,27 @@
       ]
     },
     {
+      "name": "切っ先(Edge)",
+      "count": 3,
+      "sources": [
+        {
+          "liveTitle": "ANIPLEX 20th Anniversary Event -THANX-",
+          "liveSlug": "aniplex-20th-anniversary-event-thanx",
+          "date": "2024-01-07"
+        },
+        {
+          "liveTitle": "東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino",
+          "liveSlug": "presents-animax-musix-2026-supported-by-lemino",
+          "date": "2026-11-20"
+        },
+        {
+          "liveTitle": "THE FIRST TAKE 第354回（Reol）",
+          "liveSlug": "the-first-take-354",
+          "date": "2023-08-30"
+        }
+      ]
+    },
+    {
       "name": "極彩色",
       "count": 3,
       "sources": [
@@ -707,28 +743,12 @@
           "date": "2019-12-29"
         }
       ]
-    },
-    {
-      "name": "宵々古今",
-      "count": 2,
-      "sources": [
-        {
-          "liveTitle": "REOL LAST LIVE「終楽章」",
-          "liveSlug": "reol-last-live",
-          "date": "2017-10-20"
-        },
-        {
-          "liveTitle": "ROCK IN JAPAN FESTIVAL 2019 BUZZ STAGE",
-          "liveSlug": "rock-in-japan-festival-2019-buzz-stage",
-          "date": "2019-08-03"
-        }
-      ]
     }
   ],
   "topClosers": [
     {
       "name": "第六感",
-      "count": 18,
+      "count": 21,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -819,6 +839,21 @@
           "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2026-",
           "liveSlug": "osaka-gigantic-music-festival-2026",
           "date": "2026-08-01"
+        },
+        {
+          "liveTitle": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+          "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+          "date": "2021-01-01"
+        },
+        {
+          "liveTitle": "第4回 ももいろ歌合戦～ニッポンの底力～",
+          "liveSlug": "momoiro-utagassen-4",
+          "date": "2020-12-31"
+        },
+        {
+          "liveTitle": "THE FIRST TAKE 第351回（Reol）",
+          "liveSlug": "the-first-take-351",
+          "date": "2023-08-18"
         }
       ]
     },
@@ -886,6 +921,27 @@
           "liveTitle": "須田景凪 presents \"MINGLE -三面鏡-“",
           "liveSlug": "presents-mingle",
           "date": "2025-07-26"
+        }
+      ]
+    },
+    {
+      "name": "切っ先(Edge)",
+      "count": 3,
+      "sources": [
+        {
+          "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
+          "liveSlug": "osaka-gigantic-music-festival-2023",
+          "date": "2023-07-22"
+        },
+        {
+          "liveTitle": "ANIPLEX 20th Anniversary Event -THANX-",
+          "liveSlug": "aniplex-20th-anniversary-event-thanx",
+          "date": "2024-01-07"
+        },
+        {
+          "liveTitle": "THE FIRST TAKE 第354回（Reol）",
+          "liveSlug": "the-first-take-354",
+          "date": "2023-08-30"
         }
       ]
     },
@@ -960,22 +1016,6 @@
           "liveTitle": "COUNTDOWN JAPAN 23/24",
           "liveSlug": "countdown-japan-2324",
           "date": "2023-12-29"
-        }
-      ]
-    },
-    {
-      "name": "切っ先(Edge)",
-      "count": 2,
-      "sources": [
-        {
-          "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
-          "liveSlug": "osaka-gigantic-music-festival-2023",
-          "date": "2023-07-22"
-        },
-        {
-          "liveTitle": "ANIPLEX 20th Anniversary Event -THANX-",
-          "liveSlug": "aniplex-20th-anniversary-event-thanx",
-          "date": "2024-01-07"
         }
       ]
     },
@@ -1111,19 +1151,24 @@
     {
       "year": "2020",
       "topSong": "第六感",
-      "count": 1,
+      "count": 2,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
           "liveSlug": "youtube-fanfest-japan-2020",
           "date": "2020-10-11"
+        },
+        {
+          "liveTitle": "第4回 ももいろ歌合戦～ニッポンの底力～",
+          "liveSlug": "momoiro-utagassen-4",
+          "date": "2020-12-31"
         }
       ]
     },
     {
       "year": "2021",
       "topSong": "第六感",
-      "count": 2,
+      "count": 3,
       "sources": [
         {
           "liveTitle": "ヒプノシスマイク -Division Rap Battle- 7th LIVE\"SUMMIT OF DIVISIONS\"",
@@ -1134,6 +1179,11 @@
           "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
           "liveSlug": "reolwodenpatou-acoustic-2021",
           "date": "2021-02-28"
+        },
+        {
+          "liveTitle": "CDTVライブ！ライブ！年越しスペシャル2020→2021",
+          "liveSlug": "cdtv-live-live-toshikoshi-2020-2021",
+          "date": "2021-01-01"
         }
       ]
     },
@@ -1589,7 +1639,7 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 99,
+      "totalPlays": 102,
       "firstPlayedDate": "2020-08-16",
       "lastPlayedDate": "2026-11-20",
       "coverageRate": 1
@@ -1769,7 +1819,7 @@
       "releaseDate": "2023-07-07",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 36,
+      "totalPlays": 37,
       "firstPlayedDate": "2023-07-22",
       "lastPlayedDate": "2026-11-20",
       "coverageRate": 1

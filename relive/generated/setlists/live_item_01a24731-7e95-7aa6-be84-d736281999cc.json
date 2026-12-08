@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a24731-7e95-7aa6-be84-d736281999cc",
+  "tourName": "第4回 ももいろ歌合戦～ニッポンの底力～",
+  "liveTitle": "第4回 ももいろ歌合戦～ニッポンの底力～ 白組",
+  "date": "2020-12-31",
+  "venueName": "グランドプリンスホテル新高輪 飛天",
+  "venueId": "venue_グランドプリンスホテル新高輪_飛天",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+    "liveItemUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
+    "sourceId": "live_item_01a24731-7e95-7aa6-be84-d736281999cc"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a24731-7e95-7aa6-be84-d736281999cc_entry_01a24731-7e98-7cbf-b86b-11a966e02365",
+      "order": 1,
+      "rawTitle": "第六感",
+      "displayTitle": "第六感",
+      "normalizedTitle": "第六感",
+      "policy": "required",
+      "trackId": "song_019e8282-b248-7b59-943b-c6976419cc36",
+      "aliases": [],
+      "expectedDurationSec": 191.9,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

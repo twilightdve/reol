@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a24731-7eb9-71da-b240-49b51a276e57",
+  "tourName": "THE FIRST TAKE 第354回（Reol）",
+  "liveTitle": "THE FIRST TAKE 第354回（Reol）",
+  "date": "2023-08-30",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a24731-7eb5-7a6b-a50d-d432d8b06d43",
+    "liveItemUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+    "sourceId": "live_item_01a24731-7eb9-71da-b240-49b51a276e57"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a24731-7eb9-71da-b240-49b51a276e57_entry_01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "order": 1,
+      "rawTitle": "切っ先(Edge)",
+      "displayTitle": "切っ先(Edge)",
+      "normalizedTitle": "切っ先edge",
+      "policy": "required",
+      "trackId": "song_019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "aliases": [
+        "切っ先"
+      ],
+      "expectedDurationSec": 210.1,
+      "afterglowTailSec": 16,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}
