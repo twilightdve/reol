@@ -1470,7 +1470,9 @@
       "schemaVersion": 1,
       "venueId": "venue_ビルボ_ドライブ大阪",
       "name": "ビルボードライブ大阪",
-      "aliases": [],
+      "aliases": [
+        "ビルボードライブ大阪"
+      ],
       "type": "unknown",
       "typeGuessReason": [
         "no_type_keyword"
@@ -1484,7 +1486,32 @@
         "01a1d88f-bca9-7a48-8cf9-c518ed593bdb"
       ],
       "sourceSetlistIds": [
-        "live_item_01a1d88f-c165-7c78-bc29-d098fa8f90d0"
+        "live_item_01a1d88f-c165-7c78-bc29-d098fa8f90d0",
+        "live_item_01a254c3-a0a8-72b1-8bcc-a6a637de8087"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "venueId": "venue_ビルボ_ドライブ東京",
+      "name": "ビルボードライブ東京",
+      "aliases": [
+        "ビルボードライブ東京"
+      ],
+      "type": "unknown",
+      "typeGuessReason": [
+        "no_type_keyword"
+      ],
+      "siteUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789",
+      "address": "〒107-0052 東京都港区赤坂９丁目７−４ 東京ミッドタウン ガーデンテラス 4F",
+      "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.4438593163945!2d139.7312142!3d35.6660714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b78c37b2eeb%3A0xe34fcbb1f5548355!2sBillboard%20Live%20TOKYO!5e0!3m2!1sja!2sjp!4v1794479169488!5m2!1sja!2sjp",
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a1d88f-bca9-7a48-8cf9-c518ed593bdb"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a254c3-a0e5-7d27-85b3-f477cc28f3b3",
+        "live_item_01a254c3-a123-7a77-8c25-317fdf145b4b"
       ]
     },
     {

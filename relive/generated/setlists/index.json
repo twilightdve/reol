@@ -25,6 +25,63 @@
       }
     },
     {
+      "setlistId": "live_item_01a254c3-a123-7a77-8c25-317fdf145b4b",
+      "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "liveItemUuid": "01a254c3-a123-7a77-8c25-317fdf145b4b",
+      "title": "Reol Installation Concert 2027 「音沙汰」 東京 2nd",
+      "date": "2027-01-25",
+      "venueName": "ビルボードライブ東京",
+      "venueId": "venue_ビルボ_ドライブ東京",
+      "type": "oneman",
+      "songCount": 0,
+      "playablePolicySummary": {
+        "required": 0,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a254c3-a0e5-7d27-85b3-f477cc28f3b3",
+      "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "liveItemUuid": "01a254c3-a0e5-7d27-85b3-f477cc28f3b3",
+      "title": "Reol Installation Concert 2027 「音沙汰」 東京 1st",
+      "date": "2027-01-25",
+      "venueName": "ビルボードライブ東京",
+      "venueId": "venue_ビルボ_ドライブ東京",
+      "type": "oneman",
+      "songCount": 0,
+      "playablePolicySummary": {
+        "required": 0,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a254c3-a0a8-72b1-8bcc-a6a637de8087",
+      "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "liveItemUuid": "01a254c3-a0a8-72b1-8bcc-a6a637de8087",
+      "title": "Reol Installation Concert 2027 「音沙汰」 大阪 2nd",
+      "date": "2027-01-20",
+      "venueName": "ビルボードライブ大阪",
+      "venueId": "venue_ビルボ_ドライブ大阪",
+      "type": "oneman",
+      "songCount": 0,
+      "playablePolicySummary": {
+        "required": 0,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
       "setlistId": "live_item_01a1d88f-c165-7c78-bc29-d098fa8f90d0",
       "liveUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
       "liveItemUuid": "01a1d88f-c165-7c78-bc29-d098fa8f90d0",
