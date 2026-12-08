@@ -72,10 +72,11 @@ const LanguageSwitcher: React.FC<{ pathname: string }> = ({ pathname }) => {
 };
 
 // READING(読みもの)は日本語のページだけ(記事が日本語だけのため。plan/59)
+// 並びは下部タブ(types/common.ts の ROUTE_NAMES)と揃える
 const NAV_ITEMS = [
-  { label: "READING", to: "/articles/", jaOnly: true },
-  { label: "DISCOGRAPHY", to: "/discography/" },
   { label: "LIVE", to: "/live/" },
+  { label: "DISCOGRAPHY", to: "/discography/" },
+  { label: "READING", to: "/articles/", jaOnly: true },
   { label: "PLACE", to: "/place/" },
 ];
 
