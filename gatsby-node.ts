@@ -2793,6 +2793,30 @@ export const createPages: GatsbyNode["createPages"] = async ({
       }
     });
     console.log(`[live] generated ${liveItemPageCount} live item pages, ${liveTourPageCount} tour pages`);
+
+    // シートでスラッグを変えた公演の旧URLに転送ページを置く(曲ページの転送と同じ作り)。
+    // 転送先は公演の UUID で引くので、スラッグをもう一度変えても今のページへ向く。
+    // 旧スラッグを別の公演が使っている時は作らない(実在する公演ページを潰さない)。
+    const LIVE_ITEM_SLUG_REDIRECTS: Record<string, string> = {
+      "585982729ed6": "01a1d88f-c086-7348-a8e9-a74853e5c609", // 音沙汰 神奈川 1st
+      "285067fc5855": "01a1d88f-c0f5-7db2-9711-285067fc5855", // 音沙汰 神奈川 2nd(以前は大阪)
+      d098fa8f90d0: "01a1d88f-c165-7c78-bc29-d098fa8f90d0", // 音沙汰 大阪 1st(以前は東京)
+      "585982729ed6-2": "01a1afd0-172a-71ea-bc0d-585982729ed6", // MIKIROCK PARTY
+    };
+    const liveItemSlugByUuid = new Map(
+      liveInfos.flatMap((live) => live.items.map((item) => [item.liveItemUuid, item.slug] as const))
+    );
+    const liveItemSlugs = new Set(liveItemSlugByUuid.values());
+    const liveRedirectTemplate = path.resolve("./src/templates/redirect.tsx");
+    for (const [from, uuid] of Object.entries(LIVE_ITEM_SLUG_REDIRECTS)) {
+      const to = liveItemSlugByUuid.get(uuid);
+      if (!to || to === from || liveItemSlugs.has(from)) continue;
+      createPageWithLocales({
+        path: `/live/${from}/`,
+        component: liveRedirectTemplate,
+        context: { to: `/live/${to}/`, noindex: true },
+      });
+    }
     // 公演ごとのOGP画像(plan/27 ステップ5)。public にだけ書き出す(リポジトリには置かない)
     const liveOg = await generatePageOgImages(liveOgInputs);
     console.log(
