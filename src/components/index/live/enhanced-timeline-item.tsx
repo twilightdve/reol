@@ -25,6 +25,7 @@ import ReportLinks from "./ReportLinks";
 import { splitOfficial } from "../../../utils/officialSite";
 import { useTheme } from "../../../hooks/useTheme";
 import { tourTitleColor, isOngoing, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
+import { tourDates } from "../../../utils/tourSetlists";
 
 type Props = {
   live: LiveInfo;
@@ -363,7 +364,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   // 開催中ツアー判定: 既に開始済み（過去/当日に公演あり）かつ未完了（今日以降にも公演あり）の場合のみ
   // ネタバレ警告対象とする。すべての公演が未来日のみのツアーはネタバレ要素が無いので対象外。
   const isOngoingTour = React.useMemo(
-    () => isOngoing([live.date, ...(live.items ?? []).map((it) => it.date)]),
+    () => isOngoing(tourDates(live)),
     [live.date, live.items]
   );
 
