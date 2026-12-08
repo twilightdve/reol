@@ -384,7 +384,26 @@
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
         "setList": [],
-        "posts": []
+        "posts": [
+          {
+            "liveItemPostUuid": "01a25484-90f3-7115-ad9d-585453d1045c",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemPostId": "2129582771773304952",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ついにバルセロナで初めてのライヴです<br>楽しもうね❤️‍🔥❤️‍🔥❤️‍🔥<br><br>¡Por fin, nuestro primer concierto en directo en Barcelona! ¡Va a ser una experiencia increíble! <a href=\"https://t.co/fABXhCaCYg\">pic.twitter.com/fABXhCaCYg</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/2129582771773304952?ref_src=twsrc%5Etfw\">December 6, 2026</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a25484-90f4-775b-bfe1-f1fe4d409a79",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemPostId": "2129625667046445255",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"es\" dir=\"ltr\">Así sonó Reol en el Gran Escenario del 32 Manga Barcelona: la cantante japonesa puso a saltar a toda la Fira. ¿Estuviste en el concierto? <a href=\"https://x.com/MANGAbcn?ref_src=twsrc%5Etfw\">@MANGAbcn</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/MangaBarcelona?src=hash&amp;ref_src=twsrc%5Etfw\">#MangaBarcelona</a> <a href=\"https://t.co/gKFPfokUPO\">pic.twitter.com/gKFPfokUPO</a></p>&mdash; Akihabara Station 秋葉 (@akibastation_es) <a href=\"https://x.com/akibastation_es/status/2129625667046445255?ref_src=twsrc%5Etfw\">December 6, 2026</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a25484-90f5-71c3-a0c6-63571d15ae59",
+            "liveItemUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+            "liveItemPostId": "2129663335436079328",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"es\" dir=\"ltr\"><a href=\"https://x.com/hashtag/MangaBarcelona?src=hash&amp;ref_src=twsrc%5Etfw\">#MangaBarcelona</a> <br>nos vemos mañana🙏 <a href=\"https://t.co/GwNqook3nM\">pic.twitter.com/GwNqook3nM</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/2129663335436079328?ref_src=twsrc%5Etfw\">December 6, 2026</a></blockquote>\n\n"
+          }
+        ]
       },
       {
         "liveItemUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
@@ -22248,6 +22267,12 @@
             "liveItemUuid": "019e8284-c1e0-770a-a065-f7898b03c036",
             "liveItemPostId": "1622193583637020674",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://twitter.com/hashtag/%E6%96%B0%E5%BC%8F%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#新式浪漫</a> 仙台上映🎞<br><br>今夜わたしと逢うてくれたすべての皆様ありがとう！出逢いと別れを繰り返しながら、そして何度もまた出逢い続けたいなとおもった夜でした　次の演目でも待ってるよ、ずっとステージにいます　また会いましょう<a href=\"https://twitter.com/hashtag/Reol%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol浪漫</a> <a href=\"https://t.co/BvUUdoSenx\">pic.twitter.com/BvUUdoSenx</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1622193583637020674?ref_src=twsrc%5Etfw\">February 5, 2023</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a25484-9106-70b1-b417-21c578e660b1",
+            "liveItemUuid": "019e8284-c1e0-770a-a065-f7898b03c036",
+            "liveItemPostId": "1603917900284305414",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】<br>初シングル「COLORED DISC」引っ提げ全国ツアー開催<br><br>23年2月5日(日)仙台PIT公演プレオーダー受付中！<br><br>ツアー特設サイトもチエック↓<a href=\"https://t.co/EHOVjiTb0q\">https://t.co/EHOVjiTb0q</a></p>&mdash; イープラス［ライブ］ (@eplus_live) <a href=\"https://x.com/eplus_live/status/1603917900284305414?ref_src=twsrc%5Etfw\">December 17, 2022</a></blockquote>\n\n"
           }
         ]
       },
