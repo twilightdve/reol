@@ -21,6 +21,7 @@ venue_modernsky_lab,Modernsky Lab,live_house,,,,needs_web_verification,,,,"中�
 venue_musinsa_garage,musinsa garage,live_house,,,,needs_web_verification,,,https://www.musinsagarage.com/,"３２ Jandari-ro, Mapo-gu, Seoul, 韓国",019e8284-825f-70e6-a02e-a13ba8fa9c23
 venue_nagano_club_junk_box,NAGANO CLUB JUNK BOX,live_house,,,,needs_web_verification,,,http://www.junkbox.co.jp/nagano/sp/info.html,長野県長野市南石堂町1423,019e8284-9148-7f4e-b33a-0a731e8b057e
 venue_nubond_live_house,NUBOND LIVE HOUSE,live_house,,,,needs_web_verification,,,,,019e8284-825f-70e6-a02e-a13ba8fa9c23
+venue_paradise_city,PARADISE CITY,unknown,,,,needs_web_verification,,,,,01a256e3-2256-7a02-ae21-86be04e902b0
 venue_portal,PORTAL,unknown,,,,needs_web_verification,,,,,019e8284-88b1-79fe-846b-112b2ad73457
 venue_reny_limited,ReNY limited,live_house,,,,needs_web_verification,,,https://ruido.org/nagoya_reny/,〒460-0008 愛知県名古屋市中区栄３丁目１５−２０ B1・B2 エンゼルビル,019e8284-7266-7fd4-94bb-b58bf6cef96b|019e8284-7468-7f47-be00-07706aa1fbb7
 venue_seattle_convention_center,Seattle Convention Center,exhibition,,,,needs_web_verification,,,https://seattleconventioncenter.com/,"705 Pike St, Seattle, WA 98101 アメリカ合衆国",019e8284-8d78-79c0-9801-bcfa308eca6c
@@ -35,6 +36,7 @@ venue_yes24_wanderloch_hall,YES24 WANDERLOCH HALL,hall,,,,needs_web_verification
 venue_yogibo_meta_valley,Yogibo META VALLEY,live_house,,,,needs_web_verification,,,https://selebro.co.jp/metavalley/,〒556-0011 大阪府大阪市浪速区難波中２丁目１１−１,019e8284-8605-7b52-a298-29ba6fe3856d
 venue_yokohama_bayhall,YOKOHAMA BayHall,hall,,,,needs_web_verification,,,https://bayhall.jp/access/,神奈川県横浜市神奈川区金港町1-10,019e8284-9148-7f4e-b33a-0a731e8b057e
 venue_youtube_live,YouTube Live,virtual,,,,needs_web_verification,,,,,01a2429a-9674-758c-92d4-a5426aae04c0
+venue_youtube_space_tokyo,YouTube Space Tokyo,virtual,,,,needs_web_verification,,,,,01a256e3-2243-7a1b-ae6a-22c881dcbecb
 venue_zepp_divercity_tokyo,Zepp DiverCity (TOKYO),live_house,2473,standing,1102,verified,2026-05-17,https://www.zepp.co.jp/hall/divercity/,https://www.zepp.co.jp/hall/divercity/,〒135-0064 東京都江東区青海1-1-10 ダイバーシティ東京プラザ,019e8284-88b1-79fe-846b-112b2ad73457
 venue_zepp_divercity,Zepp DiverCity (TOKYO),live_house,2473,standing,1102,verified,2026-05-17,https://www.zepp.co.jp/hall/divercity/,https://www.zepp.co.jp/hall/divercity/,〒135-0064 東京都江東区青海1-1-10 ダイバーシティ東京プラザ,019e8284-81fd-70ec-b1ce-109ea8bc6939
 venue_zepp_fukuoka,Zepp Fukuoka,live_house,1526,standing,669,verified,2026-05-17,https://www.zepp.co.jp/hall/fukuoka/,https://www.zepp.co.jp/hall/fukuoka/,〒810-8639 福岡県福岡市中央区地行浜2-2-1,019e8284-79b9-797b-b7ab-5f3f80d0db18|019e8284-7c76-7696-a0b5-ce0f4f776156|019e8284-8137-72c8-a205-53a93aee8b1c
@@ -47,6 +49,7 @@ venue_zepp_shinjuku_tokyo,Zepp Shinjuku (TOKYO),live_house,,,,needs_web_verifica
 venue_zepp_tokyo,Zepp Tokyo,live_house,,,,needs_web_verification,,,https://www.zepp.co.jp/hall/tokyo/,〒135-0064 東京都江東区青海１丁目３−１１,019e8284-7017-73c9-b0e6-5b6e10dc165d|019e8284-7266-7fd4-94bb-b58bf6cef96b
 venue_オリックス劇場,オリックス劇場,hall,2400,seated,,verified,2026-05-17,https://www.orixtheater.jp/information/guide/,https://www.orixtheater.jp/,〒550-0013 大阪府大阪市西区新町1丁目14番15号,019e8284-9148-7f4e-b33a-0a731e8b057e
 venue_グランドプリンスホテル新高輪_飛天,グランドプリンスホテル新高輪 飛天,unknown,,,,needs_web_verification,,,,,01a24731-7e91-7b91-99a4-46badd00e214
+venue_タワ_レコ_ド新宿店7fイベントスペ_ス,タワーレコード新宿店7Fイベントスペース,unknown,,,,needs_web_verification,,,,,01a256e3-224c-79bb-b9af-41772a27425e
 venue_ト_クネットホ_ル仙台,トークネットホール仙台,hall,,,,needs_web_verification,,,https://sendai.pia-pit.jp/access/index.html,宮城県仙台市青葉区中央2-7-11,019e8284-9148-7f4e-b33a-0a731e8b057e
 venue_なんばhatch,なんばHatch,live_house,1931,max,,verified,2026-05-17,https://www.oud.co.jp/riverplace/about/namba-hatch.html,https://www.namba-hatch.com/,〒556-0017 大阪府大阪市浪速区湊町1丁目3-1,019e8284-7017-73c9-b0e6-5b6e10dc165d|019e8284-71f9-7490-a34f-5c74c54bd7a9|019e8284-7266-7fd4-94bb-b58bf6cef96b|019e8284-769c-725d-b466-ae659843b954|019e8284-8598-78a5-b9d6-073d38283314
 venue_ぴあアリ_ナmm,ぴあアリーナMM,arena,12141,standing,10057,verified,2026-05-17,https://pia-arena-mm.jp/assets/images/facility_summary.pdf,https://pia-arena-mm.jp/,〒220-0012 神奈川県横浜市西区みなとみらい3-2-2,019e8284-7951-7809-92bc-6a9fadc897fb
@@ -87,6 +90,7 @@ venue_新潟lots,新潟LOTS,live_house,,,,needs_web_verification,,,https://www.f
 venue_新潟テルサ,新潟テルサ,hall,,,,needs_web_verification,,,https://www.n-terrsa.jp/,〒950-1141 新潟県新潟市中央区鐘木１８５−１８,019e8284-8058-7ca9-9450-058b657d4a33
 venue_新宿reny,新宿ReNY,live_house,,,,needs_web_verification,,,http://ruido.org/reny/index.html,〒160-0023 東京都新宿区西新宿６丁目５−１ アイランドホール ２F,019e8284-6da9-7a15-94df-245b2aa9df62
 venue_新北市_新北大都会公園,新北市・新北大都会公園,outdoor_festival,,,,needs_web_verification,,,https://www.ototix.com/events/Bandstival2025/Bandstival2025-live,"Section 1, Shuiyang Rd, Sanchong District, New Taipei City, 台湾 241",019e8284-9071-7d43-8734-eed95e90a1bc
+venue_新北大都會公園,新北大都會公園,outdoor_festival,,,,needs_web_verification,,,,,01a256e3-2264-7a04-9c9d-edf686d634cb
 venue_新木場スタジオコ_スト,新木場スタジオコースト,live_house,,,,needs_web_verification,,,http://www.studio-coast.com/,〒136-0082 東京都江東区新木場２丁目２−１０,019e8284-7468-7f47-be00-07706aa1fbb7
 venue_神戸harbor_studio,神戸Harbor Studio,live_house,600,max,,verified,2026-05-17,https://www.city.kobe.lg.jp/documents/63800/00_4_shisetsuichiran_20230828.pdf,https://harbor-studio.net/,〒650-0042 兵庫県神戸市中央区波止場町6-3 甲陽運輸内1F,019e8284-9148-7f4e-b33a-0a731e8b057e
 venue_神戸ハ_バ_スタジオ,神戸Harbor Studio,live_house,600,max,,verified,2026-05-17,https://www.city.kobe.lg.jp/documents/63800/00_4_shisetsuichiran_20230828.pdf,https://harbor-studio.net/,〒650-0042 兵庫県神戸市中央区波止場町6-3 甲陽運輸内1F,019e8284-8137-72c8-a205-53a93aee8b1c

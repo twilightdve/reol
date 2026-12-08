@@ -531,6 +531,27 @@
     },
     {
       "schemaVersion": 1,
+      "venueId": "venue_paradise_city",
+      "name": "PARADISE CITY",
+      "aliases": [],
+      "type": "unknown",
+      "typeGuessReason": [
+        "no_type_keyword"
+      ],
+      "siteUrl": null,
+      "address": null,
+      "googleMapsUrl": null,
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a256e3-2256-7a02-ae21-86be04e902b0"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a256e3-2257-7a29-b214-84766590475b"
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "venueId": "venue_portal",
       "name": "PORTAL",
       "aliases": [],
@@ -852,6 +873,27 @@
       ],
       "sourceSetlistIds": [
         "live_item_01a2429a-9675-7063-9c56-2bb93862f81b"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "venueId": "venue_youtube_space_tokyo",
+      "name": "YouTube Space Tokyo",
+      "aliases": [],
+      "type": "virtual",
+      "typeGuessReason": [
+        "virtual_keyword"
+      ],
+      "siteUrl": null,
+      "address": null,
+      "googleMapsUrl": null,
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a256e3-2243-7a1b-ae6a-22c881dcbecb"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a256e3-2244-7af9-86ab-076261f6409c"
       ]
     },
     {
@@ -1327,6 +1369,27 @@
       ],
       "sourceSetlistIds": [
         "live_item_01a24731-7e95-7aa6-be84-d736281999cc"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "venueId": "venue_タワ_レコ_ド新宿店7fイベントスペ_ス",
+      "name": "タワーレコード新宿店7Fイベントスペース",
+      "aliases": [],
+      "type": "unknown",
+      "typeGuessReason": [
+        "no_type_keyword"
+      ],
+      "siteUrl": null,
+      "address": null,
+      "googleMapsUrl": null,
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a256e3-224c-79bb-b9af-41772a27425e"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a256e3-224d-75b8-a1fe-aeae4fb0f94f"
       ]
     },
     {
@@ -2316,6 +2379,27 @@
       ],
       "sourceSetlistIds": [
         "live_item_019e8284-e654-7d1d-9a67-1a419c63a86e"
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "venueId": "venue_新北大都會公園",
+      "name": "新北大都會公園",
+      "aliases": [],
+      "type": "outdoor_festival",
+      "typeGuessReason": [
+        "outdoor_keyword"
+      ],
+      "siteUrl": null,
+      "address": null,
+      "googleMapsUrl": null,
+      "capacity": null,
+      "capacityStatus": "needs_web_verification",
+      "sourceLiveUuids": [
+        "01a256e3-2264-7a04-9c9d-edf686d634cb"
+      ],
+      "sourceSetlistIds": [
+        "live_item_01a256e3-2265-7c5a-a790-9a66780df02c"
       ]
     },
     {

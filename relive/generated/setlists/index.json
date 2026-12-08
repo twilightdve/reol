@@ -766,6 +766,25 @@
       }
     },
     {
+      "setlistId": "live_item_01a256e3-2265-7c5a-a790-9a66780df02c",
+      "liveUuid": "01a256e3-2264-7a04-9c9d-edf686d634cb",
+      "liveItemUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "title": "樂團祭 Bandstival 新世紀的決心 前夜祭",
+      "date": "2025-12-05",
+      "venueName": "新北大都會公園",
+      "venueId": "venue_新北大都會公園",
+      "type": "event",
+      "songCount": 2,
+      "playablePolicySummary": {
+        "required": 2,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
       "setlistId": "live_item_019e8284-e5f0-7f59-83aa-58e3ca28cc89",
       "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
       "liveItemUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
@@ -781,6 +800,25 @@
         "medley": 0,
         "cover": 1,
         "se": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a256e3-2257-7a29-b214-84766590475b",
+      "liveUuid": "01a256e3-2256-7a02-ae21-86be04e902b0",
+      "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "title": "SOUND PLANET FESTIVAL 2025",
+      "date": "2025-09-13",
+      "venueName": "PARADISE CITY",
+      "venueId": "venue_paradise_city",
+      "type": "event",
+      "songCount": 12,
+      "playablePolicySummary": {
+        "required": 12,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
         "unknown": 0
       }
     },
@@ -1434,6 +1472,23 @@
       "songCount": 20,
       "playablePolicySummary": {
         "required": 20,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a256e3-2254-7dfe-836f-f01e2d86e736",
+      "liveUuid": "01a256e3-2253-737e-967a-dd7f1532713d",
+      "liveItemUuid": "01a256e3-2254-7dfe-836f-f01e2d86e736",
+      "title": "2024 bilibili拜年紀",
+      "date": "2024-02-09",
+      "type": "event",
+      "songCount": 1,
+      "playablePolicySummary": {
+        "required": 1,
         "special": 0,
         "medley": 0,
         "cover": 0,
@@ -2676,6 +2731,44 @@
         "medley": 0,
         "cover": 0,
         "se": 1,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+      "liveUuid": "01a256e3-224c-79bb-b9af-41772a27425e",
+      "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+      "title": "Reol『金字塔』発売記念360°フロアライブ",
+      "date": "2020-01-29",
+      "venueName": "タワーレコード新宿店7Fイベントスペース",
+      "venueId": "venue_タワ_レコ_ド新宿店7fイベントスペ_ス",
+      "type": "event",
+      "songCount": 5,
+      "playablePolicySummary": {
+        "required": 5,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "setlistId": "live_item_01a256e3-2244-7af9-86ab-076261f6409c",
+      "liveUuid": "01a256e3-2243-7a1b-ae6a-22c881dcbecb",
+      "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+      "title": "Reol「金字塔 リリース記念ライヴ」from YouTube Space Tokyo",
+      "date": "2020-01-22",
+      "venueName": "YouTube Space Tokyo",
+      "venueId": "venue_youtube_space_tokyo",
+      "type": "oneman",
+      "songCount": 7,
+      "playablePolicySummary": {
+        "required": 7,
+        "special": 0,
+        "medley": 0,
+        "cover": 0,
+        "se": 0,
         "unknown": 0
       }
     },

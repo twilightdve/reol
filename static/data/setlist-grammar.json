@@ -25,35 +25,11 @@
       ]
     },
     {
-      "from": "サマーホラーパーティ",
-      "to": "綺羅綺羅(Glitter)",
-      "count": 3,
-      "total": 7,
-      "rate": 0.42857142857142855,
-      "sources": [
-        {
-          "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
-          "liveSlug": "osaka-gigantic-music-festival-2023",
-          "date": "2023-07-22"
-        },
-        {
-          "liveTitle": "Impactnation Japan Festival 2023",
-          "liveSlug": "impactnation-japan-festival-2023",
-          "date": "2023-07-30"
-        },
-        {
-          "liveTitle": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
-          "liveSlug": "umimoyasu-2024-wave",
-          "date": "2024-06-22"
-        }
-      ]
-    },
-    {
       "from": "十中八九",
       "to": "煩悩遊戯",
-      "count": 8,
-      "total": 20,
-      "rate": 0.4,
+      "count": 9,
+      "total": 21,
+      "rate": 0.42857142857142855,
       "sources": [
         {
           "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
@@ -94,6 +70,35 @@
           "liveTitle": "Reol Oneman Live in YOKOHAMA ARENA「無題」",
           "liveSlug": "reol-oneman-live-in-yokohama-arena",
           "date": "2025-11-09"
+        },
+        {
+          "liveTitle": "SOUND PLANET FESTIVAL 2025",
+          "liveSlug": "sound-planet-festival-2025",
+          "date": "2025-09-13"
+        }
+      ]
+    },
+    {
+      "from": "サマーホラーパーティ",
+      "to": "綺羅綺羅(Glitter)",
+      "count": 3,
+      "total": 8,
+      "rate": 0.375,
+      "sources": [
+        {
+          "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
+          "liveSlug": "osaka-gigantic-music-festival-2023",
+          "date": "2023-07-22"
+        },
+        {
+          "liveTitle": "Impactnation Japan Festival 2023",
+          "liveSlug": "impactnation-japan-festival-2023",
+          "date": "2023-07-30"
+        },
+        {
+          "liveTitle": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
+          "liveSlug": "umimoyasu-2024-wave",
+          "date": "2024-06-22"
         }
       ]
     },
@@ -190,11 +195,45 @@
       ]
     },
     {
+      "from": "劣等上等",
+      "to": "十中八九",
+      "count": 5,
+      "total": 21,
+      "rate": 0.23809523809523808,
+      "sources": [
+        {
+          "liveTitle": "SUMMER SONIC 2023",
+          "liveSlug": "summer-sonic-2023",
+          "date": "2023-08-19"
+        },
+        {
+          "liveTitle": "MIRRORBALL PARADE vol.3",
+          "liveSlug": "mirrorball-parade-vol3",
+          "date": "2023-09-10"
+        },
+        {
+          "liveTitle": "DEAD POP FESTiVAL 2025",
+          "liveSlug": "dead-pop-festival-2025",
+          "date": "2025-06-28"
+        },
+        {
+          "liveTitle": "Sammy presents NEW HORIZON FEST",
+          "liveSlug": "sammy-presents-new-horizon-fest",
+          "date": "2025-08-02"
+        },
+        {
+          "liveTitle": "SOUND PLANET FESTIVAL 2025",
+          "liveSlug": "sound-planet-festival-2025",
+          "date": "2025-09-13"
+        }
+      ]
+    },
+    {
       "from": "Boy",
       "to": "DDD",
       "count": 3,
-      "total": 13,
-      "rate": 0.23076923076923078,
+      "total": 14,
+      "rate": 0.21428571428571427,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
@@ -210,30 +249,6 @@
           "liveTitle": "Reol Oneman Live 'No title' in SHANGHAI",
           "liveSlug": "reol-oneman-live-no-title-in-shanghai",
           "date": "2025-08-17"
-        }
-      ]
-    },
-    {
-      "from": "サイサキ",
-      "to": "白夜(White Midnight)",
-      "count": 3,
-      "total": 14,
-      "rate": 0.21428571428571427,
-      "sources": [
-        {
-          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
-          "liveSlug": "reol-oneman-live-2022",
-          "date": "2022-04-27"
-        },
-        {
-          "liveTitle": "Simple Life Shanghai 上海簡単生活節",
-          "liveSlug": "simple-life-shanghai",
-          "date": "2023-10-05"
-        },
-        {
-          "liveTitle": "Reol Oneman Live 2025 カルチュア・カリキュラム",
-          "liveSlug": "reol-oneman-live-2025",
-          "date": "2025-01-19"
         }
       ]
     },
@@ -262,31 +277,26 @@
       ]
     },
     {
-      "from": "劣等上等",
-      "to": "十中八九",
-      "count": 4,
-      "total": 20,
-      "rate": 0.2,
+      "from": "サイサキ",
+      "to": "白夜(White Midnight)",
+      "count": 3,
+      "total": 16,
+      "rate": 0.1875,
       "sources": [
         {
-          "liveTitle": "SUMMER SONIC 2023",
-          "liveSlug": "summer-sonic-2023",
-          "date": "2023-08-19"
+          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
+          "liveSlug": "reol-oneman-live-2022",
+          "date": "2022-04-27"
         },
         {
-          "liveTitle": "MIRRORBALL PARADE vol.3",
-          "liveSlug": "mirrorball-parade-vol3",
-          "date": "2023-09-10"
+          "liveTitle": "Simple Life Shanghai 上海簡単生活節",
+          "liveSlug": "simple-life-shanghai",
+          "date": "2023-10-05"
         },
         {
-          "liveTitle": "DEAD POP FESTiVAL 2025",
-          "liveSlug": "dead-pop-festival-2025",
-          "date": "2025-06-28"
-        },
-        {
-          "liveTitle": "Sammy presents NEW HORIZON FEST",
-          "liveSlug": "sammy-presents-new-horizon-fest",
-          "date": "2025-08-02"
+          "liveTitle": "Reol Oneman Live 2025 カルチュア・カリキュラム",
+          "liveSlug": "reol-oneman-live-2025",
+          "date": "2025-01-19"
         }
       ]
     },
@@ -294,8 +304,8 @@
       "from": "煽げや尊し(Agitate)",
       "to": "No title",
       "count": 4,
-      "total": 23,
-      "rate": 0.17391304347826086,
+      "total": 24,
+      "rate": 0.16666666666666666,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live「No title」",
@@ -323,8 +333,8 @@
       "from": "煩悩遊戯",
       "to": "十中八九",
       "count": 4,
-      "total": 24,
-      "rate": 0.16666666666666666,
+      "total": 25,
+      "rate": 0.16,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live 2019「侵攻アップグレード」",
@@ -376,8 +386,8 @@
       "from": "劣等上等",
       "to": "サイサキ",
       "count": 3,
-      "total": 20,
-      "rate": 0.15,
+      "total": 21,
+      "rate": 0.14285714285714285,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live 2019「侵攻アップグレード」",
@@ -400,8 +410,8 @@
       "from": "煽げや尊し(Agitate)",
       "to": "第六感",
       "count": 3,
-      "total": 23,
-      "rate": 0.13043478260869565,
+      "total": 24,
+      "rate": 0.125,
       "sources": [
         {
           "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
@@ -424,8 +434,8 @@
       "from": "煩悩遊戯",
       "to": "切っ先(Edge)",
       "count": 3,
-      "total": 24,
-      "rate": 0.125,
+      "total": 25,
+      "rate": 0.12,
       "sources": [
         {
           "liveTitle": "MIRRORBALL PARADE vol.3",
@@ -448,8 +458,8 @@
       "from": "第六感",
       "to": "煽げや尊し(Agitate)",
       "count": 3,
-      "total": 48,
-      "rate": 0.0625,
+      "total": 50,
+      "rate": 0.06,
       "sources": [
         {
           "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
@@ -472,8 +482,8 @@
       "from": "第六感",
       "to": "No title",
       "count": 3,
-      "total": 48,
-      "rate": 0.0625,
+      "total": 50,
+      "rate": 0.06,
       "sources": [
         {
           "liveTitle": "Namba Culture Terminal 2024  -1st Anniversary-",
@@ -496,7 +506,7 @@
   "topOpeners": [
     {
       "name": "第六感",
-      "count": 10,
+      "count": 12,
       "sources": [
         {
           "liveTitle": "YouTube FanFest Japan 2020 オープニングパフォーマンス",
@@ -547,6 +557,16 @@
           "liveTitle": "THE FIRST TAKE 第351回（Reol）",
           "liveSlug": "the-first-take-351",
           "date": "2023-08-18"
+        },
+        {
+          "liveTitle": "樂團祭 Bandstival 新世紀的決心 前夜祭",
+          "liveSlug": "bandstival-eve-2025",
+          "date": "2025-12-05"
+        },
+        {
+          "liveTitle": "SOUND PLANET FESTIVAL 2025",
+          "liveSlug": "sound-planet-festival-2025",
+          "date": "2025-09-13"
         }
       ]
     },
@@ -864,7 +884,7 @@
     },
     {
       "name": "No title",
-      "count": 9,
+      "count": 10,
       "sources": [
         {
           "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
@@ -910,6 +930,37 @@
           "liveTitle": "Manga Barcelona 2026",
           "liveSlug": "manga-barcelona-2026",
           "date": "2026-12-06"
+        },
+        {
+          "liveTitle": "SOUND PLANET FESTIVAL 2025",
+          "liveSlug": "sound-planet-festival-2025",
+          "date": "2025-09-13"
+        }
+      ]
+    },
+    {
+      "name": "うつくしじごく (Utsukushi Jigoku)",
+      "count": 4,
+      "sources": [
+        {
+          "liveTitle": "Reol Oneman Live in YOKOHAMA ARENA「無題」",
+          "liveSlug": "reol-oneman-live-in-yokohama-arena",
+          "date": "2025-11-09"
+        },
+        {
+          "liveTitle": "樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心",
+          "liveSlug": "bandstival",
+          "date": "2025-12-06"
+        },
+        {
+          "liveTitle": "COUNTDOWN JAPAN 25/26",
+          "liveSlug": "countdown-japan-2526",
+          "date": "2025-12-28"
+        },
+        {
+          "liveTitle": "樂團祭 Bandstival 新世紀的決心 前夜祭",
+          "liveSlug": "bandstival-eve-2025",
+          "date": "2025-12-05"
         }
       ]
     },
@@ -977,27 +1028,6 @@
       ]
     },
     {
-      "name": "うつくしじごく (Utsukushi Jigoku)",
-      "count": 3,
-      "sources": [
-        {
-          "liveTitle": "Reol Oneman Live in YOKOHAMA ARENA「無題」",
-          "liveSlug": "reol-oneman-live-in-yokohama-arena",
-          "date": "2025-11-09"
-        },
-        {
-          "liveTitle": "樂團祭 𝗕𝗮𝗻𝗱𝘀𝘁𝗶𝘃𝗮𝗹 新世紀的決心",
-          "liveSlug": "bandstival",
-          "date": "2025-12-06"
-        },
-        {
-          "liveTitle": "COUNTDOWN JAPAN 25/26",
-          "liveSlug": "countdown-japan-2526",
-          "date": "2025-12-28"
-        }
-      ]
-    },
-    {
       "name": "ギガンティックO.T.N",
       "count": 2,
       "sources": [
@@ -1046,13 +1076,18 @@
       ]
     },
     {
-      "name": "ニュータイプトーキョー",
-      "count": 1,
+      "name": "サイサキ",
+      "count": 2,
       "sources": [
         {
-          "liveTitle": "REOL LAST LIVE「終楽章」",
-          "liveSlug": "reol-last-live",
-          "date": "2017-10-20"
+          "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
+          "liveSlug": "reolwodenpatou-acoustic-2021",
+          "date": "2021-02-28"
+        },
+        {
+          "liveTitle": "Reol「金字塔 リリース記念ライヴ」from YouTube Space Tokyo",
+          "liveSlug": "kijoto-youtube-space-tokyo",
+          "date": "2020-01-22"
         }
       ]
     }
@@ -1266,7 +1301,7 @@
     {
       "year": "2025",
       "topSong": "第六感",
-      "count": 2,
+      "count": 4,
       "sources": [
         {
           "liveTitle": "Dios対バンツアー2025「脱構築β with」福岡UNITEDLAB",
@@ -1277,6 +1312,16 @@
           "liveTitle": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
           "liveSlug": "central-music-entertainment-festival-2025vival",
           "date": "2025-04-05"
+        },
+        {
+          "liveTitle": "樂團祭 Bandstival 新世紀的決心 前夜祭",
+          "liveSlug": "bandstival-eve-2025",
+          "date": "2025-12-05"
+        },
+        {
+          "liveTitle": "SOUND PLANET FESTIVAL 2025",
+          "liveSlug": "sound-planet-festival-2025",
+          "date": "2025-09-13"
         }
       ]
     },
@@ -1577,7 +1622,7 @@
       "releaseDate": "2014-08-17",
       "songCount": 11,
       "playedSongCount": 10,
-      "totalPlays": 167,
+      "totalPlays": 169,
       "firstPlayedDate": "2015-11-26",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.909
@@ -1589,7 +1634,7 @@
       "releaseDate": "2018-10-17",
       "songCount": 10,
       "playedSongCount": 9,
-      "totalPlays": 153,
+      "totalPlays": 156,
       "firstPlayedDate": "2018-11-30",
       "lastPlayedDate": "2025-12-28",
       "coverageRate": 0.9
@@ -1601,7 +1646,7 @@
       "releaseDate": "2016-10-19",
       "songCount": 13,
       "playedSongCount": 13,
-      "totalPlays": 152,
+      "totalPlays": 155,
       "firstPlayedDate": "2017-02-26",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
@@ -1613,7 +1658,7 @@
       "releaseDate": "2020-01-22",
       "songCount": 9,
       "playedSongCount": 9,
-      "totalPlays": 142,
+      "totalPlays": 145,
       "firstPlayedDate": "2019-12-29",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1625,7 +1670,7 @@
       "releaseDate": "2026-01-21",
       "songCount": 6,
       "playedSongCount": 5,
-      "totalPlays": 138,
+      "totalPlays": 139,
       "firstPlayedDate": "2025-11-09",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.833
@@ -1637,7 +1682,7 @@
       "releaseDate": "2023-10-18",
       "songCount": 7,
       "playedSongCount": 6,
-      "totalPlays": 111,
+      "totalPlays": 112,
       "firstPlayedDate": "2023-01-26",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 0.857
@@ -1649,7 +1694,7 @@
       "releaseDate": "2020-07-29",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 104,
+      "totalPlays": 106,
       "firstPlayedDate": "2020-08-16",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
@@ -1673,7 +1718,7 @@
       "releaseDate": "2025-01-15",
       "songCount": 3,
       "playedSongCount": 2,
-      "totalPlays": 63,
+      "totalPlays": 64,
       "firstPlayedDate": "2013-09-23",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.667
@@ -1709,7 +1754,7 @@
       "releaseDate": "2022-07-27",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 57,
+      "totalPlays": 58,
       "firstPlayedDate": "2022-08-06",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1721,7 +1766,7 @@
       "releaseDate": "2018-01-09",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 54,
+      "totalPlays": 56,
       "firstPlayedDate": "2018-03-17",
       "lastPlayedDate": "2026-07-26",
       "coverageRate": 1
@@ -1751,6 +1796,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+      "discographyTitle": "サイサキ",
+      "discographySlug": "saisaki",
+      "releaseDate": "2018-05-16",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 44,
+      "firstPlayedDate": "2018-06-01",
+      "lastPlayedDate": "2026-05-23",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-780c-7488-b7d0-eaaa2772bbe8",
       "discographyTitle": "感情御中 -WANT U LUV IT",
       "discographySlug": "want-u-luv-it",
@@ -1763,6 +1820,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
+      "discographyTitle": "Boy",
+      "discographySlug": "boy",
+      "releaseDate": "2021-10-24",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 43,
+      "firstPlayedDate": "2022-04-27",
+      "lastPlayedDate": "2026-05-31",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
       "discographyTitle": "第六感",
       "discographySlug": "dairokkan-2",
@@ -1772,30 +1841,6 @@
       "totalPlays": 43,
       "firstPlayedDate": "2022-04-27",
       "lastPlayedDate": "2024-10-26",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
-      "discographyTitle": "サイサキ",
-      "discographySlug": "saisaki",
-      "releaseDate": "2018-05-16",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 42,
-      "firstPlayedDate": "2018-06-01",
-      "lastPlayedDate": "2026-05-23",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
-      "discographyTitle": "Boy",
-      "discographySlug": "boy",
-      "releaseDate": "2021-10-24",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 42,
-      "firstPlayedDate": "2022-04-27",
-      "lastPlayedDate": "2026-05-31",
       "coverageRate": 1
     },
     {
@@ -1817,7 +1862,7 @@
       "releaseDate": "2024-10-06",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 40,
+      "totalPlays": 41,
       "firstPlayedDate": "2024-08-17",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
@@ -1901,7 +1946,7 @@
       "releaseDate": "2019-07-24",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 20,
+      "totalPlays": 21,
       "firstPlayedDate": "2019-07-13",
       "lastPlayedDate": "2024-04-06",
       "coverageRate": 1
@@ -1913,7 +1958,7 @@
       "releaseDate": "2019-10-20",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 17,
+      "totalPlays": 19,
       "firstPlayedDate": "2019-10-06",
       "lastPlayedDate": "2024-04-17",
       "coverageRate": 1
@@ -1991,6 +2036,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
+      "discographyTitle": "BBBang",
+      "discographySlug": "bbbang",
+      "releaseDate": "2024-02-09",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 1,
+      "firstPlayedDate": "2024-02-09",
+      "lastPlayedDate": "2024-02-09",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
       "discographyTitle": "Danger Danger",
       "discographySlug": "danger-danger",
@@ -2020,18 +2077,6 @@
       "discographySlug": "edge-2",
       "releaseDate": "2023-08-30",
       "songCount": 2,
-      "playedSongCount": 0,
-      "totalPlays": 0,
-      "firstPlayedDate": null,
-      "lastPlayedDate": null,
-      "coverageRate": 0
-    },
-    {
-      "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
-      "discographyTitle": "BBBang",
-      "discographySlug": "bbbang",
-      "releaseDate": "2024-02-09",
-      "songCount": 1,
       "playedSongCount": 0,
       "totalPlays": 0,
       "firstPlayedDate": null,

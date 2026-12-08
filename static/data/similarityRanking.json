@@ -481,6 +481,26 @@
   },
   {
     "a": {
+      "liveItemUuid": "019e8284-d9da-7681-9fb4-337a29b66f3d",
+      "liveItemSlug": "furederikku",
+      "liveTitle": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
+      "liveItemName": null,
+      "date": "2024-06-22",
+      "place": "福岡　スカラエスパシオ"
+    },
+    "b": {
+      "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "liveItemSlug": "sound-planet-festival-2025",
+      "liveTitle": "SOUND PLANET FESTIVAL 2025",
+      "liveItemName": null,
+      "date": "2025-09-13",
+      "place": "PARADISE CITY"
+    },
+    "sharedCount": 7,
+    "score": 0.467
+  },
+  {
+    "a": {
       "liveItemUuid": "019e8284-c793-7d38-804e-ee0da3207283",
       "liveItemSlug": "jaiga-ousaka-2",
       "liveTitle": "ジャイガ-OSAKA GIGANTIC MUSIC FESTIVAL 2023-",
@@ -675,6 +695,26 @@
       "liveItemName": null,
       "date": "2023-07-30",
       "place": "Istora Gelora Bung Karno Jakarta, Indonesia."
+    },
+    "sharedCount": 6,
+    "score": 0.429
+  },
+  {
+    "a": {
+      "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "liveItemSlug": "sound-planet-festival-2025",
+      "liveTitle": "SOUND PLANET FESTIVAL 2025",
+      "liveItemName": null,
+      "date": "2025-09-13",
+      "place": "PARADISE CITY"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-c5dd-7801-a88e-dd2b973f0b77",
+      "liveItemSlug": "arabaki-rock",
+      "liveTitle": "ARABAKI ROCK FEST. 2023",
+      "liveItemName": null,
+      "date": "2023-04-30",
+      "place": "みちのく公園 北地区"
     },
     "sharedCount": 6,
     "score": 0.429
@@ -881,6 +921,26 @@
   },
   {
     "a": {
+      "liveItemUuid": "019e8284-be85-772d-b969-a3665639b344",
+      "liveItemSlug": "ousakajou",
+      "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
+      "liveItemName": null,
+      "date": "2022-10-15",
+      "place": "大阪城音楽堂"
+    },
+    "b": {
+      "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "liveItemSlug": "sound-planet-festival-2025",
+      "liveTitle": "SOUND PLANET FESTIVAL 2025",
+      "liveItemName": null,
+      "date": "2025-09-13",
+      "place": "PARADISE CITY"
+    },
+    "sharedCount": 6,
+    "score": 0.4
+  },
+  {
+    "a": {
       "liveItemUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
       "liveItemSlug": "luckyfes23",
       "liveTitle": "LuckyFes'23",
@@ -895,6 +955,26 @@
       "liveItemName": "シアトル",
       "date": "2025-04-18〜2025-04-20",
       "place": "Seattle Convention Center"
+    },
+    "sharedCount": 6,
+    "score": 0.4
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "liveItemSlug": "chiba",
+      "liveTitle": "Sammy presents NEW HORIZON FEST",
+      "liveItemName": "千葉",
+      "date": "2025-08-02",
+      "place": "幕張メッセ"
+    },
+    "b": {
+      "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "liveItemSlug": "sound-planet-festival-2025",
+      "liveTitle": "SOUND PLANET FESTIVAL 2025",
+      "liveItemName": null,
+      "date": "2025-09-13",
+      "place": "PARADISE CITY"
     },
     "sharedCount": 6,
     "score": 0.4
@@ -918,85 +998,5 @@
     },
     "sharedCount": 4,
     "score": 0.4
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-be0d-7313-9126-280dce017540",
-      "liveItemSlug": "rock-japan-2",
-      "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
-      "liveItemName": null,
-      "date": "2022-08-06",
-      "place": "千葉市蘇我スポーツ公園"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-d9da-7681-9fb4-337a29b66f3d",
-      "liveItemSlug": "furederikku",
-      "liveTitle": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
-      "liveItemName": null,
-      "date": "2024-06-22",
-      "place": "福岡　スカラエスパシオ"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-be85-772d-b969-a3665639b344",
-      "liveItemSlug": "ousakajou",
-      "liveTitle": "大阪城天守閣復興90周年記念イベント 「大阪城夢祭～LIVE GUMBO PARK～ OSAKA GIGANTIC MUSIC FESTIVAL2022 SPIN-OFF THE BONDS 2022 -EXCITEMENT OSAKA-」",
-      "liveItemName": null,
-      "date": "2022-10-15",
-      "place": "大阪城音楽堂"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
-      "liveItemSlug": "chiba",
-      "liveTitle": "Sammy presents NEW HORIZON FEST",
-      "liveItemName": "千葉",
-      "date": "2025-08-02",
-      "place": "幕張メッセ"
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-c6bf-790d-bda0-a7a4977b1503",
-      "liveItemSlug": "osaka-3",
-      "liveTitle": "OSAKA METROPOLITAN ROCK FESTIVAL 2023",
-      "liveItemName": null,
-      "date": "2023-05-14",
-      "place": "海とのふれあい広場"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
-      "liveItemSlug": "impactnation",
-      "liveTitle": "Impactnation Japan Festival 2023",
-      "liveItemName": null,
-      "date": "2023-07-30",
-      "place": "Istora Gelora Bung Karno Jakarta, Indonesia."
-    },
-    "sharedCount": 5,
-    "score": 0.385
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-c6bf-790d-bda0-a7a4977b1503",
-      "liveItemSlug": "osaka-3",
-      "liveTitle": "OSAKA METROPOLITAN ROCK FESTIVAL 2023",
-      "liveItemName": null,
-      "date": "2023-05-14",
-      "place": "海とのふれあい広場"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-dde9-7f3d-aa46-c54b3a9f6a3b",
-      "liveItemSlug": "chuugoku",
-      "liveTitle": "XIHU MUSIC FESTIVAL",
-      "liveItemName": "中国",
-      "date": "2024-11-02",
-      "place": "中杭州太子湾公園（中国）"
-    },
-    "sharedCount": 5,
-    "score": 0.385
   }
 ]

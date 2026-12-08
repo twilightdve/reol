@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "setlistId": "live_item_01a256e3-2254-7dfe-836f-f01e2d86e736",
+  "tourName": "2024 bilibili拜年紀",
+  "liveTitle": "2024 bilibili拜年紀",
+  "date": "2024-02-09",
+  "source": {
+    "type": "site_db",
+    "liveUuid": "01a256e3-2253-737e-967a-dd7f1532713d",
+    "liveItemUuid": "01a256e3-2254-7dfe-836f-f01e2d86e736",
+    "sourceId": "live_item_01a256e3-2254-7dfe-836f-f01e2d86e736"
+  },
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_01a256e3-2254-7dfe-836f-f01e2d86e736_entry_01a256e3-2255-724a-8b0e-f12c6f66b429",
+      "order": 1,
+      "rawTitle": "BBBang",
+      "displayTitle": "BBBang",
+      "normalizedTitle": "bbbang",
+      "policy": "required",
+      "trackId": "song_019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "aliases": [],
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
+}

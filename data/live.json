@@ -1093,7 +1093,14 @@
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
         "setList": [],
-        "posts": []
+        "posts": [
+          {
+            "liveItemPostUuid": "01a2563c-a5e5-7106-a6f4-c82ae91ce354",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemPostId": "2130105082171769219",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a><br><br>『Reol Secret Live <a href=\"https://x.com/hashtag/%E6%A5%B5%E7%A7%98LEGIT?src=hash&amp;ref_src=twsrc%5Etfw\">#極秘LEGIT</a> #2』<br>チケットのトレードを開始しました🎫<br><br>＜対象公演＞<br>2026年12月15日(火)東京・Zepp Shinjuku (TOKYO)<br><br>＜受付期間＞<br>12月8日(火)10:00～12月14日(月)11:59<br><br>＜トレードページ＞<a href=\"https://t.co/JByPdtoxBu\">https://t.co/JByPdtoxBu</a>… <a href=\"https://t.co/2XFaxE1kbU\">pic.twitter.com/2XFaxE1kbU</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2130105082171769219?ref_src=twsrc%5Etfw\">December 8, 2026</a></blockquote>\n\n"
+          }
+        ]
       }
     ],
     "reports": [
@@ -9089,6 +9096,57 @@
     ]
   },
   {
+    "liveUuid": "01a256e3-2264-7a04-9c9d-edf686d634cb",
+    "slug": "bandstival-eve-2025",
+    "type": "event",
+    "title": "樂團祭 Bandstival 新世紀的決心 前夜祭",
+    "name": "Reol",
+    "date": "2025-12-05",
+    "siteUrl": null,
+    "youtubeVideoId": null,
+    "spotifyPlaylistId": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "posts": [],
+    "items": [
+      {
+        "liveItemUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+        "slug": "bandstival-eve-2025",
+        "liveUuid": "01a256e3-2264-7a04-9c9d-edf686d634cb",
+        "liveItemName": null,
+        "date": "2025-12-05",
+        "place": "新北大都會公園",
+        "placeSite": null,
+        "address": null,
+        "googleMapsUrl": null,
+        "spotifyPlaylistId": null,
+        "youtubeVideoId": null,
+        "setList": [
+          {
+            "liveItemSongUuid": "01a256e3-2266-742d-be9a-93cc2c594cc5",
+            "liveItemUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2267-7f33-9038-7dbf59ed6255",
+            "liveItemUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+            "liveItemSongName": "うつくしじごく (Utsukushi Jigoku)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+            "matchSource": "sheet"
+          }
+        ],
+        "posts": []
+      }
+    ],
+    "reports": []
+  },
+  {
     "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
     "slug": "reol-oneman-live-in-yokohama-arena",
     "type": "oneman",
@@ -9510,6 +9568,147 @@
         "ogSiteName": "音楽ナタリー"
       }
     ]
+  },
+  {
+    "liveUuid": "01a256e3-2256-7a02-ae21-86be04e902b0",
+    "slug": "sound-planet-festival-2025",
+    "type": "event",
+    "title": "SOUND PLANET FESTIVAL 2025",
+    "name": "Reol",
+    "date": "2025-09-13",
+    "siteUrl": null,
+    "youtubeVideoId": null,
+    "spotifyPlaylistId": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "posts": [],
+    "items": [
+      {
+        "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+        "slug": "sound-planet-festival-2025",
+        "liveUuid": "01a256e3-2256-7a02-ae21-86be04e902b0",
+        "liveItemName": null,
+        "date": "2025-09-13",
+        "place": "PARADISE CITY",
+        "placeSite": null,
+        "address": null,
+        "googleMapsUrl": null,
+        "spotifyPlaylistId": null,
+        "youtubeVideoId": null,
+        "setList": [
+          {
+            "liveItemSongUuid": "01a256e3-2258-755a-9bc1-fa62b439aecf",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "第六感",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2259-7b7f-a50f-acab24f739ed",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "劣等上等",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-225a-7e14-b450-a7b3a11259f7",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "十中八九",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-225b-7f98-a8fe-07c2dd1890d7",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "煩悩遊戯",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-225c-7712-bce8-3651470f97ae",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "Boy",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-225d-7014-9819-c9d26ee53974",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "サマーホラーパーティ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-980c-7897-af8d-f29a00eea377",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-225e-7dea-94b2-9c29f21cd359",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "TAKE OFF",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-225f-7fa3-9515-abc750ac7692",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "宵々古今",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-91d8-7397-a5fd-4aa163c238ca",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2260-7a80-b1de-7e93be2e9ea3",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "煽げや尊し(Agitate)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2261-70a4-b92c-09dbdec3e3a0",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "平面鏡",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2262-77b2-ad70-fc95345b3e7f",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "RE RESCUE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2263-749e-aa29-9c14305e9eea",
+            "liveItemUuid": "01a256e3-2257-7a29-b214-84766590475b",
+            "liveItemSongName": "No title(10th edition)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "stripped"
+          }
+        ],
+        "posts": []
+      }
+    ],
+    "reports": []
   },
   {
     "liveUuid": "019e8284-8f91-78df-b109-b0d9a80b235c",
@@ -15031,6 +15230,48 @@
         "ogSiteName": "미래를 보는 신문 - 전자신문"
       }
     ]
+  },
+  {
+    "liveUuid": "01a256e3-2253-737e-967a-dd7f1532713d",
+    "slug": "bilibili-bainianji-2024",
+    "type": "event",
+    "title": "2024 bilibili拜年紀",
+    "name": "Reol",
+    "date": "2024-02-09",
+    "siteUrl": null,
+    "youtubeVideoId": null,
+    "spotifyPlaylistId": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "posts": [],
+    "items": [
+      {
+        "liveItemUuid": "01a256e3-2254-7dfe-836f-f01e2d86e736",
+        "slug": "bilibili-bainianji-2024",
+        "liveUuid": "01a256e3-2253-737e-967a-dd7f1532713d",
+        "liveItemName": null,
+        "date": "2024-02-09",
+        "place": null,
+        "placeSite": null,
+        "address": null,
+        "googleMapsUrl": null,
+        "spotifyPlaylistId": null,
+        "youtubeVideoId": null,
+        "setList": [
+          {
+            "liveItemSongUuid": "01a256e3-2255-724a-8b0e-f12c6f66b429",
+            "liveItemUuid": "01a256e3-2254-7dfe-836f-f01e2d86e736",
+            "liveItemSongName": "BBBang",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+            "matchSource": "sheet"
+          }
+        ],
+        "posts": []
+      }
+    ],
+    "reports": []
   },
   {
     "liveUuid": "019e8284-81fd-70ec-b1ce-109ea8bc6939",
@@ -21537,6 +21778,24 @@
         "liveUuid": "019e8284-7ce5-76df-ae95-dd262899a483",
         "livePostId": "1652579353119834112",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">記念パシャリ <a href=\"https://t.co/DKM6IsUTgL\">pic.twitter.com/DKM6IsUTgL</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1652579353119834112?ref_src=twsrc%5Etfw\">April 30, 2023</a></blockquote>"
+      },
+      {
+        "livePostUuid": "01a255cb-be15-7611-947d-2f2553f749f3",
+        "liveUuid": "019e8284-7ce5-76df-ae95-dd262899a483",
+        "livePostId": "1633407220036542465",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹<a href=\"https://x.com/hashtag/ARABAKI?src=hash&amp;ref_src=twsrc%5Etfw\">#ARABAKI</a> 出演日発表🔹<br><br>ARABAKI ROCK FEST.23 の出演日が4月30日に決定しました👏<br><br>🗓4/29(土)、4/30(日) ※Reolは30日の出演<br>📍みちのく公園北地区 エコキャンプみちのく(宮城)<br><br>⇩詳細は公式サイトより<a href=\"https://t.co/XMb5oPPiIF\">https://t.co/XMb5oPPiIF</a> <a href=\"https://t.co/G5eO9Fx7TL\">pic.twitter.com/G5eO9Fx7TL</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1633407220036542465?ref_src=twsrc%5Etfw\">March 8, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a255cb-be16-7a86-a095-a7eeebaf177a",
+        "liveUuid": "019e8284-7ce5-76df-ae95-dd262899a483",
+        "livePostId": "1633408340490596352",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">4/30出演します🫡 <a href=\"https://t.co/3jj6noZ0qT\">https://t.co/3jj6noZ0qT</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1633408340490596352?ref_src=twsrc%5Etfw\">March 8, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a255cb-be17-7fde-9ec7-a6c2656b9e91",
+        "liveUuid": "019e8284-7ce5-76df-ae95-dd262899a483",
+        "livePostId": "1638480782892335106",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹<a href=\"https://x.com/hashtag/ARABAKI?src=hash&amp;ref_src=twsrc%5Etfw\">#ARABAKI</a> 情報🔹<br><br>タイムテーブルが発表されました！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> は4/30(日)HATAHATAステージ<br>13:50からの出演予定です❤️‍🔥<br><br>詳細はフェス公式サイトをご確認ください🔖<br>🔗 <a href=\"https://t.co/PfAB8KkFkG\">https://t.co/PfAB8KkFkG</a> <a href=\"https://t.co/SrO3jlOWjZ\">https://t.co/SrO3jlOWjZ</a> <a href=\"https://t.co/0u71BNeTD4\">pic.twitter.com/0u71BNeTD4</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1638480782892335106?ref_src=twsrc%5Etfw\">March 22, 2023</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -23071,6 +23330,24 @@
             "liveItemUuid": "019e8284-c3e3-79b5-bbe7-36fc1e5ff9d4",
             "liveItemPostId": "1626904434289815553",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://twitter.com/hashtag/%E6%96%B0%E5%BC%8F%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#新式浪漫</a> 福岡上映🎞<br><br>新式浪漫史上一番感情がぐちゃぐちゃでした　また会う日まできっと互いに色々あるだろうけど、たぶん色々あるのがわたしたちなので　みんな光ってたかっこよかった　福岡ありがとうございました　ネクスト広島<a href=\"https://twitter.com/hashtag/Reol%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol浪漫</a> <a href=\"https://t.co/CNDCnn9Hct\">pic.twitter.com/CNDCnn9Hct</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1626904434289815553?ref_src=twsrc%5Etfw\">February 18, 2023</a></blockquote>"
+          },
+          {
+            "liveItemPostUuid": "01a255cb-be02-7160-8f5b-3f005b4dfbac",
+            "liveItemUuid": "019e8284-c3e3-79b5-bbe7-36fc1e5ff9d4",
+            "liveItemPostId": "1624373978105274368",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman Live 2023 <br>新式浪漫 Neo Nostalgia<br><br>at. KT ZEPP YOKOHAMA<br><br>念願の神奈川公演、ようやくリベンジが果たせました。ネオとノスタルジーが矛盾なく同居する横濵の町で上映が叶い感無量です！<br><br>旅は西へ、2月18日は福岡公演！<a href=\"https://x.com/hashtag/Reol%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol浪漫</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1624373978105274368?ref_src=twsrc%5Etfw\">February 11, 2023</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a255cb-be07-7d19-b8b3-09119ddba848",
+            "liveItemUuid": "019e8284-c3e3-79b5-bbe7-36fc1e5ff9d4",
+            "liveItemPostId": "1626779825720655877",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman Live 2023 新式浪漫 Neo Nostalgia <a href=\"https://t.co/Tsv0UdVmmL\">https://t.co/Tsv0UdVmmL</a><br><br>📍Zepp Fukuoka<br>⏰開場 17:00 / 開演 18:00<br>🛒先行物販 15:00〜 開始予定<br>🎫立見チケット ¥6,300<br>17:00より正面当日券販売所で若干枚数販売いたします。<a href=\"https://x.com/hashtag/Reol%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol浪漫</a> <a href=\"https://t.co/9Vy75WU4Is\">pic.twitter.com/9Vy75WU4Is</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1626779825720655877?ref_src=twsrc%5Etfw\">February 18, 2023</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a255cb-be08-7ee0-9c70-65053620e396",
+            "liveItemUuid": "019e8284-c3e3-79b5-bbe7-36fc1e5ff9d4",
+            "liveItemPostId": "1626918200234622982",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman Live 2023 <br>新式浪漫 Neo Nostalgia<br><br>at. ZEPP FUKUOKA<br><br>第伍夜福岡！旅の折り返しに相応しい熱狂。そして、特別な想いを皆さま一人一人と分かち合えた夜になりました。私たちの浪漫はまだ続きます<br><br>次回は2月23日、久方ぶりの広島公演！<a href=\"https://x.com/hashtag/Reol%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol浪漫</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1626918200234622982?ref_src=twsrc%5Etfw\">February 18, 2023</a></blockquote>\n\n"
           }
         ]
       },
@@ -28412,6 +28689,180 @@
         "ogSiteName": "Real Sound"
       }
     ]
+  },
+  {
+    "liveUuid": "01a256e3-224c-79bb-b9af-41772a27425e",
+    "slug": "kijoto-shinjuku-360",
+    "type": "event",
+    "title": "Reol『金字塔』発売記念360°フロアライブ",
+    "name": "Reol",
+    "date": "2020-01-29",
+    "siteUrl": null,
+    "youtubeVideoId": null,
+    "spotifyPlaylistId": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "posts": [],
+    "items": [
+      {
+        "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+        "slug": "kijoto-shinjuku-360",
+        "liveUuid": "01a256e3-224c-79bb-b9af-41772a27425e",
+        "liveItemName": null,
+        "date": "2020-01-29",
+        "place": "タワーレコード新宿店7Fイベントスペース",
+        "placeSite": null,
+        "address": null,
+        "googleMapsUrl": null,
+        "spotifyPlaylistId": null,
+        "youtubeVideoId": null,
+        "setList": [
+          {
+            "liveItemSongUuid": "01a256e3-224e-751e-8939-5f9839ef004b",
+            "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+            "liveItemSongName": "サイサキ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-224f-7bf9-94a4-12d84c1ded2d",
+            "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+            "liveItemSongName": "un, deux, trois",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2250-7b0d-8944-be585d1d9130",
+            "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+            "liveItemSongName": "1LDK",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2251-7d6a-bcbc-399468ab50b3",
+            "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+            "liveItemSongName": "平面鏡",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2252-72ab-a0cf-77ad09e368ce",
+            "liveItemUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+            "liveItemSongName": "HYPE MODE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+            "matchSource": "sheet"
+          }
+        ],
+        "posts": []
+      }
+    ],
+    "reports": []
+  },
+  {
+    "liveUuid": "01a256e3-2243-7a1b-ae6a-22c881dcbecb",
+    "slug": "kijoto-youtube-space-tokyo",
+    "type": "oneman",
+    "title": "Reol「金字塔 リリース記念ライヴ」from YouTube Space Tokyo",
+    "name": "Reol",
+    "date": "2020-01-22",
+    "siteUrl": null,
+    "youtubeVideoId": null,
+    "spotifyPlaylistId": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "posts": [],
+    "items": [
+      {
+        "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+        "slug": "kijoto-youtube-space-tokyo",
+        "liveUuid": "01a256e3-2243-7a1b-ae6a-22c881dcbecb",
+        "liveItemName": null,
+        "date": "2020-01-22",
+        "place": "YouTube Space Tokyo",
+        "placeSite": null,
+        "address": null,
+        "googleMapsUrl": null,
+        "spotifyPlaylistId": null,
+        "youtubeVideoId": null,
+        "setList": [
+          {
+            "liveItemSongUuid": "01a256e3-2245-7521-85c3-e45608cf8226",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "HYPE MODE",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2246-735b-a823-433af0f053c1",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "宵々古今",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-91d8-7397-a5fd-4aa163c238ca",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2247-778c-aa1f-363d51d6cdf5",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "ゆーれいずみー",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2248-72b8-b9fc-13887d791f74",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "激白",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-2249-7bd0-b8be-f68e646f9281",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "No title",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8424-7cc7-a286-7bf3738631d1",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-224a-77cd-944a-2ac592638ab5",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "1LDK",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a256e3-224b-787b-afaf-400aa44b1018",
+            "liveItemUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+            "liveItemSongName": "サイサキ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+            "matchSource": "sheet"
+          }
+        ],
+        "posts": []
+      }
+    ],
+    "reports": []
   },
   {
     "liveUuid": "019e8284-75cf-7efc-b07c-aa9eed16fc5c",
