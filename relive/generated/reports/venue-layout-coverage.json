@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:02:01.765Z",
+  "generatedAt": "2026-12-08T06:25:22.496Z",
   "counts": {
-    "venues": 121,
-    "layouts": 121,
+    "venues": 120,
+    "layouts": 120,
     "verified": 0,
     "partiallyVerified": 11,
     "estimated": 0,
-    "needsVerification": 110,
+    "needsVerification": 109,
     "unknown": 0,
     "withCapacity": 21,
     "withDimensions": 1,
     "withFloorStructure": 8,
-    "withOfficialSite": 102,
-    "withGoogleMaps": 111,
+    "withOfficialSite": 101,
+    "withGoogleMaps": 110,
     "withOverrides": 11,
-    "enrichmentTasks": 122
+    "enrichmentTasks": 121
   }
 }

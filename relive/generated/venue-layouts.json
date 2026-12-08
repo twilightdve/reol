@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:02:01.765Z",
+  "generatedAt": "2026-12-08T06:25:22.496Z",
   "source": {
     "type": "generated-from-venues",
     "venuesPath": "/relive/generated/venues.json",
@@ -190,7 +190,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -373,7 +373,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -556,7 +556,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -741,7 +741,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -924,7 +924,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -1158,7 +1158,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -1341,7 +1341,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -1562,7 +1562,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -1798,7 +1798,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -1981,7 +1981,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -2215,7 +2215,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -2398,7 +2398,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -2808,7 +2808,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -3298,7 +3298,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -3481,7 +3481,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -3664,7 +3664,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -3840,7 +3840,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -4023,7 +4023,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -4206,7 +4206,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -4376,7 +4376,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -4546,7 +4546,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -4731,7 +4731,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -4914,7 +4914,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -5097,7 +5097,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -5331,7 +5331,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -5501,7 +5501,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -5671,7 +5671,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -6140,7 +6140,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -6323,7 +6323,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -6559,7 +6559,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -6742,7 +6742,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -6976,7 +6976,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -7048,7 +7048,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -7234,7 +7234,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -7420,7 +7420,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -7603,7 +7603,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -8472,7 +8472,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -8882,7 +8882,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -9067,7 +9067,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -9606,7 +9606,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -9789,7 +9789,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -10101,7 +10101,9 @@
       "schemaVersion": 1,
       "venueId": "venue_ビルボ_ドライブ横浜",
       "venueName": "ビルボードライブ横浜",
-      "aliases": [],
+      "aliases": [
+        "ビルボードライブ横浜"
+      ],
       "layoutStatus": "needs_verification",
       "audienceMode": "unknown",
       "layoutShape": "unknown",
@@ -10278,7 +10280,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -10461,190 +10463,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
-    },
-    {
-      "schemaVersion": 1,
-      "venueId": "venue_ビルボ_ドライブ東京",
-      "venueName": "ビルボードライブ東京",
-      "aliases": [],
-      "layoutStatus": "needs_verification",
-      "audienceMode": "unknown",
-      "layoutShape": "unknown",
-      "capacity": {
-        "standing": null,
-        "seated": null,
-        "total": null,
-        "status": "needs_verification",
-        "sourceUrl": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789"
-      },
-      "dimensions": {
-        "widthM": null,
-        "depthM": null,
-        "heightM": null,
-        "status": "needs_verification"
-      },
-      "floors": {
-        "count": null,
-        "hasBalcony": null,
-        "hasSecondFloor": null,
-        "status": "needs_verification"
-      },
-      "stage": {
-        "position": "unknown",
-        "widthM": null,
-        "depthM": null,
-        "heightM": null,
-        "normalizedCenter": {
-          "x": 0,
-          "z": 0
-        },
-        "status": "unknown"
-      },
-      "audienceArea": {
-        "shape": "unknown",
-        "status": "unknown"
-      },
-      "zones": [
-        {
-          "zoneId": "front_center",
-          "name": "前方中央",
-          "type": "front",
-          "center": {
-            "x": 0,
-            "z": 0.18
-          },
-          "listenerPreset": {
-            "normalizedX": 0,
-            "normalizedZ": 0.18
-          },
-          "acousticBias": {
-            "bassBoostDb": 1.2,
-            "reverbAmountBias": -0.1,
-            "crowdDensityBias": 0.18
-          }
-        },
-        {
-          "zoneId": "front_left",
-          "name": "前方下手",
-          "type": "left",
-          "center": {
-            "x": -0.55,
-            "z": 0.2
-          },
-          "listenerPreset": {
-            "normalizedX": -0.55,
-            "normalizedZ": 0.2
-          },
-          "acousticBias": {
-            "bassBoostDb": 0.8,
-            "crowdDensityBias": 0.12
-          }
-        },
-        {
-          "zoneId": "front_right",
-          "name": "前方上手",
-          "type": "right",
-          "center": {
-            "x": 0.55,
-            "z": 0.2
-          },
-          "listenerPreset": {
-            "normalizedX": 0.55,
-            "normalizedZ": 0.2
-          },
-          "acousticBias": {
-            "bassBoostDb": 0.8,
-            "crowdDensityBias": 0.12
-          }
-        },
-        {
-          "zoneId": "middle_center",
-          "name": "中央",
-          "type": "middle",
-          "center": {
-            "x": 0,
-            "z": 0.5
-          },
-          "listenerPreset": {
-            "normalizedX": 0,
-            "normalizedZ": 0.5
-          },
-          "acousticBias": {
-            "crowdDensityBias": 0.08
-          }
-        },
-        {
-          "zoneId": "rear_center",
-          "name": "後方中央",
-          "type": "rear",
-          "center": {
-            "x": 0,
-            "z": 0.82
-          },
-          "listenerPreset": {
-            "normalizedX": 0,
-            "normalizedZ": 0.82
-          },
-          "acousticBias": {
-            "highDamping": 0.2,
-            "reverbAmountBias": 0.15,
-            "reflectionDelayBiasMs": 20
-          }
-        }
-      ],
-      "defaultListenerPresets": [
-        {
-          "presetId": "front_center",
-          "name": "前方中央",
-          "normalizedX": 0,
-          "normalizedZ": 0.18,
-          "zoneId": "front_center"
-        },
-        {
-          "presetId": "front_left",
-          "name": "前方下手",
-          "normalizedX": -0.55,
-          "normalizedZ": 0.2,
-          "zoneId": "front_left"
-        },
-        {
-          "presetId": "front_right",
-          "name": "前方上手",
-          "normalizedX": 0.55,
-          "normalizedZ": 0.2,
-          "zoneId": "front_right"
-        },
-        {
-          "presetId": "middle_center",
-          "name": "中央",
-          "normalizedX": 0,
-          "normalizedZ": 0.5,
-          "zoneId": "middle_center"
-        },
-        {
-          "presetId": "rear_center",
-          "name": "後方中央",
-          "normalizedX": 0,
-          "normalizedZ": 0.82,
-          "zoneId": "rear_center"
-        }
-      ],
-      "sourceUrls": [
-        {
-          "sourceType": "official_venue_page",
-          "title": "ビルボードライブ東京",
-          "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789",
-          "note": "Imported as a reference URL only; no official floor map image or HTML is bundled."
-        },
-        {
-          "sourceType": "google_maps",
-          "title": "ビルボードライブ東京 Google Maps",
-          "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.4438593163945!2d139.7312142!3d35.6660714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b78c37b2eeb%3A0xe34fcbb1f5548355!2sBillboard%20Live%20TOKYO!5e0!3m2!1sja!2sjp!4v1794479169488!5m2!1sja!2sjp"
-        }
-      ],
-      "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -10829,7 +10648,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -11345,7 +11164,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -11579,7 +11398,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -11779,7 +11598,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -11962,7 +11781,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -12451,7 +12270,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -12685,7 +12504,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -12892,7 +12711,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -13075,7 +12894,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -13309,7 +13128,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -13492,7 +13311,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -13726,7 +13545,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -13911,7 +13730,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -14094,7 +13913,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -14301,7 +14120,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -14510,7 +14329,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -14746,7 +14565,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -14929,7 +14748,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -15114,7 +14933,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -15314,7 +15133,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -15548,7 +15367,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -15782,7 +15601,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -16016,7 +15835,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -16250,7 +16069,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -16433,7 +16252,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -16616,7 +16435,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -16799,7 +16618,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -16982,7 +16801,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -17216,7 +17035,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -17399,7 +17218,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -17606,7 +17425,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -17789,7 +17608,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -17974,7 +17793,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -18159,7 +17978,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -18395,7 +18214,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -18578,7 +18397,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -18761,7 +18580,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -18988,7 +18807,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -19171,7 +18990,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -19354,7 +19173,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -19537,7 +19356,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -19722,7 +19541,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -19929,7 +19748,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -20129,7 +19948,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -20299,7 +20118,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -20535,7 +20354,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -20742,7 +20561,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -20936,7 +20755,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -21136,7 +20955,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -21363,7 +21182,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -21597,7 +21416,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -21780,7 +21599,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -21963,7 +21782,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -22197,7 +22016,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -22431,7 +22250,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -22640,7 +22459,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -22874,7 +22693,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -23057,7 +22876,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -23291,7 +23110,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -23467,7 +23286,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -23652,7 +23471,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -23835,7 +23654,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -24069,7 +23888,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -24269,7 +24088,7 @@
         }
       ],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -24439,7 +24258,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     },
     {
       "schemaVersion": 1,
@@ -24609,7 +24428,7 @@
       ],
       "sourceUrls": [],
       "notes": "Base layout generated from venue type. Official floor map images and HTML are not bundled.",
-      "updatedAt": "2026-12-08T06:02:01.765Z"
+      "updatedAt": "2026-12-08T06:25:22.496Z"
     }
   ]
 }
