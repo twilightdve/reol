@@ -3,8 +3,17 @@ import { isOngoing } from "./liveTour";
 type Dated = { date?: string | null };
 type Tour = Dated & { items?: Dated[] | null };
 
+/**
+ * 開催中かどうかを決める日付。公演に日付があれば公演の日付だけを使う。
+ * ツアーの日付はフェスの会期(例: 2026-12-05~2026-12-08)のことがあり、
+ * それを入れると Reol の出演が済んでも会期の終わりまで「開催中」になるため。
+ * 公演に日付が無い時だけツアーの日付を使う。
+ */
+export const ongoingDates = (tourDate: string | null | undefined, itemDates: (string | null | undefined)[]) =>
+  itemDates.some((date) => date?.trim()) ? itemDates : [tourDate];
+
 export const tourDates = (tour?: Tour) =>
-  [tour?.date, ...(tour?.items ?? []).map((item) => item.date)];
+  ongoingDates(tour?.date, (tour?.items ?? []).map((item) => item.date));
 
 /** 開催中の公演は参加者向けの表示に残し、一般の演奏履歴・集計からだけ外す。 */
 export const ongoingItemIds = (

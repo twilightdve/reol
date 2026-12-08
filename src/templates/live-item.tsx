@@ -21,6 +21,7 @@ import ReportLinks from "../components/index/live/ReportLinks";
 import TourSpoilerNotice from "../components/index/live/TourSpoilerNotice";
 import { useTourSpoilers } from "../hooks/useTourSpoilers";
 import { isOngoing } from "../utils/liveTour";
+import { ongoingDates } from "../utils/tourSetlists";
 import { splitOfficial } from "../utils/officialSite";
 import { LiveReport } from "../types/live";
 import { FiMusic, FiCopy, FiCheck } from "react-icons/fi";
@@ -84,7 +85,7 @@ export interface LiveItemPageContext {
 }
 
 const tourDates = (ctx: LiveItemPageContext) =>
-  [ctx.liveDate, ctx.date, ...ctx.siblingItems.map((item) => item.date)];
+  ongoingDates(ctx.liveDate, [ctx.date, ...ctx.siblingItems.map((item) => item.date)]);
 
 const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
   pageContext,

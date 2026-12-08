@@ -1,4 +1,5 @@
-import { ongoingItemIds } from "../tourSetlists";
+import { ongoingItemIds, tourDates } from "../tourSetlists";
+import { isOngoing } from "../liveTour";
 import { tallyLiveSongs } from "../heardSongs";
 
 const lives = [
@@ -32,4 +33,11 @@ test("attendance is preserved while a protected performance is absent from song 
   const ended = tallyLiveSongs(history, after);
   expect(ended.songs.get("song:sample")?.plays).toBe(2);
   expect(ended.songs.get("song:sample")?.last?.liveTitle).toBe("active");
+});
+
+test("a festival's period does not keep the tour ongoing after its own shows end", () => {
+  const festival = { date: " 2026-12-05~2026-12-08", items: [{ date: "2026-12-06" }, { date: "2026-12-07" }] };
+  expect(isOngoing(tourDates(festival), new Date("2026-12-07T20:00:00+09:00"))).toBe(true);
+  expect(isOngoing(tourDates(festival), new Date("2026-12-08T10:00:00+09:00"))).toBe(false);
+  expect(isOngoing(tourDates({ date: "2026-12-05~2026-12-08", items: [{ date: "" }] }), new Date("2026-12-08T10:00:00+09:00"))).toBe(true);
 });
