@@ -614,8 +614,8 @@
           {
             "liveItemSongUuid": "01a24f2f-4942-74a6-92d4-9fee554bf049",
             "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
-            "liveItemSongName": "たい",
-            "type": "song",
+            "liveItemSongName": "たい(ゆっくり寝てver)",
+            "type": "live_only",
             "youtubeVideoId": null,
             "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
             "matchSource": "sheet"

@@ -168,12 +168,12 @@
       "type": "oneman",
       "songCount": 16,
       "playablePolicySummary": {
-        "required": 15,
+        "required": 14,
         "special": 0,
         "medley": 0,
         "cover": 1,
         "se": 0,
-        "unknown": 0
+        "unknown": 1
       }
     },
     {
