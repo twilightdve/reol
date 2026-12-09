@@ -68,6 +68,9 @@ export interface LiveItemPageContext {
   liveDate?: string;
   /** LIVE の公式サイト(シートの siteUrl) */
   liveSiteUrl?: string | null;
+  liveSiteOgImage?: string | null;
+  liveSiteOgImageWidth?: number | null;
+  liveSiteOgImageHeight?: number | null;
   liveItemName: string | null;
   date: string;
   place: string | null;
@@ -100,6 +103,9 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     liveSlug,
     liveTitle,
     liveSiteUrl,
+    liveSiteOgImage,
+    liveSiteOgImageWidth,
+    liveSiteOgImageHeight,
     liveItemName,
     date,
     place,
@@ -192,7 +198,16 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
           </div>
         </header>
 
-        {liveSiteUrl && <OfficialSiteCard url={liveSiteUrl} label={liveTitle} className="-mt-3 mb-6" />}
+        {liveSiteUrl && (
+          <OfficialSiteCard
+            url={liveSiteUrl}
+            label={liveTitle}
+            image={liveSiteOgImage}
+            imageWidth={liveSiteOgImageWidth}
+            imageHeight={liveSiteOgImageHeight}
+            className="-mt-3 mb-6"
+          />
+        )}
 
         {/* ②公式導線ボタン群 + 共有(plan/82。共有は次の段) */}
         <section className="mb-8 flex flex-wrap items-center gap-3">

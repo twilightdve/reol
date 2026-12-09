@@ -67,6 +67,9 @@ export const query = graphql`
         name
         date
         siteUrl
+        siteOgImage
+        siteOgImageWidth
+        siteOgImageHeight
         youtubeVideoId
         spotifyPlaylistId
         themeColorPrimary

@@ -40,6 +40,9 @@ export interface LiveTourPageContext {
   title: string;
   date: string;
   siteUrl: string | null;
+  siteOgImage?: string | null;
+  siteOgImageWidth?: number | null;
+  siteOgImageHeight?: number | null;
   themeColorPrimary: string | null;
   themeColorSecondary: string | null;
   youtubeVideoId: string | null;
@@ -66,6 +69,9 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
     title,
     date,
     siteUrl,
+    siteOgImage,
+    siteOgImageWidth,
+    siteOgImageHeight,
     themeColorPrimary,
     themeColorSecondary,
     youtubeVideoId,
@@ -144,7 +150,16 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
             <span>{date?.replaceAll("-", "/")}</span>
             <span>{t.showsCount(total)}</span>
           </div>
-          {siteUrl && <OfficialSiteCard url={siteUrl} label={title} className="mt-5" />}
+          {siteUrl && (
+            <OfficialSiteCard
+              url={siteUrl}
+              label={title}
+              image={siteOgImage}
+              imageWidth={siteOgImageWidth}
+              imageHeight={siteOgImageHeight}
+              className="mt-5"
+            />
+          )}
           {/* 共有(plan/82) */}
           <ShareButtons
             url={shareUrlFor(`/live/tour/${slug}/`, lang)}
