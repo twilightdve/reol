@@ -33,6 +33,7 @@ import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
 import { localizePath } from "../utils/i18nRoutes";
 import { shareUrlFor } from "../utils/share";
 import ShareButtons from "../components/modules/ShareButtons";
+import OfficialSiteCard from "../components/index/live/OfficialSiteCard";
 import { buildBreadcrumbList, buildMusicEvent, isValidIsoDate, REOL_PERFORMER } from "../utils/jsonLd";
 
 type SetListSong = {
@@ -65,6 +66,8 @@ export interface LiveItemPageContext {
   liveSlug: string;
   liveTitle: string;
   liveDate?: string;
+  /** LIVE の公式サイト(シートの siteUrl) */
+  liveSiteUrl?: string | null;
   liveItemName: string | null;
   date: string;
   place: string | null;
@@ -96,6 +99,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     slug,
     liveSlug,
     liveTitle,
+    liveSiteUrl,
     liveItemName,
     date,
     place,
@@ -187,6 +191,8 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
             {place && <span>{t.venue}: {place}</span>}
           </div>
         </header>
+
+        {liveSiteUrl && <OfficialSiteCard url={liveSiteUrl} label={liveTitle} className="-mt-3 mb-6" />}
 
         {/* ②公式導線ボタン群 + 共有(plan/82。共有は次の段) */}
         <section className="mb-8 flex flex-wrap items-center gap-3">
