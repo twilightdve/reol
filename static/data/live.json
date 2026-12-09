@@ -8711,6 +8711,16 @@
         "ogImageWidth": 1358,
         "ogImageHeight": 905,
         "ogSiteName": "onippon.com"
+      },
+      {
+        "liveReportUuid": "01a1d9f0-8a12-7b34-8c56-1234567890ab",
+        "liveUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+        "liveReportName": "「美辞学」ツアー制作インタビュー（KEEDAN）",
+        "liveReportUrl": "https://keedan.com/track/2026/03/26/reol/",
+        "ogImage": "https://keedan.com/track/files/2026/03/251109_reol_4312-2000x1334.jpg",
+        "ogImageWidth": 1280,
+        "ogImageHeight": 854,
+        "ogSiteName": "KEEDAN.COM"
       }
     ]
   },
@@ -9566,6 +9576,16 @@
         "ogImageWidth": 1200,
         "ogImageHeight": 630,
         "ogSiteName": "音楽ナタリー"
+      },
+      {
+        "liveReportUuid": "01a2582b-05ed-7da1-a4a3-b7bf2a4e38a0",
+        "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
+        "liveReportName": "横浜アリーナ「美辞学」ライブレポート（USEN encore）",
+        "liveReportUrl": "https://e.usen.com/feature/feature-unext/2025-22.html",
+        "ogImage": "https://e.usen.com/image/51470129051_c76f10074d_o_thm.jpg",
+        "ogImageWidth": null,
+        "ogImageHeight": null,
+        "ogSiteName": "USEN"
       }
     ]
   },
