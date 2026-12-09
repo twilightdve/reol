@@ -22,6 +22,7 @@ import CheckToggle from "../../collection/CheckToggle";
 import { ExpandMark } from "../../redesign";
 import SetlistRows from "./SetlistRows";
 import ReportLinks from "./ReportLinks";
+import OfficialSiteCard from "./OfficialSiteCard";
 import { splitOfficial } from "../../../utils/officialSite";
 import { useTheme } from "../../../hooks/useTheme";
 import { tourTitleColor, isOngoing, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
@@ -568,7 +569,10 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
             )}
           </div>
 
-          {/* 展開コンテンツ */}
+          {/* 展開コンテンツ。公式サイトは先頭に置く */}
+          {isExpand && live.siteUrl && (
+            <OfficialSiteCard url={live.siteUrl} label={live.title} className="mt-4" />
+          )}
           {isExpand && youtubeVideoId && (
             <PlayerSlot
               {...(isYoutubePlaylistId(youtubeVideoId) ? { list: youtubeVideoId } : { videoId: youtubeVideoId })}

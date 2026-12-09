@@ -9,17 +9,16 @@
  */
 import React from "react";
 import { HeadFC, PageProps } from "gatsby";
-import { GoLinkExternal } from "react-icons/go";
 import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import LazyComponent from "../components/modules/LazyComponent";
 import Tweets from "../components/modules/tweets";
 import PlayerSlot from "../components/player/PlayerSlot";
 import ReportLinks from "../components/index/live/ReportLinks";
+import OfficialSiteCard from "../components/index/live/OfficialSiteCard";
 import { splitOfficial } from "../utils/officialSite";
 import { LiveReport } from "../types/live";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
-import { trackEvent } from "../utils/analytics";
 import { LangLink, useDict, useSiteLang } from "../i18n/site/SiteLangContext";
 import { getDict } from "../i18n/site/dict";
 import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
@@ -144,19 +143,8 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
           <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-bx-ink3">
             <span>{date?.replaceAll("-", "/")}</span>
             <span>{t.showsCount(total)}</span>
-            {siteUrl && (
-              <a
-                href={siteUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackEvent("live_tour_official_click", { category: "outbound", label: title })}
-                className="inline-flex items-center gap-1 text-bx-ink2 underline underline-offset-2 transition-colors hover:text-bx-blue"
-              >
-                {t.official}
-                <GoLinkExternal className="h-3 w-3" aria-hidden />
-              </a>
-            )}
           </div>
+          {siteUrl && <OfficialSiteCard url={siteUrl} label={title} className="mt-5" />}
           {/* 共有(plan/82) */}
           <ShareButtons
             url={shareUrlFor(`/live/tour/${slug}/`, lang)}

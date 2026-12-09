@@ -2704,6 +2704,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
             liveSlug: live.slug,
             liveTitle: live.title,
             liveDate: live.date,
+            liveSiteUrl: live.siteUrl,
             liveItemName: item.liveItemName,
             date: item.date,
             place: item.place,
