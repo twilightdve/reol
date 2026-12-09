@@ -10,6 +10,10 @@ export type Live = {
   name: string;
   date: string;
   siteUrl: string | null;
+  /** 公式サイトの OGP 画像(ビルド時に読む。無ければ null) */
+  siteOgImage?: string | null;
+  siteOgImageWidth?: number | null;
+  siteOgImageHeight?: number | null;
   /** ツアー全体の代表YouTube動画ID(URLではなく生ID)。任意項目 */
   youtubeVideoId: string | null;
   spotifyPlaylistId: string | null;

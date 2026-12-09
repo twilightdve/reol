@@ -571,7 +571,14 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
 
           {/* 展開コンテンツ。公式サイトは先頭に置く */}
           {isExpand && live.siteUrl && (
-            <OfficialSiteCard url={live.siteUrl} label={live.title} className="mt-4" />
+            <OfficialSiteCard
+              url={live.siteUrl}
+              label={live.title}
+              image={live.siteOgImage}
+              imageWidth={live.siteOgImageWidth}
+              imageHeight={live.siteOgImageHeight}
+              className="mt-4"
+            />
           )}
           {isExpand && youtubeVideoId && (
             <PlayerSlot

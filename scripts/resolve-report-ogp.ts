@@ -15,6 +15,12 @@ import path from "path";
 /** 画像を出さない記事(URL そのもの、またはホスト名) */
 export const REPORT_IMAGE_OFF: string[] = [];
 
+/**
+ * LIVE の公式サイトのカードで画像を出さないもの(URL そのもの、またはホスト名)。
+ * X・Weibo はアカウントのアイコンが og:image に入っていて、その LIVE の画像ではないため。
+ */
+export const SITE_IMAGE_OFF: string[] = ["x.com", "twitter.com", "weibo.com"];
+
 /** og:site_name が長い・宣伝文つきの媒体は、ここで短い名前にする */
 const SITE_NAME_BY_HOST: Record<string, string> = {
   "realsound.jp": "Real Sound",

@@ -54,7 +54,7 @@ import { classifyPostHandle, parsePostEmbedHtml, type PostCategory } from "./src
 // ページ側が JS で今の時刻と比べて、過ぎていれば出す(builtAt をページ情報で渡す)
 const BUILT_AT = Date.now();
 import { resolveSongArtworkUrls } from "./scripts/resolve-song-artwork-urls";
-import { resolveReportOgp } from "./scripts/resolve-report-ogp";
+import { resolveReportOgp, isImageOff, SITE_IMAGE_OFF } from "./scripts/resolve-report-ogp";
 import {
   MusicBrainzService,
   Record as MbRecord,
@@ -199,6 +199,17 @@ const createLiveNodes = async (
   console.log(
     `[report-ogp] reports=${liveReportsRaw.length}, fetched=${reportOgp.fetched}, withImage=${reportOgp.withImage}`
   );
+  // LIVE の公式サイトのカードにも、OGP 画像があれば出す(無ければ文字だけ)。読み方・控えは LIVE REPORT と同じ
+  const siteOgp = await resolveReportOgp(live.map((l) => l.siteUrl ?? ""));
+  console.log(`[site-ogp] sites=${siteOgp.byUrl.size}, fetched=${siteOgp.fetched}, withImage=${siteOgp.withImage}`);
+  const siteOgpOf = (url: string | null) => {
+    const ogp = url && !isImageOff(url, SITE_IMAGE_OFF) ? siteOgp.byUrl.get(url) : undefined;
+    return {
+      siteOgImage: ogp?.image ?? null,
+      siteOgImageWidth: ogp?.imageWidth ?? null,
+      siteOgImageHeight: ogp?.imageHeight ?? null,
+    };
+  };
   const liveReports: LiveReport[] = liveReportsRaw.map((r) => {
     const ogp = reportOgp.byUrl.get(r.liveReportUrl);
     return {
@@ -242,6 +253,7 @@ const createLiveNodes = async (
     .map((item) => {
       return {
         ...item,
+        ...siteOgpOf(item.siteUrl),
         posts: livePosts
           .filter((post) => item.liveUuid === post.liveUuid)
           .sort((a, b) => a.livePostUuid.localeCompare(b.livePostUuid)),
@@ -1517,6 +1529,10 @@ export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] 
     type LiveLiveInfos {
       themeColorPrimary: String
       themeColorSecondary: String
+      # 公式サイトの OGP(全件 null のビルドでもクエリできるよう明示定義)
+      siteOgImage: String
+      siteOgImageWidth: Int
+      siteOgImageHeight: Int
     }
 
     # LIVE REPORT の OGP(全件 null のビルドでもクエリできるよう明示定義。plan/81)
@@ -2539,6 +2555,9 @@ export const createPages: GatsbyNode["createPages"] = async ({
         name: string;
         date: string;
         siteUrl: string | null;
+        siteOgImage: string | null;
+        siteOgImageWidth: number | null;
+        siteOgImageHeight: number | null;
         themeColorPrimary: string | null;
         themeColorSecondary: string | null;
         spotifyPlaylistId: string | null;
@@ -2584,6 +2603,9 @@ export const createPages: GatsbyNode["createPages"] = async ({
           name
           date
           siteUrl
+          siteOgImage
+          siteOgImageWidth
+          siteOgImageHeight
           themeColorPrimary
           themeColorSecondary
           spotifyPlaylistId
@@ -2705,6 +2727,9 @@ export const createPages: GatsbyNode["createPages"] = async ({
             liveTitle: live.title,
             liveDate: live.date,
             liveSiteUrl: live.siteUrl,
+            liveSiteOgImage: live.siteOgImage,
+            liveSiteOgImageWidth: live.siteOgImageWidth,
+            liveSiteOgImageHeight: live.siteOgImageHeight,
             liveItemName: item.liveItemName,
             date: item.date,
             place: item.place,
@@ -2779,6 +2804,9 @@ export const createPages: GatsbyNode["createPages"] = async ({
             title: live.title,
             date: live.date,
             siteUrl: live.siteUrl,
+            siteOgImage: live.siteOgImage,
+            siteOgImageWidth: live.siteOgImageWidth,
+            siteOgImageHeight: live.siteOgImageHeight,
             themeColorPrimary: live.themeColorPrimary,
             themeColorSecondary: live.themeColorSecondary,
             youtubeVideoId: live.youtubeVideoId,
