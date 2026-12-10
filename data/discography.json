@@ -6701,7 +6701,14 @@
     "xfdUrl": "https://youtu.be/8pNkuATx-oo",
     "themeColorPrimary": "#85313B",
     "themeColorSecondary": "#0F1923",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a25c76-3535-74ba-9c4b-558ef281d110",
+        "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
+        "discographyReportName": "SCORPION｜ゲームの世界観とリズムを語るReolインタビュー（smart Web）",
+        "discographyReportUrl": "https://smartmag.jp/archives/18574/"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8284-088f-7432-a91f-1d2438ccda63",
