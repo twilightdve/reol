@@ -4655,7 +4655,14 @@
     "xfdUrl": "https://youtu.be/E1zxsx3PfuU",
     "themeColorPrimary": "#183044",
     "themeColorSecondary": "#D1D3DC",
-    "reports": [],
+    "reports": [
+      {
+        "discographyRepoUuid": "01a26355-f6e3-735a-8a95-aa3f40e2cc69",
+        "discographyUuid": "019e8282-7956-7e4e-ab1b-48aca3abe472",
+        "discographyReportName": "ディア｜10年間の活動と歌詞の宛先を語るReolインタビュー（rockin'on.com）",
+        "discographyReportUrl": "https://rockinon.com/interview/detail/210633?page=2"
+      }
+    ],
     "posts": [
       {
         "discographyPostUuid": "019e8284-54a6-73be-93b2-7a8e348c2968",
@@ -10814,6 +10821,12 @@
         "discographyReportUrl": "https://www.thefirsttimes.jp/interview/0000057719/"
       },
       {
+        "discographyRepoUuid": "01a231cb-46a0-7b19-8f55-aed567e0fa71",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyReportName": "第六感｜J-POPを意識した旋律とコード進行の制作意図",
+        "discographyReportUrl": "https://realsound.jp/2021/12/post-924574.html"
+      },
+      {
         "discographyRepoUuid": "01a2384b-1aed-7619-b227-e46de360da9d",
         "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
         "discographyReportName": "第六感｜キャッチーさと表現活動の基準を語る",
@@ -12932,6 +12945,12 @@
         "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
         "discographyPostId": "1135924442855378945",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://twitter.com/hashtag/%E6%96%87%E6%98%8EEP?src=hash&amp;ref_src=twsrc%5Etfw\">#文明EP</a> より「失楽園」MV公開しました<br><br>したくなっちゃうこと大体が<br>悪いことなんだよ　ごめんね<a href=\"https://t.co/SglhEQDVaa\">https://t.co/SglhEQDVaa</a> <a href=\"https://twitter.com/YouTube?ref_src=twsrc%5Etfw\">@YouTube</a> より<br><br>文明四つ目、イヴのうた<br>清く正しく生きて死ね <a href=\"https://t.co/z1NAz6wvrH\">pic.twitter.com/z1NAz6wvrH</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1135924442855378945?ref_src=twsrc%5Etfw\">June 4, 2019</a></blockquote>"
+      },
+      {
+        "discographyPostUuid": "01a26847-5e22-74c9-b51a-a3880e4bfdd0",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1637741075409551360",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">／<br>2019/3/20 RELEASE<br>Reol  1stEP &quot;文明EP&quot;<br>＼<a href=\"https://x.com/hashtag/%E6%96%87%E6%98%8EEP?src=hash&amp;ref_src=twsrc%5Etfw\">#文明EP</a> リリースから本日で4年が経ちました！<br><br>お気に入りの曲、曲との想い出などハッシュタグ <a href=\"https://x.com/hashtag/ReolSongs?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolSongs</a> でぜひ教えてください✨✨<br><br>🎧 <a href=\"https://t.co/MhBCqfS68d\">https://t.co/MhBCqfS68d</a><br>🎞 <a href=\"https://t.co/P1gv1BUsVG\">https://t.co/P1gv1BUsVG</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1637741075409551360?ref_src=twsrc%5Etfw\">March 20, 2023</a></blockquote>\n\n"
       }
     ],
     "songs": [
