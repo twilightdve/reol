@@ -445,20 +445,20 @@
           "slug": "ashinmetori"
         },
         {
-          "songName": "Echo",
-          "slug": "echo"
-        },
-        {
           "songName": "ラ・タタン",
           "slug": "ratatan"
         },
         {
-          "songName": "ロジックエージェント",
-          "slug": "rojikkuejento"
+          "songName": "Echo",
+          "slug": "echo"
         },
         {
           "songName": "Behind The Night",
           "slug": "behind-the-night"
+        },
+        {
+          "songName": "ロジックエージェント",
+          "slug": "rojikkuejento"
         },
         {
           "songName": "Syrup",
@@ -4469,7 +4469,7 @@
       "month": "2026-11",
       "songCount": 114,
       "liveItemCount": 181,
-      "performanceCount": 2384,
+      "performanceCount": 2400,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",
@@ -4507,7 +4507,7 @@
       "month": "2026-12",
       "songCount": 114,
       "liveItemCount": 184,
-      "performanceCount": 2414,
+      "performanceCount": 2430,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",

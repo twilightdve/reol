@@ -1,10 +1,10 @@
 {
   "summary": {
-    "totalSetlistInstances": 2454,
-    "matchedInstances": 2153,
-    "unmatchedInstances": 290,
+    "totalSetlistInstances": 2470,
+    "matchedInstances": 2167,
+    "unmatchedInstances": 292,
     "uniqueSongsPlayed": 114,
-    "uniqueUnmatched": 143
+    "uniqueUnmatched": 144
   },
   "unmatched": [
     {
@@ -316,6 +316,28 @@
       ]
     },
     {
+      "name": "DEAD CENTER",
+      "count": 3,
+      "type": "song",
+      "samples": [
+        {
+          "date": "2026-11-29",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "大阪"
+        },
+        {
+          "date": "2026-12-06",
+          "liveTitle": "Manga Barcelona 2026",
+          "liveItemName": "Spain"
+        },
+        {
+          "date": "2026-12-07",
+          "liveTitle": "Manga Barcelona 2026",
+          "liveItemName": "Spain"
+        }
+      ]
+    },
+    {
       "name": "Starduster（そらる）",
       "count": 2,
       "type": "cover",
@@ -499,23 +521,6 @@
           "date": "2026-05-31",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "岐阜"
-        }
-      ]
-    },
-    {
-      "name": "DEAD CENTER",
-      "count": 2,
-      "type": "song",
-      "samples": [
-        {
-          "date": "2026-12-06",
-          "liveTitle": "Manga Barcelona 2026",
-          "liveItemName": "Spain"
-        },
-        {
-          "date": "2026-12-07",
-          "liveTitle": "Manga Barcelona 2026",
-          "liveItemName": "Spain"
         }
       ]
     },
@@ -1920,6 +1925,18 @@
           "date": "2021-02-28",
           "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
           "liveItemName": "YouTube"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Devil",
+      "count": 1,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2026-11-29",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "大阪"
         }
       ]
     }

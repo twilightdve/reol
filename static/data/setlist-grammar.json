@@ -106,8 +106,8 @@
       "from": "金字塔",
       "to": "煽げや尊し(Agitate)",
       "count": 4,
-      "total": 11,
-      "rate": 0.36363636363636365,
+      "total": 12,
+      "rate": 0.3333333333333333,
       "sources": [
         {
           "liveTitle": "COUNTDOWN JAPAN 22/23",
@@ -169,8 +169,8 @@
       "from": "SCORPION",
       "to": "煩悩遊戯",
       "count": 4,
-      "total": 15,
-      "rate": 0.26666666666666666,
+      "total": 16,
+      "rate": 0.25,
       "sources": [
         {
           "liveTitle": "ARABAKI ROCK FEST. 2023",
@@ -1570,6 +1570,28 @@
       ]
     },
     {
+      "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+      "liveSlug": "reol-secret-live-legit-2",
+      "firstDate": "2026-11-29",
+      "lastDate": "2026-12-15",
+      "added": [],
+      "removed": [
+        "綺羅綺羅(Glitter)",
+        "SCORPION",
+        "DetaramE KiddinG",
+        "B12",
+        "金字塔",
+        "ウテナ",
+        "404 not found",
+        "ラ・タタン",
+        "ちるちる",
+        "ミラージュ",
+        "Behind The Night",
+        "たい",
+        "おとめの肖像 (Portrait of Her)"
+      ]
+    },
+    {
       "liveTitle": "Reol Oneman Live 2026 美辞学",
       "liveSlug": "reol-oneman-live-2026",
       "firstDate": "2026-03-14",
@@ -1655,7 +1677,7 @@
       "releaseDate": "2015-07-29",
       "songCount": 16,
       "playedSongCount": 16,
-      "totalPlays": 172,
+      "totalPlays": 174,
       "firstPlayedDate": "2015-11-26",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
@@ -1673,28 +1695,28 @@
       "coverageRate": 0.909
     },
     {
-      "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
-      "discographyTitle": "事実上",
-      "discographySlug": "jijitsujou",
-      "releaseDate": "2018-10-17",
-      "songCount": 10,
-      "playedSongCount": 9,
-      "totalPlays": 156,
-      "firstPlayedDate": "2018-11-30",
-      "lastPlayedDate": "2025-12-28",
-      "coverageRate": 0.9
-    },
-    {
       "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
       "discographyTitle": "Σ",
       "discographySlug": "siguma",
       "releaseDate": "2016-10-19",
       "songCount": 13,
       "playedSongCount": 13,
-      "totalPlays": 155,
+      "totalPlays": 158,
       "firstPlayedDate": "2017-02-26",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
+    },
+    {
+      "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+      "discographyTitle": "事実上",
+      "discographySlug": "jijitsujou",
+      "releaseDate": "2018-10-17",
+      "songCount": 10,
+      "playedSongCount": 9,
+      "totalPlays": 157,
+      "firstPlayedDate": "2018-11-30",
+      "lastPlayedDate": "2026-11-29",
+      "coverageRate": 0.9
     },
     {
       "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
@@ -1703,9 +1725,9 @@
       "releaseDate": "2020-01-22",
       "songCount": 9,
       "playedSongCount": 9,
-      "totalPlays": 145,
+      "totalPlays": 146,
       "firstPlayedDate": "2019-12-29",
-      "lastPlayedDate": "2026-07-26",
+      "lastPlayedDate": "2026-11-29",
       "coverageRate": 1
     },
     {
@@ -1715,7 +1737,7 @@
       "releaseDate": "2026-01-21",
       "songCount": 6,
       "playedSongCount": 5,
-      "totalPlays": 139,
+      "totalPlays": 140,
       "firstPlayedDate": "2025-11-09",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 0.833
@@ -1751,7 +1773,7 @@
       "releaseDate": "2019-03-20",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 75,
+      "totalPlays": 78,
       "firstPlayedDate": "2019-07-13",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
@@ -1775,7 +1797,7 @@
       "releaseDate": "2017-10-11",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 60,
+      "totalPlays": 61,
       "firstPlayedDate": "2016-01-09",
       "lastPlayedDate": "2026-12-07",
       "coverageRate": 1
@@ -1877,6 +1899,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
+      "discographyTitle": "SCORPION",
+      "discographySlug": "scorpion",
+      "releaseDate": "2022-10-28",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 43,
+      "firstPlayedDate": "2022-12-23",
+      "lastPlayedDate": "2026-11-29",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
       "discographyTitle": "第六感",
       "discographySlug": "dairokkan-2",
@@ -1886,18 +1920,6 @@
       "totalPlays": 43,
       "firstPlayedDate": "2022-04-27",
       "lastPlayedDate": "2024-10-26",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
-      "discographyTitle": "SCORPION",
-      "discographySlug": "scorpion",
-      "releaseDate": "2022-10-28",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 42,
-      "firstPlayedDate": "2022-12-23",
-      "lastPlayedDate": "2025-11-09",
       "coverageRate": 1
     },
     {
@@ -1931,9 +1953,9 @@
       "releaseDate": "2023-05-24",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 33,
+      "totalPlays": 34,
       "firstPlayedDate": "2023-04-30",
-      "lastPlayedDate": "2025-07-26",
+      "lastPlayedDate": "2026-11-29",
       "coverageRate": 1
     },
     {
