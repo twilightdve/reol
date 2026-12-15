@@ -4506,7 +4506,7 @@
     {
       "month": "2026-12",
       "songCount": 114,
-      "liveItemCount": 183,
+      "liveItemCount": 184,
       "performanceCount": 2414,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
@@ -4514,11 +4514,11 @@
         "releaseDate": "2026-08-26"
       },
       "nextLive": {
-        "title": "Reol Secret Live #極秘LEGIT #2",
-        "itemName": "東京",
-        "date": "2026-12-15",
-        "place": "Zepp Shinjuku (TOKYO)",
-        "liveSlug": "reol-secret-live-legit-2"
+        "title": "COUNTDOWN JAPAN 26/27",
+        "itemName": null,
+        "date": "2026-12-26",
+        "place": "幕張メッセ",
+        "liveSlug": "countdown-japan-2627"
       },
       "releases": [],
       "lives": [
