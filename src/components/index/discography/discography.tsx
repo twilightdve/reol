@@ -71,23 +71,6 @@ const timelineRootTheme: FlowbiteTimelineTheme = {
 
 const tags = {
   name: ["Reol", "REOL", "れをる", "あにょすぺにょすゃゃ", "FZMZ(icy)"],
-  year: [
-    "2026",
-    "2025",
-    "2024",
-    "2023",
-    "2022",
-    "2021",
-    "2020",
-    "2019",
-    "2018",
-    "2017",
-    "2016",
-    "2015",
-    "2014",
-    "2013",
-    "2012",
-  ],
   type: [
     "SG",
     "配信SG",
@@ -100,6 +83,14 @@ const tags = {
     "LP"
   ],
 };
+
+/** 絞り込みの年。作品データにある年だけを新しい順に出す(翌年発売の作品が登録されたら自動で増える) */
+const releaseYears = (data: DiscographyWithSongs[]): string[] =>
+  Array.from(
+    new Set(data.map((item) => item.releaseDate?.split("-")[0] ?? ""))
+  )
+    .filter((year) => year !== "")
+    .sort((a, b) => b.localeCompare(a));
 
 class Discography extends Component<Props, State> {
   constructor(props: Props) {
@@ -195,7 +186,7 @@ class Discography extends Component<Props, State> {
             );
           })}
           <br />
-          {tags.year.map((tag) => {
+          {releaseYears(this.props.data).map((tag) => {
             return (
               <span
                 key={`discography-tag-${tag}`}
