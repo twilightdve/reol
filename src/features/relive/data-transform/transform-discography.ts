@@ -72,7 +72,7 @@ export const transformDiscographyToTracks = (
         canonicalTitle: song.songName,
         aliases: makeAliases(song),
         artistNames: uniqueStrings([discography.name, "Reol"]),
-        kind: isInstrumental ? "instrumental" : "original",
+        kind: discography.format === "歌ってみた" ? "cover" : isInstrumental ? "instrumental" : "original",
         expectedDurationSec: durationMs ? Math.round(durationMs / 100) / 10 : undefined,
         matchHints: uniqueStrings([
           normalizeTitle(song.songName),
@@ -122,6 +122,8 @@ export const createTrackAliasIndex = (tracks: GeneratedTrackMaster[]): TrackAlia
   tracks.forEach((track) => {
     index.bySongUuid.set(track.source.songUuid, track);
     index.byTrackId.set(track.trackId, track);
+    // 歌ってみたの曲は、セトリ側の songUuid でだけ結び付ける(songMatcher.ts と同じ)
+    if (track.kind === "cover") return;
     addAlias(index, normalizeTitle(track.canonicalTitle), {
       trackId: track.trackId,
       score: 1,

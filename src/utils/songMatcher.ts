@@ -5,6 +5,9 @@
  * - 完全一致 → 副題ストリップ → 正規化 → エイリアス辞書 の順で照合する。
  * - 「代表 songUuid」は同一表記の中で最も古い (= songUuid の文字列順で最小) を採用する。
  *   UUIDv7 は時系列で単調増加するため、文字列順 = リリース順となる前提。
+ *   後から登録した過去の曲は「登録順」になるが、必ず既存の曲より後ろに並ぶので、既存の代表は変わらない。
+ * - 歌ってみたの曲(isCover)は、曲名では照合も名寄せもしない。同じ曲名の原曲・別録音や、他の歌い手の
+ *   歌唱(「WAVE（kradness）」等)と混ざるため、シートの songUuid 列で指定した行だけを結び付ける。
  */
 
 import { Song } from "../types/discography";
@@ -19,10 +22,22 @@ export const normalizeSongName = (s: string | null | undefined): string => {
     .replace(/[\s()（）\[\]【】「」『』!?！？/／・,，.。\-_~〜]+/g, "");
 };
 
-/** 副題などの括弧書きを除去 */
+/** 副題などの括弧書きを除去(〔feat.kradness〕のような歌唱クレジットも) */
 export const stripParenthetical = (s: string | null | undefined): string => {
   if (!s) return "";
-  return s.replace(/\s*[（(].*?[)）]\s*/g, "").trim();
+  return s.replace(/\s*(?:[（(].*?[)）]|〔.*?〕)\s*/g, "").trim();
+};
+
+/** 歌ってみたの作品の規格 */
+export const COVER_FORMAT = "歌ってみた";
+
+/** 歌ってみたの作品に入っている曲に isCover を付ける */
+export const markCoverSongs = <T extends { discographyUuid: string }>(
+  songs: T[],
+  works: { discographyUuid: string; format?: string | null }[]
+): (T & { isCover: boolean })[] => {
+  const covers = new Set(works.filter((w) => w.format === COVER_FORMAT).map((w) => w.discographyUuid));
+  return songs.map((s) => ({ ...s, isCover: covers.has(s.discographyUuid) }));
 };
 
 export interface SongIndex {
@@ -32,7 +47,7 @@ export interface SongIndex {
 }
 
 /** Discography 楽曲一覧から照合用インデックスを構築する。 */
-export const buildSongIndex = (songs: Song[]): SongIndex => {
+export const buildSongIndex = (songs: (Song & { isCover?: boolean })[]): SongIndex => {
   const byExact = new Map<string, string>();
   const byStripped = new Map<string, string>();
   const byNormalized = new Map<string, string>();
@@ -43,7 +58,7 @@ export const buildSongIndex = (songs: Song[]): SongIndex => {
   );
   for (const s of sorted) {
     const name = s.songName;
-    if (!name || !s.songUuid) continue;
+    if (!name || !s.songUuid || s.isCover) continue;
     if (!byExact.has(name)) byExact.set(name, s.songUuid);
     const stripped = stripParenthetical(name);
     if (stripped && !byStripped.has(stripped))
@@ -184,11 +199,11 @@ const isArrangementVariant = (songName: string): boolean => {
 };
 
 export const buildCanonicalUuidMap = (
-  songs: { songUuid: string; songName: string | null }[]
+  songs: { songUuid: string; songName: string | null; isCover?: boolean }[]
 ): Map<string, string> => {
   const groups = new Map<string, string[]>();
   for (const s of songs) {
-    if (!s.songUuid || !s.songName) continue;
+    if (!s.songUuid || !s.songName || s.isCover) continue; // 歌ってみたは名寄せせず、その曲自身が代表
     // 別アレンジ/別トラックは名寄せせず、曲名そのものを単独グループのキーにする
     const key = isArrangementVariant(s.songName)
       ? s.songName

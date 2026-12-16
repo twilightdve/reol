@@ -17,6 +17,8 @@ import { Place, PlaceItem } from "./src/types/places";
 import {
   buildSongIndex,
   buildCanonicalUuidMap,
+  COVER_FORMAT,
+  markCoverSongs,
   resolveTrustedSongUuid,
 } from "./src/utils/songMatcher";
 import { isOngoing } from "./src/utils/liveTour";
@@ -223,7 +225,7 @@ const createLiveNodes = async (
 
   // セトリの曲名を Discography の songUuid に解決して埋め込む
   // シート側 (live_item_song.songUuid) が埋まっていればそれを優先、無ければ matcher で fallback
-  const songsForIndex = await sheet.getSongs();
+  const songsForIndex = markCoverSongs(await sheet.getSongs(), await sheet.getDiscography());
   const liveSongIndex = buildSongIndex(songsForIndex);
   // 同名楽曲(副題違い含む)は複数リリース(シングル/再録/コンピ収録等)にまたがって
   // songUuidが別々に存在するが、楽曲詳細ページ(/songs/<slug>/)は代表songUuid
@@ -499,7 +501,7 @@ const createSongStatsNodes = async (
   { actions, createNodeId, createContentDigest }: SourceNodesArgs
 ) => {
   const { createNode } = actions;
-  const [songs, lives, liveItems, allLiveItemSongs, discographies] =
+  const [rawSongs, lives, liveItems, allLiveItemSongs, discographies] =
     await Promise.all([
       sheet.getSongs(),
       sheet.getLives(),
@@ -507,6 +509,7 @@ const createSongStatsNodes = async (
       sheet.getLiveItemSongs(),
       sheet.getDiscography(),
     ]);
+  const songs = markCoverSongs(rawSongs, discographies);
   const ongoing = ongoingItemIds(lives, liveItems, new Date(BUILT_AT));
   const liveItemSongs = allLiveItemSongs.filter((row) => !ongoing.has(row.liveItemUuid));
   const liveByUuid = new Map(lives.map((l) => [l.liveUuid, l]));
@@ -628,6 +631,8 @@ const createSongStatsNodes = async (
         !!song.songName && representativeUuidOf(song) === song.songUuid
     )
     .filter((song) => !/instrumental/i.test(song.songName ?? ""))
+    // 歌ってみたの曲は、セトリの行と結び付いたものだけを統計と曲ページに出す(ほかは DISCOGRAPHY の作品で見られる)
+    .filter((song) => !song.isCover || playsBySong.has(song.songUuid))
     .map((song) => {
       const plays = playsBySong.get(song.songUuid) ?? [];
       const sorted = [...plays].sort((a, b) => a.date.localeCompare(b.date));
@@ -1936,7 +1941,11 @@ export const createPages: GatsbyNode["createPages"] = async ({
       const songArticles = loadSongArticles(process.cwd());
       const canonicalSongUuid = buildCanonicalUuidMap(
         (songResult.data?.discography?.discographyWithSongs ?? []).flatMap((disc) =>
-          disc.songs.map((s) => ({ songUuid: s.songUuid, songName: s.songName }))
+          disc.songs.map((s) => ({
+            songUuid: s.songUuid,
+            songName: s.songName,
+            isCover: disc.format === COVER_FORMAT,
+          }))
         )
       );
       const statsByUuid = new Map(songStats.map((s) => [s.songUuid, s]));
@@ -2936,6 +2945,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
     const songSlugByName = new Map<string, string>();
     for (const disc of onThisDayResult.data?.discography?.discographyWithSongs ??
       []) {
+      if (disc.format === COVER_FORMAT) continue; // 歌ってみたの曲は曲名では結び付けない(曲ページが無いことも多い)
       for (const s of disc.songs) {
         songSlugByName.set(s.songName, s.slug);
       }

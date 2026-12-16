@@ -5,7 +5,7 @@ import SEO from "../components/SEO";
 import { buildBreadcrumbList } from "../utils/jsonLd";
 import { isOngoing } from "../utils/liveTour";
 import { tourDates } from "../utils/tourSetlists";
-import { normalizeSongName } from "../utils/songMatcher";
+import { COVER_FORMAT, normalizeSongName } from "../utils/songMatcher";
 import { trackEvent } from "../utils/analytics";
 import { Kicker } from "../components/redesign";
 import { LangLink, pageDictFor, usePageDict } from "../i18n/site/SiteLangContext";
@@ -227,8 +227,9 @@ const SearchPage: React.FC = () => {
           stat?.slug ??
           songSlugByUuid.byUuid.get(s.songUuid) ??
           songSlugByUuid.byName.get(s.songName) ??
-          s.slug;
-        if (seenSongSlugs.has(resolvedSlug)) continue;
+          // 歌ってみたの曲は、セトリに載ったものにしか曲ページが無い。作品(アルバム)の結果だけを出す
+          (d.format === COVER_FORMAT ? null : s.slug);
+        if (!resolvedSlug || seenSongSlugs.has(resolvedSlug)) continue;
         seenSongSlugs.add(resolvedSlug);
         results.push({
           kind: "song",

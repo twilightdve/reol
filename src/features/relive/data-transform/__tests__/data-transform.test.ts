@@ -203,4 +203,15 @@ describe("relive data transform", () => {
     expect(result.venueLayoutCoverageJson.counts.withOverrides).toBe(1);
     expect(result.venueLayoutCoverageJson.counts.withCapacity).toBe(1);
   });
+
+  it("links a cover (歌ってみた) track only by songUuid, never by title", () => {
+    const covers = [
+      ...discographies,
+      { discographyUuid: "cover", title: "WAVE", name: "れをる", format: "歌ってみた", songs: [{ songUuid: "wave", songName: "WAVE" }] },
+    ] as typeof discographies;
+    const index = createTrackAliasIndex(transformDiscographyToTracks(covers));
+    const entry = { liveItemSongUuid: "x", liveItemUuid: "y", liveItemSongName: "WAVE（kradness）" };
+    expect(matchSetlistEntry(entry, index).status).toBe("missing");
+    expect(matchSetlistEntry({ ...entry, songUuid: "wave" }, index)).toMatchObject({ status: "matched", trackId: "song_wave" });
+  });
 });

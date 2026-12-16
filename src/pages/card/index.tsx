@@ -27,6 +27,7 @@ import { fileToSource, loadIconImage, useCardIcon } from "../../components/profi
 import { IconCrop, IconCropper } from "../../components/profileCard/IconCropper";
 import { CARD_LIMITS, CARD_VIEW_PATH, SNS, cardViewUrl, normalizeSnsId } from "../../utils/profileCard/codec";
 import { reolTypes, TypeCode } from "../../data/reol-type/types";
+import { COVER_FORMAT } from "../../utils/songMatcher";
 import { tourShortName } from "../../utils/profileCard/tourName";
 import { useAuth } from "../../contexts/AuthContext";
 import { PROFILE_CARD_OWNER_ONLY, canCreateProfileCard } from "../../constants/profileCard";
@@ -46,8 +47,6 @@ type CardPageData = {
   songStats: { songStats: ({ songName: string | null; discographyUuid: string | null } | null)[] } | null;
 };
 
-/** 歌ってみた(カバー)の作品。曲は作品名そのもの */
-const COVER_FORMAT = "歌ってみた";
 
 type SongGroup = { label: string; songs: string[] };
 
@@ -167,6 +166,7 @@ const CardEditor: React.FC<{ data: CardPageData }> = ({ data }) => {
       songsByDisc.set(s.discographyUuid, [...(songsByDisc.get(s.discographyUuid) ?? []), name]);
     }
     const groups: SongGroup[] = newestFirst.flatMap((d) => {
+      if (d.format === COVER_FORMAT) return []; // 歌ってみたの曲はカバーの欄に作品名で出す
       const songs = songsByDisc.get(d.discographyUuid);
       return songs?.length ? [{ label: `${(d.releaseDate ?? "").slice(0, 4)} ${d.title ?? ""}`.trim(), songs }] : [];
     });
