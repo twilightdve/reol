@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T07:27:42.246Z",
+  "generatedAt": "2026-12-16T08:01:38.150Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 100,
-    "sourceSongs": 255,
-    "generatedTracks": 255,
+    "sourceDiscographies": 103,
+    "sourceSongs": 258,
+    "generatedTracks": 258,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,

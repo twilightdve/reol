@@ -2915,9 +2915,9 @@
       "liveItemCount": 97,
       "performanceCount": 1017,
       "latestRelease": {
-        "title": "切っ先(Edge)",
-        "slug": "edge-2",
-        "releaseDate": "2023-08-30"
+        "title": "DDD",
+        "slug": "ddd",
+        "releaseDate": "2023-09-29"
       },
       "nextLive": {
         "title": "Simple Life Shanghai 上海簡単生活節",
@@ -2926,7 +2926,18 @@
         "place": "中国上海・森蘭緑地（Sen Lan Green Park)",
         "liveSlug": "simple-life-shanghai"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "第六感 - From THE FIRST TAKE",
+          "slug": "dairokkan-from-the-first-take",
+          "releaseDate": "2023-09-22"
+        },
+        {
+          "title": "DDD",
+          "slug": "ddd",
+          "releaseDate": "2023-09-29"
+        }
+      ],
       "lives": [
         {
           "title": "MIRRORBALL PARADE vol.3",
@@ -3126,9 +3137,9 @@
       "liveItemCount": 111,
       "performanceCount": 1274,
       "latestRelease": {
-        "title": "BLACK BOX",
-        "slug": "black-box",
-        "releaseDate": "2023-10-18"
+        "title": "Danger Danger",
+        "slug": "danger-danger-2",
+        "releaseDate": "2024-01-07"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
@@ -3137,7 +3148,13 @@
         "place": "仙台 GIGS",
         "liveSlug": "reol-oneman-live-202324unbox-blackpure"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "Danger Danger",
+          "slug": "danger-danger-2",
+          "releaseDate": "2024-01-07"
+        }
+      ],
       "lives": [
         {
           "title": "ANIPLEX 20th Anniversary Event -THANX-",

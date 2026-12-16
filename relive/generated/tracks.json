@@ -7515,6 +7515,64 @@
         "songUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "canonicalTitle": "第六感 - From THE FIRST TAKE",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "第六感fromthefirsttake"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
+        "songUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "canonicalTitle": "Danger Danger",
+      "aliases": [],
+      "artistNames": [
+        "FZMZ(icy)",
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "dangerdanger"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27bc9-ea40-7586-9b4b-c0a287d91ec1",
+        "songUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d52-d190-7fd2-a493-fbbd3ee4fe62",
+      "canonicalTitle": "DDD",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "ddd"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
+        "songUuid": "01a27d52-d190-7fd2-a493-fbbd3ee4fe62",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

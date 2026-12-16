@@ -6515,6 +6515,42 @@
     ]
   },
   {
+    "discographyUuid": "01a27bc9-ea40-7586-9b4b-c0a287d91ec1",
+    "slug": "danger-danger-2",
+    "title": "Danger Danger",
+    "releaseDate": "2024-01-07",
+    "name": "FZMZ(icy)",
+    "format": "配信SG",
+    "siteUrl": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+        "slug": "danger-danger-4",
+        "discographyUuid": "01a27bc9-ea40-7586-9b4b-c0a287d91ec1",
+        "discographyTitle": "Danger Danger",
+        "songNo": 1,
+        "songName": "Danger Danger",
+        "tieupDescription": "TVアニメ『シャングリラ・フロンティア』第2クールOP",
+        "downloadUrl": "https://kmu.lnk.to/DangerDanger",
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "MAQUMA・JACK・icy",
+        "musicMember": "MAQUMA・JACK・icy",
+        "produceMember": "HONNWAKA88",
+        "etcMember": null,
+        "feature": null
+      }
+    ]
+  },
+  {
     "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
     "slug": "black-box",
     "title": "BLACK BOX",
@@ -7820,6 +7856,78 @@
           "durationMs": 194200,
           "timeSignature": 4
         }
+      }
+    ]
+  },
+  {
+    "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
+    "slug": "ddd",
+    "title": "DDD",
+    "releaseDate": "2023-09-29",
+    "name": "Reol",
+    "format": "配信SG",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a27d52-d190-7fd2-a493-fbbd3ee4fe62",
+        "slug": "ddd-3",
+        "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
+        "discographyTitle": "DDD",
+        "songNo": 1,
+        "songName": "DDD",
+        "tieupDescription": "",
+        "downloadUrl": "https://reol.lnk.to/DDD",
+        "musicVideoUrl": "https://www.youtube.com/watch?v=tgu6qr5G_g8",
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "Reol",
+        "musicMember": "Reol, Giga",
+        "produceMember": "Giga",
+        "etcMember": null,
+        "feature": null
+      }
+    ]
+  },
+  {
+    "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
+    "slug": "dairokkan-from-the-first-take",
+    "title": "第六感 - From THE FIRST TAKE",
+    "releaseDate": "2023-09-22",
+    "name": "Reol",
+    "format": "配信SG",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+        "slug": "from-the-first-take-2",
+        "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
+        "discographyTitle": "第六感 - From THE FIRST TAKE",
+        "songNo": 1,
+        "songName": "第六感 - From THE FIRST TAKE",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "Reol",
+        "musicMember": "Reol, Giga",
+        "produceMember": "MONJOE",
+        "etcMember": null,
+        "feature": null
       }
     ]
   },
