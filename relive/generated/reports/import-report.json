@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:28:49.466Z",
+  "generatedAt": "2026-12-16T07:01:23.934Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
@@ -128,8 +128,8 @@
       "reason": "no_discography_match"
     },
     {
-      "rawTitle": "Sweet Devil",
-      "normalizedTitle": "sweetdevil",
+      "rawTitle": "Sweet Devil 〔feat.kradness〕",
+      "normalizedTitle": "sweetdevilfeatkradness",
       "count": 2,
       "exampleSetlistIds": [
         "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e",
