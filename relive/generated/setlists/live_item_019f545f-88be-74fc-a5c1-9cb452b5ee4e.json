@@ -274,11 +274,14 @@
       "displayTitle": "Sweet Devil 〔feat.kradness〕",
       "normalizedTitle": "sweetdevilfeatkradness",
       "policy": "cover",
+      "trackId": "song_01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+      "aliases": [],
       "afterglowTailSec": 12,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {

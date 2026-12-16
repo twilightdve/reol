@@ -5334,18 +5334,17 @@
       ]
     },
     {
-      "liveUuid": "019f545f-8666-731a-89e3-417d86337c10",
-      "liveSlug": "reol-secret-live-legit-2",
-      "title": "Reol Secret Live #極秘LEGIT #2",
-      "date": "2026-11-29~2026/12/15",
-      "sharedCount": 5,
-      "score": 0.185,
+      "liveUuid": "019e8284-775f-7687-aa9a-96d8800107b6",
+      "liveSlug": "japan-online-festival-2020",
+      "title": "JAPAN ONLINE FESTIVAL 2020",
+      "date": "2020-11-07",
+      "sharedCount": 4,
+      "score": 0.182,
       "sharedSongUuids": [
-        "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+        "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-979d-7961-bd68-1a04724184bb",
-        "019e8282-a484-7754-947a-b329bcd014cd",
-        "019e8282-987d-71ac-b390-33bdbee08323"
+        "019e8282-a484-7754-947a-b329bcd014cd"
       ]
     }
   ],
@@ -5759,7 +5758,7 @@
       "title": "Reol Secret Live 2019「文明ココロミー」",
       "date": "2019-07-13〜2019-07-19",
       "sharedCount": 5,
-      "score": 0.185,
+      "score": 0.179,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -5774,26 +5773,11 @@
       "title": "JAPAN ONLINE FESTIVAL 2020",
       "date": "2020-11-07",
       "sharedCount": 3,
-      "score": 0.158,
+      "score": 0.15,
       "sharedSongUuids": [
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
         "019e8282-adad-7bc0-9325-9fe96e85c651",
         "019e8282-a484-7754-947a-b329bcd014cd"
-      ]
-    },
-    {
-      "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
-      "liveSlug": "reol-installation-concert-2021",
-      "title": "Reol Installation Concert 2021「音沙汰」",
-      "date": "2021-06-26〜2021-06-27",
-      "sharedCount": 5,
-      "score": 0.152,
-      "sharedSongUuids": [
-        "019e8282-adad-7bc0-9325-9fe96e85c651",
-        "019e8282-9677-71ba-834f-526dbc3b7b50",
-        "019e8282-a484-7754-947a-b329bcd014cd",
-        "019e8282-8d1b-7746-a03c-6168be0b3d0e",
-        "019e8282-8ee8-73ac-ac5f-6c399eac0fd3"
       ]
     },
     {
@@ -5802,7 +5786,7 @@
       "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
       "date": "2023-11-18〜2024-03-20",
       "sharedCount": 9,
-      "score": 0.15,
+      "score": 0.148,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",
@@ -5816,12 +5800,27 @@
       ]
     },
     {
+      "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
+      "liveSlug": "reol-installation-concert-2021",
+      "title": "Reol Installation Concert 2021「音沙汰」",
+      "date": "2021-06-26〜2021-06-27",
+      "sharedCount": 5,
+      "score": 0.147,
+      "sharedSongUuids": [
+        "019e8282-adad-7bc0-9325-9fe96e85c651",
+        "019e8282-9677-71ba-834f-526dbc3b7b50",
+        "019e8282-a484-7754-947a-b329bcd014cd",
+        "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+        "019e8282-8ee8-73ac-ac5f-6c399eac0fd3"
+      ]
+    },
+    {
       "liveUuid": "019e8284-7d4e-7b3e-8757-9fb2c90aaf78",
       "liveSlug": "sayonara-nakanosanpuraza-ongaku-sai",
       "title": "さよなら中野サンプラザ音楽祭",
       "date": "2023-05-13",
       "sharedCount": 3,
-      "score": 0.13,
+      "score": 0.125,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",

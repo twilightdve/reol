@@ -15018,20 +15018,19 @@
       ]
     },
     {
-      "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
-      "liveItemSlug": "ousaka-12",
-      "liveTitle": "Reol Secret Live #極秘LEGIT #2",
-      "liveItemName": "大阪",
-      "date": "2026-11-29",
-      "place": "GORILLA HALL OSAKA",
-      "sharedCount": 5,
+      "liveItemUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "liveItemSlug": "onrain",
+      "liveTitle": "JAPAN ONLINE FESTIVAL 2020",
+      "liveItemName": "オンライン",
+      "date": "2020-11-07",
+      "place": null,
+      "sharedCount": 4,
       "score": 0.2,
       "sharedSongUuids": [
-        "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+        "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-979d-7961-bd68-1a04724184bb",
-        "019e8282-a484-7754-947a-b329bcd014cd",
-        "019e8282-987d-71ac-b390-33bdbee08323"
+        "019e8282-a484-7754-947a-b329bcd014cd"
       ]
     }
   ],
@@ -15809,7 +15808,7 @@
       "liveItemName": "東京",
       "date": "2026-12-15",
       "place": "Zepp Shinjuku (TOKYO)",
-      "sharedCount": 14,
+      "sharedCount": 15,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
@@ -15825,7 +15824,8 @@
         "019e8282-987d-71ac-b390-33bdbee08323",
         "019e8282-8d1b-7746-a03c-6168be0b3d0e",
         "019e8282-99bf-77c9-99cd-be2effc99c23",
-        "019e8282-8ee8-73ac-ac5f-6c399eac0fd3"
+        "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+        "01a27d9a-3a76-762e-9e23-ebf1a897f73c"
       ]
     },
     {
@@ -15836,7 +15836,7 @@
       "date": "2024-02-10",
       "place": "札幌ペニーレーン24",
       "sharedCount": 6,
-      "score": 0.214,
+      "score": 0.207,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",
@@ -15854,7 +15854,7 @@
       "date": "2024-03-19",
       "place": "新潟 LOTS",
       "sharedCount": 6,
-      "score": 0.214,
+      "score": 0.207,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",
@@ -15872,7 +15872,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 5,
-      "score": 0.2,
+      "score": 0.192,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -15889,7 +15889,7 @@
       "date": "2023-12-02",
       "place": "T.O.P.S BittsHALL",
       "sharedCount": 5,
-      "score": 0.172,
+      "score": 0.167,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",
@@ -15907,7 +15907,7 @@
       "liveItemName": "大阪",
       "date": "2026-11-29",
       "place": "GORILLA HALL OSAKA",
-      "sharedCount": 14,
+      "sharedCount": 15,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
@@ -15923,7 +15923,8 @@
         "019e8282-987d-71ac-b390-33bdbee08323",
         "019e8282-8d1b-7746-a03c-6168be0b3d0e",
         "019e8282-99bf-77c9-99cd-be2effc99c23",
-        "019e8282-8ee8-73ac-ac5f-6c399eac0fd3"
+        "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+        "01a27d9a-3a76-762e-9e23-ebf1a897f73c"
       ]
     },
     {
@@ -15934,7 +15935,7 @@
       "date": "2024-02-10",
       "place": "札幌ペニーレーン24",
       "sharedCount": 6,
-      "score": 0.214,
+      "score": 0.207,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",
@@ -15952,7 +15953,7 @@
       "date": "2024-03-19",
       "place": "新潟 LOTS",
       "sharedCount": 6,
-      "score": 0.214,
+      "score": 0.207,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",
@@ -15970,7 +15971,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 5,
-      "score": 0.2,
+      "score": 0.192,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -15987,7 +15988,7 @@
       "date": "2023-12-02",
       "place": "T.O.P.S BittsHALL",
       "sharedCount": 5,
-      "score": 0.172,
+      "score": 0.167,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-b9f9-7865-84a7-e9853fda1749",

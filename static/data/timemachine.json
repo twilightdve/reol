@@ -4511,7 +4511,7 @@
     },
     {
       "month": "2026-11",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 181,
       "performanceCount": 2400,
       "latestRelease": {
@@ -4545,11 +4545,16 @@
           "liveItemSlug": "ousaka-12"
         }
       ],
-      "newSongs": []
+      "newSongs": [
+        {
+          "songName": "Sweet Devil",
+          "slug": "sweet-devil"
+        }
+      ]
     },
     {
       "month": "2026-12",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 184,
       "performanceCount": 2446,
       "latestRelease": {

@@ -1056,8 +1056,8 @@
             "liveItemSongName": "Sweet Devil 〔feat.kradness〕",
             "type": "cover",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a24f2f-4946-7f24-ad92-bc38d192afd8",
@@ -1325,8 +1325,8 @@
             "liveItemSongName": "Sweet Devil 〔feat.kradness〕",
             "type": "cover",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a27d50-0b70-74e3-94b5-bed1fc80c1fc",

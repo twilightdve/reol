@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2183,
-    "unmatchedInstances": 292,
-    "uniqueSongsPlayed": 114,
-    "uniqueUnmatched": 144
+    "matchedInstances": 2185,
+    "unmatchedInstances": 290,
+    "uniqueSongsPlayed": 115,
+    "uniqueUnmatched": 143
   },
   "unmatched": [
     {
@@ -499,23 +499,6 @@
           "date": "2026-05-31",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "岐阜"
-        }
-      ]
-    },
-    {
-      "name": "Sweet Devil 〔feat.kradness〕",
-      "count": 2,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2026-11-29",
-          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
-          "liveItemName": "大阪"
-        },
-        {
-          "date": "2026-12-15",
-          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
-          "liveItemName": "東京"
         }
       ]
     },
