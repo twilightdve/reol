@@ -1,5 +1,56 @@
 [
   {
+    "discographyUuid": "01a27aff-4025-7264-8e56-358dced7d393",
+    "slug": "noir-2",
+    "title": "NOIR",
+    "releaseDate": "2027-01-27",
+    "name": "Reol",
+    "format": "SG",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": []
+  },
+  {
+    "discographyUuid": "01a27aff-4025-7408-9bb5-3027f326257e",
+    "slug": "noir",
+    "title": "NOIR",
+    "releaseDate": "2027-01-10",
+    "name": "Reol",
+    "format": "配信SG",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a27b1a-0c38-707a-83ee-4cd1b930b34b",
+        "slug": "noir",
+        "discographyUuid": "01a27aff-4025-7408-9bb5-3027f326257e",
+        "discographyTitle": "NOIR",
+        "songNo": 1,
+        "songName": "NOIR",
+        "tieupDescription": "TVアニメ『ザ・ファブル』第2期OPテーマ",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "Reol",
+        "musicMember": "Reol・MONJOE",
+        "produceMember": "MONJOE",
+        "etcMember": null,
+        "feature": null
+      }
+    ]
+  },
+  {
     "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
     "slug": "tribute-to-khaos",
     "title": "Tribute to Khaos",

@@ -7480,6 +7480,25 @@
     },
     {
       "schemaVersion": 1,
+      "trackId": "song_01a27b1a-0c38-707a-83ee-4cd1b930b34b",
+      "canonicalTitle": "NOIR",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "noir"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27aff-4025-7408-9bb5-3027f326257e",
+        "songUuid": "01a27b1a-0c38-707a-83ee-4cd1b930b34b",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
       "trackId": "song_01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
       "canonicalTitle": "切っ先 -Anime Ver.-",
       "aliases": [],
