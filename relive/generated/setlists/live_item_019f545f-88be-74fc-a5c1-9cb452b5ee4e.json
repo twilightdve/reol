@@ -253,18 +253,17 @@
       "schemaVersion": 1,
       "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6e-7a9a-acc1-cfc4b7a2dab6",
       "order": 14,
-      "rawTitle": "DEAD CENTER",
-      "displayTitle": "DEAD CENTER",
-      "normalizedTitle": "deadcenter",
+      "rawTitle": "DEAD CENTER feat. LiSA",
+      "displayTitle": "DEAD CENTER feat. LiSA",
+      "normalizedTitle": "deadcenterfeatlisa",
       "policy": "required",
+      "trackId": "song_019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "aliases": [],
       "afterglowTailSec": 8,
       "match": {
-        "status": "candidate",
-        "score": 0.6,
-        "candidates": [
-          "song_019e8282-ef5c-7711-bf91-eddf15d1cc2c"
-        ],
-        "reason": "partial_title_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {

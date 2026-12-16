@@ -529,7 +529,7 @@
             "type": "song",
             "youtubeVideoId": null,
             "songUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
-            "matchSource": "exact"
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a2550b-fafe-7678-8e21-c5a484167983",
@@ -699,7 +699,7 @@
             "type": "song",
             "youtubeVideoId": null,
             "songUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
-            "matchSource": "exact"
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a2550b-fb12-7e16-8fd1-d4eb06a3c4b4",
@@ -1044,11 +1044,11 @@
           {
             "liveItemSongUuid": "01a24f2f-4944-7e96-9843-50f4e4b51c2d",
             "liveItemUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
-            "liveItemSongName": "DEAD CENTER",
+            "liveItemSongName": "DEAD CENTER feat. LiSA",
             "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a24f2f-4945-7543-8c52-4c455dd86406",
@@ -1313,11 +1313,11 @@
           {
             "liveItemSongUuid": "01a27d50-0b6e-7a9a-acc1-cfc4b7a2dab6",
             "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
-            "liveItemSongName": "DEAD CENTER",
+            "liveItemSongName": "DEAD CENTER feat. LiSA",
             "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a27d50-0b6f-711c-bf15-c69d8145212b",

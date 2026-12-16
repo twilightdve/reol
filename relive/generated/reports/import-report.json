@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:01:39.538Z",
+  "generatedAt": "2026-12-16T06:28:49.466Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
@@ -12,8 +12,8 @@
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2173,
-    "candidateEntries": 22,
+    "matchedEntries": 2175,
+    "candidateEntries": 20,
     "specialEntries": 120,
     "unmatchedEntries": 169
   },
