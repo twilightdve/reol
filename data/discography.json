@@ -16565,7 +16565,28 @@
     "themeColorSecondary": "#343434",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a99-76a0-a33c-09aadb0d79ec",
+        "slug": "echo-cover",
+        "discographyUuid": "019e8282-6394-7946-8d73-5f4c8bba1514",
+        "discographyTitle": "ECHO",
+        "songNo": 1,
+        "songName": "ECHO",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
@@ -16580,7 +16601,28 @@
     "themeColorSecondary": "#00057D",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a98-7271-be36-0f2ece507c5f",
+        "slug": "club-majesty",
+        "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
+        "discographyTitle": "クラブ＝マジェスティ",
+        "songNo": 1,
+        "songName": "クラブ＝マジェスティ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-62ce-7222-938c-6c92067888ef",
@@ -16602,7 +16644,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日11月22日は、<br>『〔れをる〕 脳内革命ガール 〔ill.bell〕』投稿8周年🎉<br><br>れをるさん<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> のキュートな歌声と、いるべるさん<a href=\"https://x.com/illbell?ref_src=twsrc%5Etfw\">@illbell</a> のかっこいいラップが素敵🎶<br>コメント欄も大盛り上がり✨<br><br>🎧音声ありで視聴<a href=\"https://t.co/ZcgYag8KzQ\">https://t.co/ZcgYag8KzQ</a><br><br>Mixing Engineer：ギガ<a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Movie：お菊<a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a> <a href=\"https://t.co/uZcxUB5oKR\">pic.twitter.com/uZcxUB5oKR</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/1727206635591131391?ref_src=twsrc%5Etfw\">November 22, 2023</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a97-7343-b743-8d97637fa068",
+        "slug": "nounai-kakumei-girl",
+        "discographyUuid": "019e8282-62ce-7222-938c-6c92067888ef",
+        "discographyTitle": "脳内革命ガール 〔ill.bell〕",
+        "songNo": 1,
+        "songName": "脳内革命ガール",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-6258-797b-8318-7bb837a702f6",
@@ -16617,7 +16680,28 @@
     "themeColorSecondary": "#FFFFFF",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a96-7481-a1c0-265ed1830936",
+        "slug": "wave-niki-ezfg",
+        "discographyUuid": "019e8282-6258-797b-8318-7bb837a702f6",
+        "discographyTitle": "WAVE 〔niki × EZFG〕",
+        "songNo": 1,
+        "songName": "WAVE 〔niki × EZFG〕",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-61e7-7d80-a8ba-89ba3bfbdd15",
@@ -16632,7 +16716,28 @@
     "themeColorSecondary": "#53140D",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a95-78d8-90ff-ffe1a90f86fe",
+        "slug": "tonchinkan-no-utage",
+        "discographyUuid": "019e8282-61e7-7d80-a8ba-89ba3bfbdd15",
+        "discographyTitle": "頓珍漢の宴",
+        "songNo": 1,
+        "songName": "頓珍漢の宴",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
@@ -17306,7 +17411,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔽視聴して11周年をお祝いしよう！<br>📺<a href=\"https://t.co/XTxuqQLk4M\">https://t.co/XTxuqQLk4M</a><br><br>息づかいからも想いがこぼれるような表現力🎤✨<br>透き通る歌声がまっすぐに届き、心を静かに揺さぶります😢<br><br>投稿者：れをる <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><br>Mixing Engineer：ギガ <a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Encode：お菊 <a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/2064900463661887984?ref_src=twsrc%5Etfw\">June 11, 2026</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a94-7996-b5f0-f5467bf00c6d",
+        "slug": "mery",
+        "discographyUuid": "019e8282-617d-74b3-99e1-7fd7a7034d8a",
+        "discographyTitle": "メリュー",
+        "songNo": 1,
+        "songName": "メリュー",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-611c-7892-b3c0-d8335a952feb",
@@ -17341,7 +17467,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔽視聴して11周年をお祝いしよう！<br>📺<a href=\"https://t.co/xNfBaU10L8\">https://t.co/xNfBaU10L8</a><br><br>一瞬で惹き込まれる美しい世界観と電子音の深み🎶<br>感情のグラデーションを描きだす、圧倒的な歌声に酔いしれる🌹🎨<br><br>投稿者：れをる <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><br>Music/Arranged：ギガ <a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Illust：望月けい  <a href=\"https://x.com/key_999?ref_src=twsrc%5Etfw\">@key_999</a><br>Movie：お菊 <a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/2058740883613507884?ref_src=twsrc%5Etfw\">May 25, 2026</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a93-7db5-ac76-45c1eaee8f4a",
+        "slug": "gokusaishiki-2015",
+        "discographyUuid": "019e8282-611c-7892-b3c0-d8335a952feb",
+        "discographyTitle": "極彩色",
+        "songNo": 1,
+        "songName": "極彩色",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-60b4-73ad-a4da-3fcff7160057",
@@ -17356,7 +17503,28 @@
     "themeColorSecondary": "#50BCC9",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a92-73c5-8395-89c4cae50814",
+        "slug": "systematic-love",
+        "discographyUuid": "019e8282-60b4-73ad-a4da-3fcff7160057",
+        "discographyTitle": "システマティック・ラヴ",
+        "songNo": 1,
+        "songName": "システマティック・ラヴ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
@@ -17384,7 +17552,28 @@
       }
     ],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a91-7332-b14a-9fc9fdf0f15d",
+        "slug": "logic-agent-niki-reol",
+        "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
+        "discographyTitle": "ロジックエージェント　/　niki × れをる",
+        "songNo": 1,
+        "songName": "ロジックエージェント",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
@@ -17406,7 +17595,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">3月20日で11周年🎉<br><br>〔れをる〕 妄想税 〔nqrse〕<br>📺<a href=\"https://t.co/XCs6rOjuXS\">https://t.co/XCs6rOjuXS</a><br><br>絶妙なコントラストが生み出す中毒性…💸<br>キュートなVocalとクールなRapが交わる、聴き応え抜群の一曲です✨<br><br>Vocal:れをる <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><br>Rap:nqrse <a href=\"https://x.com/nqrse?ref_src=twsrc%5Etfw\">@nqrse</a><br>Mix:ギガ <a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Special Thanks:お菊 <a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/2034781981280723209?ref_src=twsrc%5Etfw\">March 20, 2026</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a90-7970-95dc-21d1042f25c3",
+        "slug": "mousouzei",
+        "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
+        "discographyTitle": "妄想税 〔nqrse〕",
+        "songNo": 1,
+        "songName": "妄想税",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5f73-71a2-ac43-d7ce6ed069bb",
@@ -17428,7 +17638,28 @@
       }
     ],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a8f-7bda-8da0-64d7b7e75545",
+        "slug": "astronauts-cover",
+        "discographyUuid": "019e8282-5f73-71a2-ac43-d7ce6ed069bb",
+        "discographyTitle": "アストロノーツ",
+        "songNo": 1,
+        "songName": "アストロノーツ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5f08-76a1-8254-313ed0e7f9dd",
@@ -17443,7 +17674,28 @@
     "themeColorSecondary": "#FF1C37",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+        "slug": "streaming-heart",
+        "discographyUuid": "019e8282-5f08-76a1-8254-313ed0e7f9dd",
+        "discographyTitle": "ストリーミングハート",
+        "songNo": 1,
+        "songName": "ストリーミングハート",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5e97-7083-bb18-4675f721d5e9",
@@ -17499,7 +17751,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">No title☁️<br>🎞️ <a href=\"https://t.co/4C1K75lA76\">https://t.co/4C1K75lA76</a><br><br>No title - Seaside Remix🫧<br>🎧 <a href=\"https://t.co/CQCc2rdune\">https://t.co/CQCc2rdune</a><br>🎞️ <a href=\"https://t.co/G7MGXoBldI\">https://t.co/G7MGXoBldI</a><br><br>夜の生配信でReolと9周年お祝いしましょう‼︎</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1692042821191315718?ref_src=twsrc%5Etfw\">August 17, 2023</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a8d-74ad-80ef-c2c26cb9452c",
+        "slug": "no-title-2014",
+        "discographyUuid": "019e8282-5e20-730a-bb7e-b8f9134590c6",
+        "discographyTitle": "No title",
+        "songNo": 1,
+        "songName": "No title",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5db5-75e3-a26e-9140314d31b1",
@@ -17514,7 +17787,28 @@
     "themeColorSecondary": "#020001",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+        "slug": "red-purge",
+        "discographyUuid": "019e8282-5db5-75e3-a26e-9140314d31b1",
+        "discographyTitle": "レッド・パージ！！！",
+        "songNo": 1,
+        "songName": "レッド・パージ！！！",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5d4f-7579-aee4-0eae3f8c50fa",
@@ -17554,7 +17848,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日9月24日で投稿から9周年🎉<br>『ヒビカセ ver れをる』<br><br>れをるさん(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)が素敵な歌詞と歌声で表現する「ボーカロイド」への想い🥲🎶<br>同日投稿の初音ミクver. <a href=\"https://x.com/hashtag/sm24536934?src=hash&amp;ref_src=twsrc%5Etfw\">#sm24536934</a> も必聴です🎧<br><br>Music/Mix:ギガ(<a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a>)<br>Illust:けい(<a href=\"https://x.com/key_999?ref_src=twsrc%5Etfw\">@key_999</a>)<br>Movie:お菊(<a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a>)<a href=\"https://t.co/57z58c7qS7\">https://t.co/57z58c7qS7</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/1705748886617264487?ref_src=twsrc%5Etfw\">September 24, 2023</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a8b-7d90-bc73-a801c6b03aee",
+        "slug": "hibikase-ver-reol",
+        "discographyUuid": "019e8282-5d4f-7579-aee4-0eae3f8c50fa",
+        "discographyTitle": "ヒビカセ ver れをる",
+        "songNo": 1,
+        "songName": "ヒビカセ ver れをる",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5ce4-7cc5-a2f4-9ed0add1172c",
@@ -17569,7 +17884,28 @@
     "themeColorSecondary": "#FDF8F2",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a8a-7fdd-90d9-cded23945b9d",
+        "slug": "youkai-taisou-daiichi",
+        "discographyUuid": "019e8282-5ce4-7cc5-a2f4-9ed0add1172c",
+        "discographyTitle": "〔れをるとお菊〕 ようかい体操第一",
+        "songNo": 1,
+        "songName": "ようかい体操第一",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-63f7-788b-9423-89cba3226638",
@@ -18098,7 +18434,28 @@
     "themeColorSecondary": "#D6C126",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a89-7a55-99d7-754b5f831fb8",
+        "slug": "drop-pop-candy-ver-reol-giga",
+        "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",
+        "discographyTitle": "drop pop candy ver れをるとギガ",
+        "songNo": 1,
+        "songName": "drop pop candy ver れをるとギガ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5bf1-7a45-a9ac-a1cb3806efea",
@@ -18113,7 +18470,28 @@
     "themeColorSecondary": "#141534",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a88-752f-a6bf-941d094a8153",
+        "slug": "abnormalize-band-cover",
+        "discographyUuid": "019e8282-5bf1-7a45-a9ac-a1cb3806efea",
+        "discographyTitle": "〔PSYCHO-PASS〕 abnormalize -Band Cover-",
+        "songNo": 1,
+        "songName": "abnormalize -Band Cover-",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5b71-78de-b774-a2a447e8005b",
@@ -18128,7 +18506,28 @@
     "themeColorSecondary": "#05051F",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a87-75d3-b6e8-a9af966bcd9a",
+        "slug": "joshikousei-chainsaw-days",
+        "discographyUuid": "019e8282-5b71-78de-b774-a2a447e8005b",
+        "discographyTitle": "女子高生チェーンソウデイズ",
+        "songNo": 1,
+        "songName": "女子高生チェーンソウデイズ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5b0a-7c12-981a-a8ca050b16af",
@@ -18143,7 +18542,28 @@
     "themeColorSecondary": "#FAB0FB",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a86-7a5f-9f5d-574c50f6b221",
+        "slug": "plus-danshi-ver-reol",
+        "discographyUuid": "019e8282-5b0a-7c12-981a-a8ca050b16af",
+        "discographyTitle": "+♂ ver れをる",
+        "songNo": 1,
+        "songName": "+♂ ver れをる",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
@@ -18165,7 +18585,28 @@
       }
     ],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+        "slug": "luvoratorrrrry-ver-reol",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "discographyTitle": "LUVORATORRRRRY! ver れをる feat.nqrse",
+        "songNo": 1,
+        "songName": "LUVORATORRRRRY! ver れをる",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-59d6-71c0-978b-8e9abfc37fd7",
@@ -18180,7 +18621,28 @@
     "themeColorSecondary": "#BC6400",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a84-740a-9f8e-dad32ad0c322",
+        "slug": "dogs",
+        "discographyUuid": "019e8282-59d6-71c0-978b-8e9abfc37fd7",
+        "discographyTitle": "〔96猫×れをる〕 DOGS",
+        "songNo": 1,
+        "songName": "DOGS",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5972-78a6-9b99-5810e20222a0",
@@ -18195,7 +18657,28 @@
     "themeColorSecondary": "#40635D",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a83-7122-b552-6f4245f32303",
+        "slug": "dokusenyoku",
+        "discographyUuid": "019e8282-5972-78a6-9b99-5810e20222a0",
+        "discographyTitle": "毒占欲",
+        "songNo": 1,
+        "songName": "毒占欲",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-58ff-71af-af88-58fdb068319f",
@@ -18210,7 +18693,28 @@
     "themeColorSecondary": "#FFFFFF",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a82-7d5b-910f-ceb88d9f2f36",
+        "slug": "cyber-thunder-cider",
+        "discographyUuid": "019e8282-58ff-71af-af88-58fdb068319f",
+        "discographyTitle": "サイバーサンダーサイダー",
+        "songNo": 1,
+        "songName": "サイバーサンダーサイダー",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-589b-7b69-984f-d177b51b9f89",
@@ -18238,7 +18742,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日2月1日は、れをるさん<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>投稿<br>『【kradness＆れをる】 リモコン 【歌ってみた】』10周年🎉<br><br>kradnessさん<a href=\"https://x.com/kradness55?ref_src=twsrc%5Etfw\">@kradness55</a>とリンレン歌ってみた🎤<br>突き抜ける爽快な歌声は中毒性抜群🎮🎶<br><br>MIX :　ギガ<a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br><br>🎧音声ありで視聴<a href=\"https://t.co/wfr6JwReZZ\">https://t.co/wfr6JwReZZ</a> <a href=\"https://t.co/PRcUBD6det\">pic.twitter.com/PRcUBD6det</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/1752891562537931088?ref_src=twsrc%5Etfw\">February 1, 2024</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a81-73f1-8c70-f28d4b4567f3",
+        "slug": "remocon",
+        "discographyUuid": "019e8282-589b-7b69-984f-d177b51b9f89",
+        "discographyTitle": "【kradness＆れをる】 リモコン",
+        "songNo": 1,
+        "songName": "リモコン",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
@@ -18290,7 +18815,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ill.bellって昔どこかで見たことあると思ったらこのカバーしてた人か～～～！<br><br>一心不乱 / Reol(れをる)+ill.bell+nqrse Cover <a href=\"https://t.co/rDbM8IXM1O\">https://t.co/rDbM8IXM1O</a> <a href=\"https://x.com/YouTube?ref_src=twsrc%5Etfw\">@YouTube</a>より</p>&mdash; ill.bell (@illbell) <a href=\"https://x.com/illbell/status/1721894021549936971?ref_src=twsrc%5Etfw\">November 7, 2023</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+        "slug": "isshin-furan",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyTitle": "一心不乱 〔feat.ill.bell,nqrse〕",
+        "songNo": 1,
+        "songName": "一心不乱",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-57cc-767b-bc7b-77624c29dd60",
@@ -18305,7 +18851,28 @@
     "themeColorSecondary": "#FFFFFF",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+        "slug": "masked-bitch-giga-birthday-arrange",
+        "discographyUuid": "019e8282-57cc-767b-bc7b-77624c29dd60",
+        "discographyTitle": "Masked bitcH -GIGA Birthday Arrange-",
+        "songNo": 1,
+        "songName": "Masked bitcH -GIGA Birthday Arrange-",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5765-7e14-8060-4fa40920fc8d",
@@ -18320,7 +18887,28 @@
     "themeColorSecondary": "#BFC275",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+        "slug": "jitter-doll",
+        "discographyUuid": "019e8282-5765-7e14-8060-4fa40920fc8d",
+        "discographyTitle": "ジッタードール",
+        "songNo": 1,
+        "songName": "ジッタードール",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-56fb-75d0-9902-91863c41c00f",
@@ -18335,7 +18923,28 @@
     "themeColorSecondary": "#A2130B",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a7d-7c08-add3-a38b56d63222",
+        "slug": "8hit",
+        "discographyUuid": "019e8282-56fb-75d0-9902-91863c41c00f",
+        "discographyTitle": "〔ななひら×れをる〕 8HIT",
+        "songNo": 1,
+        "songName": "8HIT",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-568c-723f-879c-97580771de88",
@@ -18350,7 +18959,28 @@
     "themeColorSecondary": "#FFFFFF",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+        "slug": "seisou-bakuretsu-boy",
+        "discographyUuid": "019e8282-568c-723f-879c-97580771de88",
+        "discographyTitle": "聖槍爆裂ボーイ",
+        "songNo": 1,
+        "songName": "聖槍爆裂ボーイ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5618-773f-8eae-afec57077859",
@@ -18365,7 +18995,28 @@
     "themeColorSecondary": "#F54A65",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a7b-76be-9a30-3f861ef8f3fa",
+        "slug": "palette-niwa-kimi-ga-ippai",
+        "discographyUuid": "019e8282-5618-773f-8eae-afec57077859",
+        "discographyTitle": "パレットには君がいっぱい",
+        "songNo": 1,
+        "songName": "パレットには君がいっぱい",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-55a3-71de-bfb5-9ab29f2e9c98",
@@ -18380,7 +19031,28 @@
     "themeColorSecondary": "#BCD6E7",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+        "slug": "click-crack-ver-norishio",
+        "discographyUuid": "019e8282-55a3-71de-bfb5-9ab29f2e9c98",
+        "discographyTitle": "cLick cRack ver NORISHIO味",
+        "songNo": 1,
+        "songName": "cLick cRack ver NORISHIO味",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5538-7455-99a4-67b7eb4b2e91",
@@ -18395,7 +19067,28 @@
     "themeColorSecondary": "#F2FFAF",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+        "slug": "raspberry-monster",
+        "discographyUuid": "019e8282-5538-7455-99a4-67b7eb4b2e91",
+        "discographyTitle": "ラズベリー＊モンスター",
+        "songNo": 1,
+        "songName": "ラズベリー＊モンスター",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-54cf-7086-b0a8-892745322e32",
@@ -18410,7 +19103,28 @@
     "themeColorSecondary": "#B8AD8D",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a78-7574-b8b2-bdeb2b60446d",
+        "slug": "lost-one-no-gokoku",
+        "discographyUuid": "019e8282-54cf-7086-b0a8-892745322e32",
+        "discographyTitle": "ロストワンの号哭",
+        "songNo": 1,
+        "songName": "ロストワンの号哭",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5464-7967-b037-a4caf37b091f",
@@ -18425,7 +19139,28 @@
     "themeColorSecondary": "#F3E314",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+        "slug": "pinkostick-luv-ver-reol",
+        "discographyUuid": "019e8282-5464-7967-b037-a4caf37b091f",
+        "discographyTitle": "ぴんこすてぃっくLuv ver れをる",
+        "songNo": 1,
+        "songName": "ぴんこすてぃっくLuv ver れをる",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
@@ -18447,7 +19182,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日3月24日は、れをるさん<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>投稿<br>『〔れをる〕 Sweet Devil 〔feat.kradness〕』11周年🎉<br><br>kradnessさん<a href=\"https://x.com/kradness55?ref_src=twsrc%5Etfw\">@kradness55</a>とのハモリが素敵❣<br>大胆アレンジが魅力的な、かっこかわいい歌ってみた😈🤎<a href=\"https://t.co/bCPmbGoN0H\">https://t.co/bCPmbGoN0H</a><br><br>Mix:ギガ<a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Illust:けい<a href=\"https://x.com/key_999?ref_src=twsrc%5Etfw\">@key_999</a><br>Movie:お菊<a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/1771748777684238419?ref_src=twsrc%5Etfw\">March 24, 2024</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+        "slug": "sweet-devil",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "discographyTitle": "Sweet Devil 〔feat.kradness〕",
+        "songNo": 1,
+        "songName": "Sweet Devil",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-538b-71be-9563-1d976f6802f8",
@@ -18462,7 +19218,28 @@
     "themeColorSecondary": "#C34187",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a75-72e8-a48f-45f53ceaa67c",
+        "slug": "envy-catwalk",
+        "discographyUuid": "019e8282-538b-71be-9563-1d976f6802f8",
+        "discographyTitle": "エンヴィキャットウォーク",
+        "songNo": 1,
+        "songName": "エンヴィキャットウォーク",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-530c-7d3d-b8ff-0d720a8d1060",
@@ -18477,7 +19254,28 @@
     "themeColorSecondary": "#E0E0E0",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a74-7ce9-aea7-c8436f056dbb",
+        "slug": "shinkai-city-underground",
+        "discographyUuid": "019e8282-530c-7d3d-b8ff-0d720a8d1060",
+        "discographyTitle": "深海シティアンダーグラウンド",
+        "songNo": 1,
+        "songName": "深海シティアンダーグラウンド",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-529b-7f9f-a917-de14024488de",
@@ -18505,7 +19303,28 @@
       }
     ],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a73-73e1-af29-0b15f8050fc8",
+        "slug": "gigantic-otn-ver-reol",
+        "discographyUuid": "019e8282-529b-7f9f-a917-de14024488de",
+        "discographyTitle": "ギガンティックO.T.N ver れをる",
+        "songNo": 1,
+        "songName": "ギガンティックO.T.N ver れをる",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5227-7dc3-98ec-63e5b24248f6",
@@ -18520,7 +19339,28 @@
     "themeColorSecondary": "#FFFFCC",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a72-7201-b2a5-1b4ba1ca10ab",
+        "slug": "sayoko",
+        "discographyUuid": "019e8282-5227-7dc3-98ec-63e5b24248f6",
+        "discographyTitle": "小夜子",
+        "songNo": 1,
+        "songName": "小夜子",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5186-7436-8961-8e7421d5f395",
@@ -18535,7 +19375,28 @@
     "themeColorSecondary": "#FFF79E",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a71-7bab-9972-28f2b10476da",
+        "slug": "turutin-antenna",
+        "discographyUuid": "019e8282-5186-7436-8961-8e7421d5f395",
+        "discographyTitle": "lllトゥルティンアンテナlll",
+        "songNo": 1,
+        "songName": "lllトゥルティンアンテナlll",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5121-7399-89c4-7685e886356e",
@@ -18550,7 +19411,28 @@
     "themeColorSecondary": "#FFFFFF",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a70-712c-a9d2-dc976f05fa45",
+        "slug": "wave",
+        "discographyUuid": "019e8282-5121-7399-89c4-7685e886356e",
+        "discographyTitle": "WAVE",
+        "songNo": 1,
+        "songName": "WAVE",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-50c5-7c8d-833f-5178bf369247",
@@ -18565,7 +19447,28 @@
     "themeColorSecondary": "#DA4A38",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a6f-716b-ac34-5ed3d5d91036",
+        "slug": "1-2-fanclub",
+        "discographyUuid": "019e8282-50c5-7c8d-833f-5178bf369247",
+        "discographyTitle": "いーあるふぁんくらぶ",
+        "songNo": 1,
+        "songName": "いーあるふぁんくらぶ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-5047-745c-ae6e-ecc41070176f",
@@ -18580,7 +19483,28 @@
     "themeColorSecondary": "#F2F6F9",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a6e-7449-8b18-4f85ecb7fb32",
+        "slug": "netoge-haijin-sprechchor",
+        "discographyUuid": "019e8282-5047-745c-ae6e-ecc41070176f",
+        "discographyTitle": "ネトゲ廃人シュプレヒコール",
+        "songNo": 1,
+        "songName": "ネトゲ廃人シュプレヒコール",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-4fe2-777e-a9ac-233d9faf8ae4",
@@ -18595,7 +19519,28 @@
     "themeColorSecondary": "#FCE643",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a6d-7d68-9508-c8767ca1bdf9",
+        "slug": "jabberwocky-jabberwocka",
+        "discographyUuid": "019e8282-4fe2-777e-a9ac-233d9faf8ae4",
+        "discographyTitle": "ジャバヲッキー・ジャバヲッカ",
+        "songNo": 1,
+        "songName": "ジャバヲッキー・ジャバヲッカ",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-4f78-753c-894f-468ce44df2e4",
@@ -18617,7 +19562,28 @@
       }
     ],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a6c-78a5-8d0f-5a815d229800",
+        "slug": "magicians-operation",
+        "discographyUuid": "019e8282-4f78-753c-894f-468ce44df2e4",
+        "discographyTitle": "magician's operation",
+        "songNo": 1,
+        "songName": "magician's operation",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "019e8282-4f05-7399-b045-4433c4b452e3",
@@ -18632,6 +19598,27 @@
     "themeColorSecondary": "#0C602C",
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a27d9a-3a6b-7088-b3d2-7509dc91dee7",
+        "slug": "yurufuwa-jukai-girl",
+        "discographyUuid": "019e8282-4f05-7399-b045-4433c4b452e3",
+        "discographyTitle": "ゆるふわ樹海ガール",
+        "songNo": 1,
+        "songName": "ゆるふわ樹海ガール",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   }
 ]

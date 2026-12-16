@@ -7573,6 +7573,946 @@
         "songUuid": "01a27d52-d190-7fd2-a493-fbbd3ee4fe62",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a6b-7088-b3d2-7509dc91dee7",
+      "canonicalTitle": "ゆるふわ樹海ガール",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ゆるふわ樹海ガール"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-4f05-7399-b045-4433c4b452e3",
+        "songUuid": "01a27d9a-3a6b-7088-b3d2-7509dc91dee7",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a6c-78a5-8d0f-5a815d229800",
+      "canonicalTitle": "magician's operation",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "magiciansoperation"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-4f78-753c-894f-468ce44df2e4",
+        "songUuid": "01a27d9a-3a6c-78a5-8d0f-5a815d229800",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a6d-7d68-9508-c8767ca1bdf9",
+      "canonicalTitle": "ジャバヲッキー・ジャバヲッカ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ジャバヲッキージャバヲッカ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-4fe2-777e-a9ac-233d9faf8ae4",
+        "songUuid": "01a27d9a-3a6d-7d68-9508-c8767ca1bdf9",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a6e-7449-8b18-4f85ecb7fb32",
+      "canonicalTitle": "ネトゲ廃人シュプレヒコール",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ネトゲ廃人シュプレヒコール"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5047-745c-ae6e-ecc41070176f",
+        "songUuid": "01a27d9a-3a6e-7449-8b18-4f85ecb7fb32",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a6f-716b-ac34-5ed3d5d91036",
+      "canonicalTitle": "いーあるふぁんくらぶ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "いーあるふぁんくらぶ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-50c5-7c8d-833f-5178bf369247",
+        "songUuid": "01a27d9a-3a6f-716b-ac34-5ed3d5d91036",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a70-712c-a9d2-dc976f05fa45",
+      "canonicalTitle": "WAVE",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "wave"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5121-7399-89c4-7685e886356e",
+        "songUuid": "01a27d9a-3a70-712c-a9d2-dc976f05fa45",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a71-7bab-9972-28f2b10476da",
+      "canonicalTitle": "lllトゥルティンアンテナlll",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "lllトゥルティンアンテナlll"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5186-7436-8961-8e7421d5f395",
+        "songUuid": "01a27d9a-3a71-7bab-9972-28f2b10476da",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a72-7201-b2a5-1b4ba1ca10ab",
+      "canonicalTitle": "小夜子",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "小夜子"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5227-7dc3-98ec-63e5b24248f6",
+        "songUuid": "01a27d9a-3a72-7201-b2a5-1b4ba1ca10ab",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a73-73e1-af29-0b15f8050fc8",
+      "canonicalTitle": "ギガンティックO.T.N ver れをる",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ギガンティックotnverれをる"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-529b-7f9f-a917-de14024488de",
+        "songUuid": "01a27d9a-3a73-73e1-af29-0b15f8050fc8",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a74-7ce9-aea7-c8436f056dbb",
+      "canonicalTitle": "深海シティアンダーグラウンド",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "深海シティアンダーグラウンド"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-530c-7d3d-b8ff-0d720a8d1060",
+        "songUuid": "01a27d9a-3a74-7ce9-aea7-c8436f056dbb",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a75-72e8-a48f-45f53ceaa67c",
+      "canonicalTitle": "エンヴィキャットウォーク",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "エンヴィキャットウォーク"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-538b-71be-9563-1d976f6802f8",
+        "songUuid": "01a27d9a-3a75-72e8-a48f-45f53ceaa67c",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+      "canonicalTitle": "Sweet Devil",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "sweetdevil"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "songUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "canonicalTitle": "ぴんこすてぃっくLuv ver れをる",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ぴんこすてぃっくluvverれをる"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5464-7967-b037-a4caf37b091f",
+        "songUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a78-7574-b8b2-bdeb2b60446d",
+      "canonicalTitle": "ロストワンの号哭",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ロストワンの号哭"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-54cf-7086-b0a8-892745322e32",
+        "songUuid": "01a27d9a-3a78-7574-b8b2-bdeb2b60446d",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+      "canonicalTitle": "ラズベリー＊モンスター",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ラズベリーモンスター"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5538-7455-99a4-67b7eb4b2e91",
+        "songUuid": "01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "canonicalTitle": "cLick cRack ver NORISHIO味",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "clickcrackvernorishio味"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-55a3-71de-bfb5-9ab29f2e9c98",
+        "songUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a7b-76be-9a30-3f861ef8f3fa",
+      "canonicalTitle": "パレットには君がいっぱい",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "パレットには君がいっぱい"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5618-773f-8eae-afec57077859",
+        "songUuid": "01a27d9a-3a7b-76be-9a30-3f861ef8f3fa",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+      "canonicalTitle": "聖槍爆裂ボーイ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "聖槍爆裂ボーイ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-568c-723f-879c-97580771de88",
+        "songUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a7d-7c08-add3-a38b56d63222",
+      "canonicalTitle": "8HIT",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "8hit"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-56fb-75d0-9902-91863c41c00f",
+        "songUuid": "01a27d9a-3a7d-7c08-add3-a38b56d63222",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+      "canonicalTitle": "ジッタードール",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ジッタードール"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5765-7e14-8060-4fa40920fc8d",
+        "songUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "canonicalTitle": "Masked bitcH -GIGA Birthday Arrange-",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "maskedbitchgigabirthdayarrange"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-57cc-767b-bc7b-77624c29dd60",
+        "songUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+      "canonicalTitle": "一心不乱",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "一心不乱"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "songUuid": "01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a81-73f1-8c70-f28d4b4567f3",
+      "canonicalTitle": "リモコン",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "リモコン"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-589b-7b69-984f-d177b51b9f89",
+        "songUuid": "01a27d9a-3a81-73f1-8c70-f28d4b4567f3",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a82-7d5b-910f-ceb88d9f2f36",
+      "canonicalTitle": "サイバーサンダーサイダー",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "サイバーサンダーサイダー"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-58ff-71af-af88-58fdb068319f",
+        "songUuid": "01a27d9a-3a82-7d5b-910f-ceb88d9f2f36",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a83-7122-b552-6f4245f32303",
+      "canonicalTitle": "毒占欲",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "毒占欲"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5972-78a6-9b99-5810e20222a0",
+        "songUuid": "01a27d9a-3a83-7122-b552-6f4245f32303",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a84-740a-9f8e-dad32ad0c322",
+      "canonicalTitle": "DOGS",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "dogs"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-59d6-71c0-978b-8e9abfc37fd7",
+        "songUuid": "01a27d9a-3a84-740a-9f8e-dad32ad0c322",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+      "canonicalTitle": "LUVORATORRRRRY! ver れをる",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "luvoratorrrrryverれをる"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "songUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a86-7a5f-9f5d-574c50f6b221",
+      "canonicalTitle": "+♂ ver れをる",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "verれをる"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5b0a-7c12-981a-a8ca050b16af",
+        "songUuid": "01a27d9a-3a86-7a5f-9f5d-574c50f6b221",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a87-75d3-b6e8-a9af966bcd9a",
+      "canonicalTitle": "女子高生チェーンソウデイズ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "女子高生チェーンソウデイズ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5b71-78de-b774-a2a447e8005b",
+        "songUuid": "01a27d9a-3a87-75d3-b6e8-a9af966bcd9a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a88-752f-a6bf-941d094a8153",
+      "canonicalTitle": "abnormalize -Band Cover-",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "abnormalizebandcover"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5bf1-7a45-a9ac-a1cb3806efea",
+        "songUuid": "01a27d9a-3a88-752f-a6bf-941d094a8153",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a89-7a55-99d7-754b5f831fb8",
+      "canonicalTitle": "drop pop candy ver れをるとギガ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "droppopcandyverれをるとギガ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",
+        "songUuid": "01a27d9a-3a89-7a55-99d7-754b5f831fb8",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a8a-7fdd-90d9-cded23945b9d",
+      "canonicalTitle": "ようかい体操第一",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ようかい体操第一"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5ce4-7cc5-a2f4-9ed0add1172c",
+        "songUuid": "01a27d9a-3a8a-7fdd-90d9-cded23945b9d",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a8b-7d90-bc73-a801c6b03aee",
+      "canonicalTitle": "ヒビカセ ver れをる",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ヒビカセverれをる"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5d4f-7579-aee4-0eae3f8c50fa",
+        "songUuid": "01a27d9a-3a8b-7d90-bc73-a801c6b03aee",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+      "canonicalTitle": "レッド・パージ！！！",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "レッドパージ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5db5-75e3-a26e-9140314d31b1",
+        "songUuid": "01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a8d-74ad-80ef-c2c26cb9452c",
+      "canonicalTitle": "No title",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "notitle"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5e20-730a-bb7e-b8f9134590c6",
+        "songUuid": "01a27d9a-3a8d-74ad-80ef-c2c26cb9452c",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+      "canonicalTitle": "ストリーミングハート",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ストリーミングハート"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5f08-76a1-8254-313ed0e7f9dd",
+        "songUuid": "01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a8f-7bda-8da0-64d7b7e75545",
+      "canonicalTitle": "アストロノーツ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "アストロノーツ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5f73-71a2-ac43-d7ce6ed069bb",
+        "songUuid": "01a27d9a-3a8f-7bda-8da0-64d7b7e75545",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a90-7970-95dc-21d1042f25c3",
+      "canonicalTitle": "妄想税",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "妄想税"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
+        "songUuid": "01a27d9a-3a90-7970-95dc-21d1042f25c3",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a91-7332-b14a-9fc9fdf0f15d",
+      "canonicalTitle": "ロジックエージェント",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "ロジックエージェント"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
+        "songUuid": "01a27d9a-3a91-7332-b14a-9fc9fdf0f15d",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a92-73c5-8395-89c4cae50814",
+      "canonicalTitle": "システマティック・ラヴ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "システマティックラヴ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-60b4-73ad-a4da-3fcff7160057",
+        "songUuid": "01a27d9a-3a92-73c5-8395-89c4cae50814",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a93-7db5-ac76-45c1eaee8f4a",
+      "canonicalTitle": "極彩色",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "極彩色"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-611c-7892-b3c0-d8335a952feb",
+        "songUuid": "01a27d9a-3a93-7db5-ac76-45c1eaee8f4a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a94-7996-b5f0-f5467bf00c6d",
+      "canonicalTitle": "メリュー",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "メリュー"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-617d-74b3-99e1-7fd7a7034d8a",
+        "songUuid": "01a27d9a-3a94-7996-b5f0-f5467bf00c6d",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a95-78d8-90ff-ffe1a90f86fe",
+      "canonicalTitle": "頓珍漢の宴",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "頓珍漢の宴"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-61e7-7d80-a8ba-89ba3bfbdd15",
+        "songUuid": "01a27d9a-3a95-78d8-90ff-ffe1a90f86fe",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a96-7481-a1c0-265ed1830936",
+      "canonicalTitle": "WAVE 〔niki × EZFG〕",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "wavenikiezfg"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-6258-797b-8318-7bb837a702f6",
+        "songUuid": "01a27d9a-3a96-7481-a1c0-265ed1830936",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a97-7343-b743-8d97637fa068",
+      "canonicalTitle": "脳内革命ガール",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "脳内革命ガール"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-62ce-7222-938c-6c92067888ef",
+        "songUuid": "01a27d9a-3a97-7343-b743-8d97637fa068",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a98-7271-be36-0f2ece507c5f",
+      "canonicalTitle": "クラブ＝マジェスティ",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "クラブマジェスティ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
+        "songUuid": "01a27d9a-3a98-7271-be36-0f2ece507c5f",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27d9a-3a99-76a0-a33c-09aadb0d79ec",
+      "canonicalTitle": "ECHO",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "echo"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "019e8282-6394-7946-8d73-5f4c8bba1514",
+        "songUuid": "01a27d9a-3a99-76a0-a33c-09aadb0d79ec",
+        "spotifyTrackId": null
+      }
     }
   ]
 }
