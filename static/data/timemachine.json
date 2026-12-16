@@ -2774,6 +2774,33 @@
       "newSongs": []
     },
     {
+      "month": "2023-06",
+      "songCount": 89,
+      "liveItemCount": 90,
+      "performanceCount": 970,
+      "latestRelease": {
+        "title": "切っ先 -Anime Ver.-",
+        "slug": "edge-anime-ver",
+        "releaseDate": "2023-06-19"
+      },
+      "nextLive": {
+        "title": "LuckyFes'23",
+        "itemName": null,
+        "date": "2023-07-16",
+        "place": "国営ひたち海浜公園",
+        "liveSlug": "luckyfes23"
+      },
+      "releases": [
+        {
+          "title": "切っ先 -Anime Ver.-",
+          "slug": "edge-anime-ver",
+          "releaseDate": "2023-06-19"
+        }
+      ],
+      "lives": [],
+      "newSongs": []
+    },
+    {
       "month": "2023-07",
       "songCount": 90,
       "liveItemCount": 93,
@@ -4520,7 +4547,13 @@
         "place": "幕張メッセ",
         "liveSlug": "countdown-japan-2627"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "Tribute to Khaos",
+          "slug": "tribute-to-khaos",
+          "releaseDate": "2026-12-23"
+        }
+      ],
       "lives": [
         {
           "title": "Manga Barcelona 2026",

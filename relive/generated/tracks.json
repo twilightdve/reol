@@ -7477,6 +7477,25 @@
         "songUuid": "01a240e2-83a2-7d70-b629-52db20863585",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "canonicalTitle": "切っ先 -Anime Ver.-",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "切っ先animever"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
+        "songUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

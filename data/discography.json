@@ -1,5 +1,20 @@
 [
   {
+    "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
+    "slug": "tribute-to-khaos",
+    "title": "Tribute to Khaos",
+    "releaseDate": "2026-12-23",
+    "name": "Reol",
+    "format": "歌唱",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": []
+  },
+  {
     "discographyUuid": "01a1afd0-02af-7a6e-9d30-05bb7e8049f7",
     "slug": "ceiling-you",
     "title": "天井の街 - CEILING YOU",
@@ -8676,6 +8691,42 @@
           "durationMs": 210067,
           "timeSignature": 4
         }
+      }
+    ]
+  },
+  {
+    "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
+    "slug": "edge-anime-ver",
+    "title": "切っ先 -Anime Ver.-",
+    "releaseDate": "2023-06-19",
+    "name": "Reol",
+    "format": "配信SG",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+        "slug": "edge-anime-ver-2",
+        "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
+        "discographyTitle": "切っ先 -Anime Ver.-",
+        "songNo": 1,
+        "songName": "切っ先 -Anime Ver.-",
+        "tieupDescription": "TVアニメ「るろうに剣心 －明治剣客浪漫譚－」エンディング・テーマ",
+        "downloadUrl": "https://reol.lnk.to/EdgeAnimeVer",
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "Reol",
+        "musicMember": "Reol",
+        "produceMember": "Naoki Itai",
+        "etcMember": null,
+        "feature": null
       }
     ]
   },
@@ -17940,6 +17991,12 @@
         "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
         "discographyPostId": "1737977008108527819",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【10周年】「〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕」が投稿されたのは2013年12月22日<a href=\"https://t.co/S7zH1QoSVb\">https://t.co/S7zH1QoSVb</a><br><br>再生数は累計5,996,323回にのぼり、動画につけられたコメント数は20,724件を超えています<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://x.com/illbell?ref_src=twsrc%5Etfw\">@illbell</a> <a href=\"https://x.com/nqrse?ref_src=twsrc%5Etfw\">@nqrse</a> <a href=\"https://x.com/hashtag/%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F%E5%91%A8%E5%B9%B4?src=hash&amp;ref_src=twsrc%5Etfw\">#歌ってみた周年</a></p>&mdash; ニコニコニュース (@nico_nico_news) <a href=\"https://x.com/nico_nico_news/status/1737977008108527819?ref_src=twsrc%5Etfw\">December 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a27c6d-49c3-76ea-a9fa-7a9f50764af3",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "1721894021549936971",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ill.bellって昔どこかで見たことあると思ったらこのカバーしてた人か～～～！<br><br>一心不乱 / Reol(れをる)+ill.bell+nqrse Cover <a href=\"https://t.co/rDbM8IXM1O\">https://t.co/rDbM8IXM1O</a> <a href=\"https://x.com/YouTube?ref_src=twsrc%5Etfw\">@YouTube</a>より</p>&mdash; ill.bell (@illbell) <a href=\"https://x.com/illbell/status/1721894021549936971?ref_src=twsrc%5Etfw\">November 7, 2023</a></blockquote>\n\n"
       }
     ],
     "songs": []

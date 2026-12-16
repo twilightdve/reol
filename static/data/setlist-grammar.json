@@ -2197,6 +2197,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
+      "discographyTitle": "切っ先 -Anime Ver.-",
+      "discographySlug": "edge-anime-ver",
+      "releaseDate": "2023-06-19",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }
