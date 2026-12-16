@@ -12,5 +12,294 @@
     "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
     "sourceId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e"
   },
-  "entries": []
+  "entries": [
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b61-7df6-8be3-851fce14e8ca",
+      "order": 1,
+      "rawTitle": "綺羅綺羅(Glitter)",
+      "displayTitle": "綺羅綺羅(Glitter)",
+      "normalizedTitle": "綺羅綺羅glitter",
+      "policy": "required",
+      "trackId": "song_019e8282-b9f9-7865-84a7-e9853fda1749",
+      "aliases": [
+        "綺羅綺羅"
+      ],
+      "expectedDurationSec": 193.3,
+      "afterglowTailSec": 11.6,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b62-78f3-8bde-7e9e55635324",
+      "order": 2,
+      "rawTitle": "SCORPION",
+      "displayTitle": "SCORPION",
+      "normalizedTitle": "scorpion",
+      "policy": "required",
+      "trackId": "song_019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+      "aliases": [],
+      "expectedDurationSec": 176.9,
+      "afterglowTailSec": 11.7,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b63-7d5f-b3da-096469775db0",
+      "order": 3,
+      "rawTitle": "DetaramE KiddinG",
+      "displayTitle": "DetaramE KiddinG",
+      "normalizedTitle": "detaramekidding",
+      "policy": "required",
+      "trackId": "song_019e8282-979d-7961-bd68-1a04724184bb",
+      "aliases": [],
+      "expectedDurationSec": 197.2,
+      "afterglowTailSec": 11.4,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b64-7952-85e7-34a9e9662fc3",
+      "order": 4,
+      "rawTitle": "B12",
+      "displayTitle": "B12",
+      "normalizedTitle": "b12",
+      "policy": "required",
+      "trackId": "song_019e8282-99bf-77c9-99cd-be2effc99c23",
+      "aliases": [],
+      "afterglowTailSec": 8,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b65-7baf-82f5-8f52c01a7c30",
+      "order": 5,
+      "rawTitle": "金字塔",
+      "displayTitle": "金字塔",
+      "normalizedTitle": "金字塔",
+      "policy": "required",
+      "trackId": "song_019e8282-adad-7bc0-9325-9fe96e85c651",
+      "aliases": [],
+      "expectedDurationSec": 207.7,
+      "afterglowTailSec": 11.1,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b66-77ac-94c6-941bcea7bed3",
+      "order": 6,
+      "rawTitle": "ウテナ",
+      "displayTitle": "ウテナ",
+      "normalizedTitle": "ウテナ",
+      "policy": "required",
+      "trackId": "song_019e8282-a69c-7448-bfb1-ae2273ccc08c",
+      "aliases": [],
+      "expectedDurationSec": 198.7,
+      "afterglowTailSec": 12.3,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b67-75c6-8fed-930e5e495c2a",
+      "order": 7,
+      "rawTitle": "404 not found",
+      "displayTitle": "404 not found",
+      "normalizedTitle": "404notfound",
+      "policy": "required",
+      "trackId": "song_019e8282-987d-71ac-b390-33bdbee08323",
+      "aliases": [],
+      "expectedDurationSec": 244.9,
+      "afterglowTailSec": 12.3,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b68-7f62-93db-473a925b20cc",
+      "order": 8,
+      "rawTitle": "ラ・タタン",
+      "displayTitle": "ラ・タタン",
+      "normalizedTitle": "ラタタン",
+      "policy": "required",
+      "trackId": "song_019e8282-8d1b-7746-a03c-6168be0b3d0e",
+      "aliases": [],
+      "expectedDurationSec": 214.5,
+      "afterglowTailSec": 10.7,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b69-7419-8aa1-c99aa58d0823",
+      "order": 9,
+      "rawTitle": "ちるちる",
+      "displayTitle": "ちるちる",
+      "normalizedTitle": "ちるちる",
+      "policy": "required",
+      "trackId": "song_019e8282-9677-71ba-834f-526dbc3b7b50",
+      "aliases": [],
+      "expectedDurationSec": 197.1,
+      "afterglowTailSec": 11,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6a-76fc-a2a2-c28e8a57665a",
+      "order": 10,
+      "rawTitle": "ミラージュ",
+      "displayTitle": "ミラージュ",
+      "normalizedTitle": "ミラージュ",
+      "policy": "required",
+      "trackId": "song_019e8282-a484-7754-947a-b329bcd014cd",
+      "aliases": [],
+      "expectedDurationSec": 222.5,
+      "afterglowTailSec": 11.8,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6b-707a-9bc0-1dfabc185ce5",
+      "order": 11,
+      "rawTitle": "Behind The Night",
+      "displayTitle": "Behind The Night",
+      "normalizedTitle": "behindthenight",
+      "policy": "required",
+      "trackId": "song_019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+      "aliases": [],
+      "expectedDurationSec": 289.4,
+      "afterglowTailSec": 12.7,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6c-730c-ab6d-f93227956a64",
+      "order": 12,
+      "rawTitle": "たい(ゆっくり寝てver)",
+      "displayTitle": "たい(ゆっくり寝てver)",
+      "normalizedTitle": "たいゆっくり寝てver",
+      "policy": "unreleased",
+      "trackId": "song_019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "aliases": [],
+      "expectedDurationSec": 224.7,
+      "afterglowTailSec": 11.9,
+      "note": "source_live_only",
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:stripped"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6d-76f7-8afe-1a1e87d70233",
+      "order": 13,
+      "rawTitle": "たい",
+      "displayTitle": "たい",
+      "normalizedTitle": "たい",
+      "policy": "required",
+      "trackId": "song_019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "aliases": [],
+      "expectedDurationSec": 224.7,
+      "afterglowTailSec": 11.9,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6e-7a9a-acc1-cfc4b7a2dab6",
+      "order": 14,
+      "rawTitle": "DEAD CENTER",
+      "displayTitle": "DEAD CENTER",
+      "normalizedTitle": "deadcenter",
+      "policy": "required",
+      "afterglowTailSec": 8,
+      "match": {
+        "status": "candidate",
+        "score": 0.6,
+        "candidates": [
+          "song_019e8282-ef5c-7711-bf91-eddf15d1cc2c"
+        ],
+        "reason": "partial_title_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b6f-711c-bf15-c69d8145212b",
+      "order": 15,
+      "rawTitle": "Sweet Devil",
+      "displayTitle": "Sweet Devil",
+      "normalizedTitle": "sweetdevil",
+      "policy": "cover",
+      "afterglowTailSec": 12,
+      "note": "source_cover",
+      "match": {
+        "status": "missing",
+        "reason": "no_discography_match"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "entryId": "live_item_019f545f-88be-74fc-a5c1-9cb452b5ee4e_entry_01a27d50-0b70-74e3-94b5-bed1fc80c1fc",
+      "order": 16,
+      "rawTitle": "おとめの肖像 (Portrait of Her)",
+      "displayTitle": "おとめの肖像 (Portrait of Her)",
+      "normalizedTitle": "おとめの肖像portraitofher",
+      "policy": "required",
+      "trackId": "song_019e8282-ee94-77a8-b274-270d4d301d22",
+      "aliases": [
+        "おとめの肖像"
+      ],
+      "afterglowTailSec": 12,
+      "match": {
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
+      }
+    }
+  ]
 }

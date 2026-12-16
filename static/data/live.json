@@ -1192,7 +1192,152 @@
         "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.2324469500704!2d139.7006492!3d35.695897099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d8699d397b7%3A0x7eb0682a66089b65!2sZepp%20Shinjuku%20(TOKYO)!5e0!3m2!1sja!2sjp!4v1783826734991!5m2!1sja!2sjp",
         "spotifyPlaylistId": null,
         "youtubeVideoId": null,
-        "setList": [],
+        "setList": [
+          {
+            "liveItemSongUuid": "01a27d50-0b61-7df6-8be3-851fce14e8ca",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "綺羅綺羅(Glitter)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b62-78f3-8bde-7e9e55635324",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "SCORPION",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b63-7d5f-b3da-096469775db0",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "DetaramE KiddinG",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-979d-7961-bd68-1a04724184bb",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b64-7952-85e7-34a9e9662fc3",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "B12",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b65-7baf-82f5-8f52c01a7c30",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "金字塔",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b66-77ac-94c6-941bcea7bed3",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "ウテナ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b67-75c6-8fed-930e5e495c2a",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "404 not found",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b68-7f62-93db-473a925b20cc",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "ラ・タタン",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b69-7419-8aa1-c99aa58d0823",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "ちるちる",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b6a-76fc-a2a2-c28e8a57665a",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "ミラージュ",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b6b-707a-9bc0-1dfabc185ce5",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "Behind The Night",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b6c-730c-ab6d-f93227956a64",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "たい(ゆっくり寝てver)",
+            "type": "live_only",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "stripped"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b6d-76f7-8afe-1a1e87d70233",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "たい",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+            "matchSource": "sheet"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b6e-7a9a-acc1-cfc4b7a2dab6",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "DEAD CENTER",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b6f-711c-bf15-c69d8145212b",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "Sweet Devil",
+            "type": "cover",
+            "youtubeVideoId": null,
+            "songUuid": null,
+            "matchSource": "none"
+          },
+          {
+            "liveItemSongUuid": "01a27d50-0b70-74e3-94b5-bed1fc80c1fc",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemSongName": "おとめの肖像 (Portrait of Her)",
+            "type": "song",
+            "youtubeVideoId": null,
+            "songUuid": "019e8282-ee94-77a8-b274-270d4d301d22",
+            "matchSource": "sheet"
+          }
+        ],
         "posts": [
           {
             "liveItemPostUuid": "01a2563c-a5e5-7106-a6f4-c82ae91ce354",
@@ -19836,6 +19981,48 @@
         "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
         "livePostId": "1735274598068060434",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Reol - Oneman Live &quot;UNBOX&quot;<br>Logo / Goods Design <a href=\"https://t.co/QcJyXhbs7h\">pic.twitter.com/QcJyXhbs7h</a></p>&mdash; パンチ (@punch6789) <a href=\"https://x.com/punch6789/status/1735274598068060434?ref_src=twsrc%5Etfw\">December 14, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-730e-a12f-2cc032871be1",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1706232320091627792",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman Live 2023/24 <br>&quot;UNBOX&quot; black/pure<br><br>いち早プレリザーブ受付開始！<a href=\"https://t.co/Sz3r4E0xgY\">https://t.co/Sz3r4E0xgY</a><br>〆:10/1(日)23:59<br><br>black🎫<br>全席指定 ¥7,300(税込)<br>※ドリンク代別途必要(大阪/東京/神奈川公演のみ不要)<br>pure🎫<br>オールスタンディング ¥5,800(税込)<br>※ドリンク代別途必要<a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a>  <a href=\"https://x.com/hashtag/Reol%E7%99%BD%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol白箱</a> <a href=\"https://t.co/Xg5j0OV3LE\">pic.twitter.com/Xg5j0OV3LE</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1706232320091627792?ref_src=twsrc%5Etfw\">September 25, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-74a4-ae42-3ccc1c5fefc5",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1706866521371513055",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol Oneman Live 2023/24 <br>&quot;UNBOX&quot; black/pure<br><br>ファミマ先行受付開始！<a href=\"https://t.co/Sz3r4E0xgY\">https://t.co/Sz3r4E0xgY</a><br>〆:10/2(月)23:59<br><br>black🎫<br>全席指定 7,300円(税込)<br>※ドリンク代別途必要(大阪/東京/神奈川公演のみ不要)<br>pure🎫<br>オールスタンディング 5,800円(税込)<br>※ドリンク代別途必要<a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a>  <a href=\"https://x.com/hashtag/Reol%E7%99%BD%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol白箱</a> <a href=\"https://t.co/Xchqva2F1C\">pic.twitter.com/Xchqva2F1C</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1706866521371513055?ref_src=twsrc%5Etfw\">September 27, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-7612-a7c5-826f36f44eed",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1708810662179492231",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">｜◤ <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ◢｜<br><br>自身最大規模となる全国17カ所をまわる全国ツアー「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black/pure」を開催🎉<br><br>＼🎫ファミリーマート先行受付中／<br>⌛～10/2(月) 23:59まで<br><br>🖤black🖤<br>📅2023/11/18(土)～2024/2/18(日)<br>🤍pure🤍<br>📅2023/12/2(土)～2024/2/10(土)<br><br>▼お申し込みはこちら</p>&mdash; チケットぴあ (@news_pia) <a href=\"https://x.com/news_pia/status/1708810662179492231?ref_src=twsrc%5Etfw\">October 2, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-76be-a0f7-502ac1159852",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1711184709202403836",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">｜◤ <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ◢｜<br><br>自身最大規模となる全国17カ所をまわる全国ツアー「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black/pure」開催🎉<br><br>🖤black🖤<br>📅2023/11/18(土)～2024/2/18(日)<br>🤍pure🤍<br>📅2023/12/2(土)～2024/2/10(土)<br><br>＼🎫セブン-イレブン先行受付中／<br>~10/9(月・祝) 23:59まで<a href=\"https://t.co/vIAylG0l8K\">https://t.co/vIAylG0l8K</a></p>&mdash; チケットぴあ (@news_pia) <a href=\"https://x.com/news_pia/status/1711184709202403836?ref_src=twsrc%5Etfw\">October 9, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-77d6-a244-4f93a91df2f8",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1709863330939375825",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">｜◤ <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ◢｜<br><br>自身最大規模となる全国17カ所をまわる全国ツアー「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black/pure」開催🎉<br><br>＼🎫セブン-イレブン先行受付中／<br>⌛~10/9(月・祝) 23:59まで<br><br>🖤black🖤<br>📅2023/11/18(土)～2024/2/18(日)<br>🤍pure🤍<br>📅2023/12/2(土)～2024/2/10(土)<br><br>▼お申し込みはこちら</p>&mdash; チケットぴあ (@news_pia) <a href=\"https://x.com/news_pia/status/1709863330939375825?ref_src=twsrc%5Etfw\">October 5, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-7972-a81b-a0ea94ee2548",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1706866256727400581",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">｜◤ <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ◢｜<br><br>自身最大規模となる全国17カ所をまわる全国ツアー「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black/pure」を開催🎉<br><br>＼🎫ファミリーマート先行受付中／<br>⌛～10/2(月) 23:59まで<br><br>🖤black🖤<br>📅2023/11/18(土)～2024/2/18(日)<br>🤍pure🤍<br>📅2023/12/2(土)～2024/2/10(土)<br><br>▼お申し込みはこちら</p>&mdash; チケットぴあ (@news_pia) <a href=\"https://x.com/news_pia/status/1706866256727400581?ref_src=twsrc%5Etfw\">September 27, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27ce0-7ac0-7fb4-ab69-9236acfa03c4",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "1706911551549276540",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◢◤ <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ◢◤<br><br>全国ツアー<br>「Reol Oneman Live 2023/24 &quot;UNBOX&quot; black/pure」<br><br>&quot;black&quot;と&quot;pure&quot;というふたつのコンセプトで開催✨<br><br>●black<br>11/18(土)～2024/2/18(日)<br>○pure<br>12/2(土)～2024/2/10(土)<br><br>📍全国17か所<a href=\"https://x.com/hashtag/Reol%E9%BB%92%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol黒箱</a> <a href=\"https://x.com/hashtag/Reol%E7%99%BD%E7%AE%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol白箱</a><br><br>🎫いち早プレリザーブ受付中！<br>⌛10/1(日) 23:59まで</p>&mdash; チケットぴあ (@news_pia) <a href=\"https://x.com/news_pia/status/1706911551549276540?ref_src=twsrc%5Etfw\">September 27, 2023</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -25089,6 +25276,12 @@
         "liveUuid": "019e8284-80c6-756b-8ed3-a4241a1c7978",
         "livePostId": "1709094679625732124",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹物販情報🔹<br>10月5日に出演する上海でのフェス「Simple Life 簡単生活節」にて <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> Official goods販売決定✨<br><br>「Simple Life Shanghai 上海簡単生活節」<br>🗓️2023/10/5(thu)<br>📍中国上海・森蘭緑地（Sen Lan Green Park)<br>中国上海市浦東新区張楊北路2700号<br>🔗 <a href=\"https://t.co/E0FE0NsLpI\">https://t.co/E0FE0NsLpI</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1709094679625732124?ref_src=twsrc%5Etfw\">October 3, 2023</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a27d10-f58f-7af9-b081-3791af83f73e",
+        "liveUuid": "019e8284-80c6-756b-8ed3-a4241a1c7978",
+        "livePostId": "1705059266699391169",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"zh\" dir=\"ltr\">10 月 5 日在上海举办的 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 音乐节现已开始售票！<br><br>购票 🎫.<a href=\"https://t.co/14jD6Qxhog\">https://t.co/14jD6Qxhog</a><br><br>上海简单生活节 上海简单生活节<br>中国上海森兰绿色公园<br>中国上海浦东新区张杨北路 2700 号<br>🔗<a href=\"https://t.co/cwdWTiMDQg\">https://t.co/cwdWTiMDQg</a> <a href=\"https://t.co/GBROfTH5W3\">pic.twitter.com/GBROfTH5W3</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1705059266699391169?ref_src=twsrc%5Etfw\">September 22, 2023</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -27907,6 +28100,18 @@
             "liveItemUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
             "liveItemPostId": "1632714011585437696",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">SCORPION Live<br>at 新式浪漫 Neo Nostalgia Tokyo<a href=\"https://t.co/nwG1CVFWUv\">https://t.co/nwG1CVFWUv</a><br><br>我々のネオノスタルジア超速報<br>BANG❤️‍🔥❤️‍🔥❤️‍🔥 <a href=\"https://t.co/BF4QYKDumY\">pic.twitter.com/BF4QYKDumY</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1632714011585437696?ref_src=twsrc%5Etfw\">March 6, 2023</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a27d48-4ce0-72f0-af4f-170070b8d9ab",
+            "liveItemUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+            "liveItemPostId": "1702678122804740433",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol『新式浪漫』ツアー東京公演より「煽げや尊し」のライブ映像公開！ <br><br>新作『BLACK BOX』の先行試聴会も開催決定<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/THEFIRSTTIMES?src=hash&amp;ref_src=twsrc%5Etfw\">#THEFIRSTTIMES</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><br><br>▼写真・記事の詳細はこちら<a href=\"https://t.co/ONAACsOvcl\">https://t.co/ONAACsOvcl</a></p>&mdash; THE FIRST TIMES_NEWS (@The_FirstTimesN) <a href=\"https://x.com/The_FirstTimesN/status/1702678122804740433?ref_src=twsrc%5Etfw\">September 15, 2023</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a27d48-4ce0-7e02-ae9a-62d31d1d9de3",
+            "liveItemUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+            "liveItemPostId": "1702654532608725108",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、今年開催ツアー「新式浪漫」より「煽げや尊し」ライヴ映像公開！新作「BLACK BOX」先行試聴会も開催決定！<a href=\"https://t.co/9VGVsTP7Ks\">https://t.co/9VGVsTP7Ks</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/ruiE8D99QB\">pic.twitter.com/ruiE8D99QB</a></p>&mdash; USENの音楽情報サイト「encore（アンコール）」 (@encore_inf) <a href=\"https://x.com/encore_inf/status/1702654532608725108?ref_src=twsrc%5Etfw\">September 15, 2023</a></blockquote>\n\n"
           }
         ]
       },

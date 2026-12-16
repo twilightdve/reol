@@ -166,14 +166,14 @@
       "venueName": "Zepp Shinjuku (TOKYO)",
       "venueId": "venue_zepp_shinjuku_tokyo",
       "type": "oneman",
-      "songCount": 0,
+      "songCount": 16,
       "playablePolicySummary": {
-        "required": 0,
+        "required": 14,
         "special": 0,
         "medley": 0,
-        "cover": 0,
+        "cover": 1,
         "se": 0,
-        "unknown": 0
+        "unknown": 1
       }
     },
     {

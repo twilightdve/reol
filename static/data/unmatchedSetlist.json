@@ -1,8 +1,8 @@
 {
   "summary": {
-    "totalSetlistInstances": 2470,
-    "matchedInstances": 2167,
-    "unmatchedInstances": 292,
+    "totalSetlistInstances": 2486,
+    "matchedInstances": 2181,
+    "unmatchedInstances": 294,
     "uniqueSongsPlayed": 114,
     "uniqueUnmatched": 144
   },
@@ -114,6 +114,28 @@
           "date": "2026-06-27",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "福岡"
+        }
+      ]
+    },
+    {
+      "name": "DEAD CENTER",
+      "count": 4,
+      "type": "song",
+      "samples": [
+        {
+          "date": "2026-11-29",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "大阪"
+        },
+        {
+          "date": "2026-12-06",
+          "liveTitle": "Manga Barcelona 2026",
+          "liveItemName": "Spain"
+        },
+        {
+          "date": "2026-12-07",
+          "liveTitle": "Manga Barcelona 2026",
+          "liveItemName": "Spain"
         }
       ]
     },
@@ -316,28 +338,6 @@
       ]
     },
     {
-      "name": "DEAD CENTER",
-      "count": 3,
-      "type": "song",
-      "samples": [
-        {
-          "date": "2026-11-29",
-          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
-          "liveItemName": "大阪"
-        },
-        {
-          "date": "2026-12-06",
-          "liveTitle": "Manga Barcelona 2026",
-          "liveItemName": "Spain"
-        },
-        {
-          "date": "2026-12-07",
-          "liveTitle": "Manga Barcelona 2026",
-          "liveItemName": "Spain"
-        }
-      ]
-    },
-    {
       "name": "Starduster（そらる）",
       "count": 2,
       "type": "cover",
@@ -521,6 +521,23 @@
           "date": "2026-05-31",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "岐阜"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Devil",
+      "count": 2,
+      "type": "cover",
+      "samples": [
+        {
+          "date": "2026-11-29",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "大阪"
+        },
+        {
+          "date": "2026-12-15",
+          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
+          "liveItemName": "東京"
         }
       ]
     },
@@ -1925,18 +1942,6 @@
           "date": "2021-02-28",
           "liveTitle": "Reol「れをるをでんぱとう」アコースティック生配信",
           "liveItemName": "YouTube"
-        }
-      ]
-    },
-    {
-      "name": "Sweet Devil",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2026-11-29",
-          "liveTitle": "Reol Secret Live #極秘LEGIT #2",
-          "liveItemName": "大阪"
         }
       ]
     }

@@ -1570,28 +1570,6 @@
       ]
     },
     {
-      "liveTitle": "Reol Secret Live #極秘LEGIT #2",
-      "liveSlug": "reol-secret-live-legit-2",
-      "firstDate": "2026-11-29",
-      "lastDate": "2026-12-15",
-      "added": [],
-      "removed": [
-        "綺羅綺羅(Glitter)",
-        "SCORPION",
-        "DetaramE KiddinG",
-        "B12",
-        "金字塔",
-        "ウテナ",
-        "404 not found",
-        "ラ・タタン",
-        "ちるちる",
-        "ミラージュ",
-        "Behind The Night",
-        "たい",
-        "おとめの肖像 (Portrait of Her)"
-      ]
-    },
-    {
       "liveTitle": "Reol Oneman Live 2026 美辞学",
       "liveSlug": "reol-oneman-live-2026",
       "firstDate": "2026-03-14",
@@ -1677,9 +1655,9 @@
       "releaseDate": "2015-07-29",
       "songCount": 16,
       "playedSongCount": 16,
-      "totalPlays": 174,
+      "totalPlays": 176,
       "firstPlayedDate": "2015-11-26",
-      "lastPlayedDate": "2026-12-07",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 1
     },
     {
@@ -1701,9 +1679,9 @@
       "releaseDate": "2016-10-19",
       "songCount": 13,
       "playedSongCount": 13,
-      "totalPlays": 158,
+      "totalPlays": 161,
       "firstPlayedDate": "2017-02-26",
-      "lastPlayedDate": "2026-12-07",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 1
     },
     {
@@ -1713,9 +1691,9 @@
       "releaseDate": "2018-10-17",
       "songCount": 10,
       "playedSongCount": 9,
-      "totalPlays": 157,
+      "totalPlays": 158,
       "firstPlayedDate": "2018-11-30",
-      "lastPlayedDate": "2026-11-29",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 0.9
     },
     {
@@ -1725,9 +1703,9 @@
       "releaseDate": "2020-01-22",
       "songCount": 9,
       "playedSongCount": 9,
-      "totalPlays": 146,
+      "totalPlays": 147,
       "firstPlayedDate": "2019-12-29",
-      "lastPlayedDate": "2026-11-29",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 1
     },
     {
@@ -1737,9 +1715,9 @@
       "releaseDate": "2026-01-21",
       "songCount": 6,
       "playedSongCount": 5,
-      "totalPlays": 140,
+      "totalPlays": 141,
       "firstPlayedDate": "2025-11-09",
-      "lastPlayedDate": "2026-12-07",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 0.833
     },
     {
@@ -1773,9 +1751,9 @@
       "releaseDate": "2019-03-20",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 78,
+      "totalPlays": 81,
       "firstPlayedDate": "2019-07-13",
-      "lastPlayedDate": "2026-12-07",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 1
     },
     {
@@ -1797,9 +1775,9 @@
       "releaseDate": "2017-10-11",
       "songCount": 4,
       "playedSongCount": 4,
-      "totalPlays": 61,
+      "totalPlays": 62,
       "firstPlayedDate": "2016-01-09",
-      "lastPlayedDate": "2026-12-07",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 1
     },
     {
@@ -1875,6 +1853,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
+      "discographyTitle": "SCORPION",
+      "discographySlug": "scorpion",
+      "releaseDate": "2022-10-28",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 44,
+      "firstPlayedDate": "2022-12-23",
+      "lastPlayedDate": "2026-12-15",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-780c-7488-b7d0-eaaa2772bbe8",
       "discographyTitle": "感情御中 -WANT U LUV IT",
       "discographySlug": "want-u-luv-it",
@@ -1896,18 +1886,6 @@
       "totalPlays": 43,
       "firstPlayedDate": "2022-04-27",
       "lastPlayedDate": "2026-05-31",
-      "coverageRate": 1
-    },
-    {
-      "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
-      "discographyTitle": "SCORPION",
-      "discographySlug": "scorpion",
-      "releaseDate": "2022-10-28",
-      "songCount": 1,
-      "playedSongCount": 1,
-      "totalPlays": 43,
-      "firstPlayedDate": "2022-12-23",
-      "lastPlayedDate": "2026-11-29",
       "coverageRate": 1
     },
     {
@@ -1953,9 +1931,9 @@
       "releaseDate": "2023-05-24",
       "songCount": 1,
       "playedSongCount": 1,
-      "totalPlays": 34,
+      "totalPlays": 35,
       "firstPlayedDate": "2023-04-30",
-      "lastPlayedDate": "2026-11-29",
+      "lastPlayedDate": "2026-12-15",
       "coverageRate": 1
     },
     {

@@ -437,16 +437,16 @@
           "slug": "medemede"
         },
         {
+          "songName": "ラ・タタン",
+          "slug": "ratatan"
+        },
+        {
           "songName": "-BWW SCREAM-",
           "slug": "bww-scream"
         },
         {
           "songName": "アシンメトリー",
           "slug": "ashinmetori"
-        },
-        {
-          "songName": "ラ・タタン",
-          "slug": "ratatan"
         },
         {
           "songName": "Echo",
@@ -4032,12 +4032,12 @@
           "slug": "utsukushi-jigoku"
         },
         {
-          "songName": "美辞目録 (Rhetoric Index)",
-          "slug": "rhetoric-index"
-        },
-        {
           "songName": "おとめの肖像 (Portrait of Her)",
           "slug": "portrait-of-her"
+        },
+        {
+          "songName": "美辞目録 (Rhetoric Index)",
+          "slug": "rhetoric-index"
         },
         {
           "songName": "No title - Seaside Remix",
@@ -4534,7 +4534,7 @@
       "month": "2026-12",
       "songCount": 114,
       "liveItemCount": 184,
-      "performanceCount": 2430,
+      "performanceCount": 2446,
       "latestRelease": {
         "title": "天井の街 - CEILING YOU",
         "slug": "ceiling-you",
