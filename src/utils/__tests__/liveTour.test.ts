@@ -1,4 +1,4 @@
-import { tourTitleColor, isOngoing } from "../liveTour";
+import { tourTitleColor, isOngoing, isUpcoming } from "../liveTour";
 
 // 2026-11 時点のワンマン 21 件の色(シートの themeColorPrimary / Secondary)
 const ONEMAN: [string, string][] = [
@@ -45,5 +45,22 @@ describe("isOngoing", () => {
   it("複数日にまたがる表記も読む", () => {
     expect(isOngoing(["2026-03-14〜2026-07-26"], now)).toBe(true);
     expect(isOngoing([null, undefined], now)).toBe(false);
+  });
+});
+
+describe("isUpcoming", () => {
+  // 日本時間 2026-12-19 03:00(UTC では 12-18)
+  const now = new Date("2026-12-18T18:00:00Z");
+  it("翌日以降の公演は予定", () => {
+    expect(isUpcoming("2026-12-20", now)).toBe(true);
+    expect(isUpcoming("2026-12-26~2026-12-31", now)).toBe(true);
+  });
+  it("当日と過去の公演は予定にしない(UTC の日付で判定しない)", () => {
+    expect(isUpcoming("2026-12-19", now)).toBe(false);
+    expect(isUpcoming("2026-12-18", now)).toBe(false);
+  });
+  it("日付が無い・読めない時は予定にしない", () => {
+    expect(isUpcoming(null, now)).toBe(false);
+    expect(isUpcoming("未定", now)).toBe(false);
   });
 });

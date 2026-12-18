@@ -11,6 +11,7 @@ import { Provider } from "react-redux";
 import { AuthProvider } from "./src/contexts/AuthContext";
 import { SiteLangProvider } from "./src/i18n/site/SiteLangContext";
 import { isSiteLang, DEFAULT_LANG } from "./src/i18n/site/langs";
+import { isLiveListPath, setPrevPath, snapshotForArrival } from "./src/utils/liveListState";
 
 // iOS環境でbodyにクラスを追加
 export const onClientEntry: GatsbyBrowser["onClientEntry"] = () => {
@@ -52,3 +53,15 @@ export const wrapPageElement: GatsbyBrowser["wrapPageElement"] = ({
   );
 };
 
+
+// LIVE 一覧へ戻った時は、一覧のほうで見ていた位置へ戻す(src/utils/liveListState.ts)。
+// Gatsby の位置の復元は、LIVE を開き直す前の短いページに合わせてしまうので、その時だけ止める
+export const onPreRouteUpdate: GatsbyBrowser["onPreRouteUpdate"] = ({ prevLocation }) => {
+  setPrevPath(prevLocation?.pathname);
+};
+
+export const shouldUpdateScroll: GatsbyBrowser["shouldUpdateScroll"] = ({ routerProps }) => {
+  const location = routerProps?.location;
+  if (location && isLiveListPath(location.pathname) && snapshotForArrival(location.hash).snapshot) return false;
+  return true;
+};

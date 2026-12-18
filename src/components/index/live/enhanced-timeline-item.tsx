@@ -1,4 +1,4 @@
-import React, { useState, useCallback, useEffect } from "react";
+import React, { useState, useCallback, useEffect, useContext } from "react";
 import { Timeline } from "flowbite-react";
 import { useStaticQuery, graphql } from "gatsby";
 import { LangLink, useDict, useSiteLang } from "../../../i18n/site/SiteLangContext";
@@ -25,8 +25,9 @@ import ReportLinks from "./ReportLinks";
 import OfficialSiteCard from "./OfficialSiteCard";
 import { splitOfficial } from "../../../utils/officialSite";
 import { useTheme } from "../../../hooks/useTheme";
-import { tourTitleColor, isOngoing, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
+import { tourTitleColor, isOngoing, isUpcoming, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
 import { tourDates } from "../../../utils/tourSetlists";
+import { LiveListStateContext } from "../../../utils/liveListState";
 
 type Props = {
   live: LiveInfo;
@@ -56,6 +57,8 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
   // 所有/視聴済みとは別の記録(namespace="attended")なので混ざらない。
   const { owned: attended, mounted, toggle } = useCollectionOwned("attended");
   const isAttended = mounted && attended.has(setlist.liveItemUuid);
+  // 先の公演は「参戦予定」と出す。今日の日付で変わるので、静的 HTML と揃うようマウント後に決める
+  const isPlanned = mounted && isUpcoming(setlist.date);
 
   // 「N人が参戦済み」の集計表示。この公演を展開した時だけ取得する。個人の特定はできない集計値のみ。
   const [attendedCount, setAttendedCount] = useState<number | null>(null);
@@ -96,6 +99,7 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
   return (
     <li
       id={`live-item-${setlist.slug}`}
+      data-live-anchor
       // ライヴ同士の仕切り(実線)と見分けるため、ライヴの中の区切りは点線にする。最後の公演の下はライヴの仕切りに任せる
       className="scroll-mt-24 border-b border-dashed border-bx-line last:border-b-0"
       onClick={(e) => e.stopPropagation()}
@@ -123,9 +127,9 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
           <CheckToggle
             checked={isAttended}
             onToggle={() => toggle(setlist.liveItemUuid)}
-            label={t.markAttended}
-            checkedLabel={t.attended}
-            uncheckTitle={t.unmarkAttended}
+            label={isPlanned ? t.markPlanned : t.markAttended}
+            checkedLabel={isPlanned ? t.planned : t.attended}
+            uncheckTitle={isPlanned ? t.unmarkPlanned : t.unmarkAttended}
             className="mt-1.5"
           />
         </div>
@@ -163,7 +167,7 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
             />
           )}
           {attendedCount !== null && attendedCount > 0 && (
-            <p className="text-xs text-bx-ink3 mb-2">{t.attendedCount(attendedCount)}</p>
+            <p className="text-xs text-bx-ink3 mb-2">{isPlanned ? t.plannedCount(attendedCount) : t.attendedCount(attendedCount)}</p>
           )}
           {/* Setlist */}
           <div className="mb-3">
@@ -276,6 +280,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const onlyItemUuid = live.items?.length === 1 ? live.items[0].liveItemUuid : null;
   const { owned: attended, mounted: attendedMounted, toggle: toggleAttended } = useCollectionOwned("attended");
   const isOnlyItemAttended = !!onlyItemUuid && attendedMounted && attended.has(onlyItemUuid);
+  const isOnlyItemPlanned = !!onlyItemUuid && attendedMounted && isUpcoming(live.items?.[0]?.date);
 
   // セットリスト曲から楽曲詳細ページ(/songs/<slug>/)へリンクするための songUuid → slug 解決マップ。
   // ページは songStats(代表曲のみ)にしか存在しないため、discographyの全曲(重複あり)
@@ -352,6 +357,26 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
     if (firstItemIndex < 0) return;
     setExpandedSets((prev) => (prev.size > 0 ? prev : new Set([firstItemIndex])));
   }, [isExpand, firstItemIndex]);
+  // 詳細ページから戻った時は、開いていた LIVE と公演を開き直す(一覧の状態: utils/liveListState)。
+  // 静的 HTML と最初の描画を揃えるため、マウント後に開く
+  const listState = useContext(LiveListStateContext);
+  useEffect(() => {
+    const sets = listState?.restored?.open[live.slug];
+    if (!sets) return;
+    openedOnce.current = true;
+    setIsExpand(true);
+    setExpandedSets(new Set(sets));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const reportedOnce = React.useRef(false);
+  useEffect(() => {
+    // マウント直後(閉じた初期値)は知らせない。戻す前の状態を消さないため
+    if (!reportedOnce.current) {
+      reportedOnce.current = true;
+      return;
+    }
+    listState?.report(live.slug, isExpand ? Array.from(expandedSets) : null);
+  }, [isExpand, expandedSets, listState, live.slug]);
   // 印のボタン。親の行にも onClick があるので、伝えずにここで1回だけ切り替える
   const handleToggleButton = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();
@@ -457,7 +482,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   }
 
   return (
-    <div id={`live-${live.slug}`} className="scroll-mt-24 border-b border-bx-line">
+    <div id={`live-${live.slug}`} data-live-anchor className="scroll-mt-24 border-b border-bx-line">
       <div
         className="group relative w-full cursor-pointer py-4 sm:py-5"
           onClick={handleTitleClick}
@@ -520,9 +545,9 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                       <CheckToggle
                         checked={isOnlyItemAttended}
                         onToggle={() => toggleAttended(onlyItemUuid)}
-                        label={t.markAttended}
-                        checkedLabel={t.attended}
-                        uncheckTitle={t.unmarkAttended}
+                        label={isOnlyItemPlanned ? t.markPlanned : t.markAttended}
+                        checkedLabel={isOnlyItemPlanned ? t.planned : t.attended}
+                        uncheckTitle={isOnlyItemPlanned ? t.unmarkPlanned : t.unmarkAttended}
                         className="mt-2"
                       />
                     )}

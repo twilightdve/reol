@@ -85,5 +85,15 @@ export const isOngoing = (dates: (string | null | undefined)[], now: Date = new 
   return hasPastOrToday && hasTodayOrFuture;
 };
 
+/**
+ * まだ来ていない公演か(最初の日付が今日より後。日本時間)。当日は「参戦済み」を付けられるよう、先に含めない。
+ * 「参戦済みにする」を「参戦予定にする」と出し分けるのに使う
+ */
+export const isUpcoming = (date: string | null | undefined, now: Date = new Date()): boolean => {
+  const first = date?.match(/\d{4}-\d{2}-\d{2}/)?.[0];
+  if (!first || Number.isNaN(Date.parse(first))) return false;
+  return first > tourDay.format(now);
+};
+
 /** ネタバレの注意に同意したことを覚える sessionStorage のキー(LIVE 一覧とツアーのページで共有) */
 export const spoilerStorageKey = (liveUuid: string) => `spoiler-ack-${liveUuid}`;
