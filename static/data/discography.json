@@ -2853,42 +2853,6 @@
     ]
   },
   {
-    "discographyUuid": "01a2868f-92aa-74ef-ac2c-7bb093d0b106",
-    "slug": "redire",
-    "title": "レディーレ",
-    "releaseDate": "2025-04-16",
-    "name": "Reol",
-    "format": "配信SG",
-    "siteUrl": "",
-    "xfdUrl": null,
-    "themeColorPrimary": null,
-    "themeColorSecondary": null,
-    "reports": [],
-    "posts": [],
-    "songs": [
-      {
-        "songUuid": "01a2868f-92aa-7766-87e0-dd00d63a2eee",
-        "slug": "redire",
-        "discographyUuid": "01a2868f-92aa-74ef-ac2c-7bb093d0b106",
-        "discographyTitle": "レディーレ",
-        "songNo": 1,
-        "songName": "レディーレ",
-        "tieupDescription": "",
-        "downloadUrl": "https://lnk.to/Redire_",
-        "musicVideoUrl": null,
-        "lyricVideoUrl": null,
-        "liveVideoUrl": null,
-        "lyricUrl": "https://www.uta-net.com/song/371558/",
-        "spotifyTrackId": null,
-        "lyricMember": "バルーン",
-        "musicMember": "バルーン",
-        "produceMember": "椎乃味醂",
-        "etcMember": "配信商品はReol・椎乃味醂名義。Fall Apart収録版とは作品を分ける。",
-        "feature": null
-      }
-    ]
-  },
-  {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
     "slug": "fall-apart",
     "title": "Fall Apart",
@@ -2922,12 +2886,11 @@
         "lyricVideoUrl": null,
         "liveVideoUrl": null,
         "lyricUrl": "https://www.uta-net.com/song/371558/",
-        "spotifyTrackId": null,
+        "spotifyTrackId": "1tkTrNiGkeyoUhW7081S3E",
         "lyricMember": "バルーン",
         "musicMember": "バルーン",
         "produceMember": "椎乃味醂",
-        "etcMember": "歌唱：Reol。原盤3曲目。Reol参加曲のみ表示順1。",
-        "feature": null
+        "etcMember": "歌唱：Reol。原盤3曲目。Reol参加曲のみ表示順1。"
       }
     ]
   },

@@ -23,12 +23,8 @@
       "policy": "required",
       "afterglowTailSec": 8,
       "match": {
-        "status": "candidate",
-        "score": 0.6,
-        "candidates": [
-          "song_01a2868f-92aa-7766-87e0-dd00d63a2eee"
-        ],
-        "reason": "partial_title_match"
+        "status": "missing",
+        "reason": "no_discography_match"
       }
     },
     {
