@@ -2131,6 +2131,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+      "discographyTitle": "Fall Apart",
+      "discographySlug": "fall-apart",
+      "releaseDate": "2025-04-16",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 1,
+      "firstPlayedDate": "2025-07-26",
+      "lastPlayedDate": "2025-07-26",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
       "discographyTitle": "切っ先(Edge)",
       "discographySlug": "edge-2",
@@ -2207,18 +2219,6 @@
       "discographyTitle": "NOIR",
       "discographySlug": "noir",
       "releaseDate": "2027-01-10",
-      "songCount": 1,
-      "playedSongCount": 0,
-      "totalPlays": 0,
-      "firstPlayedDate": null,
-      "lastPlayedDate": null,
-      "coverageRate": 0
-    },
-    {
-      "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
-      "discographyTitle": "Fall Apart",
-      "discographySlug": "fall-apart",
-      "releaseDate": "2025-04-16",
       "songCount": 1,
       "playedSongCount": 0,
       "totalPlays": 0,

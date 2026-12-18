@@ -3924,7 +3924,7 @@
     },
     {
       "month": "2025-07",
-      "songCount": 106,
+      "songCount": 107,
       "liveItemCount": 147,
       "performanceCount": 1699,
       "latestRelease": {
@@ -3950,11 +3950,16 @@
           "liveItemSlug": "ousaka-10"
         }
       ],
-      "newSongs": []
+      "newSongs": [
+        {
+          "songName": "レディーレ Prod. by 椎乃味醂",
+          "slug": "redire-fall-apart"
+        }
+      ]
     },
     {
       "month": "2025-08",
-      "songCount": 107,
+      "songCount": 108,
       "liveItemCount": 149,
       "performanceCount": 1737,
       "latestRelease": {
@@ -4003,7 +4008,7 @@
     },
     {
       "month": "2025-09",
-      "songCount": 107,
+      "songCount": 108,
       "liveItemCount": 150,
       "performanceCount": 1749,
       "latestRelease": {
@@ -4033,7 +4038,7 @@
     },
     {
       "month": "2025-11",
-      "songCount": 112,
+      "songCount": 113,
       "liveItemCount": 151,
       "performanceCount": 1775,
       "latestRelease": {
@@ -4090,7 +4095,7 @@
     },
     {
       "month": "2025-12",
-      "songCount": 112,
+      "songCount": 113,
       "liveItemCount": 154,
       "performanceCount": 1794,
       "latestRelease": {
@@ -4136,7 +4141,7 @@
     },
     {
       "month": "2026-01",
-      "songCount": 112,
+      "songCount": 113,
       "liveItemCount": 154,
       "performanceCount": 1794,
       "latestRelease": {
@@ -4163,7 +4168,7 @@
     },
     {
       "month": "2026-03",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 158,
       "performanceCount": 1886,
       "latestRelease": {
@@ -4226,7 +4231,7 @@
     },
     {
       "month": "2026-04",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 163,
       "performanceCount": 2004,
       "latestRelease": {
@@ -4294,7 +4299,7 @@
     },
     {
       "month": "2026-05",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 170,
       "performanceCount": 2169,
       "latestRelease": {
@@ -4372,7 +4377,7 @@
     },
     {
       "month": "2026-06",
-      "songCount": 115,
+      "songCount": 116,
       "liveItemCount": 173,
       "performanceCount": 2241,
       "latestRelease": {
@@ -4429,7 +4434,7 @@
     },
     {
       "month": "2026-07",
-      "songCount": 115,
+      "songCount": 116,
       "liveItemCount": 178,
       "performanceCount": 2367,
       "latestRelease": {
@@ -4497,7 +4502,7 @@
     },
     {
       "month": "2026-08",
-      "songCount": 115,
+      "songCount": 116,
       "liveItemCount": 179,
       "performanceCount": 2377,
       "latestRelease": {
@@ -4533,7 +4538,7 @@
     },
     {
       "month": "2026-11",
-      "songCount": 116,
+      "songCount": 117,
       "liveItemCount": 181,
       "performanceCount": 2400,
       "latestRelease": {
@@ -4576,7 +4581,7 @@
     },
     {
       "month": "2026-12",
-      "songCount": 116,
+      "songCount": 117,
       "liveItemCount": 184,
       "performanceCount": 2446,
       "latestRelease": {
