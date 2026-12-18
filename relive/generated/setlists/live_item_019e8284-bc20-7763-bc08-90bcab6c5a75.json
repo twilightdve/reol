@@ -27,7 +27,8 @@
         "status": "candidate",
         "score": 0.6,
         "candidates": [
-          "song_019e8282-e639-74a1-9b8c-fbd1e6171dbd"
+          "song_019e8282-e639-74a1-9b8c-fbd1e6171dbd",
+          "song_01a2838c-f1d4-7b20-8f31-b129307fe100"
         ],
         "reason": "partial_title_match"
       }
@@ -196,7 +197,8 @@
         "candidates": [
           "song_019e8282-83b6-73df-ac13-a6be6454dd56",
           "song_019e8282-c82c-7262-a65a-211b2147ab6c",
-          "song_019e8282-cd29-73f2-ac10-20f49741fb8c"
+          "song_019e8282-cd29-73f2-ac10-20f49741fb8c",
+          "song_01a2838c-f1d4-7b20-8f31-b129307fe10b"
         ],
         "reason": "partial_title_match"
       }

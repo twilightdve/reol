@@ -617,32 +617,6 @@
       ]
     },
     {
-      "name": "赤裸裸(NAKED)",
-      "count": 4,
-      "sources": [
-        {
-          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
-          "liveSlug": "reol-oneman-live-2022",
-          "date": "2022-04-27"
-        },
-        {
-          "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
-          "liveSlug": "rock-in-japan-festival-2022-hillside-stage",
-          "date": "2022-08-06"
-        },
-        {
-          "liveTitle": "DEAD POP FESTiVAL 2025",
-          "liveSlug": "dead-pop-festival-2025",
-          "date": "2025-06-28"
-        },
-        {
-          "liveTitle": "Sammy presents NEW HORIZON FEST",
-          "liveSlug": "sammy-presents-new-horizon-fest",
-          "date": "2025-08-02"
-        }
-      ]
-    },
-    {
       "name": "切っ先(Edge)",
       "count": 4,
       "sources": [
@@ -665,6 +639,27 @@
           "liveTitle": "Manga Barcelona 2026",
           "liveSlug": "manga-barcelona-2026",
           "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "name": "赤裸裸(NAKED)",
+      "count": 3,
+      "sources": [
+        {
+          "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
+          "liveSlug": "rock-in-japan-festival-2022-hillside-stage",
+          "date": "2022-08-06"
+        },
+        {
+          "liveTitle": "DEAD POP FESTiVAL 2025",
+          "liveSlug": "dead-pop-festival-2025",
+          "date": "2025-06-28"
+        },
+        {
+          "liveTitle": "Sammy presents NEW HORIZON FEST",
+          "liveSlug": "sammy-presents-new-horizon-fest",
+          "date": "2025-08-02"
         }
       ]
     },
@@ -1279,18 +1274,13 @@
     },
     {
       "year": "2022",
-      "topSong": "赤裸裸(NAKED)",
-      "count": 2,
+      "topSong": "introduction",
+      "count": 1,
       "sources": [
         {
           "liveTitle": "Reol Oneman Live 2022「激情アラート」",
           "liveSlug": "reol-oneman-live-2022",
           "date": "2022-04-27"
-        },
-        {
-          "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
-          "liveSlug": "rock-in-japan-festival-2022-hillside-stage",
-          "date": "2022-08-06"
         }
       ]
     },
@@ -2081,6 +2071,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+      "discographyTitle": "Reol Oneman Live 2023/24 \"UNBOX\" black",
+      "discographySlug": "reol-oneman-live-unbox-black",
+      "releaseDate": "2024-06-19",
+      "songCount": 5,
+      "playedSongCount": 1,
+      "totalPlays": 3,
+      "firstPlayedDate": "2022-04-27",
+      "lastPlayedDate": "2022-05-13",
+      "coverageRate": 0.2
+    },
+    {
       "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
       "discographyTitle": "Sweet Devil 〔feat.kradness〕",
       "discographySlug": "sweet-devil-featkradness",
@@ -2205,6 +2207,42 @@
       "discographyTitle": "NOIR",
       "discographySlug": "noir",
       "releaseDate": "2027-01-10",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+      "discographyTitle": "Fall Apart",
+      "discographySlug": "fall-apart",
+      "releaseDate": "2025-04-16",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2868f-92aa-74ef-ac2c-7bb093d0b106",
+      "discographyTitle": "レディーレ",
+      "discographySlug": "redire",
+      "releaseDate": "2025-04-16",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
+      "discographyTitle": "ULTRAPANIC",
+      "discographySlug": "ultrapanic",
+      "releaseDate": "2022-12-07",
       "songCount": 1,
       "playedSongCount": 0,
       "totalPlays": 0,

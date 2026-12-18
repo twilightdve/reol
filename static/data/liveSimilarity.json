@@ -36,7 +36,7 @@
       "title": "Reol Oneman Live 2022「激情アラート」",
       "date": "2022-04-27〜2022-05-13",
       "sharedCount": 12,
-      "score": 0.333,
+      "score": 0.324,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -381,22 +381,6 @@
       ]
     },
     {
-      "liveUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
-      "liveSlug": "reol-oneman-live-2022",
-      "title": "Reol Oneman Live 2022「激情アラート」",
-      "date": "2022-04-27〜2022-05-13",
-      "sharedCount": 6,
-      "score": 0.231,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36",
-        "019e8282-a0ad-7f0c-8601-1254a08351e9",
-        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-adad-7bc0-9325-9fe96e85c651",
-        "019e8282-b2ad-7dd6-9931-f352016f0f37",
-        "019e8282-b012-7b78-8e55-fa91bc320dd8"
-      ]
-    },
-    {
       "liveUuid": "019e8284-7aab-752e-926c-e7c32e2ace07",
       "liveSlug": "rock-in-japan-festival-2022-hillside-stage",
       "title": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
@@ -407,6 +391,22 @@
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "liveSlug": "reol-oneman-live-2022",
+      "title": "Reol Oneman Live 2022「激情アラート」",
+      "date": "2022-04-27〜2022-05-13",
+      "sharedCount": 6,
+      "score": 0.222,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36",
+        "019e8282-a0ad-7f0c-8601-1254a08351e9",
+        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-adad-7bc0-9325-9fe96e85c651",
+        "019e8282-b2ad-7dd6-9931-f352016f0f37",
+        "019e8282-b012-7b78-8e55-fa91bc320dd8"
       ]
     }
   ],
@@ -895,7 +895,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 12,
-      "score": 0.333,
+      "score": 0.324,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -917,7 +917,7 @@
       "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
       "date": "2023-11-18〜2024-03-20",
       "sharedCount": 19,
-      "score": 0.317,
+      "score": 0.311,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -946,7 +946,7 @@
       "title": "Reol Oneman Live「No title」",
       "date": "2024-08-17",
       "sharedCount": 12,
-      "score": 0.3,
+      "score": 0.293,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -968,7 +968,7 @@
       "title": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
       "date": "2022-08-06",
       "sharedCount": 7,
-      "score": 0.28,
+      "score": 0.269,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -985,7 +985,7 @@
       "title": "Sakura-Con 2025",
       "date": "2025-04-18〜2025-04-20",
       "sharedCount": 8,
-      "score": 0.276,
+      "score": 0.267,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -2160,7 +2160,7 @@
       "title": "Reol Oneman Live 2022「激情アラート」",
       "date": "2022-04-27〜2022-05-13",
       "sharedCount": 19,
-      "score": 0.317,
+      "score": 0.311,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -2690,28 +2690,6 @@
       ]
     },
     {
-      "liveUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
-      "liveSlug": "reol-oneman-live-2022",
-      "title": "Reol Oneman Live 2022「激情アラート」",
-      "date": "2022-04-27〜2022-05-13",
-      "sharedCount": 12,
-      "score": 0.3,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36",
-        "019e8282-8424-7cc7-a286-7bf3738631d1",
-        "019e8282-801f-7552-a1a6-fa5a912a47f8",
-        "019e8282-b315-798d-b991-c7fc740b5dc5",
-        "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
-        "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
-        "019e8282-b38d-7f15-8cf5-c31353acff03",
-        "019e8282-91d8-7397-a5fd-4aa163c238ca",
-        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-adad-7bc0-9325-9fe96e85c651",
-        "019e8282-b012-7b78-8e55-fa91bc320dd8",
-        "019e8282-8086-71d2-b69e-440dd933a405"
-      ]
-    },
-    {
       "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
       "liveSlug": "reol-oneman-live-202324unbox-blackpure",
       "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
@@ -2738,6 +2716,28 @@
         "019e8282-aede-7f64-a17b-7b73662a8470",
         "019e8282-8086-71d2-b69e-440dd933a405",
         "019e8282-8796-7721-9b9c-f10f99f1463b"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "liveSlug": "reol-oneman-live-2022",
+      "title": "Reol Oneman Live 2022「激情アラート」",
+      "date": "2022-04-27〜2022-05-13",
+      "sharedCount": 12,
+      "score": 0.293,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36",
+        "019e8282-8424-7cc7-a286-7bf3738631d1",
+        "019e8282-801f-7552-a1a6-fa5a912a47f8",
+        "019e8282-b315-798d-b991-c7fc740b5dc5",
+        "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+        "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+        "019e8282-b38d-7f15-8cf5-c31353acff03",
+        "019e8282-91d8-7397-a5fd-4aa163c238ca",
+        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-adad-7bc0-9325-9fe96e85c651",
+        "019e8282-b012-7b78-8e55-fa91bc320dd8",
+        "019e8282-8086-71d2-b69e-440dd933a405"
       ]
     },
     {

@@ -21,16 +21,14 @@
       "displayTitle": "Introduction",
       "normalizedTitle": "introduction",
       "policy": "required",
-      "trackId": "song_019e8282-e639-74a1-9b8c-fbd1e6171dbd",
-      "aliases": [
-        "introduction"
-      ],
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe100",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_inst",
       "match": {
         "status": "matched",
-        "score": 0.92,
-        "reason": "alias"
+        "score": 1,
+        "reason": "source_song_uuid:normalized"
       }
     },
     {

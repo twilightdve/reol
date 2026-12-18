@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:01:40.388Z",
+  "generatedAt": "2026-12-18T05:01:45.637Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 103,
-    "sourceSongs": 305,
-    "generatedTracks": 305,
+    "sourceDiscographies": 107,
+    "sourceSongs": 333,
+    "generatedTracks": 333,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
     "matchedEntries": 2177,
-    "candidateEntries": 20,
+    "candidateEntries": 21,
     "specialEntries": 120,
-    "unmatchedEntries": 167
+    "unmatchedEntries": 166
   },
   "unmatchedRawTitles": [
     {
@@ -695,15 +695,6 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9998-73ba-9d7c-ecb64e09dc3a"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "レディーレ Fall apart arr.",
-      "normalizedTitle": "レディーレfallapartarr",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-e375-7cc4-9665-1dc3d0966c27"
       ],
       "reason": "no_discography_match"
     },

@@ -8513,6 +8513,538 @@
         "songUuid": "01a27d9a-3a99-76a0-a33c-09aadb0d79ec",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "canonicalTitle": "仇なす光 feat. Reol",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "仇なす光feat"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
+        "songUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe100",
+      "canonicalTitle": "introduction",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "introduction"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe100",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe101",
+      "canonicalTitle": "Final Call",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "finalcall"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe101",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe102",
+      "canonicalTitle": "VIP KID",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "vipkid"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe102",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe103",
+      "canonicalTitle": "第六感",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "第六感"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe103",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe104",
+      "canonicalTitle": "ウテナ",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "ウテナ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe104",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe105",
+      "canonicalTitle": "SCORPION",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "scorpion"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe105",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe106",
+      "canonicalTitle": "Ms.CONTROL",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "mscontrol"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe106",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe107",
+      "canonicalTitle": "GRIMOIRE",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "grimoire"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe107",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe108",
+      "canonicalTitle": "secret trip",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "secrettrip"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe108",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe109",
+      "canonicalTitle": "ミラージュ",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "ミラージュ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe109",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10a",
+      "canonicalTitle": "シンカロン",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "シンカロン"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10b",
+      "canonicalTitle": "-interlude-",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "interlude"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10b",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10c",
+      "canonicalTitle": "ムーブのための試奏曲 Nr.4",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "ムーブのための試奏曲nr4"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10c",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10d",
+      "canonicalTitle": "煽げや尊し",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "煽げや尊し"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10d",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10e",
+      "canonicalTitle": "宵々古今",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "宵々古今"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10e",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10f",
+      "canonicalTitle": "さよならのすゝめ、今日のつづき",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "さよならのすゝめ今日のつづき"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10f",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe110",
+      "canonicalTitle": "染",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "染"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe110",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "canonicalTitle": "切っ先",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "切っ先"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe112",
+      "canonicalTitle": "Boy",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "boy"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe112",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "canonicalTitle": "DDD",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "ddd"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "canonicalTitle": "TAKEOFF",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "takeoff"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe115",
+      "canonicalTitle": "綺羅綺羅",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "綺羅綺羅"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe115",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe116",
+      "canonicalTitle": "赤裸裸",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "赤裸裸"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe116",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe117",
+      "canonicalTitle": "劣等上等",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "劣等上等"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe117",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe118",
+      "canonicalTitle": "Notitle",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "notitle"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
+        "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe118",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2868f-92aa-7766-87e0-dd00d63a2eee",
+      "canonicalTitle": "レディーレ",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "レディーレ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2868f-92aa-74ef-ac2c-7bb093d0b106",
+        "songUuid": "01a2868f-92aa-7766-87e0-dd00d63a2eee",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "canonicalTitle": "レディーレ Prod. by 椎乃味醂",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "レディーレprodby椎乃味醂"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+        "songUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

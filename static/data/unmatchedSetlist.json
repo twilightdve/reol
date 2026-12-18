@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2185,
-    "unmatchedInstances": 290,
-    "uniqueSongsPlayed": 115,
-    "uniqueUnmatched": 143
+    "matchedInstances": 2188,
+    "unmatchedInstances": 287,
+    "uniqueSongsPlayed": 116,
+    "uniqueUnmatched": 142
   },
   "unmatched": [
     {
@@ -179,28 +179,6 @@
         {
           "date": "2019-10-19",
           "liveTitle": "Reol Oneman Live 2019「侵攻アップグレード」",
-          "liveItemName": "東京"
-        }
-      ]
-    },
-    {
-      "name": "Introduction",
-      "count": 3,
-      "type": "song",
-      "samples": [
-        {
-          "date": "2022-04-27",
-          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
-          "liveItemName": "愛知"
-        },
-        {
-          "date": "2022-04-28",
-          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
-          "liveItemName": "大阪"
-        },
-        {
-          "date": "2022-05-13",
-          "liveTitle": "Reol Oneman Live 2022「激情アラート」",
           "liveItemName": "東京"
         }
       ]

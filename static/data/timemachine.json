@@ -2238,7 +2238,7 @@
     },
     {
       "month": "2022-04",
-      "songCount": 82,
+      "songCount": 83,
       "liveItemCount": 69,
       "performanceCount": 589,
       "latestRelease": {
@@ -2292,12 +2292,16 @@
         {
           "songName": "ミュータント",
           "slug": "myutanto"
+        },
+        {
+          "songName": "introduction",
+          "slug": "unbox-black-01"
         }
       ]
     },
     {
       "month": "2022-05",
-      "songCount": 83,
+      "songCount": 84,
       "liveItemCount": 73,
       "performanceCount": 678,
       "latestRelease": {
@@ -2362,7 +2366,7 @@
     },
     {
       "month": "2022-07",
-      "songCount": 83,
+      "songCount": 84,
       "liveItemCount": 74,
       "performanceCount": 679,
       "latestRelease": {
@@ -2398,7 +2402,7 @@
     },
     {
       "month": "2022-08",
-      "songCount": 84,
+      "songCount": 85,
       "liveItemCount": 75,
       "performanceCount": 687,
       "latestRelease": {
@@ -2439,7 +2443,7 @@
     },
     {
       "month": "2022-10",
-      "songCount": 84,
+      "songCount": 85,
       "liveItemCount": 76,
       "performanceCount": 696,
       "latestRelease": {
@@ -2475,7 +2479,7 @@
     },
     {
       "month": "2022-11",
-      "songCount": 84,
+      "songCount": 85,
       "liveItemCount": 76,
       "performanceCount": 696,
       "latestRelease": {
@@ -2502,13 +2506,13 @@
     },
     {
       "month": "2022-12",
-      "songCount": 86,
+      "songCount": 87,
       "liveItemCount": 78,
       "performanceCount": 707,
       "latestRelease": {
-        "title": "COLORED DISC",
-        "slug": "colored-disc",
-        "releaseDate": "2022-11-16"
+        "title": "ULTRAPANIC",
+        "slug": "ultrapanic",
+        "releaseDate": "2022-12-07"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2023「新式浪漫 Neo Nostalgia」",
@@ -2517,7 +2521,13 @@
         "place": "Zepp Nagoya",
         "liveSlug": "reol-oneman-live-2023-neo-nostalgia"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "ULTRAPANIC",
+          "slug": "ultrapanic",
+          "releaseDate": "2022-12-07"
+        }
+      ],
       "lives": [
         {
           "title": "Riot Games公式オフラインイベント 「Riot Games ONE」OPENING ACT",
@@ -2549,13 +2559,13 @@
     },
     {
       "month": "2023-01",
-      "songCount": 88,
+      "songCount": 89,
       "liveItemCount": 80,
       "performanceCount": 759,
       "latestRelease": {
-        "title": "COLORED DISC",
-        "slug": "colored-disc",
-        "releaseDate": "2022-11-16"
+        "title": "ULTRAPANIC",
+        "slug": "ultrapanic",
+        "releaseDate": "2022-12-07"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2023「新式浪漫 Neo Nostalgia」",
@@ -2596,13 +2606,13 @@
     },
     {
       "month": "2023-02",
-      "songCount": 88,
+      "songCount": 89,
       "liveItemCount": 86,
       "performanceCount": 915,
       "latestRelease": {
-        "title": "COLORED DISC",
-        "slug": "colored-disc",
-        "releaseDate": "2022-11-16"
+        "title": "ULTRAPANIC",
+        "slug": "ultrapanic",
+        "releaseDate": "2022-12-07"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2023「新式浪漫 Neo Nostalgia」",
@@ -2666,13 +2676,13 @@
     },
     {
       "month": "2023-03",
-      "songCount": 88,
+      "songCount": 89,
       "liveItemCount": 87,
       "performanceCount": 943,
       "latestRelease": {
-        "title": "COLORED DISC",
-        "slug": "colored-disc",
-        "releaseDate": "2022-11-16"
+        "title": "ULTRAPANIC",
+        "slug": "ultrapanic",
+        "releaseDate": "2022-12-07"
       },
       "nextLive": {
         "title": "ARABAKI ROCK FEST. 2023",
@@ -2696,13 +2706,13 @@
     },
     {
       "month": "2023-04",
-      "songCount": 89,
+      "songCount": 90,
       "liveItemCount": 88,
       "performanceCount": 951,
       "latestRelease": {
-        "title": "COLORED DISC",
-        "slug": "colored-disc",
-        "releaseDate": "2022-11-16"
+        "title": "ULTRAPANIC",
+        "slug": "ultrapanic",
+        "releaseDate": "2022-12-07"
       },
       "nextLive": {
         "title": "さよなら中野サンプラザ音楽祭",
@@ -2731,7 +2741,7 @@
     },
     {
       "month": "2023-05",
-      "songCount": 89,
+      "songCount": 90,
       "liveItemCount": 90,
       "performanceCount": 970,
       "latestRelease": {
@@ -2775,7 +2785,7 @@
     },
     {
       "month": "2023-06",
-      "songCount": 89,
+      "songCount": 90,
       "liveItemCount": 90,
       "performanceCount": 970,
       "latestRelease": {
@@ -2802,7 +2812,7 @@
     },
     {
       "month": "2023-07",
-      "songCount": 90,
+      "songCount": 91,
       "liveItemCount": 93,
       "performanceCount": 998,
       "latestRelease": {
@@ -2859,7 +2869,7 @@
     },
     {
       "month": "2023-08",
-      "songCount": 90,
+      "songCount": 91,
       "liveItemCount": 96,
       "performanceCount": 1007,
       "latestRelease": {
@@ -2911,7 +2921,7 @@
     },
     {
       "month": "2023-09",
-      "songCount": 90,
+      "songCount": 91,
       "liveItemCount": 97,
       "performanceCount": 1017,
       "latestRelease": {
@@ -2952,7 +2962,7 @@
     },
     {
       "month": "2023-10",
-      "songCount": 90,
+      "songCount": 91,
       "liveItemCount": 98,
       "performanceCount": 1026,
       "latestRelease": {
@@ -2988,7 +2998,7 @@
     },
     {
       "month": "2023-11",
-      "songCount": 95,
+      "songCount": 96,
       "liveItemCount": 99,
       "performanceCount": 1050,
       "latestRelease": {
@@ -3039,7 +3049,7 @@
     },
     {
       "month": "2023-12",
-      "songCount": 95,
+      "songCount": 96,
       "liveItemCount": 108,
       "performanceCount": 1230,
       "latestRelease": {
@@ -3133,7 +3143,7 @@
     },
     {
       "month": "2024-01",
-      "songCount": 95,
+      "songCount": 96,
       "liveItemCount": 111,
       "performanceCount": 1274,
       "latestRelease": {
@@ -3185,7 +3195,7 @@
     },
     {
       "month": "2024-02",
-      "songCount": 96,
+      "songCount": 97,
       "liveItemCount": 116,
       "performanceCount": 1363,
       "latestRelease": {
@@ -3263,7 +3273,7 @@
     },
     {
       "month": "2024-03",
-      "songCount": 97,
+      "songCount": 98,
       "liveItemCount": 124,
       "performanceCount": 1429,
       "latestRelease": {
@@ -3360,7 +3370,7 @@
     },
     {
       "month": "2024-04",
-      "songCount": 97,
+      "songCount": 98,
       "liveItemCount": 127,
       "performanceCount": 1473,
       "latestRelease": {
@@ -3406,13 +3416,13 @@
     },
     {
       "month": "2024-06",
-      "songCount": 97,
+      "songCount": 98,
       "liveItemCount": 128,
       "performanceCount": 1483,
       "latestRelease": {
-        "title": "感情御中 -WANT U LUV IT",
-        "slug": "want-u-luv-it",
-        "releaseDate": "2024-03-20"
+        "title": "Reol Oneman Live 2023/24 \"UNBOX\" black",
+        "slug": "reol-oneman-live-unbox-black",
+        "releaseDate": "2024-06-19"
       },
       "nextLive": {
         "title": "FZMZ 1st LIVE \"DEEP:DAWN\"",
@@ -3421,7 +3431,13 @@
         "place": null,
         "liveSlug": "fzmz-1st-live-deepdawn"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "Reol Oneman Live 2023/24 \"UNBOX\" black",
+          "slug": "reol-oneman-live-unbox-black",
+          "releaseDate": "2024-06-19"
+        }
+      ],
       "lives": [
         {
           "title": "#フレデリック「UMIMOYASU 2024 -WAVE-」",
@@ -3436,13 +3452,13 @@
     },
     {
       "month": "2024-07",
-      "songCount": 98,
+      "songCount": 99,
       "liveItemCount": 130,
       "performanceCount": 1487,
       "latestRelease": {
-        "title": "感情御中 -WANT U LUV IT",
-        "slug": "want-u-luv-it",
-        "releaseDate": "2024-03-20"
+        "title": "Reol Oneman Live 2023/24 \"UNBOX\" black",
+        "slug": "reol-oneman-live-unbox-black",
+        "releaseDate": "2024-06-19"
       },
       "nextLive": {
         "title": "Reol Oneman Live「No title」",
@@ -3479,7 +3495,7 @@
     },
     {
       "month": "2024-08",
-      "songCount": 101,
+      "songCount": 102,
       "liveItemCount": 131,
       "performanceCount": 1516,
       "latestRelease": {
@@ -3538,7 +3554,7 @@
     },
     {
       "month": "2024-09",
-      "songCount": 101,
+      "songCount": 102,
       "liveItemCount": 132,
       "performanceCount": 1529,
       "latestRelease": {
@@ -3574,7 +3590,7 @@
     },
     {
       "month": "2024-10",
-      "songCount": 101,
+      "songCount": 102,
       "liveItemCount": 133,
       "performanceCount": 1544,
       "latestRelease": {
@@ -3610,7 +3626,7 @@
     },
     {
       "month": "2024-11",
-      "songCount": 101,
+      "songCount": 102,
       "liveItemCount": 135,
       "performanceCount": 1566,
       "latestRelease": {
@@ -3654,7 +3670,7 @@
     },
     {
       "month": "2024-12",
-      "songCount": 101,
+      "songCount": 102,
       "liveItemCount": 135,
       "performanceCount": 1566,
       "latestRelease": {
@@ -3681,7 +3697,7 @@
     },
     {
       "month": "2025-01",
-      "songCount": 105,
+      "songCount": 106,
       "liveItemCount": 137,
       "performanceCount": 1614,
       "latestRelease": {
@@ -3742,7 +3758,7 @@
     },
     {
       "month": "2025-02",
-      "songCount": 105,
+      "songCount": 106,
       "liveItemCount": 139,
       "performanceCount": 1649,
       "latestRelease": {
@@ -3780,13 +3796,13 @@
     },
     {
       "month": "2025-04",
-      "songCount": 105,
+      "songCount": 106,
       "liveItemCount": 141,
       "performanceCount": 1669,
       "latestRelease": {
-        "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
-        "slug": "reol-oneman-live-no-title-in-nippon-budokan",
-        "releaseDate": "2025-01-15"
+        "title": "レディーレ",
+        "slug": "redire",
+        "releaseDate": "2025-04-16"
       },
       "nextLive": {
         "title": "Anime Boston",
@@ -3795,7 +3811,18 @@
         "place": "Hynes Convention Center in Boston",
         "liveSlug": "anime-boston"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "Fall Apart",
+          "slug": "fall-apart",
+          "releaseDate": "2025-04-16"
+        },
+        {
+          "title": "レディーレ",
+          "slug": "redire",
+          "releaseDate": "2025-04-16"
+        }
+      ],
       "lives": [
         {
           "title": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
@@ -3818,13 +3845,13 @@
     },
     {
       "month": "2025-05",
-      "songCount": 105,
+      "songCount": 106,
       "liveItemCount": 142,
       "performanceCount": 1682,
       "latestRelease": {
-        "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
-        "slug": "reol-oneman-live-no-title-in-nippon-budokan",
-        "releaseDate": "2025-01-15"
+        "title": "レディーレ",
+        "slug": "redire",
+        "releaseDate": "2025-04-16"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2025 カルチュア・カリキュラム",
@@ -3848,13 +3875,13 @@
     },
     {
       "month": "2025-06",
-      "songCount": 105,
+      "songCount": 106,
       "liveItemCount": 146,
       "performanceCount": 1690,
       "latestRelease": {
-        "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
-        "slug": "reol-oneman-live-no-title-in-nippon-budokan",
-        "releaseDate": "2025-01-15"
+        "title": "レディーレ",
+        "slug": "redire",
+        "releaseDate": "2025-04-16"
       },
       "nextLive": {
         "title": "須田景凪 presents \"MINGLE -三面鏡-“",
@@ -3902,13 +3929,13 @@
     },
     {
       "month": "2025-07",
-      "songCount": 105,
+      "songCount": 106,
       "liveItemCount": 147,
       "performanceCount": 1699,
       "latestRelease": {
-        "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
-        "slug": "reol-oneman-live-no-title-in-nippon-budokan",
-        "releaseDate": "2025-01-15"
+        "title": "レディーレ",
+        "slug": "redire",
+        "releaseDate": "2025-04-16"
       },
       "nextLive": {
         "title": "Sammy presents NEW HORIZON FEST",
@@ -3932,7 +3959,7 @@
     },
     {
       "month": "2025-08",
-      "songCount": 106,
+      "songCount": 107,
       "liveItemCount": 149,
       "performanceCount": 1737,
       "latestRelease": {
@@ -3981,7 +4008,7 @@
     },
     {
       "month": "2025-09",
-      "songCount": 106,
+      "songCount": 107,
       "liveItemCount": 150,
       "performanceCount": 1749,
       "latestRelease": {
@@ -4011,7 +4038,7 @@
     },
     {
       "month": "2025-11",
-      "songCount": 111,
+      "songCount": 112,
       "liveItemCount": 151,
       "performanceCount": 1775,
       "latestRelease": {
@@ -4068,7 +4095,7 @@
     },
     {
       "month": "2025-12",
-      "songCount": 111,
+      "songCount": 112,
       "liveItemCount": 154,
       "performanceCount": 1794,
       "latestRelease": {
@@ -4114,7 +4141,7 @@
     },
     {
       "month": "2026-01",
-      "songCount": 111,
+      "songCount": 112,
       "liveItemCount": 154,
       "performanceCount": 1794,
       "latestRelease": {
@@ -4141,7 +4168,7 @@
     },
     {
       "month": "2026-03",
-      "songCount": 113,
+      "songCount": 114,
       "liveItemCount": 158,
       "performanceCount": 1886,
       "latestRelease": {
@@ -4204,7 +4231,7 @@
     },
     {
       "month": "2026-04",
-      "songCount": 113,
+      "songCount": 114,
       "liveItemCount": 163,
       "performanceCount": 2004,
       "latestRelease": {
@@ -4272,7 +4299,7 @@
     },
     {
       "month": "2026-05",
-      "songCount": 113,
+      "songCount": 114,
       "liveItemCount": 170,
       "performanceCount": 2169,
       "latestRelease": {
@@ -4350,7 +4377,7 @@
     },
     {
       "month": "2026-06",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 173,
       "performanceCount": 2241,
       "latestRelease": {
@@ -4407,7 +4434,7 @@
     },
     {
       "month": "2026-07",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 178,
       "performanceCount": 2367,
       "latestRelease": {
@@ -4475,7 +4502,7 @@
     },
     {
       "month": "2026-08",
-      "songCount": 114,
+      "songCount": 115,
       "liveItemCount": 179,
       "performanceCount": 2377,
       "latestRelease": {
@@ -4511,7 +4538,7 @@
     },
     {
       "month": "2026-11",
-      "songCount": 115,
+      "songCount": 116,
       "liveItemCount": 181,
       "performanceCount": 2400,
       "latestRelease": {
@@ -4554,7 +4581,7 @@
     },
     {
       "month": "2026-12",
-      "songCount": 115,
+      "songCount": 116,
       "liveItemCount": 184,
       "performanceCount": 2446,
       "latestRelease": {
