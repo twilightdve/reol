@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from "react";
+import React, { useState, useCallback, useEffect, useMemo, useRef } from "react";
 import { Timeline, FlowbiteTimelineTheme } from "flowbite-react";
 import { FlowbiteTimelinePointTheme } from "flowbite-react/lib/esm/components/Timeline/TimelinePoint";
 import { FlowbiteTimelineContentTheme } from "flowbite-react/lib/esm/components/Timeline/TimelineContent";
@@ -7,6 +7,12 @@ import { LiveInfo } from "../../../types/live";
 import EnhancedLiveTimelineItem from "./enhanced-timeline-item";
 import { useDict } from "../../../i18n/site/SiteLangContext";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
+import {
+  LiveListStateContext,
+  findAnchor,
+  saveSnapshot,
+  snapshotForArrival,
+} from "../../../utils/liveListState";
 
 interface LiveProps {
   data: LiveInfo[];
@@ -153,6 +159,89 @@ const Live: React.FC<LiveProps> = ({ data }) => {
     [currentNames, currentYears, currentTypes, toggleTag, filterNextList]
   );
 
+  // 詳細ページから戻った時に、絞り込み・開いていた LIVE・見ていた位置を戻す(utils/liveListState)。
+  // どの履歴で来たかは最初の描画で決める(離れる時には history.state がもう次のページになっている)
+  const [arrival] = useState(() =>
+    typeof window === "undefined" ? null : snapshotForArrival(window.location.hash)
+  );
+  const openRef = useRef<Record<string, number[]>>({ ...(arrival?.snapshot?.open ?? {}) });
+  const filtersRef = useRef({ names: currentNames, years: currentYears, types: currentTypes });
+  filtersRef.current = { names: currentNames, years: currentYears, types: currentTypes };
+  const listRef = useRef<HTMLDivElement>(null);
+
+  const listState = useMemo(
+    () => ({
+      restored: arrival?.snapshot ?? null,
+      report: (slug: string, sets: number[] | null) => {
+        if (sets) openRef.current[slug] = sets;
+        else delete openRef.current[slug];
+      },
+    }),
+    [arrival]
+  );
+
+  const save = useCallback(() => {
+    const root = listRef.current;
+    if (!arrival || !root?.isConnected) return;
+    saveSnapshot(arrival.storageKey, {
+      ...filtersRef.current,
+      open: openRef.current,
+      anchor: findAnchor(root),
+      scrollY: Math.round(window.scrollY),
+    });
+  }, [arrival]);
+
+  // 離れる時に覚える。リンクを押した時(押した瞬間の位置)、ブラウザの戻る・進む(一覧が消える前)、
+  // タブを閉じる・再読み込みの時。外れた後(unmount)では、もう次のページの位置になっているので覚えない
+  useEffect(() => {
+    document.addEventListener("click", save, true);
+    window.addEventListener("popstate", save);
+    window.addEventListener("pagehide", save);
+    return () => {
+      document.removeEventListener("click", save, true);
+      window.removeEventListener("popstate", save);
+      window.removeEventListener("pagehide", save);
+    };
+  }, [save]);
+
+  useEffect(() => {
+    const snap = arrival?.snapshot;
+    if (!snap) return;
+    if (snap.names.length || snap.years.length || snap.types.length) {
+      setCurrentNames(snap.names);
+      setCurrentYears(snap.years);
+      setCurrentTypes(snap.types);
+      setCurrentList(filterNextList(snap.names, snap.years, snap.types));
+    }
+    // 開き直した LIVE が描かれてから位置を合わせる。上の動画・画像・ポストが後から伸びても
+    // 目印がずれないよう、少しの間は合わせ直す(触ったらやめる)
+    let stopped = false;
+    const apply = () => {
+      if (stopped) return;
+      const el = snap.anchor && document.getElementById(snap.anchor.id);
+      const y = el && snap.anchor ? el.getBoundingClientRect().top + window.scrollY - snap.anchor.top : snap.scrollY;
+      if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: "instant" as ScrollBehavior });
+    };
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(apply);
+    const stop = () => {
+      stopped = true;
+      observer?.disconnect();
+      window.clearTimeout(timer);
+      for (const type of userInputs) window.removeEventListener(type, stop);
+    };
+    const userInputs = ["wheel", "touchstart", "keydown", "mousedown"] as const;
+    for (const type of userInputs) window.addEventListener(type, stop, { passive: true });
+    const timer = window.setTimeout(stop, 2500);
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        apply();
+        if (listRef.current) observer?.observe(listRef.current);
+      })
+    );
+    return stop;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // 年ごとにグループ化(降順)。開催日は範囲表記("2026-03-14〜2026-07-18")の
   // こともあるため、文字列中の最初の4桁を開始年として使う
   const groupedByYear = React.useMemo(() => {
@@ -169,84 +258,87 @@ const Live: React.FC<LiveProps> = ({ data }) => {
   }, [currentList, t.unknownYear]);
 
   return (
-    <div className="w-full pt-2">
-      <div className="flex flex-wrap gap-1 text-xs font-bold pb-4">
-        {tags.name.map((tag) => {
-          return (
-            <span
-              key={`live-tag-${tag}`}
-              className={`px-2 py-1 tracking-wide rounded-md border cursor-pointer transition-colors ${
-                currentNames.includes(tag)
-                  ? "bg-bx-yellow text-bx-bg border-bx-yellow"
-                  : "border-bx-line text-bx-ink hover:border-bx-blue"
-              }`}
-              onClick={() => handleNameTagClick(tag)}
-            >
-              #{tag}
-            </span>
-          );
-        })}
-        <br />
-        {tags.year.map((tag) => {
-          return (
-            <span
-              key={`live-tag-${tag}`}
-              className={`px-2 py-1 tracking-wide rounded-md border cursor-pointer transition-colors ${
-                currentYears.includes(tag)
-                  ? "bg-bx-yellow text-bx-bg border-bx-yellow"
-                  : "border-bx-line text-bx-ink hover:border-bx-blue"
-              }`}
-              onClick={() => handleYearTagClick(tag)}
-            >
-              #{tag}
-            </span>
-          );
-        })}
-        <br />
-        {tags.type.map((tag) => {
-          return (
-            <span
-              key={`live-tag-${tag}`}
-              className={`px-2 py-1 tracking-wide rounded-md border cursor-pointer transition-colors ${
-                currentTypes.includes(tag)
-                  ? "bg-bx-yellow text-bx-bg border-bx-yellow"
-                  : "border-bx-line text-bx-ink hover:border-bx-blue"
-              }`}
-              onClick={() => handleTypeTagClick(tag)}
-            >
-              #{tag === "event" ? t.tagEvent : t.tagOneman}
-            </span>
-          );
-        })}
-      </div>
-      {/* 公演の数(年見出しと同じ数え方。ツアー・イベントの数ではない) */}
-      <p className="text-xs text-right text-bx-ink2">
-        {t.showCount(currentList.reduce((sum, live) => sum + (live.items?.length ?? 0), 0))}
-      </p>
-
-      <div style={{ isolation: "isolate" }}>
-        {groupedByYear.map(({ year, items }) => (
-          <div key={`live-year-${year}`}>
-            <h2
-              id={`live-year-${year}`}
-              className="scroll-mt-24 border-b border-bx-line pt-10 pb-3 text-2xl sm:text-3xl font-extrabold text-bx-ink"
-            >
-              {year}
-              {/* 公演の数(参戦回数と同じ数え方。ツアー・イベントの数ではない) */}
-              <span className="ml-2 text-xs sm:text-sm font-normal align-middle text-bx-ink3">
-                {t.showCount(items.reduce((sum, live) => sum + (live.items?.length ?? 0), 0))}
+    <LiveListStateContext.Provider value={listState}>
+      <div className="w-full pt-2">
+        <div className="flex flex-wrap gap-1 text-xs font-bold pb-4">
+          {tags.name.map((tag) => {
+            return (
+              <span
+                key={`live-tag-${tag}`}
+                className={`px-2 py-1 tracking-wide rounded-md border cursor-pointer transition-colors ${
+                  currentNames.includes(tag)
+                    ? "bg-bx-yellow text-bx-bg border-bx-yellow"
+                    : "border-bx-line text-bx-ink hover:border-bx-blue"
+                }`}
+                onClick={() => handleNameTagClick(tag)}
+              >
+                #{tag}
               </span>
-              <AttendedInYear lives={items} />
-            </h2>
-            <Timeline theme={timelineRootTheme}>
-              {items.map((live) => (
-                <EnhancedLiveTimelineItem key={`timeline-item-${live.liveUuid}`} live={live} />
-              ))}
-            </Timeline>
-          </div>
-        ))}
+            );
+          })}
+          <br />
+          {tags.year.map((tag) => {
+            return (
+              <span
+                key={`live-tag-${tag}`}
+                className={`px-2 py-1 tracking-wide rounded-md border cursor-pointer transition-colors ${
+                  currentYears.includes(tag)
+                    ? "bg-bx-yellow text-bx-bg border-bx-yellow"
+                    : "border-bx-line text-bx-ink hover:border-bx-blue"
+                }`}
+                onClick={() => handleYearTagClick(tag)}
+              >
+                #{tag}
+              </span>
+            );
+          })}
+          <br />
+          {tags.type.map((tag) => {
+            return (
+              <span
+                key={`live-tag-${tag}`}
+                className={`px-2 py-1 tracking-wide rounded-md border cursor-pointer transition-colors ${
+                  currentTypes.includes(tag)
+                    ? "bg-bx-yellow text-bx-bg border-bx-yellow"
+                    : "border-bx-line text-bx-ink hover:border-bx-blue"
+                }`}
+                onClick={() => handleTypeTagClick(tag)}
+              >
+                #{tag === "event" ? t.tagEvent : t.tagOneman}
+              </span>
+            );
+          })}
+        </div>
+        {/* 公演の数(年見出しと同じ数え方。ツアー・イベントの数ではない) */}
+        <p className="text-xs text-right text-bx-ink2">
+          {t.showCount(currentList.reduce((sum, live) => sum + (live.items?.length ?? 0), 0))}
+        </p>
+
+        <div ref={listRef} style={{ isolation: "isolate" }}>
+          {groupedByYear.map(({ year, items }) => (
+            <div key={`live-year-${year}`}>
+              <h2
+                id={`live-year-${year}`}
+                data-live-anchor
+                className="scroll-mt-24 border-b border-bx-line pt-10 pb-3 text-2xl sm:text-3xl font-extrabold text-bx-ink"
+              >
+                {year}
+                {/* 公演の数(参戦回数と同じ数え方。ツアー・イベントの数ではない) */}
+                <span className="ml-2 text-xs sm:text-sm font-normal align-middle text-bx-ink3">
+                  {t.showCount(items.reduce((sum, live) => sum + (live.items?.length ?? 0), 0))}
+                </span>
+                <AttendedInYear lives={items} />
+              </h2>
+              <Timeline theme={timelineRootTheme}>
+                {items.map((live) => (
+                  <EnhancedLiveTimelineItem key={`timeline-item-${live.liveUuid}`} live={live} />
+                ))}
+              </Timeline>
+            </div>
+          ))}
+        </div>
       </div>
-    </div>
+    </LiveListStateContext.Provider>
   );
 };
 
