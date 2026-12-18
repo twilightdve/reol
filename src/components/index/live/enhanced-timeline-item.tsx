@@ -361,6 +361,9 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   // ツアー全体のサムネイル/埋め込みはliveのyoutubeVideoId(専用列)を使う。
   // 各公演(SetCard)側は個別にlive_itemのyoutubeVideoIdを参照する(別値)。
   const youtubeVideoId = live.youtubeVideoId ?? null;
+  // YouTube が無い時だけ、公式サイトの OGP 画像をサムネイルにする(読めなければ出さない)
+  const [ogThumbFailed, setOgThumbFailed] = useState(false);
+  const ogThumb = !youtubeVideoId && !ogThumbFailed ? live.siteOgImage ?? null : null;
 
   // 開催中ツアー判定: 既に開始済み（過去/当日に公演あり）かつ未完了（今日以降にも公演あり）の場合のみ
   // ネタバレ警告対象とする。すべての公演が未来日のみのツアーはネタバレ要素が無いので対象外。
@@ -477,6 +480,15 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                   >
                     <GoListUnordered className="text-lg" aria-hidden="true" />
                   </div>
+                ) : ogThumb ? (
+                  <img
+                    src={ogThumb}
+                    alt=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    onError={() => setOgThumbFailed(true)}
+                    className="w-12 h-12 flex-shrink-0 object-cover rounded bg-bx-surface/5"
+                  />
                 ) : null}
                 <div className="flex-1 min-w-0 flex items-center justify-between gap-3">
                   <div className="flex-1 min-w-0">
