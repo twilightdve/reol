@@ -6,7 +6,7 @@ export type CreditTargetKind = "song" | "live" | "live_item";
 
 /**
  * どの媒体・場面での担当か。同じ人でも、音源と MV、本人の出演と映像での出演を分けるための区別。
- * 調査台帳(reol_editorial の credits/)の scope と同じ値
+ * 編集リポジトリの調査台帳の scope と同じ値
  */
 export const CREDIT_SCOPES = [
   "audio",
