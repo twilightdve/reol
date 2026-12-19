@@ -2237,6 +2237,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
+      "discographyTitle": "Tribute to Khaos",
+      "discographySlug": "tribute-to-khaos",
+      "releaseDate": "2026-12-23",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }

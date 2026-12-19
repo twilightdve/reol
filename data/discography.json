@@ -120,7 +120,28 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔹Release🔹<br><br>12/23(水)Digital Release <br>TK from 凛として時雨<br>15周年記念トリビュートアルバム<br>「Tribute to Khaos」<br><br>Reolは「Signal」で参加させていただきます<br><br>▶︎詳細はこちら<a href=\"https://t.co/XsSogsw67j\">https://t.co/XsSogsw67j</a><br><br>配信をお楽しみにお待ちください<a href=\"https://x.com/hashtag/TributetoKhaos?src=hash&amp;ref_src=twsrc%5Etfw\">#TributetoKhaos</a> <a href=\"https://t.co/qcfVr7MSFB\">pic.twitter.com/qcfVr7MSFB</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2133852466362065318?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [
+      {
+        "songUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+        "slug": "signal",
+        "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
+        "discographyTitle": "Tribute to Khaos",
+        "songNo": 1,
+        "songName": "Signal",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ]
   },
   {
     "discographyUuid": "01a1afd0-02af-7a6e-9d30-05bb7e8049f7",
@@ -8115,6 +8136,18 @@
         "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
         "discographyPostId": "1700117156938338583",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">NEW ARTIST PHOTO🌑<a href=\"https://x.com/hashtag/%E6%96%B0%E3%81%97%E3%81%84%E7%9C%9F%E9%BB%92%E3%81%AE%E7%94%BB%E5%83%8F?src=hash&amp;ref_src=twsrc%5Etfw\">#新しい真黒の画像</a> <a href=\"https://x.com/hashtag/ReolBB?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolBB</a> <a href=\"https://t.co/atNPeeZ7CB\">pic.twitter.com/atNPeeZ7CB</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1700117156938338583?ref_src=twsrc%5Etfw\">September 8, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e4-7059-965a-67d4ff4cc970",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1714295216675631160",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">🗃New Album ”BLACK BOX”  Now on Sale🗃<br><br>▼STREAMING / DOWNLOAD🎧<a href=\"https://t.co/fldmSpeN52\">https://t.co/fldmSpeN52</a><br><br>▼PACKAGE💿<a href=\"https://t.co/OiLxYURg9L\">https://t.co/OiLxYURg9L</a><br><br>▼XFD MOVIE🎞<a href=\"https://t.co/rsQlbQkjGI\">https://t.co/rsQlbQkjGI</a><a href=\"https://x.com/hashtag/ReolBB?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolBB</a> <a href=\"https://t.co/u1ZT2d8AAl\">pic.twitter.com/u1ZT2d8AAl</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1714295216675631160?ref_src=twsrc%5Etfw\">October 17, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e5-7b1d-b532-95d8fd4a2588",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1714306232549625951",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">アネキのニューアルバム<br>「赤裸裸」で参加してます<br>CHECKヨロ 📣 <a href=\"https://t.co/bIWyEX1YEG\">https://t.co/bIWyEX1YEG</a></p>&mdash; ツミキ tsumiki (@_23ki_) <a href=\"https://x.com/_23ki_/status/1714306232549625951?ref_src=twsrc%5Etfw\">October 17, 2023</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -11333,6 +11366,48 @@
         "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
         "discographyPostId": "1533331921018974209",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「赤裸裸」Spotify Canvasシェアキャンペーンの受付は本日まで！！<br><br>ご応募お忘れなく🧨<a href=\"https://x.com/hashtag/Reol%E8%B5%A4%E8%A3%B8%E8%A3%B8?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol赤裸裸</a> <a href=\"https://t.co/e9mWpxyHb3\">https://t.co/e9mWpxyHb3</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1533331921018974209?ref_src=twsrc%5Etfw\">June 5, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5dd-7974-af6d-91bb5873f17f",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1525083455578570752",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、激情むき出しの新曲「赤裸裸」配信リリース決定。コライト・編曲にツミキが参加<a href=\"https://t.co/BFGtJMmlks\">https://t.co/BFGtJMmlks</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1525083455578570752?ref_src=twsrc%5Etfw\">May 13, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5de-7dc8-85ae-4001fd8ba7ef",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1525083485118922752",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolが「激情アラート」で披露していた新曲を配信リリース、制作にツミキ参加（動画あり）<a href=\"https://t.co/CG3eKtfVDJ\">https://t.co/CG3eKtfVDJ</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Reol%E6%BF%80%E6%83%85?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol激情</a> <a href=\"https://t.co/TUgZvofboI\">pic.twitter.com/TUgZvofboI</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1525083485118922752?ref_src=twsrc%5Etfw\">May 13, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5df-7c2c-8a1b-350dfd3fa443",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1525083687938838528",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、激情むき出しの新曲「赤裸裸」の配信リリースが決定！<br><br>ワンマンツアー『激情アラート』のファイナル公演後に解禁されたティザー映像が、YouTubeでも公開！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://x.com/hashtag/THEFIRSTTIMES?src=hash&amp;ref_src=twsrc%5Etfw\">#THEFIRSTTIMES</a><br><br>▼写真・記事の詳細はこちら<a href=\"https://t.co/nUseBFTUBM\">https://t.co/nUseBFTUBM</a> <a href=\"https://t.co/bm8Te1vGcP\">pic.twitter.com/bm8Te1vGcP</a></p>&mdash; THE FIRST TIMES_NEWS (@The_FirstTimesN) <a href=\"https://x.com/The_FirstTimesN/status/1525083687938838528?ref_src=twsrc%5Etfw\">May 13, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e0-748a-a962-c8c6c71a718d",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1525083720964747265",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ロックサウンドが響き渡る新曲「赤裸裸」配信リリース <a href=\"https://t.co/52rB2ygIY9\">https://t.co/52rB2ygIY9</a> <a href=\"https://t.co/nnF552kR2a\">pic.twitter.com/nnF552kR2a</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1525083720964747265?ref_src=twsrc%5Etfw\">May 13, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e1-7480-89df-c5cb313c2cec",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1525103085575540736",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">- お知らせ -<br><br>5月18日にリリースとなる、<br>Reolさん(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)のニューシングル<br><br>『赤裸裸』<br><br>サウンドプロデュースとして<br>作詞曲と編曲で参加しました。<br>共作超楽しかった。爆音でよろしく！<br><br>Teaser Movie<a href=\"https://t.co/OkKYOqXhpD\">https://t.co/OkKYOqXhpD</a> <a href=\"https://t.co/fToJyxp3ml\">https://t.co/fToJyxp3ml</a></p>&mdash; ツミキ tsumiki (@_23ki_) <a href=\"https://x.com/_23ki_/status/1525103085575540736?ref_src=twsrc%5Etfw\">May 13, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e2-7a46-ae07-cb034f127f23",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1714306232549625951",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">アネキのニューアルバム<br>「赤裸裸」で参加してます<br>CHECKヨロ 📣 <a href=\"https://t.co/bIWyEX1YEG\">https://t.co/bIWyEX1YEG</a></p>&mdash; ツミキ tsumiki (@_23ki_) <a href=\"https://x.com/_23ki_/status/1714306232549625951?ref_src=twsrc%5Etfw\">October 17, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e3-713c-9a2d-53a278e9f37f",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "1714313107672371317",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ついにアネキになってワロタ　赤裸裸感謝</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1714313107672371317?ref_src=twsrc%5Etfw\">October 17, 2023</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -12157,6 +12232,12 @@
         "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
         "discographyPostId": "1463161163827462144",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">▲▼━━━━━<br>　　Reol <br>━━━━━▲▼<br><br>2nd miniAL『第六感』より「Boy」配信開始！<a href=\"https://t.co/oZS8a5RDAQ\">https://t.co/oZS8a5RDAQ</a><br><br>さらにMVも公開されました⚡<a href=\"https://t.co/9RqAarlv9d\">https://t.co/9RqAarlv9d</a><br><br>ぜひご覧ください🔥<br><br>= 2nd miniAL『第六感』詳細 =<a href=\"https://t.co/5f0Iwhzmdv\">https://t.co/5f0Iwhzmdv</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a> <a href=\"https://x.com/hashtag/Boy?src=hash&amp;ref_src=twsrc%5Etfw\">#Boy</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>　<a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://t.co/adAWM6Liyj\">pic.twitter.com/adAWM6Liyj</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1463161163827462144?ref_src=twsrc%5Etfw\">November 23, 2021</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28e09-1e6b-7a5c-ad07-bdf7e8be18a6",
+        "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
+        "discographyPostId": "1525400752671576064",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🧡 THANK YOU Boy MV 1,500,000 VIEWS 💙<br><br>YouTube <a href=\"https://t.co/P9ZD2u8XlG\">https://t.co/P9ZD2u8XlG</a><br><br>&quot;Boy&quot;MUSIC VIDEOが150万再生を突破致しました！激情アラートではアンコールラストに披露してきた曲です。これからも皆さんの胸に深く刻まれ続ける曲になりますように🙏<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1525400752671576064?ref_src=twsrc%5Etfw\">May 14, 2022</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -16198,6 +16279,12 @@
         "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
         "discographyPostId": "1588457060764913664",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">サイサキ<br>Live at 激情アラート Tokyo<a href=\"https://t.co/Ru1qqDcoLv\">https://t.co/Ru1qqDcoLv</a><br><br>今夜21時プレミア公開致します<br>カラードディスクのリリースまであと二週間、はやい💿<br><br>サイサキのライヴ映像がYouTubeに出るの、何気に初です　リアタイしてね🔥 <a href=\"https://t.co/SwlGoimV2C\">pic.twitter.com/SwlGoimV2C</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1588457060764913664?ref_src=twsrc%5Etfw\">November 4, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a28d63-e5e6-75b8-a8cc-c17a7694561e",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1588503788436226050",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">公開されました<br><br>何度でも観てください♻️ちょっとだめになりそうなときは逃げてください♻️少し休んでまた走れそうな時が来たら、何度でもあなたの背中を押させてください♻️<br><br>どこかわたしに少しだけ似ているあなたへ、Reolより <a href=\"https://t.co/cQYFL3QUrW\">https://t.co/cQYFL3QUrW</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1588503788436226050?ref_src=twsrc%5Etfw\">November 4, 2022</a></blockquote>\n\n"
       }
     ],
     "songs": [
