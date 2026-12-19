@@ -73,7 +73,9 @@ type Row = { personUuid: string; entries: CreditEntry[] };
 const Credits: React.FC<Props> = ({ mode, entries, shows = [], markTourWide = false, hideSpoilers = false }) => {
   const t = useDict().credits;
   const lang = useSiteLang();
-  const multiShow = mode === "live" && shows.length >= 2 && entries.some((e) => e.shows !== null);
+  // 絞り込みのボタンは、担当が記録された回だけ(26 公演のツアーで 26 個並べない)
+  const usedShows = shows.filter((s) => entries.some((e) => e.shows?.includes(s.uuid)));
+  const multiShow = mode === "live" && shows.length >= 2 && usedShows.length > 0;
   const [selected, setSelected] = useState<string | null>(null);
   const showLabel = useMemo(() => new Map(shows.map((s) => [s.uuid, s.label])), [shows]);
 
@@ -116,7 +118,7 @@ const Credits: React.FC<Props> = ({ mode, entries, shows = [], markTourWide = fa
         </h2>
         {multiShow && (
           <div className="flex flex-wrap gap-2" role="group" aria-label={t.title}>
-            {[{ uuid: null as string | null, label: t.allShows }, ...shows].map((s) => {
+            {[{ uuid: null as string | null, label: t.allShows }, ...usedShows].map((s) => {
               const active = selected === s.uuid;
               return (
                 <button

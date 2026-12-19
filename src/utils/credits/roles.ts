@@ -33,6 +33,11 @@ const ENGINEERING_ROLES = new Set([
   "ボーカルディレクション",
 ]);
 
+/** LIVE の演出・舞台の担当。範囲(scope)が staff でも、見出しは「演出・舞台」にする */
+const STAGE_ROLES = new Set(["演出", "舞台監督", "舞台美術", "照明", "音響", "映像演出", "特効", "ライブ演出"]);
+/** 振付は、範囲が staff でもダンスの見出しにまとめる */
+const DANCE_ROLES = new Set(["振付", "ダンサー", "ダンス"]);
+
 /** 1 件の担当が、どの見出しに入るか */
 export const creditGroup = (kind: CreditTargetKind, scope: CreditScope, role: string): CreditGroup => {
   if (kind === "song") {
@@ -48,9 +53,13 @@ export const creditGroup = (kind: CreditTargetKind, scope: CreditScope, role: st
     }
     return "other";
   }
+  if (STAGE_ROLES.has(role)) return "stage";
+  if (DANCE_ROLES.has(role)) return "dance";
   switch (scope) {
+    // stage はステージでの出演(本人の登壇を含む)。映像での出演(live_video)とは分ける
     case "guest":
     case "vocal":
+    case "stage":
       return "cast";
     case "band":
       return "band";
@@ -58,8 +67,6 @@ export const creditGroup = (kind: CreditTargetKind, scope: CreditScope, role: st
       return "dance";
     case "audio":
       return "music";
-    case "stage":
-      return "stage";
     case "live_video":
     case "mv":
       return "video";

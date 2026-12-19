@@ -101,6 +101,10 @@ describe("creditGroup", () => {
     expect(creditGroup("song", "mv", "ベース")).toBe("mv");
     expect(creditGroup("live_item", "dance", "ダンサー")).toBe("dance");
     expect(creditGroup("live", "staff", "主催")).toBe("staff");
+    // stage はステージでの出演。演出・照明などは担当名で「演出・舞台」、振付は範囲が staff でもダンス
+    expect(creditGroup("live_item", "stage", "出演アーティスト")).toBe("cast");
+    expect(creditGroup("live_item", "staff", "照明")).toBe("stage");
+    expect(creditGroup("live_item", "staff", "振付")).toBe("dance");
   });
   it("訳の無い担当はそのまま出す", () => {
     expect(roleLabel("作曲", "en")).toBe("Composition");
