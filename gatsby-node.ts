@@ -1891,9 +1891,11 @@ const assembleCreditPages = async (
   const showsByLive = new Map(
     catalog.lives.map((l) => [l.uuid, l.items.map((it) => ({ uuid: it.uuid, label: it.label }))])
   );
+  // 人物は、担当がまだ無い人も載せる(登録の公開を確かめられるように)。ネタバレの担当しか無い人だけは、ツアーが終わるまで載せない
   const publicPeople = new Set(assembled.publicCredits.map((c) => c.personUuid));
+  const creditedPeople = new Set(credits.map((c) => c.personUuid));
   await writeDataJson("credits.json", {
-    people: people.filter((p) => publicPeople.has(p.uuid)),
+    people: people.filter((p) => publicPeople.has(p.uuid) || !creditedPeople.has(p.uuid)),
     credits: assembled.publicCredits,
   });
   console.log(
