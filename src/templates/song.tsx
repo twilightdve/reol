@@ -33,6 +33,8 @@ import { DEFAULT_LANG, INTL_LOCALE, isSiteLang } from "../i18n/site/langs";
 import { localizePath } from "../utils/i18nRoutes";
 import { shareUrlFor } from "../utils/share";
 import ShareButtons from "../components/modules/ShareButtons";
+import Credits, { CreditsJumpLink } from "../components/credits/Credits";
+import type { CreditEntry } from "../utils/credits/assemble";
 import { isReleased, useNow } from "../utils/songArticles/schedule";
 import {
   buildBreadcrumbList,
@@ -110,6 +112,8 @@ export interface SongPageContext {
   articles?: { slug: string; title: string; publishedAt?: string | null }[];
   /** ビルド時刻。予約公開の記事は公開日時を過ぎるまで出さない(plan/43) */
   builtAt?: number;
+  /** クレジット(参加アーティスト・スタッフ。plan/84)。この曲ページに合流する収録版の分 */
+  credits?: CreditEntry[];
 }
 
 const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext }) => {
@@ -140,6 +144,7 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
     plays,
     articles: allArticles,
     builtAt,
+    credits = [],
   } = pageContext;
   // 公式サイト(reol.jp)の記事は「公式情報」、それ以外はインタビューに分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(albumReports ?? [], (r) => r.discographyReportUrl);
@@ -289,6 +294,7 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
                 {t.watchMv}
               </a>
             )}
+            {credits.length > 0 && <CreditsJumpLink className="ml-auto" />}
             <ShareButtons url={shareUrl} text={shareText} contentType="song" itemId={slug} className="w-full" />
           </section>
 
@@ -378,6 +384,9 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
             </LazyComponent>
           </section>
         )}
+
+        {/* ④'クレジット(plan/84)。曲の基本情報の後、公式情報・INTERVIEW の前。作詞・作曲の行(ヘッダー)はそのまま残す */}
+        <Credits mode="song" entries={credits} />
 
         {/* ④'収録アルバムの公式情報(reol.jp)。公式サイトの発売・公開の案内は、インタビューと分けて先に出す */}
         {officialReports.length > 0 && (

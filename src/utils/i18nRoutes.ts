@@ -33,6 +33,7 @@ const LOCALIZED_PATTERNS: RegExp[] = [
   /^\/live\/tour\/[^/]+\/$/, // ツアー・連続公演(plan/80)
   /^\/on-this-day\/\d{2}-\d{2}\/$/, // On This Day(第3弾)
   /^\/quiz\/reol-type\/types\/[a-z]{4}\/$/, // 診断のタイプ詳細(第3弾)
+  /^\/people\/[^/]+\/$/, // 参加アーティスト・スタッフ(plan/84)
 ];
 
 /** パターンに一致しても翻訳対象外のルート */

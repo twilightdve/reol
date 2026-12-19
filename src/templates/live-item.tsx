@@ -19,6 +19,8 @@ import PlayerSlot from "../components/player/PlayerSlot";
 import SetlistRows from "../components/index/live/SetlistRows";
 import ReportLinks from "../components/index/live/ReportLinks";
 import TourSpoilerNotice from "../components/index/live/TourSpoilerNotice";
+import Credits, { CreditShow, CreditsJumpLink } from "../components/credits/Credits";
+import type { CreditEntry } from "../utils/credits/assemble";
 import { useTourSpoilers } from "../hooks/useTourSpoilers";
 import { isOngoing } from "../utils/liveTour";
 import { ongoingDates } from "../utils/tourSetlists";
@@ -88,6 +90,9 @@ export interface LiveItemPageContext {
   reports: LiveReport[];
   /** 同ツアー内の他公演(回遊用) */
   siblingItems: SiblingItem[];
+  /** クレジット(この回と、公演全体。plan/84) */
+  credits?: CreditEntry[];
+  creditShows?: CreditShow[];
 }
 
 const tourDates = (ctx: LiveItemPageContext) =>
@@ -118,6 +123,8 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     posts,
     reports,
     siblingItems,
+    credits = [],
+    creditShows = [],
   } = pageContext;
 
   const { hideSpoilers, acceptSpoilers } = useTourSpoilers(pageContext.liveUuid, tourDates(pageContext));
@@ -195,6 +202,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
           <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-bx-ink3">
             <span>{date?.replaceAll("-", "/")}</span>
             {place && <span>{t.venue}: {place}</span>}
+            {credits.length > 0 && <CreditsJumpLink />}
           </div>
         </header>
 
@@ -345,6 +353,9 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
             </LazyComponent>
           </section>
         )}
+
+        {/* クレジット(plan/84)。セットリスト・Spotify の後、公式情報の前。ネタバレはセットリストと同じく同意してから */}
+        <Credits mode="live" entries={credits} markTourWide={creditShows.length >= 2} hideSpoilers={hideSpoilers} />
 
         {/* 公式情報(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
         {officialReports.length > 0 && (
