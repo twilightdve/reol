@@ -71,7 +71,9 @@ export const parseLinks = (v: unknown): CreditLink[] => {
     try {
       const url = new URL(m[2]);
       if (url.protocol !== "https:") continue;
-      links.push({ label: m[1].trim() || url.hostname, url: url.toString() });
+      // 書いてあるとおりの文字列を使う(new URL は確かめるだけ。日本語の入った URL を %xx に変えると、
+      // 編集リポジトリの公開確認と食い違う)
+      links.push({ label: m[1].trim() || url.hostname, url: m[2] });
     } catch {
       // 読めない URL は出さない
     }

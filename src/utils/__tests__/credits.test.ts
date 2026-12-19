@@ -14,6 +14,7 @@ const ITEM_1 = "01a00000-0000-7000-8000-0000000000c2";
 const ITEM_2 = "01a00000-0000-7000-8000-0000000000c3";
 const ITEM_SONG = "01a00000-0000-7000-8000-0000000000c4";
 const SRC = "出典 | https://example.com/credit";
+const SONG_NO_PAGE = "01a00000-0000-7000-8000-0000000000d1";
 
 const personRow = (uuid: string, name: string, slug: string, extra: Partial<Record<number, string>> = {}) => {
   const row = ["=ROW()", name, "person", "", "", "", "", SRC, uuid, slug];
@@ -41,6 +42,8 @@ const catalog: CreditCatalog = {
     { uuid: SONG_A, title: "曲A", workTitle: "シングルA", date: "2024-01-01", pagePath: "/songs/a/" },
     { uuid: SONG_A2, title: "曲A", workTitle: "アルバムX", date: "2025-01-01", pagePath: "/songs/a/" },
     { uuid: SONG_B, title: "曲B", workTitle: "アルバムX", date: "2025-01-01", pagePath: "/songs/b/" },
+    // 曲ページの無い収録行(セットリストから結び付く前の歌ってみた など)
+    { uuid: SONG_NO_PAGE, title: "曲C", workTitle: "歌ってみた", date: "2025-02-01", pagePath: null },
   ],
   lives: [
     {
@@ -130,6 +133,7 @@ describe("assembleCredits", () => {
     creditRow("live_item", ITEM_1, P3, "客演", "guest", { 9: "TRUE", 14: ITEM_SONG }),
     creditRow("live_item", ITEM_2, P3, "客演", "guest", { 9: "TRUE", 14: ITEM_SONG }), // 演目が別の回
     creditRow("song", "01a00000-0000-7000-8000-0000000000ff", P1, "作曲", "audio"), // 対象が無い
+    creditRow("song", SONG_NO_PAGE, P2, "歌唱", "vocal", { 10: "日本語の出典 | https://example.com/記事/1" }),
   ]);
   const during = new Date("2026-12-01T03:00:00Z"); // ツアー中
   const after = new Date("2026-12-20T03:00:00Z");
@@ -162,6 +166,12 @@ describe("assembleCredits", () => {
     expect(now.byLive.get(LIVE)!.find((e) => e.role === "客演")!.spoiler).toBe(true);
     expect(now.people.map((p) => p.person.slug)).toEqual(["kou", "otsu"]);
     expect(now.publicCredits.some((c) => c.role === "客演")).toBe(false);
+    // 曲ページの無い曲の担当も公開用には載る(ページには出ない)。URL は書いてあるとおり
+    const noPage = now.publicCredits.find((c) => c.targetUuid === SONG_NO_PAGE)!;
+    expect(noPage.sources[0].url).toBe("https://example.com/記事/1");
+    expect([...now.bySongPage.keys()]).not.toContain(null);
+    // 対象が正本に無い担当は載らない
+    expect(now.publicCredits.some((c) => c.targetUuid.endsWith("0000000000ff"))).toBe(false);
 
     const later = assembleCredits(people, credits, catalog, after);
     expect(later.people.map((p) => p.person.slug)).toEqual(["kou", "otsu", "hei"]);

@@ -266,11 +266,25 @@ export const assembleCredits = (
     });
   }
 
+  // 公開用の JSON(編集リポジトリが公開を確かめる)。ページの有無に関わらず、対象・人物・演目が正本にあって、
+  // ネタバレで隠す間でない担当は全部載せる(曲ページの無い曲の担当も、承認・書き込みの後に確かめられるように)
+  const liveOf = (c: Credit) =>
+    c.targetKind === "live" ? c.targetUuid : c.targetKind === "live_item" ? itemByUuid.get(c.targetUuid)?.live.uuid : undefined;
+  const publicCredits = credits.filter((c) => {
+    if (!personByUuid.has(c.personUuid)) return false;
+    const exists =
+      c.targetKind === "song" ? songByUuid.has(c.targetUuid) : c.targetKind === "live" ? liveByUuid.has(c.targetUuid) : itemByUuid.has(c.targetUuid);
+    if (!exists) return false;
+    if (c.itemSongUuid && itemSongByUuid.get(c.itemSongUuid)?.liveItemUuid !== c.targetUuid) return false;
+    const live = liveOf(c);
+    return !(c.spoiler && live && ongoing.get(live));
+  });
+
   return {
     bySongPage,
     byLive,
     byLiveItem,
     people: pages,
-    publicCredits: visible.map((r) => r.credit),
+    publicCredits,
   };
 };

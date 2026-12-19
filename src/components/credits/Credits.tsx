@@ -73,8 +73,10 @@ type Row = { personUuid: string; entries: CreditEntry[] };
 const Credits: React.FC<Props> = ({ mode, entries, shows = [], markTourWide = false, hideSpoilers = false }) => {
   const t = useDict().credits;
   const lang = useSiteLang();
-  // 絞り込みのボタンは、担当が記録された回だけ(26 公演のツアーで 26 個並べない)
-  const usedShows = shows.filter((s) => entries.some((e) => e.shows?.includes(s.uuid)));
+  // 絞り込みのボタンは、担当が記録された回だけ(26 公演のツアーで 26 個並べない)。
+  // ネタバレで隠している担当の回は数えない(ボタンから、どの回に隠れた出演があるか分からないように)
+  const shown = entries.filter((e) => !(hideSpoilers && e.spoiler));
+  const usedShows = shows.filter((s) => shown.some((e) => e.shows?.includes(s.uuid)));
   const multiShow = mode === "live" && shows.length >= 2 && usedShows.length > 0;
   const [selected, setSelected] = useState<string | null>(null);
   const showLabel = useMemo(() => new Map(shows.map((s) => [s.uuid, s.label])), [shows]);
