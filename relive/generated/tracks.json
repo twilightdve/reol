@@ -9045,6 +9045,66 @@
         "songUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a28f35-52bb-7001-908a-dceec55790d3",
+      "canonicalTitle": "NOIR",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "noir"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27aff-4025-7264-8e56-358dced7d393",
+        "songUuid": "01a28f35-52bb-7001-908a-dceec55790d3",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a28f35-52bb-7002-a52b-7940242e2a69",
+      "canonicalTitle": "NOIR -Anime Ver.-",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "noiranimever"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27aff-4025-7264-8e56-358dced7d393",
+        "songUuid": "01a28f35-52bb-7002-a52b-7940242e2a69",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a28f35-52bb-7003-9152-acfc824ca66f",
+      "canonicalTitle": "NOIR -Instrumental-",
+      "aliases": [
+        "NOIR"
+      ],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "instrumental",
+      "matchHints": [
+        "noirinstrumental",
+        "noir"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a27aff-4025-7264-8e56-358dced7d393",
+        "songUuid": "01a28f35-52bb-7003-9152-acfc824ca66f",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

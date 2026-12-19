@@ -2249,6 +2249,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a27aff-4025-7264-8e56-358dced7d393",
+      "discographyTitle": "NOIR",
+      "discographySlug": "noir-2",
+      "releaseDate": "2027-01-27",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }
