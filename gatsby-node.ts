@@ -22,6 +22,9 @@ import {
   resolveTrustedSongUuid,
 } from "./src/utils/songMatcher";
 import { isOngoing } from "./src/utils/liveTour";
+import type { Credit, Person } from "./src/types/credits";
+import { parseCredits, parsePeople } from "./src/utils/credits/parse";
+import { assembleCredits, type AssembledCredits, type CreditCatalog } from "./src/utils/credits/assemble";
 import { ongoingItemIds, tourDates } from "./src/utils/tourSetlists";
 import { shiftMonthDay } from "./src/utils/monthDay";
 import { isLocalizedRoute, localizePath } from "./src/utils/i18nRoutes";
@@ -1518,6 +1521,36 @@ const createRelationsNodes = async ({
   await writeDataJson("relations.json", relations, { mirrorToStatic: true });
 };
 
+/**
+ * クレジットの人物と担当を読む(plan/84)。正本は person・credit タブで、掲載承認を通った行だけが入る。
+ * 手元で見た目を確かめる時だけ、CREDITS_FIXTURE にシートと同じ形の行の JSON({ person, credit })を
+ * 指定すると、そちらを読む。本番のビルド(NODE_ENV=production)では使わない。
+ */
+const createCreditsNodes = async (
+  sheet: SheetService,
+  { actions, createNodeId, createContentDigest }: SourceNodesArgs
+) => {
+  let people: Person[];
+  let credits: Credit[];
+  const fixture = process.env.CREDITS_FIXTURE;
+  if (fixture && process.env.NODE_ENV !== "production") {
+    const rows = JSON.parse(await fs.readFile(fixture, "utf8")) as { person: unknown[][]; credit: unknown[][] };
+    people = parsePeople(rows.person ?? []);
+    credits = parseCredits(rows.credit ?? []);
+    console.warn(`[credits] 手元の確認用データ(CREDITS_FIXTURE)を使います: people=${people.length} credits=${credits.length}`);
+  } else {
+    if (fixture) console.warn("[credits] 本番のビルドなので CREDITS_FIXTURE は使いません");
+    [people, credits] = await Promise.all([sheet.getPeople(), sheet.getCredits()]);
+    console.log(`[credits] people=${people.length} credits=${credits.length}`);
+  }
+  const data = { people, credits };
+  actions.createNode({
+    id: createNodeId("CreditsData"),
+    ...data,
+    internal: { type: "CreditsData", contentDigest: createContentDigest(data) },
+  });
+};
+
 export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] = ({ actions }) => {
   const { createTypes } = actions;
   const typeDefs = `
@@ -1546,6 +1579,12 @@ export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] 
       ogImageWidth: Int
       ogImageHeight: Int
       ogSiteName: String
+    }
+
+    # クレジット(参加アーティスト・スタッフ。plan/84)。person・credit タブを読んだもの。タブが無い間は空
+    type CreditsData implements Node @dontInfer {
+      people: JSON
+      credits: JSON
     }
 
     # トップページ用のビルド時統計(nextLive が null でもクエリできるよう明示定義)
@@ -1581,6 +1620,7 @@ export const sourceNodes: GatsbyNode["sourceNodes"] = async (args) => {
       createPlaceNodes(sheet, args),
       createRelationsNodes(args),
       createPostsIndexNode(sheet, args),
+      createCreditsNodes(sheet, args),
     ]);
     // disc/live のロード後に楽曲×ライブのインデックスを作る
     const siteOgStats = await createSongStatsNodes(sheet, args);
@@ -1719,6 +1759,149 @@ export const onCreatePage: GatsbyNode["onCreatePage"] = ({ page, actions }) => {
   }
 };
 
+/**
+ * クレジットを曲・LIVE・人物のページごとに組み立てる(plan/84)。曲ページへは収録行の UUID → 代表の曲 → 曲ページの順で
+ * 結び付け、曲名では照合しない。公開用の credits.json には、ネタバレを除いた担当と、その人物だけを書く。
+ */
+type CreditShow = { uuid: string; label: string };
+const assembleCreditPages = async (
+  graphql: Parameters<NonNullable<GatsbyNode["createPages"]>>[0]["graphql"]
+): Promise<{ assembled: AssembledCredits; showsByLive: Map<string, CreditShow[]> }> => {
+  const result = await graphql<{
+    creditsData: { people: Person[] | null; credits: Credit[] | null } | null;
+    songStats: { songStats: { songUuid: string; slug: string }[] } | null;
+    discography: {
+      discographyWithSongs: {
+        title: string | null;
+        format: string | null;
+        releaseDate: string | null;
+        songs: { songUuid: string; songName: string | null }[];
+      }[];
+    } | null;
+    live: {
+      liveInfos: {
+        liveUuid: string;
+        slug: string;
+        title: string;
+        date: string;
+        items: {
+          liveItemUuid: string;
+          slug: string;
+          liveItemName: string | null;
+          date: string;
+          place: string | null;
+          setList: { liveItemSongUuid: string; liveItemSongName: string }[];
+        }[];
+      }[];
+    } | null;
+  }>(`
+    query CreditPagesData {
+      creditsData {
+        people
+        credits
+      }
+      songStats {
+        songStats {
+          songUuid
+          slug
+        }
+      }
+      discography {
+        discographyWithSongs {
+          title
+          format
+          releaseDate
+          songs {
+            songUuid
+            songName
+          }
+        }
+      }
+      live {
+        liveInfos {
+          liveUuid
+          slug
+          title
+          date
+          items {
+            liveItemUuid
+            slug
+            liveItemName
+            date
+            place
+            setList {
+              liveItemSongUuid
+              liveItemSongName
+            }
+          }
+        }
+      }
+    }
+  `);
+  if (result.errors) console.error("[credits] GraphQLクエリでエラーが発生しました", result.errors);
+  const data = result.data;
+  const people = data?.creditsData?.people ?? [];
+  const credits = data?.creditsData?.credits ?? [];
+  const discs = data?.discography?.discographyWithSongs ?? [];
+  const canonical = buildCanonicalUuidMap(
+    discs.flatMap((disc) =>
+      disc.songs.map((s) => ({ songUuid: s.songUuid, songName: s.songName, isCover: disc.format === COVER_FORMAT }))
+    )
+  );
+  const statsSlug = new Map((data?.songStats?.songStats ?? []).map((s) => [s.songUuid, s.slug]));
+  const lives = (data?.live?.liveInfos ?? []).filter((l) => l.items.length > 0);
+  const showLabel = (it: { liveItemName: string | null; place: string | null; date: string }) =>
+    it.liveItemName || it.place || it.date;
+  const catalog: CreditCatalog = {
+    songs: discs.flatMap((disc) =>
+      disc.songs.map((s) => {
+        const slug = statsSlug.get(canonical.get(s.songUuid) ?? s.songUuid);
+        return {
+          uuid: s.songUuid,
+          title: s.songName ?? "",
+          workTitle: disc.title,
+          date: disc.releaseDate,
+          pagePath: slug ? `/songs/${slug}/` : null,
+        };
+      })
+    ),
+    lives: lives.map((l) => {
+      const items = [...l.items].sort((a, b) => a.date.localeCompare(b.date));
+      return {
+        uuid: l.liveUuid,
+        title: l.title,
+        date: l.date,
+        // 公演が 1 つだけの LIVE は、公演ページが詳細ページの役をする(ツアーのページは作られない)
+        pagePath: items.length >= 2 ? `/live/tour/${l.slug}/` : `/live/${items[0].slug}/`,
+        items: items.map((it) => ({ uuid: it.liveItemUuid, date: it.date, label: showLabel(it), pagePath: `/live/${it.slug}/` })),
+      };
+    }),
+    itemSongs: lives.flatMap((l) =>
+      l.items.flatMap((it) =>
+        it.setList.map((s, i) => ({
+          uuid: s.liveItemSongUuid,
+          liveItemUuid: it.liveItemUuid,
+          order: i + 1,
+          title: s.liveItemSongName.replace(/<br\s*\/?>/gi, " / ").trim(),
+        }))
+      )
+    ),
+  };
+  const assembled = assembleCredits(people, credits, catalog, new Date(BUILT_AT));
+  const showsByLive = new Map(
+    catalog.lives.map((l) => [l.uuid, l.items.map((it) => ({ uuid: it.uuid, label: it.label }))])
+  );
+  const publicPeople = new Set(assembled.publicCredits.map((c) => c.personUuid));
+  await writeDataJson("credits.json", {
+    people: people.filter((p) => publicPeople.has(p.uuid)),
+    credits: assembled.publicCredits,
+  });
+  console.log(
+    `[credits] songs=${assembled.bySongPage.size} lives=${assembled.byLive.size} people=${assembled.people.length} public=${assembled.publicCredits.length}`
+  );
+  return { assembled, showsByLive };
+};
+
 export const createPages: GatsbyNode["createPages"] = async ({
   actions,
   graphql,
@@ -1738,6 +1921,17 @@ export const createPages: GatsbyNode["createPages"] = async ({
       });
     }
   };
+
+  // クレジット(plan/84)。曲・LIVE のページへ渡し、人物ページを作る
+  const { assembled: creditPages, showsByLive: creditShowsByLive } = await assembleCreditPages(graphql);
+  const personTemplate = path.resolve("./src/templates/person.tsx");
+  for (const page of creditPages.people) {
+    createPageWithLocales({
+      path: `/people/${page.person.slug}/`,
+      component: personTemplate,
+      context: page,
+    });
+  }
 
   // 記事ページ — slugは記事データと同期が必要（markdownインポートを含むため直接import不可）
   const articleSlugs = [
@@ -2523,6 +2717,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
           plays: song.plays,
           articles: articlesBySongUuid.get(song.songUuid) ?? [],
           builtAt: BUILT_AT,
+          credits: creditPages.bySongPage.get(`/songs/${song.slug}/`) ?? [],
         },
       });
     });
@@ -2751,6 +2946,8 @@ export const createPages: GatsbyNode["createPages"] = async ({
             posts: item.posts,
             reports: live.reports,
             siblingItems: siblingItems.filter((s) => s.slug !== item.slug),
+            credits: creditPages.byLiveItem.get(item.liveItemUuid) ?? [],
+            creditShows: creditShowsByLive.get(live.liveUuid) ?? [],
           },
         });
         liveItemPageCount += 1;
@@ -2825,6 +3022,8 @@ export const createPages: GatsbyNode["createPages"] = async ({
             songs,
             reports: live.reports,
             posts: live.posts ?? [],
+            credits: creditPages.byLive.get(live.liveUuid) ?? [],
+            creditShows: creditShowsByLive.get(live.liveUuid) ?? [],
           },
         });
         liveTourPageCount += 1;

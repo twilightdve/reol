@@ -26,6 +26,8 @@ import {
 import { Recommend } from "../types/recommend";
 import { Place, PlaceItem } from "../types/places";
 import { stripTrackingParams } from "../utils/stripTrackingParams";
+import { Credit, Person } from "../types/credits";
+import { CREDIT_COL, PERSON_COL, parseCredits, parsePeople } from "../utils/credits/parse";
 
 export type Index = {
   id: string;
@@ -242,6 +244,32 @@ export class SheetService {
       throw new Error("No data found.");
     }
     return rows ?? [];
+  }
+
+  /**
+   * まだ無いかもしれないタブを読む(クレジットの person・credit。plan/84)。
+   * タブが無い・空の時は空として扱い、ビルドを止めない(ほかのタブの読み取りとは違い、無いのが正常な期間がある)
+   */
+  async getOptionalValues(range: string): Promise<unknown[][]> {
+    try {
+      const res = await this.sheets?.spreadsheets.values.get({ spreadsheetId, range });
+      return res?.data.values ?? [];
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      if (/Unable to parse range/i.test(message)) {
+        console.warn(`[credits] ${range.split("!")[0]} タブがまだ無いので、空として扱います`);
+        return [];
+      }
+      throw error;
+    }
+  }
+
+  async getPeople(): Promise<Person[]> {
+    return parsePeople(await this.getOptionalValues(PERSON_COL.range));
+  }
+
+  async getCredits(): Promise<Credit[]> {
+    return parseCredits(await this.getOptionalValues(CREDIT_COL.range));
   }
 
   async getRowValues(sheetName: string): Promise<string[]> {

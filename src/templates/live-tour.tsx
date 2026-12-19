@@ -30,6 +30,8 @@ import { useTheme } from "../hooks/useTheme";
 import { tourTitleColor } from "../utils/liveTour";
 import { useTourSpoilers } from "../hooks/useTourSpoilers";
 import TourSpoilerNotice from "../components/index/live/TourSpoilerNotice";
+import Credits, { CreditShow, CreditsJumpLink } from "../components/credits/Credits";
+import type { CreditEntry } from "../utils/credits/assemble";
 
 // live の「youtube」列は動画IDとプレイリストIDを共存させている(動画IDは常に11文字)
 const isYoutubePlaylistId = (id: string | null | undefined): boolean => !!id && id.length !== 11;
@@ -54,6 +56,9 @@ export interface LiveTourPageContext {
   songs: { name: string; slug: string | null; count: number }[];
   reports: LiveReport[];
   posts: { livePostUuid: string; livePostId: string; livePostHTML: string }[];
+  /** クレジット(公演全体と各開催回。plan/84) */
+  credits?: CreditEntry[];
+  creditShows?: CreditShow[];
 }
 
 const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageContext }) => {
@@ -81,6 +86,8 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
     songs,
     reports,
     posts,
+    credits = [],
+    creditShows = [],
   } = pageContext;
 
   const tCommon = dict.common;
@@ -149,6 +156,7 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
           <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-bx-ink3">
             <span>{date?.replaceAll("-", "/")}</span>
             <span>{t.showsCount(total)}</span>
+            {credits.length > 0 && <CreditsJumpLink />}
           </div>
           {siteUrl && (
             <OfficialSiteCard
@@ -260,6 +268,9 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
             </LazyComponent>
           </section>
         )}
+
+        {/* クレジット(plan/84)。演奏された曲の後、公式情報の前。ネタバレはセットリストと同じく同意してから */}
+        <Credits mode="live" entries={credits} shows={creditShows} hideSpoilers={hideSpoilers} />
 
         {/* 公式情報(reol.jp)。公式サイトの開催案内は、媒体のレポートと分けて先に出す */}
         {officialReports.length > 0 && (
