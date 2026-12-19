@@ -48,7 +48,16 @@ const PersonPage: React.FC<PageProps<object, PersonPageData>> = ({ pageContext }
   const t = dict.person;
   const lang = useSiteLang();
   const { person, songs, lives } = pageContext;
-  const roles = (rs: PersonRole[]) => [...new Set(rs.map((r) => roleLabel(r.role, lang)))].join("・");
+  // 担当名の途中では折り返さず、担当と担当の間で折り返す
+  const roles = (rs: PersonRole[]) => {
+    const labels = [...new Set(rs.map((r) => roleLabel(r.role, lang)))];
+    return labels.map((label, i) => (
+      <span key={label} className="inline-block">
+        {label}
+        {i < labels.length - 1 && "・"}
+      </span>
+    ));
+  };
 
   return (
     <Layout title={person.name}>
@@ -83,7 +92,7 @@ const PersonPage: React.FC<PageProps<object, PersonPageData>> = ({ pageContext }
             <ul className="border-t border-bx-line">
               {songs.map((s) => (
                 <li key={s.path} className="border-b border-bx-line">
-                  <LangLink to={s.path} className="group flex items-center justify-between gap-3 py-3">
+                  <LangLink to={s.path} className="group grid grid-cols-[minmax(0,1fr)_minmax(0,40%)_auto] items-center gap-3 py-3">
                     <span className="min-w-0">
                       <span className="block text-[15px] font-bold text-bx-ink transition-colors group-hover:text-bx-blueLight">
                         {s.title}
@@ -92,7 +101,7 @@ const PersonPage: React.FC<PageProps<object, PersonPageData>> = ({ pageContext }
                         {[s.workTitle, s.date?.replaceAll("-", "/")].filter(Boolean).join(" · ")}
                       </span>
                     </span>
-                    <span className="text-right text-[12px] text-bx-ink2">{roles(s.roles)}</span>
+                    <span className="text-left text-[12px] text-bx-ink2">{roles(s.roles)}</span>
                     <span aria-hidden className="flex-shrink-0 text-bx-ink3 group-hover:text-bx-blueLight">
                       →
                     </span>
@@ -109,7 +118,7 @@ const PersonPage: React.FC<PageProps<object, PersonPageData>> = ({ pageContext }
             <ul className="border-t border-bx-line">
               {lives.map((l) => (
                 <li key={l.path} className="border-b border-bx-line">
-                  <LangLink to={l.path} className="group flex items-center justify-between gap-3 py-3">
+                  <LangLink to={l.path} className="group grid grid-cols-[minmax(0,1fr)_minmax(0,40%)_auto] items-center gap-3 py-3">
                     <span className="min-w-0">
                       <span className="block text-[15px] font-bold text-bx-ink transition-colors group-hover:text-bx-blueLight">
                         {l.title}
@@ -120,7 +129,7 @@ const PersonPage: React.FC<PageProps<object, PersonPageData>> = ({ pageContext }
                           .join(" · ")}
                       </span>
                     </span>
-                    <span className="text-right text-[12px] text-bx-ink2">{roles(l.roles)}</span>
+                    <span className="text-left text-[12px] text-bx-ink2">{roles(l.roles)}</span>
                     <span aria-hidden className="flex-shrink-0 text-bx-ink3 group-hover:text-bx-blueLight">
                       →
                     </span>
