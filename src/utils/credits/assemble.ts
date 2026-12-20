@@ -6,7 +6,7 @@
 // - 人物ページの参加作は、ここで担当から逆引きして作る。人物の側に参加作を書かない。
 
 import type { Credit, CreditLink, CreditScope, CreditTargetKind, Person, PersonType } from "../../types/credits";
-import { isOngoing } from "../liveTour";
+import { isOngoing, tokyoDate } from "../liveTour";
 import { CreditGroup, creditGroup } from "./roles";
 
 export type CreditCatalog = {
@@ -69,8 +69,13 @@ export type PeopleIndexRow = {
   type: PersonType;
   songCount: number;
   liveCount: number;
-  /** 参加作の多い順の担当(最大 3 つ) */
-  roles: string[];
+  /** 担当ごとの参加作の数。kind ごとに数え、多い順(同じ数なら新しい参加作の担当が先) */
+  roles: { role: string; group: CreditGroup; kind: "song" | "live"; works: number }[];
+  /**
+   * 担当の見出しごとの参加作の数と、いちばん新しい参加作の日付(YYYY-MM-DD)。一覧で見出しを絞った時の並べ替えに使う。
+   * 日付はこれからの公演の日付を使わず、日付の分かる参加作が無ければ null
+   */
+  groups: { group: CreditGroup; kind: "song" | "live"; works: number; latest: string | null }[];
 };
 
 export type AssembledCredits = {
@@ -301,17 +306,41 @@ export const assembleCredits = (
   };
 };
 
-const INDEX_ROLES_LIMIT = 3;
-
-/** 人物ページのデータから一覧の行を作る。参加作の多い順、同じ数なら名前順 */
-export const buildPeopleIndex = (pages: PersonPageData[]): PeopleIndexRow[] =>
-  pages
+/** 一覧の行を作る。並びは参加作の多い順、同じ数なら名前順(画面で並べ替えられる) */
+export const buildPeopleIndex = (pages: PersonPageData[], now: Date = new Date()): PeopleIndexRow[] => {
+  const today = tokyoDate(now);
+  // LIVE の日付は「2026-11-29〜2026-12-15」の形もあるので、中の日付のうち今日までのいちばん新しいものを取る
+  const latestOf = (date: string | null) =>
+    (date?.match(/\d{4}-\d{2}-\d{2}/g) ?? []).filter((d) => d <= today).sort().at(-1) ?? null;
+  return pages
     .map(({ person, songs, lives }) => {
-      // 担当ごとの参加作の数。同じ数なら先に出てきた担当(新しい参加作の担当)を前にする
-      const roleCount = new Map<string, number>();
-      for (const w of [...songs, ...lives]) {
-        for (const role of new Set(w.roles.map((r) => r.role))) roleCount.set(role, (roleCount.get(role) ?? 0) + 1);
-      }
+      const roles = new Map<string, PeopleIndexRow["roles"][number]>();
+      const groups = new Map<string, PeopleIndexRow["groups"][number]>();
+      const count = (kind: "song" | "live", work: CreditWork, rs: PersonRole[]) => {
+        const date = latestOf(work.date);
+        // 同じ参加作で同じ担当・見出しが範囲違いで 2 つあっても 1 作と数える
+        const seen = new Set<string>();
+        for (const r of rs) {
+          const group = creditGroup(kind, r.scope, r.role);
+          const roleKey = `${kind}|${group}|${r.role}`;
+          if (!seen.has(roleKey)) {
+            seen.add(roleKey);
+            const row = roles.get(roleKey) ?? { role: r.role, group, kind, works: 0 };
+            row.works += 1;
+            roles.set(roleKey, row);
+          }
+          const groupKey = `${kind}|${group}`;
+          if (!seen.has(groupKey)) {
+            seen.add(groupKey);
+            const g = groups.get(groupKey) ?? { group, kind, works: 0, latest: null };
+            g.works += 1;
+            if (date && (!g.latest || g.latest < date)) g.latest = date;
+            groups.set(groupKey, g);
+          }
+        }
+      };
+      for (const s of songs) count("song", s, s.roles);
+      for (const l of lives) count("live", l, l.roles);
       return {
         slug: person.slug,
         name: person.name,
@@ -319,10 +348,9 @@ export const buildPeopleIndex = (pages: PersonPageData[]): PeopleIndexRow[] =>
         type: person.type,
         songCount: songs.length,
         liveCount: lives.length,
-        roles: [...roleCount.entries()]
-          .sort((a, b) => b[1] - a[1])
-          .slice(0, INDEX_ROLES_LIMIT)
-          .map(([role]) => role),
+        roles: [...roles.values()].sort((a, b) => b.works - a.works),
+        groups: [...groups.values()],
       };
     })
     .sort((a, b) => b.songCount + b.liveCount - (a.songCount + a.liveCount) || a.name.localeCompare(b.name, "ja"));
+};

@@ -399,6 +399,11 @@ const ko: SiteDict = {
       empty: "찾지 못했습니다.",
       works: (songs: number, lives: number) =>
         [songs > 0 ? `곡 ${songs}` : null, lives > 0 ? `LIVE ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "정렬",
+      sorts: { many: "참여작이 많은 순", latest: "최근 순", name: "이름 순" },
+      role: "담당",
+      roleAll: "모든 담당",
+      latest: (date: string) => `최근 ${date}`,
       metaDescription: "Reol의 곡・LIVE에 참여한 아티스트・스태프 목록과 각자의 담당.",
     },
   },

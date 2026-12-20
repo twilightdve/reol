@@ -405,6 +405,11 @@ const en: SiteDict = {
       empty: "No matches.",
       works: (songs: number, lives: number) =>
         [songs > 0 ? `Songs ${songs}` : null, lives > 0 ? `Lives ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "Sort",
+      sorts: { many: "Most credits", latest: "Most recent", name: "Name" },
+      role: "Role",
+      roleAll: "All roles",
+      latest: (date: string) => `Latest ${date}`,
       metaDescription: "Artists and staff who worked on Reol's songs and lives, with their roles.",
     },
   },

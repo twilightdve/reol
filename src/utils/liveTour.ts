@@ -66,6 +66,9 @@ const tourDay = new Intl.DateTimeFormat("en-CA", {
   timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit",
 });
 
+/** 日本時間の日付(YYYY-MM-DD) */
+export const tokyoDate = (now: Date = new Date()): string => tourDay.format(now);
+
 /**
  * 始まっていて終わっていない(今日以前の公演と、今日以降の公演が両方ある)か。
  * 日付は "YYYY-MM-DD" のほか、複数日にまたがる表記("YYYY-MM-DD〜YYYY-MM-DD" 等)がある。

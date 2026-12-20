@@ -403,6 +403,11 @@ const ja = {
       empty: "見つかりませんでした。",
       works: (songs: number, lives: number) =>
         [songs > 0 ? `曲 ${songs}` : null, lives > 0 ? `LIVE ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "並び",
+      sorts: { many: "参加作が多い順", latest: "新しい順", name: "名前順" },
+      role: "担当",
+      roleAll: "すべての担当",
+      latest: (date: string) => `最近 ${date}`,
       metaDescription: "Reol の曲・LIVE に参加したアーティスト・スタッフの一覧と、それぞれの担当。",
     },
   },

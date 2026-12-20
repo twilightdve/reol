@@ -1939,7 +1939,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
     createPageWithLocales({
       path: "/people/",
       component: path.resolve("./src/templates/people.tsx"),
-      context: { rows: buildPeopleIndex(creditPages.people) },
+      context: { rows: buildPeopleIndex(creditPages.people, new Date(BUILT_AT)) },
     });
   }
 

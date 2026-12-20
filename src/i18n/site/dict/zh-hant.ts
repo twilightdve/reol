@@ -399,6 +399,11 @@ const zhHant: SiteDict = {
       empty: "沒有找到。",
       works: (songs: number, lives: number) =>
         [songs > 0 ? `歌曲 ${songs}` : null, lives > 0 ? `LIVE ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "排序",
+      sorts: { many: "參與作品多的優先", latest: "最新", name: "依名字" },
+      role: "分工",
+      roleAll: "全部分工",
+      latest: (date: string) => `最近 ${date}`,
       metaDescription: "參與 Reol 歌曲・LIVE 的藝人・工作人員一覽及各自的分工。",
     },
   },
