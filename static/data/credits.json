@@ -4385,6 +4385,236 @@
           "url": "https://dios-web.com/"
         }
       ]
+    },
+    {
+      "uuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "slug": "sundayfolk-promotion",
+      "name": "サンデーフォークプロモーション",
+      "type": "team",
+      "aliases": [
+        "株式会社サンデーフォークプロモーション"
+      ],
+      "headline": "コンサート企画・運営・制作会社",
+      "summary": "東海地方を中心に音楽公演の企画・運営・制作を行う会社。Reolの愛知公演で公演問い合わせ窓口を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.sundayfolk-p.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "サンデーフォークプロモーション 会社概要",
+          "url": "https://www.sundayfolk-p.co.jp/outline/sfp.html"
+        },
+        {
+          "label": "Reol カルチュア・カリキュラム公式特設",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "slug": "yumebanchi",
+      "name": "夢番地",
+      "type": "team",
+      "aliases": [
+        "YUMEBANCHI",
+        "株式会社夢番地"
+      ],
+      "headline": "コンサートプロモーター",
+      "summary": "関西・中四国でコンサートや音楽イベントの企画・制作・運営を手がける。Reolの大阪公演の問い合わせ窓口も担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.yumebanchi.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol カルチュア・カリキュラム公式特設",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        },
+        {
+          "label": "DigOut YUMEBANCHIインタビュー",
+          "url": "https://digout.jp/article/21659"
+        },
+        {
+          "label": "夢番地 公式公演一覧",
+          "url": "https://www.yumebanchi.jp/live/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a292c8-2d00-7032-a8c8-12a289b8f0fe",
+      "slug": "animax-broadcast-japan",
+      "name": "株式会社アニマックスブロードキャスト・ジャパン",
+      "type": "team",
+      "aliases": [
+        "アニマックス",
+        "Animax Broadcast Japan Inc."
+      ],
+      "headline": "アニメ専門チャンネル・ライブイベント運営",
+      "summary": "アニメ専門放送とライブイベントANIMAX MUSIXを手がける企業。Reolが出演したANIMAX MUSIX 2026を共催。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.animax.co.jp/company"
+        }
+      ],
+      "sources": [
+        {
+          "label": "アニマックス公式会社概要",
+          "url": "https://www.animax.co.jp/company"
+        },
+        {
+          "label": "NTTドコモ公式プレスリリース ANIMAX MUSIX 2026 2Days",
+          "url": "https://prtimes.com/main/html/rd/p/000001069.000113690.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a292c8-2d00-7599-b012-7314a3562adb",
+      "slug": "yg-plus",
+      "name": "YG PLUS",
+      "type": "team",
+      "aliases": [],
+      "headline": "音楽・コンテンツ制作・流通会社",
+      "summary": "音楽やアーティストIPを活用したコンテンツ制作・流通を手がける企業。Reolが出演したWONDERLIVET 2024に制作協力。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.ygplus.com/en/about/company"
+        }
+      ],
+      "sources": [
+        {
+          "label": "YG PLUS 公式企業紹介",
+          "url": "https://www.ygplus.com/en/about/company"
+        },
+        {
+          "label": "Sony Music yama 公式 WONDERLIVET2024 出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/yama/info/565559"
+        }
+      ]
+    },
+    {
+      "uuid": "01a292c8-2d00-79b2-8f17-103dd37bd6c7",
+      "slug": "ntt-docomo",
+      "name": "株式会社NTTドコモ",
+      "type": "team",
+      "aliases": [
+        "NTTドコモ",
+        "NTT DOCOMO, INC."
+      ],
+      "headline": "通信・映像配信事業者",
+      "summary": "通信・映像配信等の事業を行い、Leminoを運営する企業。Reolが出演したANIMAX MUSIX 2026を共催。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.docomo.ne.jp/corporate/about/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NTTドコモ公式会社案内",
+          "url": "https://www.docomo.ne.jp/corporate/about/"
+        },
+        {
+          "label": "NTTドコモ公式プレスリリース ANIMAX MUSIX 2026 2Days",
+          "url": "https://prtimes.com/main/html/rd/p/000001069.000113690.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29301-43a8-71ea-bbd1-ca46f3559623",
+      "slug": "dakuai-culture",
+      "name": "大快文化",
+      "type": "team",
+      "aliases": [
+        "杭州大快文化创意有限公司"
+      ],
+      "headline": "音楽フェス企画・運営",
+      "summary": "中国・杭州の音楽イベント企画・運営会社。Reolが出演した西湖音楽祭などを手がける。",
+      "links": [],
+      "sources": [
+        {
+          "label": "音楽財経 円卓フォーラム 西湖音乐节主理人の証言",
+          "url": "https://kandian.sina.cn/article_5255791141_13945022500101amhc.html?from=ent&subch=star"
+        },
+        {
+          "label": "杭州網／都市快報 大快文化の正式社名・事業紹介",
+          "url": "https://hznews.hangzhou.com.cn/wenti/content/2024-03/12/content_8700149_0.htm"
+        },
+        {
+          "label": "西湖音乐节公式Weibo 2024年全出演日程",
+          "url": "https://www.sina.cn/news/detail/5093032234322909.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29334-1778-7370-8a89-7857e9b90c17",
+      "slug": "co-shu-nie",
+      "name": "Cö shu Nie",
+      "type": "group",
+      "aliases": [
+        "コシュニエ"
+      ],
+      "headline": "ロックバンド",
+      "summary": "実験的な音楽性を特徴とするロックバンド。Reolとは2024年のNamba Culture Terminalの大阪公演で対バン。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://coshunie.jp/pages/about"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sony Music Cö shu Nie プロフィール",
+          "url": "https://www.sonymusic.co.jp/artist/coshunie/profile/"
+        },
+        {
+          "label": "Cö shu Nie 公式プロフィール",
+          "url": "https://coshunie.jp/pages/about"
+        },
+        {
+          "label": "Namba Culture Terminal 公式日程",
+          "url": "https://linktr.ee/NCT2024"
+        },
+        {
+          "label": "EYESCREAM 1周年記念イベント開催情報",
+          "url": "https://eyescream.jp/music/147004/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29334-1778-7779-a357-b98b2d996c2d",
+      "slug": "yogibo-meta-valley",
+      "name": "Yogibo META VALLEY",
+      "type": "team",
+      "aliases": [],
+      "headline": "ライヴハウス・公演主催",
+      "summary": "大阪・難波のライヴハウス。会場主催の1周年記念企画Namba Culture Terminal 2024でReolとCö shu Nieの公演を開催。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://selebro.co.jp/metavalley/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Yogibo META VALLEY 公式サイト",
+          "url": "https://selebro.co.jp/metavalley/"
+        },
+        {
+          "label": "EYESCREAM 1周年記念イベント開催情報",
+          "url": "https://eyescream.jp/music/147004/"
+        },
+        {
+          "label": "Namba Culture Terminal 公式日程",
+          "url": "https://linktr.ee/NCT2024"
+        }
+      ]
     }
   ],
   "credits": [
@@ -29791,6 +30021,767 @@
         }
       ],
       "order": 1295
+    },
+    {
+      "uuid": "01a29301-43a7-7715-974f-88afa763c988",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dde9-7f3d-aa46-c54b3a9f6a3b",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 XIHU MUSIC FESTIVAL 出演告知",
+          "url": "https://reol.jp/news/detail/379"
+        },
+        {
+          "label": "Reol本人 Weibo（新浪の公開プロフィール掲載）",
+          "url": "https://www.sina.cn/media/7330631722"
+        },
+        {
+          "label": "西湖音乐节公式Weibo 2024年全出演日程",
+          "url": "https://www.sina.cn/news/detail/5093032234322909.html"
+        }
+      ],
+      "order": 1296
+    },
+    {
+      "uuid": "01a29301-43a7-7a14-bf91-3a161b151b5f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dde9-7f3d-aa46-c54b3a9f6a3b",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "当日の本人終演後報告に明記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Weibo（新浪の公開プロフィール掲載）",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 1297
+    },
+    {
+      "uuid": "01a29301-43a7-72b1-b19f-5831ac73a390",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dde9-7f3d-aa46-c54b3a9f6a3b",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "当日の本人終演後報告に明記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Weibo（新浪の公開プロフィール掲載）",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 1298
+    },
+    {
+      "uuid": "01a292c8-2d01-7c59-b822-23dc6e3066e2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-de55-75b3-97dc-27fec072c212",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 WONDERLIVET 2024 出演告知",
+          "url": "https://reol.jp/news/detail/351"
+        },
+        {
+          "label": "Festival Life 主催・関係者インタビュー",
+          "url": "https://festival-life.com/132566"
+        }
+      ],
+      "order": 1299
+    },
+    {
+      "uuid": "01a2925a-8351-78f1-b7db-8845fe55f97b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e639-74a1-9b8c-fbd1e6171dbd",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 ライヴアルバム",
+          "url": "https://reol.jp/discography/detail/49/"
+        },
+        {
+          "label": "Sony Music Labels提供 -Ending- Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=RkgXoEXml1I"
+        },
+        {
+          "label": "Qobuz - No title in NIPPON BUDOKAN 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1300
+    },
+    {
+      "uuid": "01a29297-26fb-70d8-86f0-35d766ab33a3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e76a-75e8-b393-bda4ea72582f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=1RTTcIficD4"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1301
+    },
+    {
+      "uuid": "01a29297-26fb-7294-a2c1-bd49f82ed52a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e76a-75e8-b393-bda4ea72582f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1302
+    },
+    {
+      "uuid": "01a29297-26fb-7b62-a15f-6bc78caef19f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e76a-75e8-b393-bda4ea72582f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1303
+    },
+    {
+      "uuid": "01a29297-26fb-7bef-ad48-80e1fd793a04",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e76a-75e8-b393-bda4ea72582f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=1RTTcIficD4"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 日本武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        }
+      ],
+      "order": 1304
+    },
+    {
+      "uuid": "01a29297-26fb-7e3b-bd4f-f0804e42a8b5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e76a-75e8-b393-bda4ea72582f",
+      "itemSongUuid": null,
+      "role": "ゲストボーカル",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=1RTTcIficD4"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 日本武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        },
+        {
+          "label": "Reol公式 オオエドランヴ feat. nqrse ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        }
+      ],
+      "order": 1305
+    },
+    {
+      "uuid": "01a292c8-2d00-72d8-90b1-087171c113cd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e7d3-7a1c-805c-e866a74163ab",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 drop pop candy Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=hE71JhviLW4"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1306
+    },
+    {
+      "uuid": "01a292c8-2d00-786e-957b-a37f0cbbd555",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e7d3-7a1c-805c-e866a74163ab",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 drop pop candy Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=hE71JhviLW4"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1307
+    },
+    {
+      "uuid": "01a292c8-2d00-7a01-8758-fda9909e486d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e7d3-7a1c-805c-e866a74163ab",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 drop pop candy Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=hE71JhviLW4"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 日本武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        }
+      ],
+      "order": 1308
+    },
+    {
+      "uuid": "01a29301-43a7-7b58-81ed-9b41e92cf71c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 Echo Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=hEqmj-sL9yo"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1309
+    },
+    {
+      "uuid": "01a29301-43a7-7552-bf99-675ebcf876bd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 Echo Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=hEqmj-sL9yo"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1310
+    },
+    {
+      "uuid": "01a29301-43a7-7a9d-a5c5-450c7aa78ce6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 Echo Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=hEqmj-sL9yo"
+        },
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 No title 特設",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1311
+    },
+    {
+      "uuid": "01a29301-43a8-7e78-bc60-c01b7eb86149",
+      "personUuid": "01a29301-43a8-71ea-bbd1-ca46f3559623",
+      "targetKind": "live",
+      "targetUuid": "019e8284-87b5-7796-98e2-9817d14747ae",
+      "itemSongUuid": null,
+      "role": "フェス運営",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024年11月1〜2日の大会全体。個別ステージの制作や正式な主催名義は未確定。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽財経 円卓フォーラム 西湖音乐节主理人の証言",
+          "url": "https://kandian.sina.cn/article_5255791141_13945022500101amhc.html?from=ent&subch=star"
+        },
+        {
+          "label": "杭州網／都市快報 大快文化の正式社名・事業紹介",
+          "url": "https://hznews.hangzhou.com.cn/wenti/content/2024-03/12/content_8700149_0.htm"
+        },
+        {
+          "label": "西湖音乐节公式Weibo 2024年全出演日程",
+          "url": "https://www.sina.cn/news/detail/5093032234322909.html"
+        }
+      ],
+      "order": 1312
+    },
+    {
+      "uuid": "01a292c8-2d01-7023-ba6b-8c1837d290cf",
+      "personUuid": "01a28c25-c418-70f9-a01e-56706ca707ba",
+      "targetKind": "live",
+      "targetUuid": "019e8284-883e-7930-a992-5ce81682402c",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024年11月8〜10日のフェス全体。Reolの個別ステージ制作担当とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music yama 公式 WONDERLIVET2024 出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/yama/info/565559"
+        },
+        {
+          "label": "Festival Life 主催・関係者インタビュー",
+          "url": "https://festival-life.com/132566"
+        },
+        {
+          "label": "WANDERLOCH 公式リンクページ",
+          "url": "https://litt.ly/wanderloch"
+        }
+      ],
+      "order": 1313
+    },
+    {
+      "uuid": "01a292c8-2d01-7cfb-b466-886a5cb6def8",
+      "personUuid": "01a28c25-c418-724d-ad2a-9407481a2eb2",
+      "targetKind": "live",
+      "targetUuid": "019e8284-883e-7930-a992-5ce81682402c",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024年11月8〜10日のフェス全体。Reolの個別ステージ制作担当とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music yama 公式 WONDERLIVET2024 出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/yama/info/565559"
+        },
+        {
+          "label": "Festival Life 主催・関係者インタビュー",
+          "url": "https://festival-life.com/132566"
+        },
+        {
+          "label": "WANDERLOCH 公式リンクページ",
+          "url": "https://litt.ly/wanderloch"
+        }
+      ],
+      "order": 1314
+    },
+    {
+      "uuid": "01a292c8-2d01-7f64-96d2-bf3daec2d209",
+      "personUuid": "01a291ee-3e96-7c63-a1aa-e5c2a62adda4",
+      "targetKind": "live",
+      "targetUuid": "019e8284-883e-7930-a992-5ce81682402c",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024年11月8〜10日のフェス全体。Reolの個別ステージ制作担当とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music yama 公式 WONDERLIVET2024 出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/yama/info/565559"
+        },
+        {
+          "label": "Ticketlink WONDERLIVET 2024 正規券売告知",
+          "url": "https://www.ticketlink.co.kr/help/notice/59955"
+        }
+      ],
+      "order": 1315
+    },
+    {
+      "uuid": "01a292c8-2d01-7cc4-9cfa-c4b86e1adc1d",
+      "personUuid": "01a292c8-2d00-7599-b012-7314a3562adb",
+      "targetKind": "live",
+      "targetUuid": "019e8284-883e-7930-a992-5ce81682402c",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024年11月8〜10日のフェス全体。Reolの個別ステージ制作担当とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music yama 公式 WONDERLIVET2024 出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/yama/info/565559"
+        }
+      ],
+      "order": 1316
+    },
+    {
+      "uuid": "01a292c8-2d01-7f9b-8448-51b4850885f3",
+      "personUuid": "01a292c8-2d00-7032-a8c8-12a289b8f0fe",
+      "targetKind": "live",
+      "targetUuid": "01a1afd0-12e0-7914-ad96-9c2725a2f1ec",
+      "itemSongUuid": null,
+      "role": "共催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2026年11月20・21日の共催。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "NTTドコモ公式プレスリリース ANIMAX MUSIX 2026 2Days",
+          "url": "https://prtimes.com/main/html/rd/p/000001069.000113690.html"
+        },
+        {
+          "label": "アニマックス公式プレスリリース DAY1イベントレポート",
+          "url": "https://prtimes.jp/main/html/rd/p/000000607.000003633.html"
+        },
+        {
+          "label": "ANIMAX MUSIX 2026 公式開催情報",
+          "url": "https://www.animax.co.jp/events/animaxmusix/"
+        }
+      ],
+      "order": 1317
+    },
+    {
+      "uuid": "01a292c8-2d01-7e21-b149-2ab0c385d4ab",
+      "personUuid": "01a292c8-2d00-79b2-8f17-103dd37bd6c7",
+      "targetKind": "live",
+      "targetUuid": "01a1afd0-12e0-7914-ad96-9c2725a2f1ec",
+      "itemSongUuid": null,
+      "role": "共催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2026年11月20・21日の共催。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "NTTドコモ公式プレスリリース ANIMAX MUSIX 2026 2Days",
+          "url": "https://prtimes.com/main/html/rd/p/000001069.000113690.html"
+        },
+        {
+          "label": "アニマックス公式プレスリリース DAY1イベントレポート",
+          "url": "https://prtimes.jp/main/html/rd/p/000000607.000003633.html"
+        },
+        {
+          "label": "ANIMAX MUSIX 2026 公式開催情報",
+          "url": "https://www.animax.co.jp/events/animaxmusix/"
+        }
+      ],
+      "order": 1318
+    },
+    {
+      "uuid": "01a29297-26fb-79c3-98c0-63b3a223cf9f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-decf-7fec-8307-c5845b9552e4",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol カルチュア・カリキュラム公式特設",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol公式 大阪公演告知",
+          "url": "https://reol.jp/news/detail/406"
+        }
+      ],
+      "order": 1319
+    },
+    {
+      "uuid": "01a29297-26fb-7faf-8320-b9f214845b61",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-decf-7fec-8307-c5845b9552e4",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "大阪公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol カルチュア・カリキュラム公式特設",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        },
+        {
+          "label": "DigOut YUMEBANCHIインタビュー",
+          "url": "https://digout.jp/article/21659"
+        }
+      ],
+      "order": 1320
+    },
+    {
+      "uuid": "01a2925a-8351-799b-bbf1-a63ba9d6ebf6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df39-730e-afd3-a575664f8694",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol カルチュア・カリキュラム公式特設",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1321
+    },
+    {
+      "uuid": "01a2925a-8351-787e-8107-4f14303bd64c",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df39-730e-afd3-a575664f8694",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "愛知公演の公式問い合わせ先。主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol カルチュア・カリキュラム公式特設",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        },
+        {
+          "label": "サンデーフォークプロモーション 会社概要",
+          "url": "https://www.sundayfolk-p.co.jp/outline/sfp.html"
+        }
+      ],
+      "order": 1322
+    },
+    {
+      "uuid": "01a29334-1778-7cab-b9ef-4e8e669ac69a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ebae-74a3-a71f-b06fc69f37f2",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz ライヴアルバム配信クレジット",
+          "url": "https://www.qobuz.com/us-en/album/no-title-in-nippon-budokan-reol/zygk5fmzf07uc"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム作品詳細",
+          "url": "https://reol.jp/discography/detail/49/"
+        },
+        {
+          "label": "Reol公式 No title 特設",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1323
+    },
+    {
+      "uuid": "01a29334-1778-76a5-96ad-62ba45f7a957",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Namba Culture Terminal 公式日程",
+          "url": "https://linktr.ee/NCT2024"
+        },
+        {
+          "label": "EYESCREAM 1周年記念イベント開催情報",
+          "url": "https://eyescream.jp/music/147004/"
+        },
+        {
+          "label": "Reol公式 終演日の新曲披露報告",
+          "url": "https://x.com/RRReol_official/status/1850167323014934944"
+        },
+        {
+          "label": "iFLYER 公演情報",
+          "url": "https://iflyer.tv/event/353360/"
+        }
+      ],
+      "order": 1324
+    },
+    {
+      "uuid": "01a29334-1778-772c-967a-66d5bb0367e3",
+      "personUuid": "01a29334-1778-7370-8a89-7857e9b90c17",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "対バン出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "2組の対バン。演目限定の客演・同時演奏ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Namba Culture Terminal 公式日程",
+          "url": "https://linktr.ee/NCT2024"
+        },
+        {
+          "label": "EYESCREAM 1周年記念イベント開催情報",
+          "url": "https://eyescream.jp/music/147004/"
+        },
+        {
+          "label": "Reol公式 対バン告知",
+          "url": "https://x.com/RRReol_official/status/1847450734083919922"
+        },
+        {
+          "label": "iFLYER 公演情報",
+          "url": "https://iflyer.tv/event/353360/"
+        }
+      ],
+      "order": 1325
+    },
+    {
+      "uuid": "01a29334-1778-7eac-8a4d-b74e61ac09e4",
+      "personUuid": "01a29334-1778-7779-a357-b98b2d996c2d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "会場主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024-10-26 META VALLEY公演。法人名の特定ではなく会場の公称名。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "EYESCREAM 1周年記念イベント開催情報",
+          "url": "https://eyescream.jp/music/147004/"
+        },
+        {
+          "label": "Namba Culture Terminal 公式日程",
+          "url": "https://linktr.ee/NCT2024"
+        },
+        {
+          "label": "Yogibo META VALLEY 公式サイト",
+          "url": "https://selebro.co.jp/metavalley/"
+        }
+      ],
+      "order": 1326
     }
   ]
 }
