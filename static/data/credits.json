@@ -4354,6 +4354,37 @@
           "url": "https://reol.jp/news/detail/417"
         }
       ]
+    },
+    {
+      "uuid": "01a29228-c527-7217-a09a-bab2b6c1f891",
+      "slug": "dios",
+      "name": "Dios",
+      "type": "group",
+      "aliases": [
+        "ディオス"
+      ],
+      "headline": "音楽ユニット",
+      "summary": "たなか、Ichika Nito、ササノマリイによる音楽ユニット。Reolとは対バンツアー「脱構築β with」の福岡公演で共演。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://dios-web.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Dios公式 福岡公演",
+          "url": "https://dios-web.com/live-detail.php?id=29"
+        },
+        {
+          "label": "アミューズ公式 Diosプロフィール",
+          "url": "https://www.amuse.co.jp/artist/A8965/"
+        },
+        {
+          "label": "Dios公式サイト",
+          "url": "https://dios-web.com/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -29553,6 +29584,163 @@
         }
       ],
       "order": 1286
+    },
+    {
+      "uuid": "01a29228-c527-755b-bd6e-4e0ade532a02",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 十年物 Edition 配信発表",
+          "url": "https://reol.jp/news/detail/448"
+        },
+        {
+          "label": "Sony Music Labels提供 十年物 Edition 音源",
+          "url": "https://www.youtube.com/watch?v=RGFXYVJYc-U"
+        },
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1287
+    },
+    {
+      "uuid": "01a29228-c527-755b-a282-8d2eaa30f171",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 十年物 Edition 配信発表",
+          "url": "https://reol.jp/news/detail/448"
+        },
+        {
+          "label": "Sony Music Labels提供 十年物 Edition 音源",
+          "url": "https://www.youtube.com/watch?v=RGFXYVJYc-U"
+        },
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1288
+    },
+    {
+      "uuid": "01a29228-c527-72db-86ee-7872b7a71d91",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 十年物 Edition 音源",
+          "url": "https://www.youtube.com/watch?v=RGFXYVJYc-U"
+        },
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1289
+    },
+    {
+      "uuid": "01a29228-c527-7e87-87b2-4e45e45140ec",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 十年物 Edition 音源",
+          "url": "https://www.youtube.com/watch?v=RGFXYVJYc-U"
+        },
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1290
+    },
+    {
+      "uuid": "01a29228-c527-7c83-b7ff-4c968be50764",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1291
+    },
+    {
+      "uuid": "01a29228-c527-7af3-83fe-a8607b953f1a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1292
+    },
+    {
+      "uuid": "01a29228-c527-7cae-8f38-c4a7e54c09e8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 十年物 Edition 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/-edition-reol-nqrse/o5niy60e9ypuc"
+        }
+      ],
+      "order": 1293
     }
   ]
 }
