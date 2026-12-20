@@ -3873,6 +3873,281 @@
           "url": "https://www.youtube.com/watch?v=YibWxud5fRs"
         }
       ]
+    },
+    {
+      "uuid": "01a28f93-9b9b-701f-af7f-3b8da9331bd8",
+      "slug": "sony-music-studios-tokyo",
+      "name": "Sony Music Studios Tokyo",
+      "type": "team",
+      "aliases": [],
+      "headline": "レコーディングスタジオ",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "【NTE】「Play On！」スタジオ版",
+          "url": "https://www.youtube.com/watch?v=Slk45QZsn0M"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2906b-1aa0-7b1f-aabe-8a0465cfc08d",
+      "slug": "suda-keina",
+      "name": "須田景凪",
+      "type": "person",
+      "aliases": [
+        "バルーン"
+      ],
+      "headline": "シンガーソングライター・ボカロP",
+      "summary": "バルーン名義でも活動する音楽家。自主企画「MINGLE -三面鏡-」にReolを招いた。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://www.tabloid0120.com/profile/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "須田景凪 公式プロフィール",
+          "url": "https://www.tabloid0120.com/profile/"
+        },
+        {
+          "label": "須田景凪 公式公演情報",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2906b-1aa1-71a7-b880-7b6300d353af",
+      "slug": "chevon",
+      "name": "Chevon",
+      "type": "group",
+      "aliases": [],
+      "headline": "ロックバンド",
+      "summary": "札幌で結成された3人組。須田景凪の自主企画「MINGLE -三面鏡-」にReolと出演した。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://www.chevon.biz/profile.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Chevon 公式プロフィール",
+          "url": "https://www.chevon.biz/profile.html"
+        },
+        {
+          "label": "須田景凪 公式公演情報",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2906b-1aa2-7b4a-8648-5daf53600204",
+      "slug": "fujii-taku",
+      "name": "藤井拓",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブ写真撮影",
+      "summary": "「MINGLE -三面鏡-」でReolが参加したステージの写真を撮影。",
+      "links": [],
+      "sources": [
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ]
+    },
+    {
+      "uuid": "01a290a1-26ab-77f2-8fd2-1591168aaaa2",
+      "slug": "sim",
+      "name": "SiM",
+      "type": "group",
+      "aliases": [],
+      "headline": "ロックバンド",
+      "summary": "Reolが出演したDEAD POP FESTiVAL 2025をgil soundworksと共同で主催。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://sxixm.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL 2025 開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        },
+        {
+          "label": "Reol 公式 出演告知",
+          "url": "https://reol.jp/news/detail/436"
+        },
+        {
+          "label": "ユニバーサル ミュージック SiM",
+          "url": "https://www.universal-music.co.jp/sim/biography/"
+        },
+        {
+          "label": "SiM OFFICIAL WEB SITE",
+          "url": "https://sxixm.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a290a1-26ac-78c1-8cbe-beae8c95e237",
+      "slug": "gil-soundworks",
+      "name": "gil soundworks",
+      "type": "team",
+      "aliases": [],
+      "headline": "フェス主催",
+      "summary": "Reolが出演したDEAD POP FESTiVAL 2025をSiMと共同で主催。",
+      "links": [],
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL 2025 開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        },
+        {
+          "label": "Reol 公式 出演告知",
+          "url": "https://reol.jp/news/detail/436"
+        }
+      ]
+    },
+    {
+      "uuid": "01a290a1-26ad-7e45-b3fc-4d6efe468fd8",
+      "slug": "dead-pop-festival-2025-committee",
+      "name": "DEAD POP FESTiVAL 2025 実行委員会",
+      "type": "team",
+      "aliases": [],
+      "headline": "企画制作",
+      "summary": "Reolが出演したDEAD POP FESTiVAL 2025の企画制作を担当。",
+      "links": [
+        {
+          "label": "フェス公式開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL 2025 開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        },
+        {
+          "label": "Reol 公式 出演告知",
+          "url": "https://reol.jp/news/detail/436"
+        }
+      ]
+    },
+    {
+      "uuid": "01a290a1-26ae-7f46-ac47-29d57865eb9a",
+      "slug": "suzuki-kohei",
+      "name": "鈴木公平",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブ写真撮影",
+      "summary": "DEAD POP FESTiVAL 2025のReol公式公演レポートに掲載された写真を撮影。",
+      "links": [],
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL REPORT｜Reol",
+          "url": "https://deadpopfest.com/report/2025/?p=1844"
+        },
+        {
+          "label": "SATANIC ENT. ライブフォトグラファー紹介",
+          "url": "https://satanic.jp/contents/557383"
+        }
+      ]
+    },
+    {
+      "uuid": "01a290a1-26af-70de-adf0-e752fb5dc5ef",
+      "slug": "yakou-ryuji",
+      "name": "ヤコウリュウジ",
+      "type": "person",
+      "aliases": [],
+      "headline": "音楽ライター",
+      "summary": "DEAD POP FESTiVAL 2025の公式サイトでReolのステージをレポート。",
+      "links": [],
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL REPORT｜Reol",
+          "url": "https://deadpopfest.com/report/2025/?p=1844"
+        },
+        {
+          "label": "Real Sound 著者紹介",
+          "url": "https://realsound.jp/person/about/812013"
+        }
+      ]
+    },
+    {
+      "uuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "slug": "ayf-live",
+      "name": "AYF LIVE",
+      "type": "team",
+      "aliases": [
+        "爱音范",
+        "AYF LIVE 爱音范"
+      ],
+      "headline": "コンサート主催",
+      "summary": "中国でライブを主催するプロモーター。Reolの「Culture Curriculum」広州・成都公演を主催した。",
+      "links": [
+        {
+          "label": "秀动 主催者ページ",
+          "url": "https://www.showstart.com/host/99853"
+        },
+        {
+          "label": "Weibo",
+          "url": "https://weibo.com/u/7839579341"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol公式｜広州・成都公演の詳細",
+          "url": "https://reol.jp/news/detail/431"
+        },
+        {
+          "label": "秀动｜Reol Tour 2025 Culture Curriculum in 成都",
+          "url": "https://www.showstart.com/event/259416"
+        },
+        {
+          "label": "秀动｜AYF LIVE",
+          "url": "https://www.showstart.com/host/99853"
+        },
+        {
+          "label": "Reol公式｜ASIA TOUR UNBOX Ticket Info",
+          "url": "https://reol.jp/news/detail/286"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29146-5d3c-7f39-bae3-cf8e8355fb23",
+      "slug": "neon-lit",
+      "name": "NEON LIT",
+      "type": "team",
+      "aliases": [],
+      "headline": "コンサート企画・制作・運営",
+      "summary": "香港を拠点に日本の音楽公演を企画・制作するチーム。Reolのカルチュア・カリキュラム香港公演を主催。",
+      "links": [
+        {
+          "label": "公式サイト（About）",
+          "url": "https://neon-lit.com/about-us/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NEON LIT 公式 About",
+          "url": "https://neon-lit.com/about-us/"
+        },
+        {
+          "label": "Reol公式 香港公演告知",
+          "url": "https://reol.jp/news/detail/425"
+        }
+      ]
     }
   ],
   "credits": [
@@ -27312,6 +27587,726 @@
         }
       ],
       "order": 1210
+    },
+    {
+      "uuid": "01a29038-6452-732d-ae1b-ada8c00cb502",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @NEWH0RIZ0NFEST",
+          "url": "https://x.com/NEWH0RIZ0NFEST/status/1951553562200191165"
+        },
+        {
+          "label": "Reol 公式ニュース 出演決定",
+          "url": "https://reol.jp/news/detail/443"
+        },
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1951088879513260146"
+        }
+      ],
+      "order": 1211
+    },
+    {
+      "uuid": "01a28f93-9b99-7140-b940-8c1b0713f864",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1997309209474707552"
+        },
+        {
+          "label": "樂團祭公式映像「第六感」",
+          "url": "https://www.youtube.com/watch?v=dqdePca-dHw"
+        },
+        {
+          "label": "樂團祭公式映像「うつくしじごく」",
+          "url": "https://www.youtube.com/watch?v=irpAhK1aYkc"
+        }
+      ],
+      "order": 1212
+    },
+    {
+      "uuid": "01a28f93-9b99-76ef-acd0-5acd30b3f64f",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1997309209474707552"
+        },
+        {
+          "label": "樂團祭公式映像「第六感」",
+          "url": "https://www.youtube.com/watch?v=dqdePca-dHw"
+        },
+        {
+          "label": "樂團祭公式映像「うつくしじごく」",
+          "url": "https://www.youtube.com/watch?v=irpAhK1aYkc"
+        }
+      ],
+      "order": 1213
+    },
+    {
+      "uuid": "01a28f93-9b99-78ba-a754-de68491c4051",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1997309209474707552"
+        },
+        {
+          "label": "樂團祭公式映像「第六感」",
+          "url": "https://www.youtube.com/watch?v=dqdePca-dHw"
+        },
+        {
+          "label": "樂團祭公式映像「うつくしじごく」",
+          "url": "https://www.youtube.com/watch?v=irpAhK1aYkc"
+        }
+      ],
+      "order": 1214
+    },
+    {
+      "uuid": "01a28f93-9b99-7408-8b6f-952e9b768878",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1997309209474707552"
+        },
+        {
+          "label": "X アカウント @shunsukedrums",
+          "url": "https://x.com/shunsukedrums"
+        },
+        {
+          "label": "樂團祭公式映像「第六感」",
+          "url": "https://www.youtube.com/watch?v=dqdePca-dHw"
+        },
+        {
+          "label": "樂團祭公式映像「うつくしじごく」",
+          "url": "https://www.youtube.com/watch?v=irpAhK1aYkc"
+        }
+      ],
+      "order": 1215
+    },
+    {
+      "uuid": "01a28fcd-050c-71b6-b7e5-c44117ef10d2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1966809758263902627"
+        },
+        {
+          "label": "Reol 公式ニュース 出演決定",
+          "url": "https://reol.jp/news/detail/451"
+        }
+      ],
+      "order": 1216
+    },
+    {
+      "uuid": "01a28f93-9b9a-788d-b59b-5bf6d5a0b4b3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1996973229047721994"
+        }
+      ],
+      "order": 1217
+    },
+    {
+      "uuid": "01a28f93-9b9a-7a77-95c2-34566a87eea7",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1996973229047721994"
+        }
+      ],
+      "order": 1218
+    },
+    {
+      "uuid": "01a28f93-9b9a-7e2f-913c-f71f70418d95",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1996973229047721994"
+        }
+      ],
+      "order": 1219
+    },
+    {
+      "uuid": "01a28f93-9b9a-7869-9d6d-cc999a9efd8a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol",
+          "url": "https://x.com/RRReol/status/1996973229047721994"
+        },
+        {
+          "label": "X アカウント @shunsukedrums",
+          "url": "https://x.com/shunsukedrums"
+        }
+      ],
+      "order": 1220
+    },
+    {
+      "uuid": "01a29146-5d3c-78be-a18e-a529aa5b0a69",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        }
+      ],
+      "order": 1221
+    },
+    {
+      "uuid": "01a29146-5d3c-742f-8af2-7cdbab16b22f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式アルバム発売情報",
+          "url": "https://reol.jp/discography/detail/50/"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Apple Music 美辞学収録 ULTRA C",
+          "url": "https://music.apple.com/us/song/1850916206"
+        }
+      ],
+      "order": 1222
+    },
+    {
+      "uuid": "01a29146-5d3c-76cd-8cbc-28d9ef4fbd41",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "客演",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Apple Music 美辞学収録 ULTRA C",
+          "url": "https://music.apple.com/us/song/1850916206"
+        }
+      ],
+      "order": 1223
+    },
+    {
+      "uuid": "01a29146-5d3c-7986-8f20-358459c1fe92",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        }
+      ],
+      "order": 1224
+    },
+    {
+      "uuid": "01a29146-5d3c-74f0-b100-a6fd8cf206ee",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        }
+      ],
+      "order": 1225
+    },
+    {
+      "uuid": "01a29146-5d3c-7fa4-839f-0c3b2ee0a68b",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 XFD映像",
+          "url": "https://www.youtube.com/watch?v=251SPs4bD4Q"
+        }
+      ],
+      "order": 1226
+    },
+    {
+      "uuid": "01a29146-5d3c-7746-97e8-daae0ddf27e3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        }
+      ],
+      "order": 1227
+    },
+    {
+      "uuid": "01a29146-5d3c-7c39-846b-40ed110e1afa",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        }
+      ],
+      "order": 1228
+    },
+    {
+      "uuid": "01a29146-5d3c-7f26-b6a4-137f546bc465",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f01e-7771-81df-3fe545a6d1e1",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 XFD映像",
+          "url": "https://www.youtube.com/watch?v=251SPs4bD4Q"
+        }
+      ],
+      "order": 1229
+    },
+    {
+      "uuid": "01a28f93-9b9c-756c-91a1-3e4f63177140",
+      "personUuid": "01a28f93-9b9b-701f-af7f-3b8da9331bd8",
+      "targetKind": "song",
+      "targetUuid": "019e8e6c-34e3-7eef-b3eb-7c003124d585",
+      "itemSongUuid": null,
+      "role": "レコーディングスタジオ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【NTE】「Play On！」スタジオ版（映像内の表記）",
+          "url": "https://www.youtube.com/watch?v=Slk45QZsn0M"
+        }
+      ],
+      "order": 1230
+    },
+    {
+      "uuid": "01a28fcd-0509-766d-a19e-5f585a7b0db8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b232-7588-a1bb-b0a9da7d7ab1",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82a9-fea4-7727-ae40-4f4ea090a326。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 1231
+    },
+    {
+      "uuid": "01a28fcd-0509-731f-b7ae-7dc75bc31174",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b232-7588-a1bb-b0a9da7d7ab1",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82a9-fea4-7727-ae40-4f4ea090a326。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 1232
+    },
+    {
+      "uuid": "01a28fcd-0509-7c1f-a8a6-f7cd19947643",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b46d-74e4-977a-85e1447feec5",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-00a9-7231-ae9e-45fa25b712e3。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 1233
+    },
+    {
+      "uuid": "01a28fcd-0509-7b5c-80c8-4fddb397f357",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b46d-74e4-977a-85e1447feec5",
+      "itemSongUuid": null,
+      "role": "ライブアレンジ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-00a9-7231-ae9e-45fa25b712e3。公演用の編曲で、音源の編曲ではない。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 1234
+    },
+    {
+      "uuid": "01a28fcd-0509-7877-9f14-e181dcea50b7",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b46d-74e4-977a-85e1447feec5",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-00a9-7231-ae9e-45fa25b712e3。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 1235
+    },
+    {
+      "uuid": "01a28f93-9b99-7574-85bd-5e9264f3b310",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b9ec-7e66-a6c2-baf1fdcf5037",
+      "itemSongUuid": null,
+      "role": "鍵盤ハーモニカ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-0493-7217-9ac7-5b539076ed44。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（2ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/2"
+        }
+      ],
+      "order": 1236
+    },
+    {
+      "uuid": "01a28f93-9b99-788d-a52a-601560fb1869",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b9ec-7e66-a6c2-baf1fdcf5037",
+      "itemSongUuid": null,
+      "role": "アコーディオン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-0493-7217-9ac7-5b539076ed44。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（2ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/2"
+        }
+      ],
+      "order": 1237
+    },
+    {
+      "uuid": "01a28f93-9b99-7ce7-8a71-8a633f0a6d62",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bac9-7a97-be1b-f17a855cc928",
+      "itemSongUuid": null,
+      "role": "演出",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-0692-761c-81ab-c7bfc13ac63c。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（2ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/2"
+        }
+      ],
+      "order": 1238
+    },
+    {
+      "uuid": "01a29038-6451-777b-9843-b40d4f3900c2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bc20-75e0-9c65-a13212845002",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-07c2-7207-adc6-02d31ed234a4。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（3ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/3"
+        },
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        },
+        {
+          "label": "「うつくしじごく」公式ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        }
+      ],
+      "order": 1239
+    },
+    {
+      "uuid": "01a2906b-1aa3-7f53-8c0a-f2e3796588e2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bc85-7fd0-aa45-48b4ba71a04e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演を収めた映像版。対応演目 019e82aa-0827-7da1-bea9-90d635a4aa19。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol 公式 DVD/BD",
+          "url": "https://reol.jp/discography/detail/51/"
+        },
+        {
+          "label": "TBSチャンネル 美辞学 横浜アリーナ特別版",
+          "url": "https://www.tbs.co.jp/tbs-ch/item/o2984/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 横浜公演レポート",
+          "url": "https://news.joysound.com/article/647738"
+        }
+      ],
+      "order": 1240
+    },
+    {
+      "uuid": "01a290a1-26b0-747b-a4ab-81a5a96562c5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bcf3-70ed-a096-7b3176580a92",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。対応演目 019e82aa-0aad-7eff-8e9d-6db9cc97a314。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol 公式 DVD/BD",
+          "url": "https://reol.jp/discography/detail/51/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 横浜公演レポート",
+          "url": "https://news.joysound.com/article/647738"
+        }
+      ],
+      "order": 1241
+    },
+    {
+      "uuid": "01a290d9-8df6-72d0-9055-1e1e3e5e0ff9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bd66-761e-9e46-8f28164d83a9",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ収録。対応演目 019e82aa-0b10-7515-9e1b-75c96fa876d9。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式｜横浜アリーナ DVD/BD",
+          "url": "https://reol.jp/discography/detail/51/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 横浜公演レポート",
+          "url": "https://news.joysound.com/article/647738"
+        }
+      ],
+      "order": 1242
     }
   ]
 }
