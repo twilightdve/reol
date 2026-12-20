@@ -29741,6 +29741,56 @@
         }
       ],
       "order": 1293
+    },
+    {
+      "uuid": "01a29228-c527-74c7-b368-d38a71a9c8dd",
+      "personUuid": "01a29228-c527-7217-a09a-bab2b6c1f891",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "対バン相手。合同演奏は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Dios公式 福岡公演",
+          "url": "https://dios-web.com/live-detail.php?id=29"
+        },
+        {
+          "label": "SMASH公式 Dios対バンツアー",
+          "url": "https://www.smash-jpn.com/live/?id=4333"
+        }
+      ],
+      "order": 1294
+    },
+    {
+      "uuid": "01a29228-c527-7b02-8b57-fd2765f3b4ea",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "ゲスト出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Dios公式 福岡公演",
+          "url": "https://dios-web.com/live-detail.php?id=29"
+        },
+        {
+          "label": "Reol公式 福岡ゲスト出演告知",
+          "url": "https://reol.jp/news/detail/403"
+        },
+        {
+          "label": "SMASH公式 Dios対バンツアー",
+          "url": "https://www.smash-jpn.com/live/?id=4333"
+        }
+      ],
+      "order": 1295
     }
   ]
 }
