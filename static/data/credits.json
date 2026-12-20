@@ -28307,6 +28307,389 @@
         }
       ],
       "order": 1242
+    },
+    {
+      "uuid": "01a290a1-26b1-7657-8961-add9991a3c36",
+      "personUuid": "01a290a1-26ab-77f2-8fd2-1591168aaaa2",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8e53-75a8-a4e0-e148b54fd0eb",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年6月28・29日のフェス全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL 2025 開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        }
+      ],
+      "order": 1243
+    },
+    {
+      "uuid": "01a290a1-26b2-74df-841c-a9fe0ea3c12a",
+      "personUuid": "01a290a1-26ac-78c1-8cbe-beae8c95e237",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8e53-75a8-a4e0-e148b54fd0eb",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年6月28・29日のフェス全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL 2025 開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        }
+      ],
+      "order": 1244
+    },
+    {
+      "uuid": "01a290a1-26b3-755e-b11e-1090fc62bd9e",
+      "personUuid": "01a290a1-26ad-7e45-b3fc-4d6efe468fd8",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8e53-75a8-a4e0-e148b54fd0eb",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年6月28・29日のフェス全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL 2025 開催概要",
+          "url": "https://deadpopfest.com/2025/about/"
+        }
+      ],
+      "order": 1245
+    },
+    {
+      "uuid": "01a29146-5d3c-792e-b7b5-6cb4613238fd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e002-701d-a4b3-25a4a95a582b",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 香港公演告知",
+          "url": "https://reol.jp/news/detail/425"
+        },
+        {
+          "label": "日本娛樂觀星台 香港公演後の本人インタビュー",
+          "url": "https://jpstargazer.com/2025/06/11/reol-interview-jp/"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1246
+    },
+    {
+      "uuid": "01a29146-5d3c-75ef-818a-ff2162e4751b",
+      "personUuid": "01a29146-5d3c-7f39-bae3-cf8e8355fb23",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e002-701d-a4b3-25a4a95a582b",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 香港公演告知",
+          "url": "https://reol.jp/news/detail/425"
+        },
+        {
+          "label": "Reol公式 Culture Curriculum 特設サイト",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        }
+      ],
+      "order": 1247
+    },
+    {
+      "uuid": "01a29110-72c0-7b9d-9de8-0ef41fbb5547",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e07a-7364-a39a-565ade3f71ed",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "秀动｜Reol Tour 2025 Culture Curriculum in 广州",
+          "url": "https://www.showstart.com/event/259415"
+        }
+      ],
+      "order": 1248
+    },
+    {
+      "uuid": "01a29110-72c0-720a-810b-c751223bc229",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e07a-7364-a39a-565ade3f71ed",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜広州・成都公演の詳細",
+          "url": "https://reol.jp/news/detail/431"
+        },
+        {
+          "label": "秀动｜Reol Tour 2025 Culture Curriculum in 广州",
+          "url": "https://www.showstart.com/event/259415"
+        }
+      ],
+      "order": 1249
+    },
+    {
+      "uuid": "01a290d9-8df6-767a-9e9b-114e184e4296",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e0eb-7cc7-8c5b-9919e849ba61",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "秀动｜Reol Tour 2025 Culture Curriculum in 成都",
+          "url": "https://www.showstart.com/event/259416"
+        }
+      ],
+      "order": 1250
+    },
+    {
+      "uuid": "01a290d9-8df6-7db7-983f-1edb179e6e84",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e0eb-7cc7-8c5b-9919e849ba61",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜広州・成都公演の詳細",
+          "url": "https://reol.jp/news/detail/431"
+        },
+        {
+          "label": "秀动｜Reol Tour 2025 Culture Curriculum in 成都",
+          "url": "https://www.showstart.com/event/259416"
+        }
+      ],
+      "order": 1251
+    },
+    {
+      "uuid": "01a290a1-26b4-7f03-8d4d-cc0c466e4f4f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 公式 出演告知",
+          "url": "https://reol.jp/news/detail/436"
+        },
+        {
+          "label": "DEAD POP FESTiVAL REPORT｜Reol",
+          "url": "https://deadpopfest.com/report/2025/?p=1844"
+        }
+      ],
+      "order": 1252
+    },
+    {
+      "uuid": "01a290a1-26b5-79a5-9a06-b9c30a1344c7",
+      "personUuid": "01a290a1-26ae-7f46-ac47-29d57865eb9a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "主催者のReol公演レポート掲載写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL REPORT｜Reol",
+          "url": "https://deadpopfest.com/report/2025/?p=1844"
+        }
+      ],
+      "order": 1253
+    },
+    {
+      "uuid": "01a290a1-26b6-7703-8f41-818617de0dc7",
+      "personUuid": "01a290a1-26af-70de-adf0-e752fb5dc5ef",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "主催者のReol公演レポート。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DEAD POP FESTiVAL REPORT｜Reol",
+          "url": "https://deadpopfest.com/report/2025/?p=1844"
+        }
+      ],
+      "order": 1254
+    },
+    {
+      "uuid": "01a2906b-1aa4-7663-84c4-1c42c72e50fa",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "須田景凪 公式公演情報",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        },
+        {
+          "label": "Reol 公式 出演告知",
+          "url": "https://reol.jp/news/detail/426"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ],
+      "order": 1255
+    },
+    {
+      "uuid": "01a2906b-1aa5-737f-ab77-624cf8d14be1",
+      "personUuid": "01a2906b-1aa0-7b1f-aabe-8a0465cfc08d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "須田景凪 公式公演情報",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        },
+        {
+          "label": "BARKS 大阪公演レポート",
+          "url": "https://barks.jp/news/1004731/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ],
+      "order": 1256
+    },
+    {
+      "uuid": "01a2906b-1aa6-7205-be0c-debeba041b60",
+      "personUuid": "01a2906b-1aa1-71a7-b880-7b6300d353af",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "須田景凪 公式公演情報",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ],
+      "order": 1257
+    },
+    {
+      "uuid": "01a2906b-1aa7-709b-800e-9f5783c6f714",
+      "personUuid": "01a2906b-1aa2-7b4a-8648-5daf53600204",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演レポートの3組の共演写真に限定。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        }
+      ],
+      "order": 1258
+    },
+    {
+      "uuid": "01a2906c-a910-710a-bec7-c28ce0552250",
+      "personUuid": "01a2906b-1aa0-7b1f-aabe-8a0465cfc08d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "企画",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 公式 出演告知",
+          "url": "https://reol.jp/news/detail/426"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
+          "url": "https://news.joysound.com/article/634223"
+        },
+        {
+          "label": "BARKS 大阪公演レポート",
+          "url": "https://barks.jp/news/1004731/"
+        }
+      ],
+      "order": 1259
     }
   ]
 }
