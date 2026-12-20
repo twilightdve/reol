@@ -24,6 +24,7 @@ const LOCALIZED_EXACT = new Set<string>([
   "/cgraph/",
   // plan/27 ステップ5
   "/features/",
+  "/people/", // 参加アーティスト・スタッフの一覧(plan/84)
 ]);
 
 /** 翻訳済みのルート(パターン)。例: 曲詳細 /^\/songs\/[^/]+\/$/ */

@@ -387,6 +387,20 @@ const zhHant: SiteDict = {
     sources: "出處",
     note: "本站刊載的、經出處確認的參與作品。",
     metaDescription: (name: string) => `${name} 參與的 Reol 歌曲・LIVE 及分工一覽。`,
+    index: {
+      title: "參與藝人・工作人員",
+      lead: "Reol 歌曲與 LIVE 的署名人員一覽。只計入經出處確認的參與作品。",
+      filterAria: "參與作品的種類",
+      all: "全部",
+      songs: "歌曲",
+      lives: "LIVE",
+      search: "依名字查找",
+      count: (n: number) => `${n} 人`,
+      empty: "沒有找到。",
+      works: (songs: number, lives: number) =>
+        [songs > 0 ? `歌曲 ${songs}` : null, lives > 0 ? `LIVE ${lives}` : null].filter(Boolean).join(" · "),
+      metaDescription: "參與 Reol 歌曲・LIVE 的藝人・工作人員一覽及各自的分工。",
+    },
   },
 };
 

@@ -67,7 +67,9 @@ const PersonPage: React.FC<PageProps<object, PersonPageData>> = ({ pageContext }
             HOME
           </LangLink>
           <span aria-hidden>/</span>
-          <span>{t.kicker}</span>
+          <LangLink to="/people/" className="transition-colors hover:text-bx-blue">
+            {t.kicker}
+          </LangLink>
           <span aria-hidden>/</span>
           <span className="text-bx-ink">{person.name}</span>
         </p>
@@ -177,6 +179,7 @@ export const Head: HeadFC<object, PersonPageData> = ({ pageContext }) => {
       jsonLd={[
         buildBreadcrumbList([
           { name: dict.site.breadcrumbHome, path: localizePath("/", lang) },
+          { name: dict.person.index.title, path: localizePath("/people/", lang) },
           { name: person.name, path: localizePath(path, lang) },
         ]),
       ]}

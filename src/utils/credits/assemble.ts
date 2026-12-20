@@ -61,6 +61,18 @@ export type PersonPageData = {
   lives: (CreditWork & { shows: string[]; roles: PersonRole[] })[];
 };
 
+/** 一覧ページ /people/ の 1 行 */
+export type PeopleIndexRow = {
+  slug: string;
+  name: string;
+  aliases: string[];
+  type: PersonType;
+  songCount: number;
+  liveCount: number;
+  /** 参加作の多い順の担当(最大 3 つ) */
+  roles: string[];
+};
+
 export type AssembledCredits = {
   /** 曲ページのパス → 担当 */
   bySongPage: Map<string, CreditEntry[]>;
@@ -288,3 +300,29 @@ export const assembleCredits = (
     publicCredits,
   };
 };
+
+const INDEX_ROLES_LIMIT = 3;
+
+/** 人物ページのデータから一覧の行を作る。参加作の多い順、同じ数なら名前順 */
+export const buildPeopleIndex = (pages: PersonPageData[]): PeopleIndexRow[] =>
+  pages
+    .map(({ person, songs, lives }) => {
+      // 担当ごとの参加作の数。同じ数なら先に出てきた担当(新しい参加作の担当)を前にする
+      const roleCount = new Map<string, number>();
+      for (const w of [...songs, ...lives]) {
+        for (const role of new Set(w.roles.map((r) => r.role))) roleCount.set(role, (roleCount.get(role) ?? 0) + 1);
+      }
+      return {
+        slug: person.slug,
+        name: person.name,
+        aliases: person.aliases,
+        type: person.type,
+        songCount: songs.length,
+        liveCount: lives.length,
+        roles: [...roleCount.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, INDEX_ROLES_LIMIT)
+          .map(([role]) => role),
+      };
+    })
+    .sort((a, b) => b.songCount + b.liveCount - (a.songCount + a.liveCount) || a.name.localeCompare(b.name, "ja"));
