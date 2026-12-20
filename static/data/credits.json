@@ -29369,6 +29369,190 @@
         }
       ],
       "order": 1278
+    },
+    {
+      "uuid": "01a291ee-3e96-70ca-8be2-1816ffbbd5ff",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 VIVAL出演告知",
+          "url": "https://reol.jp/news/detail/417"
+        },
+        {
+          "label": "THE FIRST TIMES VIVAL ライブレポート",
+          "url": "https://www.thefirsttimes.jp/report/0000603657/"
+        }
+      ],
+      "order": 1279
+    },
+    {
+      "uuid": "01a291ee-3e96-72f4-874f-aa0ce8db58c0",
+      "personUuid": "01a291ee-3e96-7d77-a202-e07bd6831036",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "CENTRAL 2025の大会主催。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 VIVAL出演告知",
+          "url": "https://reol.jp/news/detail/417"
+        },
+        {
+          "label": "CENTRAL 2025 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        }
+      ],
+      "order": 1280
+    },
+    {
+      "uuid": "01a291ee-3e96-79c2-8ac8-eb7fbd3af70d",
+      "personUuid": "01a291ee-3e96-7c63-a1aa-e5c2a62adda4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "CENTRAL 2025の大会制作。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CENTRAL 2025 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        }
+      ],
+      "order": 1281
+    },
+    {
+      "uuid": "01a291ee-3e96-73e2-b999-d58224e00972",
+      "personUuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "運営",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "VIVALの会場運営。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CENTRAL 2025 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        }
+      ],
+      "order": 1282
+    },
+    {
+      "uuid": "01a291b7-c6b0-7138-8c04-2b4b0670c439",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "正本の開催回2025年4月18〜20日内の公演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Sakura-Con 2025 出演告知",
+          "url": "https://reol.jp/news/detail/419"
+        },
+        {
+          "label": "Sakura-Con 2025 公式ゲストアーカイブ Reol",
+          "url": "https://sakuracon.org/past-guests/sakura-con-2025/reol/"
+        },
+        {
+          "label": "Otaku Blend 公開フォトレポート",
+          "url": "https://otakublend.com/reols-first-u-s-show-at-sakura-con-2025/"
+        }
+      ],
+      "order": 1283
+    },
+    {
+      "uuid": "01a291b7-c6b0-7961-918c-5bc3a83bca64",
+      "personUuid": "01a291b7-c6b0-7294-ab60-dfcbd8eff744",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Sakura-Con 2025のイベント主催。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sakura-Con 公式 About Us",
+          "url": "https://sakuracon.org/about-us/"
+        },
+        {
+          "label": "Sakura-Con 2025 公式ゲストアーカイブ Reol",
+          "url": "https://sakuracon.org/past-guests/sakura-con-2025/reol/"
+        },
+        {
+          "label": "Reol公式 Sakura-Con 2025 出演告知",
+          "url": "https://reol.jp/news/detail/419"
+        }
+      ],
+      "order": 1284
+    },
+    {
+      "uuid": "01a29183-bea3-7856-bd5d-81805053f496",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e297-7eeb-bcf2-529cdbb8896c",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "5月23日のコンサート。正本の開催回は5月23日〜25日のイベント全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Anime Boston 2025 公式公演日程",
+          "url": "https://www.animeboston.com/schedule/panel/5015"
+        },
+        {
+          "label": "Anime Boston Reol出演告知",
+          "url": "https://www.animeboston.com/news/article/988"
+        }
+      ],
+      "order": 1285
+    },
+    {
+      "uuid": "01a29183-bea3-7ff7-bbee-d5e5da5ade4c",
+      "personUuid": "01a29183-bea3-78f6-8d9d-a982d8be61b9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e297-7eeb-bcf2-529cdbb8896c",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "5月23日のコンサートの主催。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Anime Boston 2025 公式公演日程",
+          "url": "https://www.animeboston.com/schedule/panel/5015"
+        },
+        {
+          "label": "Anime Boston 公式サイト",
+          "url": "https://www.animeboston.com/"
+        }
+      ],
+      "order": 1286
     }
   ]
 }
