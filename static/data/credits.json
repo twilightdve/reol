@@ -4148,6 +4148,212 @@
           "url": "https://reol.jp/news/detail/425"
         }
       ]
+    },
+    {
+      "uuid": "01a29183-bea3-7111-97b8-9b8924e03da8",
+      "slug": "ryoma-nakamura",
+      "name": "中村涼真",
+      "type": "person",
+      "aliases": [
+        "Ryoma Nakamura"
+      ],
+      "headline": "レコーディング・ミキシングエンジニア",
+      "summary": "音楽や劇伴の録音・ミキシングを手がけるエンジニア。Reolの「二等星」のミキシングを担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.ryomanakamura.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "中村涼真 公式サイト",
+          "url": "https://www.ryomanakamura.com/"
+        },
+        {
+          "label": "Ryoma Nakamura 公式PROFILE",
+          "url": "https://www.ryomanakamura.com/profile"
+        },
+        {
+          "label": "中村涼真 公式WORKS",
+          "url": "https://www.ryomanakamura.com/works"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29183-bea3-78f6-8d9d-a982d8be61b9",
+      "slug": "anime-boston",
+      "name": "Anime Boston",
+      "type": "team",
+      "aliases": [],
+      "headline": "アニメイベント運営",
+      "summary": "ボストンで毎年開催されるアニメ文化イベントの運営チーム。2025年にReol出演のコンサートを主催。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.animeboston.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anime Boston 2025 公式公演日程",
+          "url": "https://www.animeboston.com/schedule/panel/5015"
+        },
+        {
+          "label": "Anime Boston 公式サイト",
+          "url": "https://www.animeboston.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a291b7-c6b0-7294-ab60-dfcbd8eff744",
+      "slug": "ancea",
+      "name": "Asia-Northwest Cultural Education Association",
+      "type": "group",
+      "aliases": [
+        "ANCEA",
+        "Asia Northwest Cultural Education Association"
+      ],
+      "headline": "アニメ文化イベント主催団体",
+      "summary": "米国ワシントン州の非営利文化教育団体。Reolが2025年に出演したSakura-Conを主催する。",
+      "links": [
+        {
+          "label": "Sakura-Con公式",
+          "url": "https://sakuracon.org/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sakura-Con 公式 About Us",
+          "url": "https://sakuracon.org/about-us/"
+        },
+        {
+          "label": "Sakura-Con 2025 公式ゲストアーカイブ Reol",
+          "url": "https://sakuracon.org/past-guests/sakura-con-2025/reol/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "slug": "sheeno-mirin",
+      "name": "椎乃味醂",
+      "type": "person",
+      "aliases": [
+        "Sheeno Mirin"
+      ],
+      "headline": "音楽家・ボカロP",
+      "summary": "音声合成や電子音楽を基盤に制作する音楽家。Reolの楽曲の共作、編曲、サウンドプロデュースを担当。",
+      "links": [
+        {
+          "label": "YouTube公式チャンネル",
+          "url": "https://www.youtube.com/channel/UC_P7NBqY_sWRjWcGeUWMVWA"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/sheeno3rin"
+        }
+      ],
+      "sources": [
+        {
+          "label": "物語派 椎乃味醂 作家プロフィール",
+          "url": "https://nous-inc.jp/artists/sheenomirin/"
+        },
+        {
+          "label": "Sheeno Mirin 公式アーティストチャンネル",
+          "url": "https://www.youtube.com/channel/UC_P7NBqY_sWRjWcGeUWMVWA"
+        },
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Reol公式 美辞学 XFD",
+          "url": "https://www.youtube.com/watch?v=251SPs4bD4Q"
+        }
+      ]
+    },
+    {
+      "uuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "slug": "kyodo-yokohama",
+      "name": "キョードー横浜",
+      "type": "team",
+      "aliases": [
+        "株式会社キョードー横浜"
+      ],
+      "headline": "コンサート・イベント運営会社",
+      "summary": "コンサートやイベントの運営を担う企業。Reol出演のVIVALなどの公演運営を担当。",
+      "links": [
+        {
+          "label": "公式会社概要",
+          "url": "https://www.kyodoyokohama.com/company/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "キョードー横浜 公式会社概要",
+          "url": "https://www.kyodoyokohama.com/company/"
+        },
+        {
+          "label": "CENTRAL 2025 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        },
+        {
+          "label": "Reol公式 VIVAL出演告知",
+          "url": "https://reol.jp/news/detail/417"
+        }
+      ]
+    },
+    {
+      "uuid": "01a291ee-3e96-7c63-a1aa-e5c2a62adda4",
+      "slug": "sony-music-solutions",
+      "name": "株式会社ソニー・ミュージックソリューションズ",
+      "type": "team",
+      "aliases": [
+        "ソニー・ミュージックソリューションズ"
+      ],
+      "headline": "イベント・ライブ制作会社",
+      "summary": "音楽・映像に関する事業やライブ制作・運営を担う企業。Reolが出演したCENTRAL 2025の制作を担当。",
+      "links": [
+        {
+          "label": "ソニーミュージックグループ 公式企業紹介",
+          "url": "https://www.sme.co.jp/company/groupcompanies/sms/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ソニーミュージックグループ 公式企業紹介",
+          "url": "https://www.sme.co.jp/company/groupcompanies/sms/"
+        },
+        {
+          "label": "CENTRAL 2025 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        }
+      ]
+    },
+    {
+      "uuid": "01a291ee-3e96-7d77-a202-e07bd6831036",
+      "slug": "central-executive-committee",
+      "name": "CENTRAL実行委員会",
+      "type": "team",
+      "aliases": [],
+      "headline": "音楽フェスティバル主催",
+      "summary": "都市型の音楽イベントCENTRALを主催する実行委員会。Reol出演のVIVALを主催。",
+      "links": [
+        {
+          "label": "CENTRAL 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CENTRAL 2025 公式開催概要",
+          "url": "https://central-fest.com/s/central/page/about?ima=0022"
+        },
+        {
+          "label": "Reol公式 VIVAL出演告知",
+          "url": "https://reol.jp/news/detail/417"
+        }
+      ]
     }
   ],
   "credits": [
@@ -28690,6 +28896,479 @@
         }
       ],
       "order": 1259
+    },
+    {
+      "uuid": "01a29183-bea3-7400-9182-1272ed90e6cd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 二等星 公式音源",
+          "url": "https://www.youtube.com/watch?v=QzoM2DOng_Q"
+        }
+      ],
+      "order": 1260
+    },
+    {
+      "uuid": "01a29183-bea3-77d5-bf21-395f1fced7d1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 二等星 公式音源",
+          "url": "https://www.youtube.com/watch?v=QzoM2DOng_Q"
+        }
+      ],
+      "order": 1261
+    },
+    {
+      "uuid": "01a29183-bea3-7c32-87b3-b756e5593020",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 二等星 公式音源",
+          "url": "https://www.youtube.com/watch?v=QzoM2DOng_Q"
+        }
+      ],
+      "order": 1262
+    },
+    {
+      "uuid": "01a29183-bea3-7f99-80b3-9c84fdc8678b",
+      "personUuid": "01a28c56-a4d7-76ed-a24d-4daeaaf65543",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 二等星 公式音源",
+          "url": "https://www.youtube.com/watch?v=QzoM2DOng_Q"
+        }
+      ],
+      "order": 1263
+    },
+    {
+      "uuid": "01a29183-bea3-75ed-afea-0d67a12fc8dc",
+      "personUuid": "01a28c56-a4d7-76ed-a24d-4daeaaf65543",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 二等星 公式音源",
+          "url": "https://www.youtube.com/watch?v=QzoM2DOng_Q"
+        }
+      ],
+      "order": 1264
+    },
+    {
+      "uuid": "01a29183-bea3-751b-96bb-d64e80809688",
+      "personUuid": "01a28c56-a4d7-76ed-a24d-4daeaaf65543",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 XFD・クレジット",
+          "url": "https://www.youtube.com/watch?v=251SPs4bD4Q"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 美辞学の収録曲",
+          "url": "https://news.joysound.com/article/647503"
+        }
+      ],
+      "order": 1265
+    },
+    {
+      "uuid": "01a29183-bea3-7f6d-8968-eaf6a39f1d74",
+      "personUuid": "01a29183-bea3-7111-97b8-9b8924e03da8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f0ea-7081-9940-1493f104ebd8",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 美辞学（Sony Music Labels Inc. 配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 二等星 公式音源",
+          "url": "https://www.youtube.com/watch?v=QzoM2DOng_Q"
+        },
+        {
+          "label": "中村涼真 公式WORKS",
+          "url": "https://www.ryomanakamura.com/works"
+        }
+      ],
+      "order": 1266
+    },
+    {
+      "uuid": "01a291b7-c6b0-706c-bf3e-4f477a304db8",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f153-7e9f-a926-d1fc3c6c5d67",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "美辞学 Qobuz（Sony Music Labels配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 -閑話- 公式音源",
+          "url": "https://www.youtube.com/watch?v=2iJT2pZwSqA"
+        }
+      ],
+      "order": 1267
+    },
+    {
+      "uuid": "01a291b7-c6b0-74be-b9fa-dd7ee999f744",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f153-7e9f-a926-d1fc3c6c5d67",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "美辞学 Qobuz（Sony Music Labels配信クレジット）",
+          "url": "https://www.qobuz.com/jp-ja/album/rhetorica-reol/y79jjba04t8ba"
+        },
+        {
+          "label": "Sony Music Labels提供 -閑話- 公式音源",
+          "url": "https://www.youtube.com/watch?v=2iJT2pZwSqA"
+        }
+      ],
+      "order": 1268
+    },
+    {
+      "uuid": "01a291b7-c6b0-78f8-b82d-6bd28a3c5a05",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f153-7e9f-a926-d1fc3c6c5d67",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 XFD",
+          "url": "https://www.youtube.com/watch?v=251SPs4bD4Q"
+        }
+      ],
+      "order": 1269
+    },
+    {
+      "uuid": "01a291ee-3e96-7500-8808-6ae34d249dfd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "歌ネット 美辞目録",
+          "url": "https://www.uta-net.com/song/386509/"
+        },
+        {
+          "label": "Sony Music Labels提供 Rhetoric Index 公式音源",
+          "url": "https://www.youtube.com/watch?v=wKUZctIb_Xw"
+        }
+      ],
+      "order": 1270
+    },
+    {
+      "uuid": "01a291ee-3e96-7b51-b1c2-563900c737f1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "歌ネット 美辞目録",
+          "url": "https://www.uta-net.com/song/386509/"
+        },
+        {
+          "label": "Sony Music Labels提供 Rhetoric Index 公式音源",
+          "url": "https://www.youtube.com/watch?v=wKUZctIb_Xw"
+        }
+      ],
+      "order": 1271
+    },
+    {
+      "uuid": "01a291ee-3e96-7b0f-b54f-a676c3276ce5",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "歌ネット 美辞目録",
+          "url": "https://www.uta-net.com/song/386509/"
+        },
+        {
+          "label": "Sony Music Labels提供 Rhetoric Index 公式音源",
+          "url": "https://www.youtube.com/watch?v=wKUZctIb_Xw"
+        }
+      ],
+      "order": 1272
+    },
+    {
+      "uuid": "01a291ee-3e96-7e4e-9901-c746f9ca370d",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 特設サイト",
+          "url": "https://reol.jp/feature/bijigaku#ancAlbum"
+        },
+        {
+          "label": "歌ネット 美辞目録",
+          "url": "https://www.uta-net.com/song/386509/"
+        },
+        {
+          "label": "Sony Music Labels提供 Rhetoric Index 公式音源",
+          "url": "https://www.youtube.com/watch?v=wKUZctIb_Xw"
+        }
+      ],
+      "order": 1273
+    },
+    {
+      "uuid": "01a291ee-3e96-77f8-9bdc-8d3188865f5d",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 美辞学 XFD",
+          "url": "https://www.youtube.com/watch?v=251SPs4bD4Q"
+        }
+      ],
+      "order": 1274
+    },
+    {
+      "uuid": "01a29183-bea3-7d81-9a3c-93b6c80bc428",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a28f35-52bb-7001-908a-dceec55790d3",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "発売前の公式発表。CD表題曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 NOIR 配信・CD発売発表",
+          "url": "https://reol.jp/news/detail/607"
+        },
+        {
+          "label": "NOIR CD KSCL-3714 商品情報",
+          "url": "https://www.neowing.co.jp/product/KSCL-3714"
+        }
+      ],
+      "order": 1275
+    },
+    {
+      "uuid": "01a29183-bea3-7e6a-8d83-3a078e6c8e8e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a28f35-52bb-7001-908a-dceec55790d3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "MONJOEとの共同作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 NOIR 配信・CD発売発表",
+          "url": "https://reol.jp/news/detail/607"
+        },
+        {
+          "label": "NOIR CD KSCL-3714 商品情報",
+          "url": "https://www.neowing.co.jp/product/KSCL-3714"
+        }
+      ],
+      "order": 1276
+    },
+    {
+      "uuid": "01a29183-bea3-7a0a-90b6-612615a7231a",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "01a28f35-52bb-7001-908a-dceec55790d3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "Reolとの共同作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 NOIR 配信・CD発売発表",
+          "url": "https://reol.jp/news/detail/607"
+        },
+        {
+          "label": "NOIR CD KSCL-3714 商品情報",
+          "url": "https://www.neowing.co.jp/product/KSCL-3714"
+        }
+      ],
+      "order": 1277
+    },
+    {
+      "uuid": "01a29183-bea3-79e9-9804-d1486f2bf60b",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "01a28f35-52bb-7001-908a-dceec55790d3",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 NOIR 配信・CD発売発表",
+          "url": "https://reol.jp/news/detail/607"
+        },
+        {
+          "label": "NOIR CD KSCL-3714 商品情報",
+          "url": "https://www.neowing.co.jp/product/KSCL-3714"
+        }
+      ],
+      "order": 1278
     }
   ]
 }
