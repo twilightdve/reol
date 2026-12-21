@@ -88,3 +88,24 @@ it("単独公演の LIVE に結んだ Instagram を、公演ページの関連�
   render(<LiveItemPage {...props({ ...context, singleLiveInstagramPosts: single.singleLiveInstagramPosts })} />);
   expect(screen.queryByText("@demo.artist")).toBeNull();
 });
+
+// 公演の行が無い時は、LIVE 全体の関連ポストを出す(2026-12-22)
+it("公演の関連ポストが無い時は、LIVE 全体の関連ポストを、その旨を添えて出す", () => {
+  const fallback: LiveItemPageContext = {
+    ...context,
+    liveUuid: "single-live",
+    siblingItems: [],
+    date: "2030-06-01",
+    posts: [],
+    livePostsFallback: [
+      {
+        livePostUuid: "01900000-0000-7000-8000-000000000302",
+        livePostId: "ig:Demo_Xy-456",
+        livePostHTML: '{"handle":"demo.artist","mode":"link","postedAt":null,"url":"https://www.instagram.com/p/Demo_Xy-456/","v":1}',
+      },
+    ],
+  };
+  render(<LiveItemPage {...props(fallback)} />);
+  expect(screen.getByText(dict.show.relatedPostsFromLive)).toBeInTheDocument();
+  expect(screen.getByText("@demo.artist")).toBeInTheDocument();
+});

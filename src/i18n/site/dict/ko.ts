@@ -290,6 +290,7 @@ const ko: SiteDict = {
     noSetlistDesc: "정보가 확인되는 대로 추가하겠습니다.",
     venueTbd: "공연장 미정",
     relatedPosts: "관련 게시물",
+    relatedPostsFromLive: "이 공연만의 게시물이 아직 없어, LIVE 전체의 게시물을 표시하고 있습니다.",
     toArchiveTitle: "LIVE 아카이브 목록으로",
     toArchiveDesc: "역대 라이브의 세트리스트·공연 정보를 한눈에 보기.",
     toSearchTitle: "통합 검색으로",

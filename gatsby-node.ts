@@ -2952,6 +2952,8 @@ export const createPages: GatsbyNode["createPages"] = async ({
             setList,
             posts: item.posts,
             singleLiveInstagramPosts,
+            // 公演の行が無い時は、LIVE 全体の関連ポスト(X・Instagram とも)を出す(2026-12-22 運営者の指示)
+            livePostsFallback: (item.posts ?? []).length === 0 ? live.posts ?? [] : [],
             reports: live.reports,
             siblingItems: siblingItems.filter((s) => s.slug !== item.slug),
             credits: creditPages.byLiveItem.get(item.liveItemUuid) ?? [],

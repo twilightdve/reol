@@ -90,6 +90,8 @@ export interface LiveItemPageContext {
   }[];
   /** 公演が 1 つだけの LIVE に結んだ Instagram(編集の決まりで LIVE 側に置く。plan/86)。ほかの公演では空 */
   singleLiveInstagramPosts?: { livePostUuid: string; livePostId: string; livePostHTML: string }[];
+  /** 公演の行が無い時だけ、LIVE 全体の関連ポスト(X・Instagram とも)。公演の行がある時は空 */
+  livePostsFallback?: { livePostUuid: string; livePostId: string; livePostHTML: string }[];
   reports: LiveReport[];
   /** 同ツアー内の他公演(回遊用) */
   siblingItems: SiblingItem[];
@@ -125,6 +127,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     setList,
     posts,
     singleLiveInstagramPosts = [],
+    livePostsFallback = [],
     reports,
     siblingItems,
     credits = [],
@@ -132,10 +135,14 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
   } = pageContext;
 
   const { hideSpoilers, acceptSpoilers } = useTourSpoilers(pageContext.liveUuid, tourDates(pageContext));
-  const relatedPosts = mergeSingleLivePosts(
-    posts.map((post) => ({ rowUuid: post.liveItemPostUuid, id: post.liveItemPostId, html: post.liveItemPostHTML })),
-    singleLiveInstagramPosts.map((post) => ({ rowUuid: post.livePostUuid, id: post.livePostId, html: post.livePostHTML }))
-  );
+  // 公演の行が無い時は LIVE 全体の関連ポストを出す。ある時は公演の行に、単独公演の LIVE に結んだ Instagram を足す
+  const showingLivePosts = posts.length === 0 && livePostsFallback.length > 0;
+  const relatedPosts = showingLivePosts
+    ? livePostsFallback.map((post) => ({ rowUuid: post.livePostUuid, id: post.livePostId, html: post.livePostHTML }))
+    : mergeSingleLivePosts(
+        posts.map((post) => ({ rowUuid: post.liveItemPostUuid, id: post.liveItemPostId, html: post.liveItemPostHTML })),
+        singleLiveInstagramPosts.map((post) => ({ rowUuid: post.livePostUuid, id: post.livePostId, html: post.livePostHTML }))
+      );
   const tCommon = useDict().common;
   // 公式サイト(reol.jp)の記事は「公式情報」、それ以外は LIVE REPORT に分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
@@ -426,6 +433,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         {!hideSpoilers && relatedPosts.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">{t.relatedPosts}</Kicker>
+            {showingLivePosts && <p className="-mt-2 mb-4 text-[12px] text-bx-ink3">{t.relatedPostsFromLive}</p>}
             <RelatedPosts
               parentId={`live-item-${slug}`}
               reference={{ kind: "live", date }}

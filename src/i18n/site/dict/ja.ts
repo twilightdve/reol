@@ -293,6 +293,7 @@ const ja = {
     noSetlistDesc: "情報が確認でき次第、追加します。",
     venueTbd: "会場未定",
     relatedPosts: "関連ポスト",
+    relatedPostsFromLive: "この公演だけの投稿はまだ無いので、LIVE 全体の投稿を出しています。",
     toArchiveTitle: "LIVEアーカイブ一覧へ",
     toArchiveDesc: "歴代ライブのセットリスト・公演情報をまとめて見る。",
     toSearchTitle: "横断検索へ",

@@ -289,6 +289,7 @@ const zhHans: SiteDict = {
     noSetlistDesc: "确认信息后将会补充。",
     venueTbd: "会场待定",
     relatedPosts: "相关帖子",
+    relatedPostsFromLive: "暂无仅关于本场演出的帖子，因此显示整个 LIVE 的帖子。",
     toArchiveTitle: "前往 LIVE 资料库",
     toArchiveDesc: "一次查看历年演唱会的歌单、演出信息。",
     toSearchTitle: "前往横向搜索",

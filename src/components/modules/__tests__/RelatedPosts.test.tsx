@@ -42,44 +42,46 @@ afterEach(() => {
 });
 
 describe("RelatedPosts", () => {
-  it("X だけの時は今までどおり(媒体のボタンを出さない)", () => {
+  const section = (name: RegExp) => screen.getByRole("region", { name });
+
+  it("X だけの時は今までどおり(小見出しも欄も分けない)", () => {
     render(<RelatedPosts parentId="p" posts={X3} reference={REF} />);
-    expect(screen.queryByRole("radiogroup")).toBeNull();
+    expect(screen.queryByRole("region")).toBeNull();
+    expect(screen.queryByText(/^X \d/)).toBeNull();
     expect(screen.getAllByTestId("x-post")).toHaveLength(3);
   });
 
-  it("例A: 既存の X 3 件の後に Instagram。最初は X 3 件、Instagram を選ぶと例Aだけ", () => {
+  it("例A: X と Instagram は別の欄。X の欄に X 3 件、Instagram の欄に例A", () => {
     render(<RelatedPosts parentId="p" posts={[...X3, IG_A]} reference={REF} />);
-    expect(radio(/すべて 4/)).toHaveAttribute("aria-checked", "true");
-    expect(radio(/^X 3/)).toBeInTheDocument();
-    expect(screen.getAllByTestId("x-post")).toHaveLength(3);
-    expect(screen.queryByText("@demo.artist")).toBeNull();
-    expect(screen.getByText("もっと見る (1件)")).toBeInTheDocument();
-
-    fireEvent.click(radio(/Instagram 1/));
-    expect(screen.queryAllByTestId("x-post")).toHaveLength(0);
-    expect(screen.getByText("@demo.artist")).toBeInTheDocument();
-    expect(screen.getByText("▸ 2026年11月29日 · 公演当日")).toBeInTheDocument();
-    const link = screen.getByRole("link", { name: /Instagramで開く/ });
+    const xs = section(/^X 3/);
+    const igs = section(/^Instagram 1/);
+    expect(within(xs).getAllByTestId("x-post")).toHaveLength(3);
+    expect(within(xs).queryByText("@demo.artist")).toBeNull();
+    expect(within(igs).getByText("@demo.artist")).toBeInTheDocument();
+    expect(within(igs).getByText("▸ 2026年11月29日 · 公演当日")).toBeInTheDocument();
+    const link = within(igs).getByRole("link", { name: /Instagramで開く/ });
     expect(link).toHaveAttribute("href", "https://www.instagram.com/reel/Demo_Ab-123/");
     expect(link).toHaveAttribute("rel", "noopener noreferrer");
     expect(screen.queryByText(/もっと見る/)).toBeNull();
   });
 
-  it("絞り込みを変えたら 3 件に戻す", () => {
-    render(<RelatedPosts parentId="p" posts={[...X3, x(4), IG_A]} reference={REF} />);
-    fireEvent.click(screen.getByText("もっと見る (2件)"));
-    expect(screen.getAllByTestId("x-post")).toHaveLength(4);
-    fireEvent.click(radio(/^X 4/));
-    expect(screen.getAllByTestId("x-post")).toHaveLength(3);
-    expect(screen.getByText("もっと見る (1件)")).toBeInTheDocument();
+  it("「もっと見る」は欄ごと", () => {
+    const ig = (n: number) => ({ ...IG_A, rowUuid: `01900000-0000-7000-8000-00000000040${n}` });
+    render(<RelatedPosts parentId="p" posts={[...X3, x(4), ig(1), ig(2), ig(3), ig(4), ig(5)]} reference={REF} />);
+    const xs = section(/^X 4/);
+    const igs = section(/^Instagram 5/);
+    expect(within(xs).getByText("もっと見る (1件)")).toBeInTheDocument();
+    expect(within(igs).getByText("もっと見る (2件)")).toBeInTheDocument();
+    fireEvent.click(within(xs).getByText("もっと見る (1件)"));
+    expect(within(xs).getAllByTestId("x-post")).toHaveLength(4);
+    expect(within(igs).getAllByText("@demo.artist")).toHaveLength(3);
   });
 
-  it("例B: 日付不明・リンクだけの投稿は、日付も「投稿を表示」も出さない", () => {
+  it("例B: 日付不明・リンクだけの投稿は、日付も開閉のボタンも出さない", () => {
     render(<RelatedPosts parentId="p" posts={[IG_B]} reference={REF} />);
-    expect(screen.queryByRole("radiogroup")).toBeNull();
+    expect(section(/^Instagram 1/)).toBeInTheDocument();
     expect(screen.getByText("@demo.artist")).toBeInTheDocument();
-    expect(screen.queryByRole("button", { name: "投稿を表示" })).toBeNull();
+    expect(screen.queryByRole("button", { name: /投稿を表示|閉じる/ })).toBeNull();
     expect(screen.queryByText(/▸/)).toBeNull();
     expect(screen.getByRole("link", { name: /Instagramで開く/ })).toHaveAttribute("href", "https://www.instagram.com/p/Demo_Xy-456/");
   });
@@ -88,14 +90,13 @@ describe("RelatedPosts", () => {
     const broken = { rowUuid: "r-bad", id: "ig:Demo_Ab-123", html: '<blockquote class="twitter-tweet"></blockquote>' };
     render(<RelatedPosts parentId="p" posts={[x(1), broken]} reference={REF} />);
     expect(screen.getAllByTestId("x-post").map((e) => e.textContent)).toEqual([expect.stringContaining("1200000000000000001")]);
-    expect(screen.queryByRole("radiogroup")).toBeNull();
+    expect(screen.queryByRole("region")).toBeNull();
   });
 
-  it("ネタバレの同意前は Instagram を出さず、隠した件数だけ伝える", () => {
+  it("ネタバレの同意前は Instagram を出さず、Instagram の欄で隠した件数だけ伝える", () => {
     render(<RelatedPosts parentId="p" posts={[x(1), IG_A]} reference={REF} hideInstagram />);
     expect(screen.queryByText("@demo.artist")).toBeNull();
-    expect(screen.queryByRole("radiogroup")).toBeNull();
-    expect(screen.getByText(/Instagram の投稿 1 件を隠しています/)).toBeInTheDocument();
+    expect(within(section(/^Instagram 0/)).getByText(/Instagram の投稿 1 件を隠しています/)).toBeInTheDocument();
     expect(screen.getAllByTestId("x-post")).toHaveLength(1);
   });
 });
