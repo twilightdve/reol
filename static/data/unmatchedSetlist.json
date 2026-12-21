@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2192,
-    "unmatchedInstances": 283,
-    "uniqueSongsPlayed": 118,
-    "uniqueUnmatched": 140
+    "matchedInstances": 2197,
+    "unmatchedInstances": 278,
+    "uniqueSongsPlayed": 121,
+    "uniqueUnmatched": 137
   },
   "unmatched": [
     {
@@ -114,28 +114,6 @@
           "date": "2026-06-27",
           "liveTitle": "Reol Oneman Live 2026 美辞学",
           "liveItemName": "福岡"
-        }
-      ]
-    },
-    {
-      "name": "ジッタードール",
-      "count": 3,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2015-11-26",
-          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-          "liveItemName": "西の宴"
-        },
-        {
-          "date": "2016-01-09",
-          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-          "liveItemName": "華の宴 in 上海"
-        },
-        {
-          "date": "2014-02-01",
-          "liveTitle": "amphead nico nico singer music live vol.03",
-          "liveItemName": null
         }
       ]
     },
@@ -1448,18 +1426,6 @@
       ]
     },
     {
-      "name": "レッド・パージ！！！",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2015-11-26",
-          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-          "liveItemName": "西の宴"
-        }
-      ]
-    },
-    {
       "name": "妄想クエスチョン",
       "count": 1,
       "type": "cover",
@@ -1475,18 +1441,6 @@
       "name": "＋♂",
       "count": 1,
       "type": "cover",
-      "samples": [
-        {
-          "date": "2015-11-26",
-          "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-          "liveItemName": "西の宴"
-        }
-      ]
-    },
-    {
-      "name": "ストリーミングハート",
-      "count": 1,
-      "type": "song",
       "samples": [
         {
           "date": "2015-11-26",

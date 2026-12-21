@@ -1171,6 +1171,18 @@
       ]
     },
     {
+      "year": "2014",
+      "topSong": "ジッタードール",
+      "count": 1,
+      "sources": [
+        {
+          "liveTitle": "amphead nico nico singer music live vol.03",
+          "liveSlug": "amphead-nico-nico-singer-music-live-vol03",
+          "date": "2014-02-01"
+        }
+      ]
+    },
+    {
       "year": "2015",
       "topSong": "ギガンティックO.T.N",
       "count": 1,
@@ -1596,6 +1608,7 @@
         "染",
         "ハルシアン",
         "ラ・タタン",
+        "ジッタードール",
         "LUVORATORRRRRY!",
         "ギガンティックO.T.N"
       ],
@@ -2073,6 +2086,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "019e8282-5765-7e14-8060-4fa40920fc8d",
+      "discographyTitle": "ジッタードール",
+      "discographySlug": "jittadoru",
+      "releaseDate": "2013-10-20",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 3,
+      "firstPlayedDate": "2014-02-01",
+      "lastPlayedDate": "2016-01-09",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
       "discographyTitle": "Reol Oneman Live 2023/24 \"UNBOX\" black",
       "discographySlug": "reol-oneman-live-unbox-black",
@@ -2142,6 +2167,30 @@
       "totalPlays": 1,
       "firstPlayedDate": "2025-08-17",
       "lastPlayedDate": "2025-08-17",
+      "coverageRate": 1
+    },
+    {
+      "discographyUuid": "019e8282-5db5-75e3-a26e-9140314d31b1",
+      "discographyTitle": "レッド・パージ！！！",
+      "discographySlug": "reddopaji",
+      "releaseDate": "2014-10-3",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 1,
+      "firstPlayedDate": "2015-11-26",
+      "lastPlayedDate": "2015-11-26",
+      "coverageRate": 1
+    },
+    {
+      "discographyUuid": "019e8282-5f08-76a1-8254-313ed0e7f9dd",
+      "discographyTitle": "ストリーミングハート",
+      "discographySlug": "sutoriminguhato",
+      "releaseDate": "2014-11-24",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 1,
+      "firstPlayedDate": "2015-11-26",
+      "lastPlayedDate": "2015-11-26",
       "coverageRate": 1
     },
     {

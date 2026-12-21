@@ -224,11 +224,14 @@
       "displayTitle": "レッド・パージ！！！",
       "normalizedTitle": "レッドパージ",
       "policy": "cover",
+      "trackId": "song_01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {
@@ -377,11 +380,14 @@
       "displayTitle": "ジッタードール",
       "normalizedTitle": "ジッタードール",
       "policy": "cover",
+      "trackId": "song_01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {
@@ -458,10 +464,13 @@
       "displayTitle": "ストリーミングハート",
       "normalizedTitle": "ストリーミングハート",
       "policy": "required",
+      "trackId": "song_01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+      "aliases": [],
       "afterglowTailSec": 8,
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {

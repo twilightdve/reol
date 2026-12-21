@@ -10,6 +10,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -218,7 +219,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "01a27aff-4025-7408-9bb5-3027f326257e",
@@ -231,6 +233,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -387,7 +390,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
@@ -400,6 +404,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -454,7 +459,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "01a1afd0-02af-7a6e-9d30-05bb7e8049f7",
@@ -467,6 +473,7 @@
     "xfdUrl": "https://youtu.be/kAuCs-6CPVY",
     "themeColorPrimary": "#D90B1C",
     "themeColorSecondary": "#45718C",
+    "spotifyAlbumId": "1yMhNW7a5PeVxpk1vAeoFD",
     "reports": [
       {
         "discographyRepoUuid": "01a23bb9-df29-7168-b3d8-1854de47a8a3",
@@ -599,7 +606,8 @@
         "produceMember": "橘亮祐",
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -612,6 +620,7 @@
     "xfdUrl": "https://youtu.be/Vds8Iz6ZEUc",
     "themeColorPrimary": "#B4B7BF",
     "themeColorSecondary": "#1C261D",
+    "spotifyAlbumId": "13a3coid2lL3Ke2C3DsjX2",
     "reports": [
       {
         "discographyRepoUuid": "019aca28-1234-7abc-8def-000000000001",
@@ -792,7 +801,8 @@
         "produceMember": "MONJOE",
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -805,6 +815,7 @@
     "xfdUrl": "https://youtu.be/vRWF4XaBKIs",
     "themeColorPrimary": "#1FA2BF",
     "themeColorSecondary": "#555555",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -1368,7 +1379,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8e6c-30d9-722e-859b-d287d57c417d",
@@ -1381,6 +1393,7 @@
     "xfdUrl": "https://youtu.be/Slk45QZsn0M",
     "themeColorPrimary": "#1A1A1A",
     "themeColorSecondary": "#E6FF00",
+    "spotifyAlbumId": "577lr83vPGQ4zupTFsfJxI",
     "reports": [
       {
         "discographyRepoUuid": "019acaaa-1234-7abc-8def-000000000001",
@@ -1471,7 +1484,8 @@
         "produceMember": "seibin (STUDIOALOH)",
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
   },
   {
     "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
@@ -1484,6 +1498,7 @@
     "xfdUrl": "https://youtu.be/251SPs4bD4Q",
     "themeColorPrimary": "#B39267",
     "themeColorSecondary": "#EAE0D7",
+    "spotifyAlbumId": "4V0DjuDLtElbKX6WTUxvgV",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-142d-7ed8-948b-8b5dc06aba7e",
@@ -3132,7 +3147,8 @@
         "produceMember": "椎乃味醂",
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "01a29493-7f77-705d-a549-317a1ea974ef",
@@ -3145,6 +3161,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "15yQuoMzlJb4vpSuBr52NR",
     "reports": [],
     "posts": [],
     "songs": [
@@ -3168,7 +3185,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
   },
   {
     "discographyUuid": "019e8282-7bc5-788e-b1dd-ae8c0d910051",
@@ -3181,6 +3199,7 @@
     "xfdUrl": "https://youtu.be/7XIKr2mcHIA",
     "themeColorPrimary": "#F207A0",
     "themeColorSecondary": "#400124",
+    "spotifyAlbumId": "1w3LKIPK4EibzrjYjL7xKJ",
     "reports": [],
     "posts": [
       {
@@ -3252,7 +3271,8 @@
         "produceMember": null,
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d813e09117e0ea2b5f3059a4"
   },
   {
     "discographyUuid": "019e8282-7c2e-7bfc-bc78-1e14d19839eb",
@@ -3265,6 +3285,7 @@
     "xfdUrl": "https://youtu.be/44z91Vi-104",
     "themeColorPrimary": "#A6036D",
     "themeColorSecondary": "#431AD9",
+    "spotifyAlbumId": "62ILMvHIWav2sfY0yFVInw",
     "reports": [],
     "posts": [
       {
@@ -3569,7 +3590,8 @@
         "produceMember": null,
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
   },
   {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
@@ -3582,6 +3604,7 @@
     "xfdUrl": "https://youtu.be/u6ZHqVPqCOs",
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a2876a-3c5a-760f-bf7b-a9371aa4d903",
@@ -3611,7 +3634,8 @@
         "produceMember": "椎乃味醂",
         "etcMember": "歌唱：Reol。原盤3曲目。Reol参加曲のみ表示順1。"
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-7b58-7b03-b9f3-e76cb487fb5d",
@@ -3624,6 +3648,7 @@
     "xfdUrl": "https://youtu.be/44z91Vi-104",
     "themeColorPrimary": "#1FA2BF",
     "themeColorSecondary": "#F2F2F2",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "019e8283-12ef-7a65-95ee-c03bd351229e",
@@ -4826,7 +4851,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-7af1-7f98-999d-09232d2ba3c3",
@@ -4839,6 +4865,7 @@
     "xfdUrl": "https://youtu.be/RiQxOkNF7mA",
     "themeColorPrimary": "#140D14",
     "themeColorSecondary": "#F1E4D3",
+    "spotifyAlbumId": "6wsq2IHKwcypuerFudAPv4",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-1289-7755-8652-827ba7116974",
@@ -4953,7 +4980,8 @@
         "produceMember": null,
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021aab2b7af03b2f6942e85a08"
   },
   {
     "discographyUuid": "019e8282-7a8e-76e3-9416-5715945dcf45",
@@ -4966,6 +4994,7 @@
     "xfdUrl": "https://youtu.be/4AtIDZxBu_w",
     "themeColorPrimary": "#A8C5CD",
     "themeColorSecondary": "#B4A085",
+    "spotifyAlbumId": "6wJzIYDATIbqR2vuiV72rR",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-1197-74e5-afaa-441894ee8c5b",
@@ -5235,7 +5264,8 @@
         "produceMember": null,
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a178703d5decc1be71f61bba"
   },
   {
     "discographyUuid": "019e8282-7a2b-7261-a873-761451702a1c",
@@ -5248,6 +5278,7 @@
     "xfdUrl": "https://youtu.be/h9r8cT25_3U",
     "themeColorPrimary": "#7AABB9",
     "themeColorSecondary": "#CFCFCF",
+    "spotifyAlbumId": "09trgNdBYNAfi6bKzqLFbP",
     "reports": [
       {
         "discographyRepoUuid": "01a2357c-78e7-7df2-92c4-9739187bed25",
@@ -5542,7 +5573,8 @@
         "produceMember": "Reol",
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
   },
   {
     "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
@@ -5555,6 +5587,7 @@
     "xfdUrl": "https://youtu.be/E1zxsx3PfuU",
     "themeColorPrimary": "#3D4762",
     "themeColorSecondary": "#5F5E64",
+    "spotifyAlbumId": "1UyxLrubhJ7WYhzcsxOVgL",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-10c4-7a21-895f-c61b418e31cd",
@@ -5639,7 +5672,8 @@
         "produceMember": null,
         "etcMember": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a7c26ed17a13b3feb701c2c"
   },
   {
     "discographyUuid": "019e8282-7956-7e4e-ab1b-48aca3abe472",
@@ -5652,6 +5686,7 @@
     "xfdUrl": "https://youtu.be/E1zxsx3PfuU",
     "themeColorPrimary": "#183044",
     "themeColorSecondary": "#D1D3DC",
+    "spotifyAlbumId": "5N8xSxpW6ufBnobt5iMMXs",
     "reports": [
       {
         "discographyRepoUuid": "01a26355-f6e3-735a-8a95-aa3f40e2cc69",
@@ -5773,7 +5808,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
   },
   {
     "discographyUuid": "019e8282-78f1-73fc-a385-038b060a52dc",
@@ -5786,6 +5822,7 @@
     "xfdUrl": null,
     "themeColorPrimary": "#772965",
     "themeColorSecondary": "#243084",
+    "spotifyAlbumId": "1HUB6fC8elvsTulDbOGcQv",
     "reports": [],
     "posts": [
       {
@@ -6239,7 +6276,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
   },
   {
     "discographyUuid": "019e8282-7884-7467-8aa1-92dd754093a9",
@@ -6252,6 +6290,7 @@
     "xfdUrl": "https://youtu.be/zIXChyxR2co",
     "themeColorPrimary": "#772965",
     "themeColorSecondary": "#243084",
+    "spotifyAlbumId": "5qPZrSLh2oecfujdUZqgmy",
     "reports": [],
     "posts": [
       {
@@ -6777,7 +6816,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
     "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
@@ -6790,6 +6830,7 @@
     "xfdUrl": "https://youtu.be/k1QPh2FHang",
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -7402,7 +7443,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-780c-7488-b7d0-eaaa2772bbe8",
@@ -7415,6 +7457,7 @@
     "xfdUrl": null,
     "themeColorPrimary": "#E13E53",
     "themeColorSecondary": "#63343A",
+    "spotifyAlbumId": "68Xdvlu4LxXq1iNbxAnwh9",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0eb9-7884-8cd2-2af3e2cc30be",
@@ -7733,7 +7776,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
   },
   {
     "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
@@ -7746,6 +7790,7 @@
     "xfdUrl": "https://youtu.be/Yz5EHpFxxU4",
     "themeColorPrimary": "#E84C19",
     "themeColorSecondary": "#81202B",
+    "spotifyAlbumId": "2XaGt4NBDuNam3h21rNsx8",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0e51-7b7c-8e6a-6e6c263158b3",
@@ -8056,7 +8101,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -8069,6 +8115,7 @@
     "xfdUrl": null,
     "themeColorPrimary": "#D32F2F",
     "themeColorSecondary": "#FFD700",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -8092,7 +8139,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "01a27bc9-ea40-7586-9b4b-c0a287d91ec1",
@@ -8105,6 +8153,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "4sP5O2OY79bnsZcWW1t4ri",
     "reports": [],
     "posts": [],
     "songs": [
@@ -8128,7 +8177,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028a090d0c65039647509a555f"
   },
   {
     "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
@@ -8141,6 +8191,7 @@
     "xfdUrl": "https://youtu.be/i6_IijehxIk",
     "themeColorPrimary": "#E65F03",
     "themeColorSecondary": "#130D0D",
+    "spotifyAlbumId": "5trIdMLWO7K8XdGHeiIYJC",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0d7c-71c4-a501-be5def601ab7",
@@ -9557,7 +9608,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
   },
   {
     "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
@@ -9570,6 +9622,7 @@
     "xfdUrl": "https://youtu.be/tgu6qr5G_g8",
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "355oemzw9IEexonVNBzKIv",
     "reports": [],
     "posts": [
       {
@@ -9702,7 +9755,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -9715,6 +9769,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "0EbYTNRzdei4MUdRmBsUKC",
     "reports": [],
     "posts": [
       {
@@ -9769,7 +9824,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
   },
   {
     "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
@@ -9782,6 +9838,7 @@
     "xfdUrl": "https://youtu.be/x1Hhyc9s0Qo",
     "themeColorPrimary": "#FF3E16",
     "themeColorSecondary": "#C10132",
+    "spotifyAlbumId": "28KddCjYEWJ7kAedn5omNf",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0d11-7eef-8b79-e85c877289a5",
@@ -10462,7 +10519,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1"
   },
   {
     "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
@@ -10475,6 +10533,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "60EiDxjoQ7L059GbEOeQEs",
     "reports": [],
     "posts": [],
     "songs": [
@@ -10498,7 +10557,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0"
   },
   {
     "discographyUuid": "019e8282-765c-7fd1-8ac4-ab571e47154c",
@@ -10511,6 +10571,7 @@
     "xfdUrl": "https://youtu.be/FpwYVKN4w2U",
     "themeColorPrimary": "#FF4315",
     "themeColorSecondary": "#141B24",
+    "spotifyAlbumId": "7MlPZv478QHj9031suX1qm",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0ca7-78bd-8754-a3a95b2633e9",
@@ -10943,7 +11004,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026ed2ece2b20cf611e328a0ca"
   },
   {
     "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
@@ -10956,6 +11018,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "0G8roX80ebGkEpbIuKWqHB",
     "reports": [],
     "posts": [
       {
@@ -10986,7 +11049,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b"
   },
   {
     "discographyUuid": "019e8282-75fe-7b0b-a80a-8f786730c963",
@@ -10999,6 +11063,7 @@
     "xfdUrl": "https://youtu.be/-6MwZGrias0",
     "themeColorPrimary": "#D4A88F",
     "themeColorSecondary": "#A47875",
+    "spotifyAlbumId": "3hHtwgwIZklErgqC9f9A5e",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0c4b-7f2b-a916-8ddb3397c026",
@@ -11251,7 +11316,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
   },
   {
     "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
@@ -11264,6 +11330,7 @@
     "xfdUrl": "https://www.youtube.com/watch?v=cjWxovQJufY",
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "2Yu0lYaUxSHBLppeJACXb2",
     "reports": [],
     "posts": [
       {
@@ -11312,7 +11379,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462"
   },
   {
     "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
@@ -11325,6 +11393,7 @@
     "xfdUrl": "https://youtu.be/oxHIBypfYPE",
     "themeColorPrimary": "#95DBA9",
     "themeColorSecondary": "#3F836C",
+    "spotifyAlbumId": "5tnXnLu78XQbUW0pzpSINJ",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0b74-76ea-ab78-cb06d71cb81a",
@@ -12029,7 +12098,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
   },
   {
     "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
@@ -12042,6 +12112,7 @@
     "xfdUrl": "https://youtu.be/8pNkuATx-oo",
     "themeColorPrimary": "#85313B",
     "themeColorSecondary": "#0F1923",
+    "spotifyAlbumId": "48sbFxmZurDZIT5p3gbeWE",
     "reports": [
       {
         "discographyRepoUuid": "01a25c76-3535-74ba-9c4b-558ef281d110",
@@ -12396,7 +12467,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
   },
   {
     "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
@@ -12409,6 +12481,7 @@
     "xfdUrl": "https://youtu.be/q8nkBWnS_u8",
     "themeColorPrimary": "#0A79DF",
     "themeColorSecondary": "#41CAFE",
+    "spotifyAlbumId": "09ZfLnBpF3nmeLqFr8avZg",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0a7e-7814-872b-3fae01104282",
@@ -12673,7 +12746,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
   },
   {
     "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
@@ -12686,6 +12760,7 @@
     "xfdUrl": "https://youtu.be/sDhU6nWWja8",
     "themeColorPrimary": "#3529D1",
     "themeColorSecondary": "#C340E4",
+    "spotifyAlbumId": "54Jl0Cvkj6wS8oJnLyCsVB",
     "reports": [
       {
         "discographyRepoUuid": "019b3a7f-9c2d-7a11-8c6e-0b4e7f2d19a3",
@@ -13238,7 +13313,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -13251,6 +13327,7 @@
     "xfdUrl": "https://youtu.be/Ht83Jepq6as",
     "themeColorPrimary": "#FD08AE",
     "themeColorSecondary": "#FF061F",
+    "spotifyAlbumId": "0z33f6cNlOZvj8lGYIP3j4",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-09b8-71c4-90a3-cdcb372f66cd",
@@ -13929,7 +14006,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
   },
   {
     "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
@@ -13942,6 +14020,7 @@
     "xfdUrl": "https://youtu.be/xIM3Kh6_q2A",
     "themeColorPrimary": "#287563",
     "themeColorSecondary": "#5E989C",
+    "spotifyAlbumId": "0KZtUfpRFEJdvo7eqFWOAw",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-05d0-71d2-a513-662f99d6c2fd",
@@ -14926,7 +15005,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a"
   },
   {
     "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
@@ -14939,6 +15019,7 @@
     "xfdUrl": "https://youtu.be/O4oixjzvrZk",
     "themeColorPrimary": "#E67E47",
     "themeColorSecondary": "#AC9866",
+    "spotifyAlbumId": "6qwTgkxEPSnNOcG4s6jfmh",
     "reports": [
       {
         "discographyRepoUuid": "019b3a88-2020-7b22-8d7f-1c5f8a3e20b5",
@@ -15179,7 +15260,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
   },
   {
     "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
@@ -15192,6 +15274,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -15215,7 +15298,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
@@ -15228,6 +15312,7 @@
     "xfdUrl": "https://youtu.be/JLxtALi71Cg",
     "themeColorPrimary": "#091C60",
     "themeColorSecondary": "#00030C",
+    "spotifyAlbumId": "25ZFLXptcHNT4GLULQMjcW",
     "reports": [
       {
         "discographyRepoUuid": "019b3a88-3030-7c33-8e80-2d6f9b4f31c6",
@@ -15558,7 +15643,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031"
   },
   {
     "discographyUuid": "019e8282-6ed0-727e-b63a-55eb8d543635",
@@ -15571,6 +15657,7 @@
     "xfdUrl": "https://youtu.be/gYDdc43aJ7o",
     "themeColorPrimary": "#5D80A6",
     "themeColorSecondary": "#C3D3D3",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a23805-b112-74fe-8ef7-ab4bbf935821",
@@ -15695,7 +15782,8 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">M5.ハーメルン at 渋谷公会堂<a href=\"https://t.co/VsYAr949Ap\">https://t.co/VsYAr949Ap</a><br>M6.un, deux, trois<a href=\"https://t.co/wd6FOpA6S8\">https://t.co/wd6FOpA6S8</a><br>M10.GRIMOIRE<a href=\"https://t.co/VEwhOszAo9\">https://t.co/VEwhOszAo9</a><br>M11.1LDK at YouTubeSpace<a href=\"https://t.co/ocSKHpr1Wj\">https://t.co/ocSKHpr1Wj</a><br><br>&quot;金字塔&quot;を提げてのツアー「ハーメルンの大号令」のライヴBD/DVDも📀✨<a href=\"https://t.co/9aBL3ajboq\">https://t.co/9aBL3ajboq</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1484824554724028420?ref_src=twsrc%5Etfw\">January 22, 2022</a></blockquote>\n\n"
       }
     ],
-    "songs": []
+    "songs": [],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-6cae-7c1e-b86a-3ce6f91ae023",
@@ -15708,6 +15796,7 @@
     "xfdUrl": "https://youtu.be/LPHo_7kPv9Q",
     "themeColorPrimary": "#0B1014",
     "themeColorSecondary": "#E45034",
+    "spotifyAlbumId": "4eInzp36x0Vjaif6ic8rDf",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-0445-7288-a7a7-a32617000d65",
@@ -15840,7 +15929,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
   },
   {
     "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
@@ -15853,6 +15943,7 @@
     "xfdUrl": "https://youtu.be/xmveCjFDS7k",
     "themeColorPrimary": "#414141",
     "themeColorSecondary": "#E4E2ED",
+    "spotifyAlbumId": "6CTOnVKQhpsL1NeJQ3XyXF",
     "reports": [
       {
         "discographyRepoUuid": "01a23019-94be-707d-b575-7f9562832fa7",
@@ -16333,7 +16424,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
   },
   {
     "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
@@ -16346,6 +16438,7 @@
     "xfdUrl": "https://youtu.be/uY5xJZEOLAc",
     "themeColorPrimary": "#57585D",
     "themeColorSecondary": "#D4B193",
+    "spotifyAlbumId": "28fQHblx9Ff7PCe7TebXjL",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-02ec-7b3e-8253-3c5e5e8f093c",
@@ -17161,7 +17254,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7"
   },
   {
     "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
@@ -17174,6 +17268,7 @@
     "xfdUrl": "https://youtu.be/xz_7u96uai0",
     "themeColorPrimary": "#FAD934",
     "themeColorSecondary": "#5D7B33",
+    "spotifyAlbumId": "6Mgm3oGkBkex2tujLkpFmh",
     "reports": [
       {
         "discographyRepoUuid": "01a2309a-55e8-7a3c-9ac5-1303bc71f6a7",
@@ -17288,7 +17383,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b20063d3a6d09bde8c383358"
   },
   {
     "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
@@ -17301,6 +17397,7 @@
     "xfdUrl": "https://youtu.be/EWj1F_gLB1Y",
     "themeColorPrimary": "#FF1923",
     "themeColorSecondary": "#EAEEF1",
+    "spotifyAlbumId": "4NVlByov0lwG6wQBsa50o1",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-022a-7f54-9079-bd34b54fe1f9",
@@ -17463,7 +17560,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
   },
   {
     "discographyUuid": "019e8282-6a4d-7a37-ab02-a4b40f372a33",
@@ -17476,6 +17574,7 @@
     "xfdUrl": "https://youtu.be/TMw0zYdcK9I",
     "themeColorPrimary": "#881B1E",
     "themeColorSecondary": "#D11F1B",
+    "spotifyAlbumId": "56wJa8429dW2miEyvDb04e",
     "reports": [],
     "posts": [
       {
@@ -17856,7 +17955,8 @@
           "timeSignature": 3
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -17869,6 +17969,7 @@
     "xfdUrl": "https://youtu.be/GOWVeAvVawQ",
     "themeColorPrimary": "#BAA7DF",
     "themeColorSecondary": "#7CC4AE",
+    "spotifyAlbumId": "1zdv9HcQf2uzswW5YFcNCh",
     "reports": [
       {
         "discographyRepoUuid": "019e8283-013b-7fe8-8e45-489cf013209a",
@@ -18268,7 +18369,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524"
   },
   {
     "discographyUuid": "01a29493-7f78-7a32-b8bf-8d499b65c493",
@@ -18281,6 +18383,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "3umAkS61icGlWySvjJbg1j",
     "reports": [],
     "posts": [],
     "songs": [
@@ -18304,7 +18407,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
   },
   {
     "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
@@ -18317,6 +18421,7 @@
     "xfdUrl": "https://youtu.be/TMw0zYdcK9I",
     "themeColorPrimary": "#881B1E",
     "themeColorSecondary": "#D11F1B",
+    "spotifyAlbumId": "56wJa8429dW2miEyvDb04e",
     "reports": [
       {
         "discographyRepoUuid": "019e8282-ff0a-7e1b-8ce1-05fee4d8dd53",
@@ -19050,7 +19155,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -19063,6 +19169,7 @@
     "xfdUrl": "https://youtu.be/PW6QxMCqpc0",
     "themeColorPrimary": "#013186",
     "themeColorSecondary": "#0189F5",
+    "spotifyAlbumId": "2e7OZtFxnz08v2tnM4Fd0q",
     "reports": [
       {
         "discographyRepoUuid": "01a2313e-3fee-71e8-9b4a-b932f81d9e2c",
@@ -19183,7 +19290,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b228a3ff5cde7fd4c65018d"
   },
   {
     "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
@@ -19196,6 +19304,7 @@
     "xfdUrl": "https://youtu.be/94Dt0qVPAAM",
     "themeColorPrimary": "#FC3049",
     "themeColorSecondary": "#521421",
+    "spotifyAlbumId": "67swRpkgypHRX6WY39grp4",
     "reports": [
       {
         "discographyRepoUuid": "01a228c8-718d-76d9-86cd-42c195908e25",
@@ -19400,7 +19509,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
   },
   {
     "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
@@ -19413,6 +19523,7 @@
     "xfdUrl": "https://youtu.be/18AQGiLKVs4",
     "themeColorPrimary": "#060B28",
     "themeColorSecondary": "#E6F3FC",
+    "spotifyAlbumId": "1LTktMZYZun8v2115EGO8s",
     "reports": [
       {
         "discographyRepoUuid": "019e8282-fc7a-7fc7-999c-aac74e1cab29",
@@ -19849,7 +19960,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -19862,12 +19974,19 @@
     "xfdUrl": "https://youtu.be/qSyHAAvbBYs",
     "themeColorPrimary": "#313B5E",
     "themeColorSecondary": "#AFC6E8",
+    "spotifyAlbumId": "3l5PQxrmiNq5gdPjjU37w4",
     "reports": [
       {
         "discographyRepoUuid": "01a2313e-3fee-70f9-9193-c7af374db523",
         "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
         "discographyReportName": "平面鏡｜冷めた感覚と寒色系サウンドの制作意図",
         "discographyReportUrl": "https://realsound.jp/2018/04/post-180394.html"
+      },
+      {
+        "discographyRepoUuid": "01a29726-6b70-71f9-bcf4-df1466392fa5",
+        "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
+        "discographyReportName": "平面鏡｜ガラスを割る音と「東京と自分の対比」を語るインタビュー",
+        "discographyReportUrl": "https://www.diskgarage.com/digaonline/interview/83185"
       }
     ],
     "posts": [
@@ -19976,7 +20095,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bbeef1892f5f0828f7818776"
   },
   {
     "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
@@ -19989,6 +20109,7 @@
     "xfdUrl": "https://youtu.be/lyQO13ameAs",
     "themeColorPrimary": "#4DACEC",
     "themeColorSecondary": "#0C2E5C",
+    "spotifyAlbumId": "1G7u7llrqq988dLueDPV7J",
     "reports": [],
     "posts": [
       {
@@ -20197,7 +20318,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
   },
   {
     "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
@@ -20210,6 +20332,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "2VTNhO9Lo7d3ynLK2I2pf9",
     "reports": [],
     "posts": [],
     "songs": [
@@ -20233,7 +20356,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
   },
   {
     "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
@@ -20246,6 +20370,7 @@
     "xfdUrl": "https://youtu.be/Qmcda2wh-GA",
     "themeColorPrimary": "#26272C",
     "themeColorSecondary": "#E7E6E2",
+    "spotifyAlbumId": "5MruJPW5X4cal6bpN7llrF",
     "reports": [
       {
         "discographyRepoUuid": "019e8282-fac0-774a-b15b-f7979a9ae7ac",
@@ -20270,6 +20395,12 @@
         "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
         "discographyReportName": "シンガーの〈れをる〉がクリエイター陣と結成したREOLの初作は、EDM以降のポップネス体現した甘くてエッジーな刺激たっぷりのサウンド",
         "discographyReportUrl": "https://mikiki.tokyo.jp/articles/-/12623"
+      },
+      {
+        "discographyRepoUuid": "01a2975e-0646-7b88-9fbc-30734486ece4",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyReportName": "REOL「Σ」インタビュー",
+        "discographyReportUrl": "https://natalie.mu/music/pp/reol02"
       }
     ],
     "posts": [
@@ -21122,7 +21253,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
   },
   {
     "discographyUuid": "019e8282-6394-7946-8d73-5f4c8bba1514",
@@ -21135,6 +21267,7 @@
     "xfdUrl": "https://youtu.be/LSxMaomjUPw",
     "themeColorPrimary": "#828282",
     "themeColorSecondary": "#343434",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -21158,7 +21291,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "01a29501-d564-7b7c-8934-516628d3c2f4",
@@ -21171,6 +21305,7 @@
     "xfdUrl": null,
     "themeColorPrimary": null,
     "themeColorSecondary": null,
+    "spotifyAlbumId": "0dh5iRFSDwM6v2GJlrbZc6",
     "reports": [],
     "posts": [],
     "songs": [
@@ -21194,7 +21329,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
   },
   {
     "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
@@ -21207,6 +21343,7 @@
     "xfdUrl": "https://youtu.be/qQxnStmGcTM",
     "themeColorPrimary": "#B3B0CD",
     "themeColorSecondary": "#00057D",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -21230,7 +21367,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-62ce-7222-938c-6c92067888ef",
@@ -21243,6 +21381,7 @@
     "xfdUrl": "https://youtu.be/UZxgZA9D_a4",
     "themeColorPrimary": "#828282",
     "themeColorSecondary": "#343434",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -21273,7 +21412,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-6258-797b-8318-7bb837a702f6",
@@ -21286,6 +21426,7 @@
     "xfdUrl": "https://youtu.be/36SxEHQeDi8",
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -21309,7 +21450,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-61e7-7d80-a8ba-89ba3bfbdd15",
@@ -21322,6 +21464,7 @@
     "xfdUrl": "https://youtu.be/-vZeGRBeE3U",
     "themeColorPrimary": "#110602",
     "themeColorSecondary": "#53140D",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -21345,7 +21488,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
@@ -21358,6 +21502,7 @@
     "xfdUrl": "https://youtu.be/AwfhX1REZ50",
     "themeColorPrimary": "#6FA1CE",
     "themeColorSecondary": "#B78A61",
+    "spotifyAlbumId": "1dFNEpa096XsgJ2r6pPdyJ",
     "reports": [
       {
         "discographyRepoUuid": "01a23215-734f-7914-854c-cd88a15518e0",
@@ -21370,6 +21515,12 @@
         "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
         "discographyReportName": "Make Believe Mailer #121: Reol 2015 Interview",
         "discographyReportUrl": "https://mbmelodies.substack.com/p/make-believe-mailer-121-reol-2015"
+      },
+      {
+        "discographyRepoUuid": "01a2975e-0648-709c-ba6c-8f3862336305",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyReportName": "れをる「極彩色」インタビュー",
+        "discographyReportUrl": "https://natalie.mu/music/pp/reol"
       }
     ],
     "posts": [
@@ -22003,7 +22154,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e284a106820b99e32349bbd"
   },
   {
     "discographyUuid": "019e8282-617d-74b3-99e1-7fd7a7034d8a",
@@ -22016,6 +22168,7 @@
     "xfdUrl": "https://youtu.be/kMlWIFca6B4",
     "themeColorPrimary": "#F37358",
     "themeColorSecondary": "#F8EACF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -22052,7 +22205,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-611c-7892-b3c0-d8335a952feb",
@@ -22065,6 +22219,7 @@
     "xfdUrl": "https://youtu.be/5vebKoO__8A",
     "themeColorPrimary": "#6FA1CE",
     "themeColorSecondary": "#B78A61",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a2325c-3ef8-7591-bee8-43990f6264b7",
@@ -22114,7 +22269,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-60b4-73ad-a4da-3fcff7160057",
@@ -22127,6 +22283,7 @@
     "xfdUrl": "https://youtu.be/7XhUAO8JUQk",
     "themeColorPrimary": "#FC1A70",
     "themeColorSecondary": "#50BCC9",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -22150,7 +22307,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
@@ -22163,6 +22321,7 @@
     "xfdUrl": "https://youtu.be/WwX5E63wGF4",
     "themeColorPrimary": "#0E0D15",
     "themeColorSecondary": "#B7B18F",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a2325c-3ef9-7d50-b5f6-47ef1f1b6ed6",
@@ -22199,7 +22358,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
@@ -22212,6 +22372,7 @@
     "xfdUrl": "https://youtu.be/lYo4jUqGqAQ",
     "themeColorPrimary": "#D0A926",
     "themeColorSecondary": "#3C2E14",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -22242,7 +22403,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5f73-71a2-ac43-d7ce6ed069bb",
@@ -22255,6 +22417,7 @@
     "xfdUrl": "https://youtu.be/B776HM2cZWM",
     "themeColorPrimary": "#41C2DF",
     "themeColorSecondary": "#051548",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a242c7-02d7-7241-ab9b-38698f134a74",
@@ -22285,7 +22448,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5f08-76a1-8254-313ed0e7f9dd",
@@ -22298,6 +22462,7 @@
     "xfdUrl": "https://youtu.be/DtSSkyyCdiE",
     "themeColorPrimary": "#4DC1B6",
     "themeColorSecondary": "#FF1C37",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -22321,7 +22486,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5e97-7083-bb18-4675f721d5e9",
@@ -22334,9 +22500,11 @@
     "xfdUrl": null,
     "themeColorPrimary": "#F6AC6F",
     "themeColorSecondary": "#7A98E1",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
-    "songs": []
+    "songs": [],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5e20-730a-bb7e-b8f9134590c6",
@@ -22349,6 +22517,7 @@
     "xfdUrl": "https://youtu.be/LfephiFN76E",
     "themeColorPrimary": "#070E79",
     "themeColorSecondary": "#7ACFEE",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a232a8-2e28-7d2b-bf8b-38aba1cf6562",
@@ -22410,7 +22579,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5db5-75e3-a26e-9140314d31b1",
@@ -22423,6 +22593,7 @@
     "xfdUrl": "https://youtu.be/ckXMvrFlmKY",
     "themeColorPrimary": "#D82413",
     "themeColorSecondary": "#020001",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -22446,7 +22617,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5d4f-7579-aee4-0eae3f8c50fa",
@@ -22459,6 +22631,7 @@
     "xfdUrl": "https://youtu.be/UC_qla6FQwM",
     "themeColorPrimary": "#2145CD",
     "themeColorSecondary": "#01E2FE",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -22507,7 +22680,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5ce4-7cc5-a2f4-9ed0add1172c",
@@ -22520,6 +22694,7 @@
     "xfdUrl": "https://youtu.be/ScKuza3I1_Q",
     "themeColorPrimary": "#F8B5A4",
     "themeColorSecondary": "#FDF8F2",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -22543,7 +22718,25 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
+  },
+  {
+    "discographyUuid": "01a2980f-39cb-7c56-bddb-bcf39d07f80b",
+    "slug": "no-title-5",
+    "title": "No title+",
+    "releaseDate": "2014-08-17",
+    "name": "あにょすぺにょすゃゃ",
+    "format": "fullAL",
+    "siteUrl": "https://www.toysfactory.co.jp/artist/reol/official/discography/notitle/",
+    "xfdUrl": "https://youtu.be/-RGctbcrfk8",
+    "themeColorPrimary": "#772965",
+    "themeColorSecondary": "#243084",
+    "spotifyAlbumId": "1HUB6fC8elvsTulDbOGcQv",
+    "reports": [],
+    "posts": [],
+    "songs": [],
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
   },
   {
     "discographyUuid": "019e8282-63f7-788b-9423-89cba3226638",
@@ -22556,6 +22749,7 @@
     "xfdUrl": "https://youtu.be/-RGctbcrfk8",
     "themeColorPrimary": "#772965",
     "themeColorSecondary": "#243084",
+    "spotifyAlbumId": "5qPZrSLh2oecfujdUZqgmy",
     "reports": [],
     "posts": [
       {
@@ -23057,7 +23251,8 @@
           "timeSignature": 4
         }
       }
-    ]
+    ],
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
     "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",
@@ -23070,6 +23265,7 @@
     "xfdUrl": "https://youtu.be/9eyyhtOrKPI",
     "themeColorPrimary": "#58AE89",
     "themeColorSecondary": "#D6C126",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23093,7 +23289,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5bf1-7a45-a9ac-a1cb3806efea",
@@ -23106,6 +23303,7 @@
     "xfdUrl": "https://youtu.be/OqeRY0uYc18",
     "themeColorPrimary": "#2F2F9D",
     "themeColorSecondary": "#141534",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23129,7 +23327,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5b71-78de-b774-a2a447e8005b",
@@ -23142,6 +23341,7 @@
     "xfdUrl": "https://youtu.be/nCMFMvSmp_I",
     "themeColorPrimary": "#434D56",
     "themeColorSecondary": "#05051F",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23165,7 +23365,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5b0a-7c12-981a-a8ca050b16af",
@@ -23178,6 +23379,7 @@
     "xfdUrl": "https://youtu.be/6HGLeUqoUf8",
     "themeColorPrimary": "#76B5FC",
     "themeColorSecondary": "#FAB0FB",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23201,7 +23403,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
@@ -23214,6 +23417,7 @@
     "xfdUrl": "https://youtu.be/p-o_bMkzOW0",
     "themeColorPrimary": "#A8F4FC",
     "themeColorSecondary": "#D557D7",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a232e0-2f60-7abc-8def-0123456789ab",
@@ -23251,7 +23455,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-59d6-71c0-978b-8e9abfc37fd7",
@@ -23264,6 +23469,7 @@
     "xfdUrl": "https://youtu.be/sg6FzveEYr8",
     "themeColorPrimary": "#9F0102",
     "themeColorSecondary": "#BC6400",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23287,7 +23493,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5972-78a6-9b99-5810e20222a0",
@@ -23300,6 +23507,7 @@
     "xfdUrl": "https://youtu.be/N96FtqmeFNk",
     "themeColorPrimary": "#040814",
     "themeColorSecondary": "#40635D",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23323,7 +23531,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-58ff-71af-af88-58fdb068319f",
@@ -23336,6 +23545,7 @@
     "xfdUrl": "https://youtu.be/K3G00S1vaw8",
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23359,7 +23569,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-589b-7b69-984f-d177b51b9f89",
@@ -23372,6 +23583,7 @@
     "xfdUrl": "https://youtu.be/6177L73_DNY",
     "themeColorPrimary": "#FEFB54",
     "themeColorSecondary": "#171717",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -23408,7 +23620,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
@@ -23421,6 +23634,7 @@
     "xfdUrl": "https://youtu.be/JES55S-l5RM",
     "themeColorPrimary": "#FA10ED",
     "themeColorSecondary": "#80014E",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -23481,7 +23695,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-57cc-767b-bc7b-77624c29dd60",
@@ -23494,6 +23709,7 @@
     "xfdUrl": null,
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23517,7 +23733,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5765-7e14-8060-4fa40920fc8d",
@@ -23530,6 +23747,7 @@
     "xfdUrl": "https://youtu.be/o5go3Es8gA8",
     "themeColorPrimary": "#04051A",
     "themeColorSecondary": "#BFC275",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23553,7 +23771,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-56fb-75d0-9902-91863c41c00f",
@@ -23566,6 +23785,7 @@
     "xfdUrl": "https://youtu.be/14ZCG4cmeyo",
     "themeColorPrimary": "#081005",
     "themeColorSecondary": "#A2130B",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23589,7 +23809,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-568c-723f-879c-97580771de88",
@@ -23602,6 +23823,7 @@
     "xfdUrl": "https://youtu.be/PDLyBGZZH7g",
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23625,7 +23847,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5618-773f-8eae-afec57077859",
@@ -23638,6 +23861,7 @@
     "xfdUrl": "https://youtu.be/vWqml00cjvw",
     "themeColorPrimary": "#50B0ED",
     "themeColorSecondary": "#F54A65",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23661,7 +23885,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-55a3-71de-bfb5-9ab29f2e9c98",
@@ -23674,6 +23899,7 @@
     "xfdUrl": "https://youtu.be/z2xd9_MZtvQ",
     "themeColorPrimary": "#A02E6A",
     "themeColorSecondary": "#BCD6E7",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23697,7 +23923,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5538-7455-99a4-67b7eb4b2e91",
@@ -23710,6 +23937,7 @@
     "xfdUrl": "https://youtu.be/GfsYZ_FRJLA",
     "themeColorPrimary": "#FE28AC",
     "themeColorSecondary": "#F2FFAF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23733,7 +23961,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-54cf-7086-b0a8-892745322e32",
@@ -23746,6 +23975,7 @@
     "xfdUrl": "https://youtu.be/ZOaerF49taY",
     "themeColorPrimary": "#C3C3BB",
     "themeColorSecondary": "#B8AD8D",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23769,7 +23999,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5464-7967-b037-a4caf37b091f",
@@ -23782,6 +24013,7 @@
     "xfdUrl": "https://youtu.be/Txohsn6bHns",
     "themeColorPrimary": "#F115CF",
     "themeColorSecondary": "#F3E314",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23805,7 +24037,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
@@ -23818,6 +24051,7 @@
     "xfdUrl": "https://youtu.be/T2vH1LVu_7M",
     "themeColorPrimary": "#C1C0BB",
     "themeColorSecondary": "#AF3169",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [
       {
@@ -23848,7 +24082,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-538b-71be-9563-1d976f6802f8",
@@ -23861,6 +24096,7 @@
     "xfdUrl": "https://youtu.be/DtqEHCa8Wio",
     "themeColorPrimary": "#714590",
     "themeColorSecondary": "#C34187",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23884,7 +24120,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-530c-7d3d-b8ff-0d720a8d1060",
@@ -23897,6 +24134,7 @@
     "xfdUrl": "https://youtu.be/FEmz8b2w24M",
     "themeColorPrimary": "#616161",
     "themeColorSecondary": "#E0E0E0",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -23920,7 +24158,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-529b-7f9f-a917-de14024488de",
@@ -23933,6 +24172,7 @@
     "xfdUrl": "https://youtu.be/2auo4lkBvZ4",
     "themeColorPrimary": "#FFF915",
     "themeColorSecondary": "#FB545D",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a23351-6b90-73d4-a4c6-52dc47c76372",
@@ -23969,7 +24209,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5227-7dc3-98ec-63e5b24248f6",
@@ -23982,6 +24223,7 @@
     "xfdUrl": "https://youtu.be/aENRHKKWQwc",
     "themeColorPrimary": "#C0855B",
     "themeColorSecondary": "#FFFFCC",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24005,7 +24247,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5186-7436-8961-8e7421d5f395",
@@ -24018,6 +24261,7 @@
     "xfdUrl": "https://youtu.be/P_-LAnuu9z0",
     "themeColorPrimary": "#FB9B36",
     "themeColorSecondary": "#FFF79E",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24041,7 +24285,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5121-7399-89c4-7685e886356e",
@@ -24054,6 +24299,7 @@
     "xfdUrl": "https://youtu.be/5gjJ7Y9xGhk",
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24077,7 +24323,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-50c5-7c8d-833f-5178bf369247",
@@ -24090,6 +24337,7 @@
     "xfdUrl": "https://youtu.be/FH6gvjOS8eY",
     "themeColorPrimary": "#DADB8F",
     "themeColorSecondary": "#DA4A38",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24113,7 +24361,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-5047-745c-ae6e-ecc41070176f",
@@ -24126,6 +24375,7 @@
     "xfdUrl": "https://youtu.be/xuX-9JuqQnQ",
     "themeColorPrimary": "#6698BD",
     "themeColorSecondary": "#F2F6F9",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24149,7 +24399,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-4fe2-777e-a9ac-233d9faf8ae4",
@@ -24162,6 +24413,7 @@
     "xfdUrl": "https://youtu.be/4pXwG5koLsc",
     "themeColorPrimary": "#00DBBD",
     "themeColorSecondary": "#FCE643",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24185,7 +24437,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-4f78-753c-894f-468ce44df2e4",
@@ -24198,6 +24451,7 @@
     "xfdUrl": "https://youtu.be/40sYUYQiwpA",
     "themeColorPrimary": "#000000",
     "themeColorSecondary": "#FFFFFF",
+    "spotifyAlbumId": null,
     "reports": [
       {
         "discographyRepoUuid": "01a2338c-55d2-72a1-92c5-bdf3a45f379e",
@@ -24228,7 +24482,8 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-4f05-7399-b045-4433c4b452e3",
@@ -24241,6 +24496,7 @@
     "xfdUrl": "https://youtu.be/IkyPpjhWJaQ",
     "themeColorPrimary": "#CEE980",
     "themeColorSecondary": "#0C602C",
+    "spotifyAlbumId": null,
     "reports": [],
     "posts": [],
     "songs": [
@@ -24264,6 +24520,7 @@
         "etcMember": null,
         "feature": null
       }
-    ]
+    ],
+    "spotifyArtworkUrl": null
   }
 ]

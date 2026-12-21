@@ -19212,7 +19212,7 @@
             "type": "segment",
             "youtubeVideoId": null,
             "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe100",
-            "matchSource": "exact"
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a2403a-9c69-789a-812a-5f87958e762b",
@@ -37649,7 +37649,7 @@
             "type": "song",
             "youtubeVideoId": null,
             "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
-            "matchSource": "exact"
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-f1fd-755f-87ce-e4e9c98cb8a0",
@@ -39659,7 +39659,7 @@
             "type": "song",
             "youtubeVideoId": null,
             "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
-            "matchSource": "exact"
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-a697-7a66-b94d-7f7f94f5cd31",
@@ -39847,7 +39847,7 @@
             "type": "song",
             "youtubeVideoId": null,
             "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
-            "matchSource": "exact"
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-b3d2-740d-a8ce-4e393ad1e746",
@@ -43398,8 +43398,8 @@
             "liveItemSongName": "レッド・パージ！！！",
             "type": "cover",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-3f24-7741-ae5e-eb0ab620afea",
@@ -43479,8 +43479,8 @@
             "liveItemSongName": "ジッタードール",
             "type": "cover",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-4448-74db-ae6f-4a0d0b593bad",
@@ -43524,8 +43524,8 @@
             "liveItemSongName": "ストリーミングハート",
             "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-453f-7005-812e-6527a379166c",
@@ -43648,8 +43648,8 @@
             "liveItemSongName": "ジッタードール",
             "type": "cover",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "019e82a6-4788-7713-81d7-1f2f7c8a50b9",
@@ -44643,8 +44643,8 @@
             "liveItemSongName": "ジッタードール",
             "type": "cover",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+            "matchSource": "sheet"
           },
           {
             "liveItemSongUuid": "01a2403a-9c23-75e4-8f46-5e4c1ee56be6",

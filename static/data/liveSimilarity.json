@@ -4721,24 +4721,6 @@
       ]
     },
     {
-      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
-      "liveSlug": "highfidelity",
-      "title": "れをる単独公演「極彩色HighFidelity」",
-      "date": "2015-10-23〜2016-01-09",
-      "sharedCount": 8,
-      "score": 0.235,
-      "sharedSongUuids": [
-        "019e8282-8933-7d04-8788-b26cdc9183a6",
-        "019e8282-908f-7915-a305-74f7c9d6efcc",
-        "019e8282-8f59-75cf-9359-ad35a0cb40ad",
-        "019e8282-8a79-7924-be2a-2ae51e764636",
-        "019e8282-8d77-7522-a885-d14a4873ca1f",
-        "019e8282-9020-7457-9b15-125dc38bee15",
-        "019e8282-8ba5-7d40-902b-e994975bf05a",
-        "019e8282-86cf-7048-844d-9d300e4cf6e6"
-      ]
-    },
-    {
       "liveUuid": "019e8284-82bf-7279-90da-bbe763c75e71",
       "liveSlug": "reol-secret-live-legit",
       "title": "Reol Secret Live  \"極秘LEGIT\"",
@@ -4755,6 +4737,24 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-98ec-78d4-a7e5-1429844e87a6",
         "019e8282-89a5-74fb-af3d-eba9f9d552a6"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
+      "liveSlug": "highfidelity",
+      "title": "れをる単独公演「極彩色HighFidelity」",
+      "date": "2015-10-23〜2016-01-09",
+      "sharedCount": 8,
+      "score": 0.216,
+      "sharedSongUuids": [
+        "019e8282-8933-7d04-8788-b26cdc9183a6",
+        "019e8282-908f-7915-a305-74f7c9d6efcc",
+        "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+        "019e8282-8a79-7924-be2a-2ae51e764636",
+        "019e8282-8d77-7522-a885-d14a4873ca1f",
+        "019e8282-9020-7457-9b15-125dc38bee15",
+        "019e8282-8ba5-7d40-902b-e994975bf05a",
+        "019e8282-86cf-7048-844d-9d300e4cf6e6"
       ]
     },
     {
@@ -5952,7 +5952,7 @@
       "title": "Reol Oneman LIVE「刮目相待」",
       "date": "2018-06-01〜2018-06-08",
       "sharedCount": 8,
-      "score": 0.235,
+      "score": 0.216,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-908f-7915-a305-74f7c9d6efcc",
@@ -5970,7 +5970,7 @@
       "title": "REOL LAST LIVE「終楽章」",
       "date": "2017-10-20〜2017-10-22",
       "sharedCount": 7,
-      "score": 0.189,
+      "score": 0.175,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -5987,7 +5987,7 @@
       "title": "Reol Secret Live  \"極秘LEGIT\"",
       "date": "2024-04-06〜2024-04-17",
       "sharedCount": 6,
-      "score": 0.14,
+      "score": 0.13,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-88dd-71bc-a94d-9cdd721917e3",
@@ -6003,7 +6003,7 @@
       "title": "Reol Oneman Live 2023「新式浪漫 Neo Nostalgia」",
       "date": "2023-01-26〜2023-03-05",
       "sharedCount": 5,
-      "score": 0.122,
+      "score": 0.114,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-88dd-71bc-a94d-9cdd721917e3",
@@ -6018,7 +6018,7 @@
       "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
       "date": "2023-11-18〜2024-03-20",
       "sharedCount": 8,
-      "score": 0.118,
+      "score": 0.113,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -6135,23 +6135,23 @@
       ]
     },
     {
-      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
-      "liveSlug": "highfidelity",
-      "title": "れをる単独公演「極彩色HighFidelity」",
-      "date": "2015-10-23〜2016-01-09",
-      "sharedCount": 1,
-      "score": 0.048,
-      "sharedSongUuids": [
-        "019e8282-e50d-7766-92e8-5edfa82f644f"
-      ]
-    },
-    {
       "liveUuid": "019e8284-7136-7d18-868c-c3b750f137e1",
       "liveSlug": "reol-last-live",
       "title": "REOL LAST LIVE「終楽章」",
       "date": "2017-10-20〜2017-10-22",
       "sharedCount": 1,
       "score": 0.043,
+      "sharedSongUuids": [
+        "019e8282-e50d-7766-92e8-5edfa82f644f"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
+      "liveSlug": "highfidelity",
+      "title": "れをる単独公演「極彩色HighFidelity」",
+      "date": "2015-10-23〜2016-01-09",
+      "sharedCount": 1,
+      "score": 0.042,
       "sharedSongUuids": [
         "019e8282-e50d-7766-92e8-5edfa82f644f"
       ]
@@ -6192,23 +6192,23 @@
       ]
     },
     {
-      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
-      "liveSlug": "highfidelity",
-      "title": "れをる単独公演「極彩色HighFidelity」",
-      "date": "2015-10-23〜2016-01-09",
-      "sharedCount": 1,
-      "score": 0.048,
-      "sharedSongUuids": [
-        "019e8282-e50d-7766-92e8-5edfa82f644f"
-      ]
-    },
-    {
       "liveUuid": "019e8284-7136-7d18-868c-c3b750f137e1",
       "liveSlug": "reol-last-live",
       "title": "REOL LAST LIVE「終楽章」",
       "date": "2017-10-20〜2017-10-22",
       "sharedCount": 1,
       "score": 0.043,
+      "sharedSongUuids": [
+        "019e8282-e50d-7766-92e8-5edfa82f644f"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
+      "liveSlug": "highfidelity",
+      "title": "れをる単独公演「極彩色HighFidelity」",
+      "date": "2015-10-23〜2016-01-09",
+      "sharedCount": 1,
+      "score": 0.042,
       "sharedSongUuids": [
         "019e8282-e50d-7766-92e8-5edfa82f644f"
       ]
@@ -6221,7 +6221,7 @@
       "title": "れをる単独公演「極彩色HighFidelity」",
       "date": "2015-10-23〜2016-01-09",
       "sharedCount": 1,
-      "score": 0.048,
+      "score": 0.042,
       "sharedSongUuids": [
         "019f2411-b39b-7e06-83c9-ea363755f78f"
       ]
@@ -6235,6 +6235,19 @@
       "score": 0.038,
       "sharedSongUuids": [
         "019f2411-b39b-7e06-83c9-ea363755f78f"
+      ]
+    }
+  ],
+  "019e8284-6d3e-7f46-89f0-1461daae9eeb": [
+    {
+      "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
+      "liveSlug": "highfidelity",
+      "title": "れをる単独公演「極彩色HighFidelity」",
+      "date": "2015-10-23〜2016-01-09",
+      "sharedCount": 1,
+      "score": 0.042,
+      "sharedSongUuids": [
+        "01a27d9a-3a7e-78c8-b703-d3bacc43aa06"
       ]
     }
   ],

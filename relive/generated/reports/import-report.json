@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T07:15:48.691Z",
+  "generatedAt": "2026-12-21T10:21:06.725Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 111,
+    "sourceDiscographies": 112,
     "sourceSongs": 341,
     "generatedTracks": 341,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2181,
+    "matchedEntries": 2186,
     "candidateEntries": 23,
     "specialEntries": 120,
-    "unmatchedEntries": 160
+    "unmatchedEntries": 155
   },
   "unmatchedRawTitles": [
     {
@@ -28,17 +28,6 @@
         "live_item_019e8284-f332-7d51-a5a3-f8a90b94113c",
         "live_item_019e8284-f255-7f05-a5de-574ac6f9b6f6",
         "live_item_019e8284-f1e4-7eb6-afe7-88639d68c221"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "ジッタードール",
-      "normalizedTitle": "ジッタードール",
-      "count": 3,
-      "exampleSetlistIds": [
-        "live_item_019e8284-9a1c-7fe1-982e-0ccb2ec4e42e",
-        "live_item_019e8284-9998-73ba-9d7c-ecb64e09dc3a",
-        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
       ],
       "reason": "no_discography_match"
     },
@@ -543,15 +532,6 @@
       "reason": "no_discography_match"
     },
     {
-      "rawTitle": "ストリーミングハート",
-      "normalizedTitle": "ストリーミングハート",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-9998-73ba-9d7c-ecb64e09dc3a"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
       "rawTitle": "ストリーミングハート（＋α/あるふぁきゅん。）",
       "normalizedTitle": "ストリーミングハートαあるふぁきゅん",
       "count": 1,
@@ -656,15 +636,6 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "レッド・パージ！！！",
-      "normalizedTitle": "レッドパージ",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-9998-73ba-9d7c-ecb64e09dc3a"
       ],
       "reason": "no_discography_match"
     },

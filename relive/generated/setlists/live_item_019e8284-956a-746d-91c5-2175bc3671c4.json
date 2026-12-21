@@ -66,11 +66,14 @@
       "displayTitle": "ジッタードール",
       "normalizedTitle": "ジッタードール",
       "policy": "cover",
+      "trackId": "song_01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {

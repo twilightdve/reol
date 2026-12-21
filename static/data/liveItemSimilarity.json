@@ -13779,23 +13779,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-9998-73ba-9d7c-ecb64e09dc3a",
-      "liveItemSlug": "nishi-no-utage",
-      "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-      "liveItemName": "西の宴",
-      "date": "2015-11-26",
-      "place": "BIG CAT",
-      "sharedCount": 8,
-      "score": 0.25,
+      "liveItemUuid": "019e8284-d90e-715d-8ca3-5bb5c3855258",
+      "liveItemSlug": "azuma-no-utage-2",
+      "liveTitle": "Reol Secret Live  \"極秘LEGIT\"",
+      "liveItemName": "東の宴",
+      "date": "2024-04-17",
+      "place": "Spotify O-EAST",
+      "sharedCount": 7,
+      "score": 0.233,
       "sharedSongUuids": [
+        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
-        "019e8282-908f-7915-a305-74f7c9d6efcc",
-        "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+        "019e8282-9d1d-7bc5-ab4f-5fd4f07c6c92",
+        "019e8282-9e1a-7177-9501-7ac3e24ed303",
         "019e8282-8a79-7924-be2a-2ae51e764636",
-        "019e8282-8d77-7522-a885-d14a4873ca1f",
         "019e8282-9020-7457-9b15-125dc38bee15",
-        "019e8282-8ba5-7d40-902b-e994975bf05a",
-        "019e8282-86cf-7048-844d-9d300e4cf6e6"
+        "019e8282-89a5-74fb-af3d-eba9f9d552a6"
       ]
     }
   ],
@@ -13899,23 +13898,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-9998-73ba-9d7c-ecb64e09dc3a",
-      "liveItemSlug": "nishi-no-utage",
-      "liveTitle": "れをる単独公演「極彩色HighFidelity」",
-      "liveItemName": "西の宴",
-      "date": "2015-11-26",
-      "place": "BIG CAT",
-      "sharedCount": 8,
-      "score": 0.25,
+      "liveItemUuid": "019e8284-d90e-715d-8ca3-5bb5c3855258",
+      "liveItemSlug": "azuma-no-utage-2",
+      "liveTitle": "Reol Secret Live  \"極秘LEGIT\"",
+      "liveItemName": "東の宴",
+      "date": "2024-04-17",
+      "place": "Spotify O-EAST",
+      "sharedCount": 7,
+      "score": 0.233,
       "sharedSongUuids": [
+        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
-        "019e8282-908f-7915-a305-74f7c9d6efcc",
-        "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+        "019e8282-9d1d-7bc5-ab4f-5fd4f07c6c92",
+        "019e8282-9e1a-7177-9501-7ac3e24ed303",
         "019e8282-8a79-7924-be2a-2ae51e764636",
-        "019e8282-8d77-7522-a885-d14a4873ca1f",
         "019e8282-9020-7457-9b15-125dc38bee15",
-        "019e8282-8ba5-7d40-902b-e994975bf05a",
-        "019e8282-86cf-7048-844d-9d300e4cf6e6"
+        "019e8282-89a5-74fb-af3d-eba9f9d552a6"
       ]
     }
   ],
@@ -15630,7 +15628,7 @@
       "date": "2016-01-09",
       "place": "MAO livehouse",
       "sharedCount": 4,
-      "score": 0.19,
+      "score": 0.182,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-88dd-71bc-a94d-9cdd721917e3",
@@ -16020,7 +16018,7 @@
       "liveItemName": "華の宴 in 上海",
       "date": "2016-01-09",
       "place": "MAO livehouse",
-      "sharedCount": 7,
+      "sharedCount": 8,
       "score": 0.333,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -16029,7 +16027,8 @@
         "019e8282-8a79-7924-be2a-2ae51e764636",
         "019e8282-e50d-7766-92e8-5edfa82f644f",
         "019e8282-8d1b-7746-a03c-6168be0b3d0e",
-        "019e8282-8ae7-74d5-9842-69f7b5f41756"
+        "019e8282-8ae7-74d5-9842-69f7b5f41756",
+        "01a27d9a-3a7e-78c8-b703-d3bacc43aa06"
       ]
     },
     {
@@ -16040,7 +16039,7 @@
       "date": "2018-06-01",
       "place": "EX THEATER ROPPONGI",
       "sharedCount": 8,
-      "score": 0.25,
+      "score": 0.229,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-908f-7915-a305-74f7c9d6efcc",
@@ -16060,7 +16059,7 @@
       "date": "2018-06-08",
       "place": "なんばHatch",
       "sharedCount": 8,
-      "score": 0.25,
+      "score": 0.229,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-908f-7915-a305-74f7c9d6efcc",
@@ -16080,7 +16079,7 @@
       "date": "2024-04-17",
       "place": "Spotify O-EAST",
       "sharedCount": 5,
-      "score": 0.167,
+      "score": 0.152,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-88dd-71bc-a94d-9cdd721917e3",
@@ -16097,7 +16096,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 5,
-      "score": 0.135,
+      "score": 0.125,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-908f-7915-a305-74f7c9d6efcc",
@@ -16115,7 +16114,7 @@
       "liveItemName": "西の宴",
       "date": "2015-11-26",
       "place": "BIG CAT",
-      "sharedCount": 7,
+      "sharedCount": 8,
       "score": 0.333,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -16124,7 +16123,8 @@
         "019e8282-8a79-7924-be2a-2ae51e764636",
         "019e8282-e50d-7766-92e8-5edfa82f644f",
         "019e8282-8d1b-7746-a03c-6168be0b3d0e",
-        "019e8282-8ae7-74d5-9842-69f7b5f41756"
+        "019e8282-8ae7-74d5-9842-69f7b5f41756",
+        "01a27d9a-3a7e-78c8-b703-d3bacc43aa06"
       ]
     },
     {
@@ -16135,7 +16135,7 @@
       "date": "2024-04-17",
       "place": "Spotify O-EAST",
       "sharedCount": 4,
-      "score": 0.19,
+      "score": 0.182,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-88dd-71bc-a94d-9cdd721917e3",
@@ -16151,7 +16151,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 5,
-      "score": 0.185,
+      "score": 0.179,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -16168,7 +16168,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 5,
-      "score": 0.185,
+      "score": 0.179,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -16185,7 +16185,7 @@
       "date": "2025-08-02",
       "place": "幕張メッセ",
       "sharedCount": 2,
-      "score": 0.125,
+      "score": 0.118,
       "sharedSongUuids": [
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
         "019e8282-e50d-7766-92e8-5edfa82f644f"

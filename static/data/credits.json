@@ -5572,6 +5572,171 @@
           "url": "https://www.bilibili.com/video/BV1Zd4y1T7DC/"
         }
       ]
+    },
+    {
+      "uuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "slug": "gip",
+      "name": "GIP",
+      "type": "team",
+      "aliases": [
+        "株式会社ジー・アイ・ピー"
+      ],
+      "headline": "コンサート企画・制作会社",
+      "summary": "東北を中心にコンサートの企画制作やイベント運営を担う会社。ReolのUNBOX pure岩手公演では公演問い合わせ窓口として案内された。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.gip-web.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GIP公式 会社概要",
+          "url": "https://www.gip-web.co.jp/company"
+        },
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29784-6506-7d29-b16d-8b444909206c",
+      "slug": "candy-promotion",
+      "name": "キャンディープロモーション",
+      "type": "team",
+      "aliases": [
+        "CANDY PROMOTION",
+        "株式会社 キャンディープロモーション"
+      ],
+      "headline": "コンサートプロモーター",
+      "summary": "広島・岡山を拠点に公演情報やチケット販売を扱うコンサートプロモーター。ReolのUNBOX pure岡山公演では公演問い合わせ窓口を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.candy-p.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CANDY PROMOTION 公式会社情報",
+          "url": "https://www.candy-p.com/company/"
+        },
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ]
+    },
+    {
+      "uuid": "01a297b1-af04-72f9-afd6-dbbbff025322",
+      "slug": "makuhari-messe",
+      "name": "株式会社幕張メッセ",
+      "type": "team",
+      "aliases": [
+        "Makuhari Messe, Inc."
+      ],
+      "headline": "イベント施設運営・主催",
+      "summary": "幕張メッセを運営する法人。Reolが出演したCOUNTDOWN JAPAN 23/24を共同主催。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.m-messe.co.jp/organizers/company/profile"
+        }
+      ],
+      "sources": [
+        {
+          "label": "幕張メッセ 会社概要",
+          "url": "https://www.m-messe.co.jp/organizers/company/profile"
+        },
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        }
+      ]
+    },
+    {
+      "uuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "slug": "rockinon-japan",
+      "name": "ロッキング・オン・ジャパン",
+      "type": "team",
+      "aliases": [
+        "株式会社ロッキング・オン・ジャパン"
+      ],
+      "headline": "音楽フェス企画・制作",
+      "summary": "音楽フェス等の企画制作を行う会社。Reolが出演したCOUNTDOWN JAPANの主催・企画制作を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.rockinon.co.jp/company/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ロッキング・オン・グループ 会社概要",
+          "url": "https://www.rockinon.co.jp/company/"
+        },
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        }
+      ]
+    },
+    {
+      "uuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "slug": "hot-stuff-promotion",
+      "name": "ホットスタッフ・プロモーション",
+      "type": "team",
+      "aliases": [
+        "株式会社ホットスタッフ・プロモーション",
+        "HOT STUFF PROMOTION"
+      ],
+      "headline": "コンサートプロモーター",
+      "summary": "音楽公演の企画・制作・運営に関わるコンサートプロモーター。Reolが出演したCOUNTDOWN JAPAN 23/24の制作協力。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://red-hot.ne.jp/company/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HOT STUFF PROMOTION 会社情報",
+          "url": "https://red-hot.ne.jp/company/"
+        },
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        }
+      ]
+    },
+    {
+      "uuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "slug": "disk-garage",
+      "name": "ディスクガレージ",
+      "type": "team",
+      "aliases": [
+        "株式会社ディスクガレージ",
+        "DISK GARAGE"
+      ],
+      "headline": "コンサート企画・制作・運営",
+      "summary": "コンサートやイベントの企画・制作・運営を行う会社。ReolのUNBOX東京公演で問い合わせ窓口を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://corp.diskgarage.com/company/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DISK GARAGE 会社概要",
+          "url": "https://corp.diskgarage.com/company/"
+        },
+        {
+          "label": "Reol公式 UNBOX特設 東京black",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ]
     }
   ],
   "credits": [
@@ -34836,6 +35001,993 @@
         }
       ],
       "order": 1445
+    },
+    {
+      "uuid": "01a29715-43f8-7eea-ab7a-b9a8d9d5141a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2024年8月17日の武道館公演の映像収録。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        }
+      ],
+      "order": 1446
+    },
+    {
+      "uuid": "01a29715-43f8-72b3-8af7-1895beb88c37",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館公演版の追加制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "マジカルミライ2018公式 鏡音リン・レン10周年テーマソング",
+          "url": "https://magicalmirai.com/2018/tokyo_ex.html"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1447
+    },
+    {
+      "uuid": "01a29715-43f8-7925-993a-e9797d2919f5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館公演版の編曲・録音等は未確定。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "マジカルミライ2018公式 鏡音リン・レン10周年テーマソング",
+          "url": "https://magicalmirai.com/2018/tokyo_ex.html"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1448
+    },
+    {
+      "uuid": "01a29747-c690-75e2-a919-25d60e4a97f0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e237-7b1d-97a4-dad5e3866f95",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館公演版の編曲・演奏・録音担当は未確定。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー／ぴあ 金字塔収録詳細発表・制作陣コメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1449
+    },
+    {
+      "uuid": "01a297b1-af07-7bab-8de4-3fe1f2a2c476",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "保存済み公開X原文（公式oEmbed）",
+          "url": "https://x.com/zeppnagoya_/status/1738747705726586925"
+        }
+      ],
+      "order": 1450
+    },
+    {
+      "uuid": "01a297b1-af07-708b-a089-edd89c150eb8",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "サンデーフォークプロモーション 会社概要",
+          "url": "https://www.sundayfolk-p.co.jp/outline/sfp.html"
+        }
+      ],
+      "order": 1451
+    },
+    {
+      "uuid": "01a297b1-af07-7e11-b354-79fd93406c93",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "グループの実演報告。振付の担当は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "保存済み公開X原文（公式oEmbed）",
+          "url": "https://x.com/suimega8/status/1738887144607981613"
+        },
+        {
+          "label": "水中めがね∞ 公式プロフィール",
+          "url": "https://www.suichumegane.com/about"
+        }
+      ],
+      "order": 1452
+    },
+    {
+      "uuid": "01a297b1-af07-7d56-8893-c3ff69a92455",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "個人の名古屋終演報告。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "保存済み公開X原文（公式oEmbed）",
+          "url": "https://x.com/aoooooooooo6/status/1738890187420377531"
+        },
+        {
+          "label": "保存済み公開X原文（公式oEmbed）",
+          "url": "https://x.com/suimega8/status/1738887144607981613"
+        },
+        {
+          "label": "水中めがね∞ 公式プロフィール",
+          "url": "https://www.suichumegane.com/about"
+        }
+      ],
+      "order": 1453
+    },
+    {
+      "uuid": "01a29747-c690-7dc6-9904-4016bfaa6a42",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol公式 仙台公演終演報告",
+          "url": "https://x.com/RRReol_official/status/1753730175119089741"
+        }
+      ],
+      "order": 1454
+    },
+    {
+      "uuid": "01a29747-c690-7c64-a81c-20e93dd58817",
+      "personUuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "GIP公式 会社概要",
+          "url": "https://www.gip-web.co.jp/company"
+        }
+      ],
+      "order": 1455
+    },
+    {
+      "uuid": "01a29715-43f8-7a07-8f2c-ca500481ee7e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d392-7e26-a49f-17bea05fa054",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol公式 岩手公演終演報告",
+          "url": "https://x.com/RRReol_official/status/1754089326697484727"
+        }
+      ],
+      "order": 1456
+    },
+    {
+      "uuid": "01a29715-43f8-73e6-906c-33e940fdbc39",
+      "personUuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d392-7e26-a49f-17bea05fa054",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作を意味するものではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "GIP公式 会社概要",
+          "url": "https://www.gip-web.co.jp/company"
+        }
+      ],
+      "order": 1457
+    },
+    {
+      "uuid": "01a297b1-af06-712b-9067-db7e38f403a6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d4a3-71ea-9f27-e457b0ba3745",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 RE RESCUE主題歌発表",
+          "url": "https://reol.jp/news/detail/340"
+        },
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1458
+    },
+    {
+      "uuid": "01a297b1-af06-7f55-ba50-81873b73714b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d4a3-71ea-9f27-e457b0ba3745",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 RE RESCUE主題歌発表",
+          "url": "https://reol.jp/news/detail/340"
+        },
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1459
+    },
+    {
+      "uuid": "01a297b1-af06-786a-993d-99e598b3d161",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Reol公式 ULTRA C提供",
+          "url": "https://reol.jp/news/detail/341"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1460
+    },
+    {
+      "uuid": "01a297b1-af06-7583-9be0-1696bf8d258d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        },
+        {
+          "label": "Sony配信 Reol & nqrse ULTRA C",
+          "url": "https://www.youtube.com/watch?v=6oAeVjXVYR8"
+        }
+      ],
+      "order": 1461
+    },
+    {
+      "uuid": "01a297b1-af06-7417-ae4e-cfdbe8765aff",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "客演",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "feat. nqrse、歌唱。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        },
+        {
+          "label": "Sony配信 Reol & nqrse ULTRA C",
+          "url": "https://www.youtube.com/watch?v=6oAeVjXVYR8"
+        }
+      ],
+      "order": 1462
+    },
+    {
+      "uuid": "01a297b1-af06-7aae-9e0e-d5ed8e7a2b98",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Reol公式 ULTRA C提供",
+          "url": "https://reol.jp/news/detail/341"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1463
+    },
+    {
+      "uuid": "01a297b1-af06-753f-91b7-fc1570ae9d05",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Reol公式 ULTRA C提供",
+          "url": "https://reol.jp/news/detail/341"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1464
+    },
+    {
+      "uuid": "01a297b1-af06-7aa3-802e-c1adb10ed9d0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1465
+    },
+    {
+      "uuid": "01a297b1-af06-7207-88f6-6a6bb346c174",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d5d9-7ed5-a50a-40ed83f41a08",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録特設",
+          "url": "https://reol.jp/feature/hisokuroku"
+        },
+        {
+          "label": "Qobuz 秘色録 Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1466
+    },
+    {
+      "uuid": "01a29784-6506-729a-8aa8-e2a996e50685",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e338-7e16-b8e5-749019dbc230",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の著作者。武道館映像版の追加制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「文明EP」XFDMovie",
+          "url": "https://www.youtube.com/watch?v=GOWVeAvVawQ"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1467
+    },
+    {
+      "uuid": "01a29784-6506-71da-8fce-e206940820cc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e338-7e16-b8e5-749019dbc230",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の共同作曲。武道館映像版の追加制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「文明EP」XFDMovie",
+          "url": "https://www.youtube.com/watch?v=GOWVeAvVawQ"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1468
+    },
+    {
+      "uuid": "01a29784-6506-79e0-8dc2-1c143e230f0d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e338-7e16-b8e5-749019dbc230",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の共同作曲。武道館公演版の編曲・演奏は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「文明EP」XFDMovie",
+          "url": "https://www.youtube.com/watch?v=GOWVeAvVawQ"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1469
+    },
+    {
+      "uuid": "01a297b1-af06-7391-a89d-96fa6ea0a599",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e394-7e97-a141-2eb43097263b",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館映像版の追加制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット 金字塔",
+          "url": "https://www.uta-net.com/song/280143/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1470
+    },
+    {
+      "uuid": "01a297b1-af06-7eb2-8daa-17679e06187f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e394-7e97-a141-2eb43097263b",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館公演版の編曲・実演は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット 金字塔",
+          "url": "https://www.uta-net.com/song/280143/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1471
+    },
+    {
+      "uuid": "01a297b1-af06-726e-9ac4-02152aa83c31",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e50d-7766-92e8-5edfa82f644f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館映像版の追加制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 ギガンティックO.T.N ver れをる",
+          "url": "https://www.youtube.com/watch?v=2auo4lkBvZ4"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1472
+    },
+    {
+      "uuid": "01a297b1-af06-7489-89c8-7b88fdd33172",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e50d-7766-92e8-5edfa82f644f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館公演版の編曲・実演は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 ギガンティックO.T.N ver れをる",
+          "url": "https://www.youtube.com/watch?v=2auo4lkBvZ4"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1473
+    },
+    {
+      "uuid": "01a297b1-af06-7de6-8780-0cf39b1737f0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e566-79af-ba8c-6dd749dcce5e",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館映像版の追加制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット -Opening-",
+          "url": "https://www.uta-net.com/song/205601/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1474
+    },
+    {
+      "uuid": "01a297b1-af06-7722-a7e7-b8d8b97498f9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e566-79af-ba8c-6dd749dcce5e",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。武道館公演版の編曲・実演は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット -Opening-",
+          "url": "https://www.uta-net.com/song/205601/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1475
+    },
+    {
+      "uuid": "01a297b1-af07-729c-a05c-b0dec719f80b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 東京black",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "保存済み公開X原文（公式oEmbed）",
+          "url": "https://x.com/RRReol_official/status/1739262926324896198"
+        }
+      ],
+      "order": 1476
+    },
+    {
+      "uuid": "01a297b1-af07-7fcb-b494-eaea9f90e7b2",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 東京black",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "DISK GARAGE 会社概要",
+          "url": "https://corp.diskgarage.com/company/"
+        }
+      ],
+      "order": 1477
+    },
+    {
+      "uuid": "01a297b1-af06-7d19-8f8d-34161b562cec",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cd16-7769-b66e-3681500f4a3c",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "保存済み公開X原文（公式oEmbed）",
+          "url": "https://x.com/RRReol_official/status/1751197547279118780"
+        }
+      ],
+      "order": 1478
+    },
+    {
+      "uuid": "01a297b1-af06-7ca6-948b-e730b0a7096c",
+      "personUuid": "01a29784-6506-7d29-b16d-8b444909206c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cd16-7769-b66e-3681500f4a3c",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "CANDY PROMOTION 会社情報",
+          "url": "https://www.candy-p.com/company/"
+        }
+      ],
+      "order": 1479
+    },
+    {
+      "uuid": "01a29784-6506-79b2-95e2-9264f50a2584",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cdff-7e95-b7c6-4263d047d69f",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1480
+    },
+    {
+      "uuid": "01a29784-6506-7756-ab8d-bb99d517c40f",
+      "personUuid": "01a29784-6506-7d29-b16d-8b444909206c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cdff-7e95-b7c6-4263d047d69f",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "CANDY PROMOTION 公式会社情報",
+          "url": "https://www.candy-p.com/company/"
+        }
+      ],
+      "order": 1481
+    },
+    {
+      "uuid": "01a297b1-af07-7d19-8ea7-17be72cf6778",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin’on COUNTDOWN JAPAN 23/24 Reol開催実績",
+          "url": "https://rockinon.com/quick/cdj2324/detail/208057"
+        }
+      ],
+      "order": 1482
+    },
+    {
+      "uuid": "01a297b1-af07-78b1-af61-7f3d853ce569",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        },
+        {
+          "label": "ロッキング・オン・グループ 会社概要",
+          "url": "https://www.rockinon.co.jp/company/"
+        },
+        {
+          "label": "rockin’on COUNTDOWN JAPAN 23/24 Reol開催実績",
+          "url": "https://rockinon.com/quick/cdj2324/detail/208057"
+        }
+      ],
+      "order": 1483
+    },
+    {
+      "uuid": "01a297b1-af07-7bfc-85b5-8074fb231bd4",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        },
+        {
+          "label": "ロッキング・オン・グループ 会社概要",
+          "url": "https://www.rockinon.co.jp/company/"
+        },
+        {
+          "label": "rockin’on COUNTDOWN JAPAN 23/24 Reol開催実績",
+          "url": "https://rockinon.com/quick/cdj2324/detail/208057"
+        }
+      ],
+      "order": 1484
+    },
+    {
+      "uuid": "01a297b1-af07-774f-87b1-ebbe26515244",
+      "personUuid": "01a297b1-af04-72f9-afd6-dbbbff025322",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "会場名と法人を区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        },
+        {
+          "label": "幕張メッセ 会社概要",
+          "url": "https://www.m-messe.co.jp/organizers/company/profile"
+        },
+        {
+          "label": "rockin’on COUNTDOWN JAPAN 23/24 Reol開催実績",
+          "url": "https://rockinon.com/quick/cdj2324/detail/208057"
+        }
+      ],
+      "order": 1485
+    },
+    {
+      "uuid": "01a297b1-af07-7671-9745-320ae60d64d5",
+      "personUuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ロッキング・オン COUNTDOWN JAPAN 23/24 開催概要",
+          "url": "https://rockinon.com/news/detail/207854"
+        },
+        {
+          "label": "HOT STUFF PROMOTION 会社情報",
+          "url": "https://red-hot.ne.jp/company/"
+        },
+        {
+          "label": "rockin’on COUNTDOWN JAPAN 23/24 Reol開催実績",
+          "url": "https://rockinon.com/quick/cdj2324/detail/208057"
+        }
+      ],
+      "order": 1486
     }
   ]
 }
