@@ -1,5 +1,5 @@
 import { parseCredits, parseLinks, parsePeople } from "../credits/parse";
-import { assembleCredits, CreditCatalog } from "../credits/assemble";
+import { assembleCredits, buildPeopleIndex, CreditCatalog } from "../credits/assemble";
 import { creditGroup, roleLabel } from "../credits/roles";
 
 // すべて架空のデータ(実在の人物・調査中の記録は使わない)
@@ -192,6 +192,28 @@ describe("assembleCredits", () => {
     expect(entry.personPath).toBe("/people/kou/");
     expect(entry.subName).toBe("Kou");
     expect(entry.others.map((w) => w.path).sort()).toEqual(["/live/tour/t/", "/songs/b/"]);
+  });
+
+  it("一覧は人物ページのある人だけを、参加作の多い順に、多い担当から並べる", () => {
+    const { people: pages } = assembleCredits(people, credits, catalog, after);
+    const index = buildPeopleIndex(pages, after);
+    expect(index.map((r) => r.slug).sort()).toEqual(pages.map((p) => p.person.slug).sort());
+    const totals = index.map((r) => r.songCount + r.liveCount);
+    expect(totals).toEqual([...totals].sort((a, b) => b - a));
+    const kou = index.find((r) => r.slug === "kou")!;
+    expect([kou.songCount, kou.liveCount]).toEqual([2, 1]);
+    expect(kou.roles[0]).toMatchObject({ role: "作曲", group: "writing", kind: "song", works: 2 });
+    expect(kou.roles.map((r) => r.role)).toContain("編曲");
+    expect(kou.roles.some((r) => r.kind === "live")).toBe(true);
+    // 見出しごとの参加作の数と新しさ。曲 A の 2 つの収録版は 1 つの曲ページなので 1 作
+    const writing = kou.groups.find((g) => g.kind === "song" && g.group === "writing")!;
+    expect(writing.works).toBe(2);
+    // ツアーの「2026-11-29〜2026-12-15」からも新しい日付を取り、今日より先の日付は使わない
+    const liveLatest = (r: typeof kou) => r.groups.find((g) => g.kind === "live")!.latest;
+    expect(liveLatest(kou)).toBe("2026-12-15");
+    expect(liveLatest(buildPeopleIndex(pages, new Date("2026-12-01T00:00:00+09:00")).find((r) => r.slug === "kou")!)).toBe(
+      "2026-11-29"
+    );
   });
 
   it("同じ slug の人物には人物ページを作らない(クレジットには出す)", () => {

@@ -24,7 +24,7 @@ import {
 import { isOngoing } from "./src/utils/liveTour";
 import type { Credit, Person } from "./src/types/credits";
 import { parseCredits, parsePeople } from "./src/utils/credits/parse";
-import { assembleCredits, type AssembledCredits, type CreditCatalog } from "./src/utils/credits/assemble";
+import { assembleCredits, buildPeopleIndex, type AssembledCredits, type CreditCatalog } from "./src/utils/credits/assemble";
 import { ongoingItemIds, tourDates } from "./src/utils/tourSetlists";
 import { shiftMonthDay } from "./src/utils/monthDay";
 import { isLocalizedRoute, localizePath } from "./src/utils/i18nRoutes";
@@ -1932,6 +1932,14 @@ export const createPages: GatsbyNode["createPages"] = async ({
       path: `/people/${page.person.slug}/`,
       component: personTemplate,
       context: page,
+    });
+  }
+  // 人物の一覧。人物ページが 1 つも無い間は作らない
+  if (creditPages.people.length > 0) {
+    createPageWithLocales({
+      path: "/people/",
+      component: path.resolve("./src/templates/people.tsx"),
+      context: { rows: buildPeopleIndex(creditPages.people, new Date(BUILT_AT)) },
     });
   }
 

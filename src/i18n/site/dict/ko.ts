@@ -387,6 +387,25 @@ const ko: SiteDict = {
     sources: "출처",
     note: "이 사이트에 실린, 출처로 확인된 참여작입니다.",
     metaDescription: (name: string) => `${name}이(가) 참여한 Reol의 곡・LIVE와 담당 목록.`,
+    index: {
+      title: "참여 아티스트・스태프",
+      lead: "Reol의 곡과 LIVE의 크레딧에 실린 사람의 목록입니다. 출처로 확인된 참여작만 세었습니다.",
+      filterAria: "참여작 종류",
+      all: "전체",
+      songs: "곡",
+      lives: "LIVE",
+      search: "이름으로 찾기",
+      count: (n: number) => `${n}명`,
+      empty: "찾지 못했습니다.",
+      works: (songs: number, lives: number) =>
+        [songs > 0 ? `곡 ${songs}` : null, lives > 0 ? `LIVE ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "정렬",
+      sorts: { many: "참여작이 많은 순", latest: "최근 순", name: "이름 순" },
+      role: "담당",
+      roleAll: "모든 담당",
+      latest: (date: string) => `최근 ${date}`,
+      metaDescription: "Reol의 곡・LIVE에 참여한 아티스트・스태프 목록과 각자의 담당.",
+    },
   },
 };
 

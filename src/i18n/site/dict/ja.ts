@@ -391,6 +391,25 @@ const ja = {
     sources: "出典",
     note: "このサイトに載せている、出典で確認できた参加作です。",
     metaDescription: (name: string) => `${name} が参加した Reol の曲・LIVE と担当の一覧。`,
+    index: {
+      title: "参加アーティスト・スタッフ",
+      lead: "Reol の曲と LIVE のクレジットに載っている人の一覧です。出典で確認できた参加作だけを数えています。",
+      filterAria: "参加作の種類",
+      all: "すべて",
+      songs: "曲",
+      lives: "LIVE",
+      search: "名前で探す",
+      count: (n: number) => `${n} 人`,
+      empty: "見つかりませんでした。",
+      works: (songs: number, lives: number) =>
+        [songs > 0 ? `曲 ${songs}` : null, lives > 0 ? `LIVE ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "並び",
+      sorts: { many: "参加作が多い順", latest: "新しい順", name: "名前順" },
+      role: "担当",
+      roleAll: "すべての担当",
+      latest: (date: string) => `最近 ${date}`,
+      metaDescription: "Reol の曲・LIVE に参加したアーティスト・スタッフの一覧と、それぞれの担当。",
+    },
   },
 };
 

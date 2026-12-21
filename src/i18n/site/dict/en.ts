@@ -393,6 +393,25 @@ const en: SiteDict = {
     sources: "Sources",
     note: "Credits on this site that are confirmed by a source.",
     metaDescription: (name: string) => `Reol songs and lives ${name} worked on, with their roles.`,
+    index: {
+      title: "Artists & Staff",
+      lead: "People credited on Reol's songs and lives. Only credits confirmed by a source are counted.",
+      filterAria: "Type of work",
+      all: "All",
+      songs: "Songs",
+      lives: "Lives",
+      search: "Search by name",
+      count: (n: number) => `${n} ${n === 1 ? "person" : "people"}`,
+      empty: "No matches.",
+      works: (songs: number, lives: number) =>
+        [songs > 0 ? `Songs ${songs}` : null, lives > 0 ? `Lives ${lives}` : null].filter(Boolean).join(" · "),
+      sort: "Sort",
+      sorts: { many: "Most credits", latest: "Most recent", name: "Name" },
+      role: "Role",
+      roleAll: "All roles",
+      latest: (date: string) => `Latest ${date}`,
+      metaDescription: "Artists and staff who worked on Reol's songs and lives, with their roles.",
+    },
   },
 };
 
