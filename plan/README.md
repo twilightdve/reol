@@ -91,6 +91,7 @@ Reol非公式ファンサイト「!Legit」(https://reol.twilightea.com/) の UI
 | [82-share-buttons.md](./82-share-buttons.md) | 共有ボタンの計画(まだ作っていない)。自分の OGP 画像を持つ 6 か所(読みもの・聖地ガイド・ツアー・On This Day・楽曲・公演)と、LIVE 一覧・DISCOGRAPHY の 1 件ごと(LIVE は自分のページの URL、作品は `#disc-` の URL)に共通の部品で置き、`share` イベントで測って 4 週間後に続けるかを決める。今の X ボタンは 90 日で 0 回、診断の共有は記録なし。手紙・ボタンの形などは運営の判断待ち |
 | [83-line-blog-archive.md](./83-line-blog-archive.md) | 旧 LINE BLOG の 13 記事の索引 `/line-blog/` を、引き継ぎ一式から取り込んだ記録。本文は載せず Wayback Machine の保存版へリンク。紹介文 3 件を本文に合わせて直した。5 言語の機能一覧から入れる |
 | [84-credits.md](./84-credits.md) | クレジット(参加アーティスト・スタッフ)の欄と人物ページ `/people/<slug>/`。正本の person・credit タブ(未作成の間は空で、見た目は変わらない)を読み、曲・ツアー・公演ページに出す。人物の参加作は担当から逆引き。ネタバレはセットリストと同じく隠し、人物ページと公開用 JSON には終わるまで入れない。掲載は編集リポジトリの承認を通った行だけ |
+| [85-list-grid-view.md](./85-list-grid-view.md) | DISCOGRAPHY・LIVE・PLACE の一覧に「リスト／グリッド」の切り替えを足す案(未着手)。画像の多い DISCOGRAPHY・PLACE は画像のグリッド、画像が 3 割に満たない LIVE は文字のグリッドを勧める。押した時の動き、列の数、覚え方、CLS の懸念 |
 | [40-end-article-design.md](./40-end-article-design.md) | 楽曲記事「エンド」の記事別デザイン: 曇った海の水平線に沈む終止符、エンド●レス、黒枠の葬式、届かない電話、光に包まれた終止符 |
 | [legit-improvement-plan.md](./legit-improvement-plan.md) | 外部観察ベースの改善プラン・実装引き継ぎ資料(2026-07-26)。見送り項目リスト(§6)を含む — 大半実装済み(状況は27で更新) |
 | [issues/](./issues/) | GitHub Issue化できる粒度の個別Issue案(13件) |
