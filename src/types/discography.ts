@@ -14,6 +14,10 @@ export type Discography = {
   artworkUrl?: string | null;
   themeColorPrimary?: string | null;
   themeColorSecondary?: string | null;
+  /** Spotify の作品の ID(正本の discography タブの M 列) */
+  spotifyAlbumId?: string | null;
+  /** Spotify の作品の画像の URL(ビルド時に oEmbed で読む。画像は保存しない) */
+  spotifyArtworkUrl?: string | null;
 };
 
 export type DiscographyRepo = {

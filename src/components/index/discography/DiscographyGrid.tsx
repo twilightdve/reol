@@ -46,6 +46,8 @@ const DiscographyGrid: React.FC<Props> = ({ items, openUuid, onOpen }) => {
               >
                 <GridThumb
                   shape="square"
+                  src={item.spotifyArtworkUrl}
+                  preferSrc
                   youtubeId={videoId}
                   selected={isOpen}
                   fallback={

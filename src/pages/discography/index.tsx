@@ -61,6 +61,7 @@ export const query = graphql`
         format
         siteUrl
         xfdUrl
+        spotifyArtworkUrl
         themeColorPrimary
         themeColorSecondary
         songs {

@@ -26,6 +26,7 @@ import {
 import { Recommend } from "../types/recommend";
 import { Place, PlaceItem } from "../types/places";
 import { stripTrackingParams } from "../utils/stripTrackingParams";
+import { spotifyAlbumIdOf } from "../utils/spotifyAlbum";
 import { Credit, Person } from "../types/credits";
 import { CREDIT_COL, PERSON_COL, parseCredits, parsePeople } from "../utils/credits/parse";
 
@@ -54,6 +55,8 @@ const COL = {
     format: 4,
     siteUrl: 5,
     xfdUrl: 6,
+    // H: Spotify の作品の ID か URL(グリッドの画像に使う。plan/85)
+    spotifyAlbum: 7,
     themeColorPrimary: 9,
     themeColorSecondary: 10,
     uuid: 11,
@@ -305,6 +308,7 @@ export class SheetService {
         themeColorSecondary: strOrNull(
           row[COL.discography.themeColorSecondary]
         ),
+        spotifyAlbumId: spotifyAlbumIdOf(row[COL.discography.spotifyAlbum]),
       }))
       .filter((v) => v.discographyUuid !== "");
   }
