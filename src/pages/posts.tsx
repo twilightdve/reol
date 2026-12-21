@@ -386,6 +386,8 @@ const PostsPage: React.FC = () => {
                               {p.postedAt}
                             </span>
                           )}
+                          {/* ネタバレを隠している間は、分類(本人など)も投稿者の手がかりになるので出さない */}
+                          {spoilerState(p) === "open" && (
                           <span
                             className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                               p.category === "本人"
@@ -397,6 +399,7 @@ const PostsPage: React.FC = () => {
                           >
                             {t.categories[p.category]}
                           </span>
+                          )}
                         </span>
                       </div>
 

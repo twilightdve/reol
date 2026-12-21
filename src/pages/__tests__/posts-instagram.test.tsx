@@ -130,6 +130,8 @@ it("開催中のツアーの Instagram は、同意するまで投稿者・リ�
   expect(items()).toHaveLength(4);
   // 開催中の 3 件は隠し、親ページへのリンクは残す
   expect(screen.getAllByText(/ネタバレを防ぐため、投稿者とリンクを隠しています/)).toHaveLength(3);
+  // 隠している行には分類の印も出さない(例B の「その他」だけ)
+  expect(screen.getAllByText("その他", { selector: "span" })).toHaveLength(1);
   expect(screen.getByRole("link", { name: "架空ツアー - 大阪" })).toHaveAttribute("href", "/live/demo-osaka/");
   // 終わった単独公演(例B)は見える。リンクだけ・日付なし
   const single = items()[3];

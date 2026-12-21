@@ -127,7 +127,8 @@ const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false })
   }, [open]);
 
   return (
-    <div className={bare ? "" : "border-b border-bx-line py-3"} data-post-key={stateKey}>
+    // LIVE・作品の一覧では行全体を押すと開閉するので、この中の操作は行に伝えない
+    <div className={bare ? "" : "border-b border-bx-line py-3"} data-post-key={stateKey} onClick={(e) => e.stopPropagation()}>
       {label && <p className="mb-1 text-[11px] font-bold text-bx-ink3">▸ {label}</p>}
       <p className="text-sm text-bx-ink">
         <span className="mr-2 text-[11px] font-extrabold tracking-[0.12em] text-bx-ink3">{t.label}</span>
