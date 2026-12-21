@@ -207,7 +207,8 @@
       "policy": "required",
       "trackId": "song_019e8282-99bf-77c9-99cd-be2effc99c23",
       "aliases": [],
-      "afterglowTailSec": 8,
+      "expectedDurationSec": 240.6,
+      "afterglowTailSec": 13.1,
       "match": {
         "status": "matched",
         "score": 1,
@@ -458,7 +459,8 @@
       "policy": "required",
       "trackId": "song_019e8282-9957-71ac-96bc-bba797083999",
       "aliases": [],
-      "afterglowTailSec": 12,
+      "expectedDurationSec": 210,
+      "afterglowTailSec": 16.7,
       "match": {
         "status": "matched",
         "score": 1,

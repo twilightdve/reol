@@ -1384,14 +1384,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 210,
       "matchHints": [
         "ニュータイプトーキョー"
       ],
+      "audioFeature": {
+        "tempo": 210,
+        "energy": 0.954,
+        "danceability": 0.514,
+        "loudness": -3.033,
+        "valence": 0.871,
+        "acousticness": 0.00137,
+        "instrumentalness": 0,
+        "liveness": 0.249,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
         "songUuid": "019e8282-9957-71ac-96bc-bba797083999",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1M5oAZm8pkNtArxy9zUxsQ"
       }
     },
     {
@@ -1404,14 +1418,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 240.6,
       "matchHints": [
         "b12"
       ],
+      "audioFeature": {
+        "tempo": 210,
+        "energy": 0.967,
+        "danceability": 0.441,
+        "loudness": -1.986,
+        "valence": 0.697,
+        "acousticness": 0.00177,
+        "instrumentalness": 0,
+        "liveness": 0.425,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
         "songUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4I7Ifw9MXGipCFQntyn7td"
       }
     },
     {
@@ -2106,15 +2134,29 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 235.5,
       "matchHints": [
         "劣等上等specialeditionのみ",
         "劣等上等"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.966,
+        "danceability": 0.52,
+        "loudness": -2.36,
+        "valence": 0.637,
+        "acousticness": 0.000446,
+        "instrumentalness": 0.000833,
+        "liveness": 0.591,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "songUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5bnx5AjaF6nP6l85U3f8vb"
       }
     },
     {
@@ -2951,14 +2993,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 221,
       "matchHints": [
         "grimoire"
       ],
+      "audioFeature": {
+        "tempo": 200,
+        "energy": 0.869,
+        "danceability": 0.558,
+        "loudness": -3.567,
+        "valence": 0.513,
+        "acousticness": 0.00719,
+        "instrumentalness": 0.0161,
+        "liveness": 0.444,
+        "key": 0,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
         "songUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
-        "spotifyTrackId": null
+        "spotifyTrackId": "60RClClRsm1QQCXVuaRMN5"
       }
     },
     {
@@ -3799,7 +3855,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
         "songUuid": "019e8282-bc2f-7368-8f62-51d3721d74a2",
-        "spotifyTrackId": null
+        "spotifyTrackId": "77jEvdlMT2qBUVRHK9RJtp"
       }
     },
     {
@@ -3821,7 +3877,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
         "songUuid": "019e8282-bc93-7d99-aece-45b1e7ea8717",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5ZPghm6DIFmARoclpcO5zk"
       }
     },
     {
@@ -3845,7 +3901,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
         "songUuid": "019e8282-bcf6-7878-b322-75944fe394c8",
-        "spotifyTrackId": null
+        "spotifyTrackId": "54ZsGJNKSaPXPQUseTO4zg"
       }
     },
     {
@@ -4343,7 +4399,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
         "songUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4ig9GFd0fjVLbUgvd1VJTS"
       }
     },
     {
@@ -4366,7 +4422,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
         "songUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5opXbwJQeaKtk0yiAyo5Lp"
       }
     },
     {
@@ -5523,7 +5579,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-7b58-7b03-b9f3-e76cb487fb5d",
         "songUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5ptmdTV3SoWwZhFAC3Cuha"
       }
     },
     {
@@ -5873,14 +5929,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 240.6,
       "matchHints": [
         "b12"
       ],
+      "audioFeature": {
+        "tempo": 210,
+        "energy": 0.967,
+        "danceability": 0.441,
+        "loudness": -1.986,
+        "valence": 0.697,
+        "acousticness": 0.00177,
+        "instrumentalness": 0,
+        "liveness": 0.425,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-7b58-7b03-b9f3-e76cb487fb5d",
         "songUuid": "019e8282-ddcd-7a6d-b9b0-bdf8c9d7c4b7",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4I7Ifw9MXGipCFQntyn7td"
       }
     },
     {
@@ -5899,7 +5969,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-7b58-7b03-b9f3-e76cb487fb5d",
         "songUuid": "019e8282-de39-73a2-bd46-329895b231b6",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1kllk3JcIjAajDKSHdak4w"
       }
     },
     {
@@ -5944,14 +6014,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 235.5,
       "matchHints": [
         "劣等上等"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.966,
+        "danceability": 0.52,
+        "loudness": -2.36,
+        "valence": 0.637,
+        "acousticness": 0.000446,
+        "instrumentalness": 0.000833,
+        "liveness": 0.591,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-7b58-7b03-b9f3-e76cb487fb5d",
         "songUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5bnx5AjaF6nP6l85U3f8vb"
       }
     },
     {
@@ -6908,7 +6992,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b0f1-75fb-a944-1d2160d04927",
-        "spotifyTrackId": null
+        "spotifyTrackId": "18SEsJtg294TtOjjwwSWgr"
       }
     },
     {
@@ -6920,14 +7004,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 194.4,
       "matchHints": [
         "平面鏡"
       ],
+      "audioFeature": {
+        "tempo": 100,
+        "energy": 0.9,
+        "danceability": 0.682,
+        "loudness": -3.059,
+        "valence": 0.432,
+        "acousticness": 0.000807,
+        "instrumentalness": 0.00359,
+        "liveness": 0.354,
+        "key": 10,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b166-716d-abd0-59b6f7401218",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0CSh8fiMJWLUb2ISewuu7c"
       }
     },
     {
@@ -6939,14 +7037,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 225.6,
       "matchHints": [
         "十中八九"
       ],
+      "audioFeature": {
+        "tempo": 128,
+        "energy": 0.935,
+        "danceability": 0.733,
+        "loudness": -2.096,
+        "valence": 0.86,
+        "acousticness": 0.0101,
+        "instrumentalness": 0.00839,
+        "liveness": 0.208,
+        "key": 5,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b1d1-7320-9a56-c986b58a6c47",
-        "spotifyTrackId": null
+        "spotifyTrackId": "6aT65ClPOm6vdAzXsmuNlc"
       }
     },
     {
@@ -6958,14 +7070,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 192.5,
       "matchHints": [
         "煩悩遊戯"
       ],
+      "audioFeature": {
+        "tempo": 100,
+        "energy": 0.916,
+        "danceability": 0.684,
+        "loudness": -1.135,
+        "valence": 0.538,
+        "acousticness": 0.041,
+        "instrumentalness": 0.00000459,
+        "liveness": 0.341,
+        "key": 10,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b232-7588-a1bb-b0a9da7d7ab1",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1CaAFF5iAXhG5f8mp8qIGf"
       }
     },
     {
@@ -6979,15 +7105,29 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 210.1,
       "matchHints": [
         "切っ先edge",
         "切っ先"
       ],
+      "audioFeature": {
+        "tempo": 120,
+        "energy": 0.917,
+        "danceability": 0.651,
+        "loudness": -3.328,
+        "valence": 0.379,
+        "acousticness": 0.00227,
+        "instrumentalness": 0,
+        "liveness": 0.271,
+        "key": 4,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b2ac-7d38-8359-d5c00b6fdfc2",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4SfiyJGpbCj4CZD27gJooS"
       }
     },
     {
@@ -6999,14 +7139,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 252.1,
       "matchHints": [
         "notitleseasideremix"
       ],
+      "audioFeature": {
+        "tempo": 100,
+        "energy": 0.932,
+        "danceability": 0.687,
+        "loudness": -3.88,
+        "valence": 0.891,
+        "acousticness": 0.249,
+        "instrumentalness": 0,
+        "liveness": 0.684,
+        "key": 1,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b331-7d22-bc17-e3184810aa3f",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3EVQv88JzEKwUf4gSyAtZm"
       }
     },
     {
@@ -7037,14 +7191,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 191.9,
       "matchHints": [
         "第六感"
       ],
+      "audioFeature": {
+        "tempo": 134,
+        "energy": 0.943,
+        "danceability": 0.676,
+        "loudness": -3.373,
+        "valence": 0.785,
+        "acousticness": 0.00855,
+        "instrumentalness": 0.0000773,
+        "liveness": 0.395,
+        "key": 7,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b409-7fec-b621-fe4e4385916f",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5zYnmO6kfYp88THtqvxYTW"
       }
     },
     {
@@ -7056,14 +7224,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 198.7,
       "matchHints": [
         "ウテナ"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.954,
+        "danceability": 0.615,
+        "loudness": -2.169,
+        "valence": 0.822,
+        "acousticness": 0.0171,
+        "instrumentalness": 0.000469,
+        "liveness": 0.209,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b46d-74e4-977a-85e1447feec5",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4j8iEmJZidEu5hwM7lBtVM"
       }
     },
     {
@@ -7075,14 +7257,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 176.9,
       "matchHints": [
         "scorpion"
       ],
+      "audioFeature": {
+        "tempo": 126,
+        "energy": 0.904,
+        "danceability": 0.702,
+        "loudness": -2.307,
+        "valence": 0.425,
+        "acousticness": 0.0125,
+        "instrumentalness": 0,
+        "liveness": 0.264,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b4f1-7084-ba23-94bd0e3add9b",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2JCN5EKVc9pdN2WfimcJ4a"
       }
     },
     {
@@ -7094,14 +7290,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 222,
       "matchHints": [
         "ギミアブレスタッナウ"
       ],
+      "audioFeature": {
+        "tempo": 128,
+        "energy": 0.94,
+        "danceability": 0.674,
+        "loudness": -2.393,
+        "valence": 0.852,
+        "acousticness": 0.0295,
+        "instrumentalness": 0.0000305,
+        "liveness": 0.274,
+        "key": 10,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b55b-741a-8d4a-47153d077d65",
-        "spotifyTrackId": null
+        "spotifyTrackId": "05GgDzto0aWkNJ5NJcdNxl"
       }
     },
     {
@@ -7113,14 +7323,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 204.2,
       "matchHints": [
         "luvoratorrrrry"
       ],
+      "audioFeature": {
+        "tempo": 128,
+        "energy": 0.951,
+        "danceability": 0.679,
+        "loudness": -3.066,
+        "valence": 0.945,
+        "acousticness": 0.0169,
+        "instrumentalness": 0.0882,
+        "liveness": 0.0176,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b5cf-7f08-acde-1e0624aa8481",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1AMzUKhF0vCFHZTx8H7OS4"
       }
     },
     {
@@ -7142,26 +7366,42 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b64a-74e5-8908-785b3b3d0cfb",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2cpQtKvfgzNQE8MGhOuM7v"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_019f2411-b6d4-7009-957e-239ac90dea11",
       "canonicalTitle": "感情御中 -WANT U LUV IT-",
-      "aliases": [],
+      "aliases": [
+        "感情御中 - WANT U LUV IT"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 175.2,
       "matchHints": [
         "感情御中wantuluvit"
       ],
+      "audioFeature": {
+        "tempo": 145,
+        "energy": 0.924,
+        "danceability": 0.649,
+        "loudness": -3.515,
+        "valence": 0.86,
+        "acousticness": 0.00134,
+        "instrumentalness": 0.0000185,
+        "liveness": 0.3,
+        "key": 10,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b6d4-7009-957e-239ac90dea11",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5f3Dg1YIy5yTlFa7H4MyCO"
       }
     },
     {
@@ -7173,14 +7413,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 174.6,
       "matchHints": [
         "ディア"
       ],
+      "audioFeature": {
+        "tempo": 132,
+        "energy": 0.99,
+        "danceability": 0.655,
+        "loudness": -0.969,
+        "valence": 0.674,
+        "acousticness": 0.00424,
+        "instrumentalness": 0.000126,
+        "liveness": 0.278,
+        "key": 10,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b758-7155-8016-fc079d850d95",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2C6am2buzRLvFKNVr4nl3L"
       }
     },
     {
@@ -7192,14 +7446,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 284,
       "matchHints": [
         "染"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.713,
+        "danceability": 0.491,
+        "loudness": -4.325,
+        "valence": 0.404,
+        "acousticness": 0.253,
+        "instrumentalness": 0,
+        "liveness": 0.18,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b7c8-77e9-b097-4e75eb2fe002",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4YEP26yNgvVHVT44QmttLL"
       }
     },
     {
@@ -7211,14 +7479,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 249,
       "matchHints": [
         "真空オールドローズ"
       ],
+      "audioFeature": {
+        "tempo": 102,
+        "energy": 0.968,
+        "danceability": 0.651,
+        "loudness": -1.593,
+        "valence": 0.856,
+        "acousticness": 0.00449,
+        "instrumentalness": 0.00000167,
+        "liveness": 0.127,
+        "key": 9,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-b9ec-7e66-a6c2-baf1fdcf5037",
-        "spotifyTrackId": null
+        "spotifyTrackId": "782U3IhpWQR99iaZIuQ4x4"
       }
     },
     {
@@ -7230,14 +7512,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 303.6,
       "matchHints": [
         "あ可よろし"
       ],
+      "audioFeature": {
+        "tempo": 135,
+        "energy": 0.987,
+        "danceability": 0.518,
+        "loudness": -2.114,
+        "valence": 0.321,
+        "acousticness": 0.00246,
+        "instrumentalness": 0.000104,
+        "liveness": 0.233,
+        "key": 2,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-ba55-79c4-a95e-865a4afa4f1a",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3jt4Zj8aKP7xwWwUJql6c1"
       }
     },
     {
@@ -7268,14 +7564,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 206.7,
       "matchHints": [
         "激白"
       ],
+      "audioFeature": {
+        "tempo": 108,
+        "energy": 0.943,
+        "danceability": 0.671,
+        "loudness": -2.455,
+        "valence": 0.82,
+        "acousticness": 0.00345,
+        "instrumentalness": 0.00000146,
+        "liveness": 0.392,
+        "key": 5,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bb42-791c-b60a-08fe2354b8f0",
-        "spotifyTrackId": null
+        "spotifyTrackId": "44NoxHRefNWip1dlZTjNB9"
       }
     },
     {
@@ -7289,15 +7599,29 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 251.2,
       "matchHints": [
         "白夜whitemidnight",
         "白夜"
       ],
+      "audioFeature": {
+        "tempo": 190,
+        "energy": 0.833,
+        "danceability": 0.51,
+        "loudness": -4.627,
+        "valence": 0.366,
+        "acousticness": 0.00397,
+        "instrumentalness": 0.00000217,
+        "liveness": 0.146,
+        "key": 8,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bbaf-7ef6-8fbd-2c95eda9668a",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3OVUxDaAI2uAasWciRQkrv"
       }
     },
     {
@@ -7316,7 +7640,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bc20-75e0-9c65-a13212845002",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1i5u28LuH3TddcRfOC7Y8U"
       }
     },
     {
@@ -7330,15 +7654,29 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 217.1,
       "matchHints": [
         "煽げや尊しagitate",
         "煽げや尊し"
       ],
+      "audioFeature": {
+        "tempo": 131,
+        "energy": 0.926,
+        "danceability": 0.703,
+        "loudness": -1.803,
+        "valence": 0.55,
+        "acousticness": 0.00749,
+        "instrumentalness": 0.00000489,
+        "liveness": 0.361,
+        "key": 6,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bc85-7fd0-aa45-48b4ba71a04e",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2LeHTvjUmiR1A6L9txGDfm"
       }
     },
     {
@@ -7350,14 +7688,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 235.5,
       "matchHints": [
         "劣等上等"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.966,
+        "danceability": 0.52,
+        "loudness": -2.36,
+        "valence": 0.637,
+        "acousticness": 0.000446,
+        "instrumentalness": 0.000833,
+        "liveness": 0.591,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bcf3-70ed-a096-7b3176580a92",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5bnx5AjaF6nP6l85U3f8vb"
       }
     },
     {
@@ -7369,14 +7721,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 217.7,
       "matchHints": [
         "サイサキ"
       ],
+      "audioFeature": {
+        "tempo": 105,
+        "energy": 0.956,
+        "danceability": 0.687,
+        "loudness": -2.81,
+        "valence": 0.855,
+        "acousticness": 0.00216,
+        "instrumentalness": 0.0000136,
+        "liveness": 0.335,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bd66-761e-9e46-8f28164d83a9",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5yMHjWC8xY3MvHl090qABC"
       }
     },
     {
@@ -7398,7 +7764,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
         "songUuid": "019f2411-bdd1-7c1a-ae38-be79cb701701",
-        "spotifyTrackId": null
+        "spotifyTrackId": "52tuMlVkSWg4LbpIcHpvgi"
       }
     },
     {
@@ -7513,7 +7879,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
         "songUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
-        "spotifyTrackId": null
+        "spotifyTrackId": "10Zziq9Paf7dO3jEH3cUQJ"
       }
     },
     {
@@ -7525,14 +7891,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 194.2,
       "matchHints": [
         "第六感fromthefirsttake"
       ],
+      "audioFeature": {
+        "tempo": 134,
+        "energy": 0.934,
+        "danceability": 0.723,
+        "loudness": -1.995,
+        "valence": 0.843,
+        "acousticness": 0.167,
+        "instrumentalness": 0,
+        "liveness": 0.3,
+        "key": 7,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
         "songUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
-        "spotifyTrackId": null
+        "spotifyTrackId": "611w2dL7Vk4c54JvtH0qo6"
       }
     },
     {
@@ -7545,14 +7925,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 221,
       "matchHints": [
         "dangerdanger"
       ],
+      "audioFeature": {
+        "tempo": 103,
+        "energy": 0.912,
+        "danceability": 0.548,
+        "loudness": -3.797,
+        "valence": 0.54,
+        "acousticness": 0.0000866,
+        "instrumentalness": 0,
+        "liveness": 0.487,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a27bc9-ea40-7586-9b4b-c0a287d91ec1",
         "songUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
-        "spotifyTrackId": null
+        "spotifyTrackId": "72fowNtwZtSkYFDEYMDjQo"
       }
     },
     {
@@ -7571,7 +7965,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
         "songUuid": "01a27d52-d190-7fd2-a493-fbbd3ee4fe62",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0HD7n7QmEmpKhojIu7R1bx"
       }
     },
     {
@@ -8098,20 +8492,37 @@
       "schemaVersion": 1,
       "trackId": "song_01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
       "canonicalTitle": "LUVORATORRRRRY! ver れをる",
-      "aliases": [],
+      "aliases": [
+        "LUVORATORRRRRY!"
+      ],
       "artistNames": [
         "れをる",
         "Reol"
       ],
       "kind": "cover",
+      "expectedDurationSec": 204.2,
       "matchHints": [
-        "luvoratorrrrryverれをる"
+        "luvoratorrrrryverれをる",
+        "luvoratorrrrry"
       ],
+      "audioFeature": {
+        "tempo": 128,
+        "energy": 0.951,
+        "danceability": 0.679,
+        "loudness": -3.066,
+        "valence": 0.945,
+        "acousticness": 0.0169,
+        "instrumentalness": 0.0882,
+        "liveness": 0.0176,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
         "songUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1AMzUKhF0vCFHZTx8H7OS4"
       }
     },
     {
@@ -8178,20 +8589,39 @@
       "schemaVersion": 1,
       "trackId": "song_01a27d9a-3a89-7a55-99d7-754b5f831fb8",
       "canonicalTitle": "drop pop candy ver れをるとギガ",
-      "aliases": [],
+      "aliases": [
+        "drop pop candy (feat. ギガ)",
+        "drop pop candy"
+      ],
       "artistNames": [
         "れをる",
         "Reol"
       ],
       "kind": "cover",
+      "expectedDurationSec": 225,
       "matchHints": [
-        "droppopcandyverれをるとギガ"
+        "droppopcandyverれをるとギガ",
+        "droppopcandyfeatギガ",
+        "droppopcandy"
       ],
+      "audioFeature": {
+        "tempo": 130,
+        "energy": 0.942,
+        "danceability": 0.698,
+        "loudness": -1.936,
+        "valence": 0.967,
+        "acousticness": 0.0194,
+        "instrumentalness": 0.000181,
+        "liveness": 0.0114,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",
         "songUuid": "01a27d9a-3a89-7a55-99d7-754b5f831fb8",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3fao1RoZVQPtkHY8upjezr"
       }
     },
     {
@@ -8218,20 +8648,37 @@
       "schemaVersion": 1,
       "trackId": "song_01a27d9a-3a8b-7d90-bc73-a801c6b03aee",
       "canonicalTitle": "ヒビカセ ver れをる",
-      "aliases": [],
+      "aliases": [
+        "ヒビカセ"
+      ],
       "artistNames": [
         "れをる",
         "Reol"
       ],
       "kind": "cover",
+      "expectedDurationSec": 250.6,
       "matchHints": [
-        "ヒビカセverれをる"
+        "ヒビカセverれをる",
+        "ヒビカセ"
       ],
+      "audioFeature": {
+        "tempo": 140,
+        "energy": 0.764,
+        "danceability": 0.711,
+        "loudness": -2.308,
+        "valence": 0.835,
+        "acousticness": 0.00206,
+        "instrumentalness": 0.000667,
+        "liveness": 0.0538,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-5d4f-7579-aee4-0eae3f8c50fa",
         "songUuid": "01a27d9a-3a8b-7d90-bc73-a801c6b03aee",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0H1iMm1pO61srixV0rGYRe"
       }
     },
     {
@@ -8264,14 +8711,28 @@
         "Reol"
       ],
       "kind": "cover",
+      "expectedDurationSec": 243.9,
       "matchHints": [
         "notitle"
       ],
+      "audioFeature": {
+        "tempo": 200,
+        "energy": 0.874,
+        "danceability": 0.502,
+        "loudness": -5.981,
+        "valence": 0.884,
+        "acousticness": 0.0933,
+        "instrumentalness": 0.000173,
+        "liveness": 0.0638,
+        "key": 1,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-5e20-730a-bb7e-b8f9134590c6",
         "songUuid": "01a27d9a-3a8d-74ad-80ef-c2c26cb9452c",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5pZVsZ8TOGly1KnYFmZ61B"
       }
     },
     {
@@ -8291,7 +8752,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-5f08-76a1-8254-313ed0e7f9dd",
         "songUuid": "01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1k2XihzFQ5D7KXZd3wvdhS"
       }
     },
     {
@@ -8344,14 +8805,28 @@
         "Reol"
       ],
       "kind": "cover",
+      "expectedDurationSec": 215.1,
       "matchHints": [
         "ロジックエージェント"
       ],
+      "audioFeature": {
+        "tempo": 190,
+        "energy": 0.985,
+        "danceability": 0.31,
+        "loudness": -1.709,
+        "valence": 0.185,
+        "acousticness": 0.133,
+        "instrumentalness": 0.00000479,
+        "liveness": 0.101,
+        "key": 5,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
         "songUuid": "01a27d9a-3a91-7332-b14a-9fc9fdf0f15d",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0aPmJfAIIoPJW7FyLGWgtW"
       }
     },
     {
@@ -8384,14 +8859,28 @@
         "Reol"
       ],
       "kind": "cover",
+      "expectedDurationSec": 250.5,
       "matchHints": [
         "極彩色"
       ],
+      "audioFeature": {
+        "tempo": 137,
+        "energy": 0.979,
+        "danceability": 0.566,
+        "loudness": -2.873,
+        "valence": 0.525,
+        "acousticness": 0.013,
+        "instrumentalness": 0.00076,
+        "liveness": 0.304,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "019e8282-611c-7892-b3c0-d8335a952feb",
         "songUuid": "01a27d9a-3a93-7db5-ac76-45c1eaee8f4a",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1ppgOVjBFREq0apmtBBIqM"
       }
     },
     {
@@ -8530,7 +9019,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
         "songUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4tKjtuYYjafHXhicQjnwGu"
       }
     },
     {
@@ -8561,14 +9050,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 199.5,
       "matchHints": [
         "finalcall"
       ],
+      "audioFeature": {
+        "tempo": 123,
+        "energy": 0.873,
+        "danceability": 0.791,
+        "loudness": -4.845,
+        "valence": 0.42,
+        "acousticness": 0.0865,
+        "instrumentalness": 0,
+        "liveness": 0.275,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe101",
-        "spotifyTrackId": null
+        "spotifyTrackId": "16LtCuhBDYWI0oCOMW8jg9"
       }
     },
     {
@@ -8580,14 +9083,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 232.4,
       "matchHints": [
         "vipkid"
       ],
+      "audioFeature": {
+        "tempo": 128,
+        "energy": 0.929,
+        "danceability": 0.635,
+        "loudness": -2.61,
+        "valence": 0.504,
+        "acousticness": 0.000475,
+        "instrumentalness": 0.00427,
+        "liveness": 0.262,
+        "key": 5,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe102",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3gu7cBBiDQ8GzT2gDsE215"
       }
     },
     {
@@ -8599,14 +9116,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 191.9,
       "matchHints": [
         "第六感"
       ],
+      "audioFeature": {
+        "tempo": 134,
+        "energy": 0.943,
+        "danceability": 0.676,
+        "loudness": -3.373,
+        "valence": 0.785,
+        "acousticness": 0.00855,
+        "instrumentalness": 0.0000773,
+        "liveness": 0.395,
+        "key": 7,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe103",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5zYnmO6kfYp88THtqvxYTW"
       }
     },
     {
@@ -8618,14 +9149,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 198.7,
       "matchHints": [
         "ウテナ"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.954,
+        "danceability": 0.615,
+        "loudness": -2.169,
+        "valence": 0.822,
+        "acousticness": 0.0171,
+        "instrumentalness": 0.000469,
+        "liveness": 0.209,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe104",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4j8iEmJZidEu5hwM7lBtVM"
       }
     },
     {
@@ -8637,14 +9182,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 176.9,
       "matchHints": [
         "scorpion"
       ],
+      "audioFeature": {
+        "tempo": 126,
+        "energy": 0.904,
+        "danceability": 0.702,
+        "loudness": -2.307,
+        "valence": 0.425,
+        "acousticness": 0.0125,
+        "instrumentalness": 0,
+        "liveness": 0.264,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe105",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2JCN5EKVc9pdN2WfimcJ4a"
       }
     },
     {
@@ -8656,14 +9215,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 190.4,
       "matchHints": [
         "mscontrol"
       ],
+      "audioFeature": {
+        "tempo": 150,
+        "energy": 0.972,
+        "danceability": 0.483,
+        "loudness": -4.182,
+        "valence": 0.61,
+        "acousticness": 0.0145,
+        "instrumentalness": 0.00019,
+        "liveness": 0.295,
+        "key": 9,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe106",
-        "spotifyTrackId": null
+        "spotifyTrackId": "09oabCfaOPGGXpyoAHxrXK"
       }
     },
     {
@@ -8675,14 +9248,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 221,
       "matchHints": [
         "grimoire"
       ],
+      "audioFeature": {
+        "tempo": 200,
+        "energy": 0.869,
+        "danceability": 0.558,
+        "loudness": -3.567,
+        "valence": 0.513,
+        "acousticness": 0.00719,
+        "instrumentalness": 0.0161,
+        "liveness": 0.444,
+        "key": 0,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe107",
-        "spotifyTrackId": null
+        "spotifyTrackId": "60RClClRsm1QQCXVuaRMN5"
       }
     },
     {
@@ -8694,14 +9281,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 211.8,
       "matchHints": [
         "secrettrip"
       ],
+      "audioFeature": {
+        "tempo": 150,
+        "energy": 0.914,
+        "danceability": 0.667,
+        "loudness": -4.91,
+        "valence": 0.673,
+        "acousticness": 0.103,
+        "instrumentalness": 0.0000748,
+        "liveness": 0.0845,
+        "key": 0,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe108",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0m8qjC1tC557m8noP4OLTO"
       }
     },
     {
@@ -8713,14 +9314,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 222.5,
       "matchHints": [
         "ミラージュ"
       ],
+      "audioFeature": {
+        "tempo": 140,
+        "energy": 0.928,
+        "danceability": 0.703,
+        "loudness": -2.437,
+        "valence": 0.485,
+        "acousticness": 0.03,
+        "instrumentalness": 0.00000405,
+        "liveness": 0.174,
+        "key": 9,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe109",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5SPFU6mys52n07fem3EXBA"
       }
     },
     {
@@ -8732,14 +9347,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 222.3,
       "matchHints": [
         "シンカロン"
       ],
+      "audioFeature": {
+        "tempo": 180,
+        "energy": 0.943,
+        "danceability": 0.546,
+        "loudness": -1.855,
+        "valence": 0.614,
+        "acousticness": 0.0144,
+        "instrumentalness": 0.0000103,
+        "liveness": 0.153,
+        "key": 5,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10a",
-        "spotifyTrackId": null
+        "spotifyTrackId": "15eeDH2c5RDLvSKY9qjldS"
       }
     },
     {
@@ -8765,38 +9394,71 @@
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10c",
       "canonicalTitle": "ムーブのための試奏曲 Nr.4",
-      "aliases": [],
+      "aliases": [
+        "-ムーブのための試奏曲 Nr.4-"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 83.3,
       "matchHints": [
         "ムーブのための試奏曲nr4"
       ],
+      "audioFeature": {
+        "tempo": 127,
+        "energy": 0.833,
+        "danceability": 0.347,
+        "loudness": -4.788,
+        "valence": 0.478,
+        "acousticness": 0.00246,
+        "instrumentalness": 0.0509,
+        "liveness": 0.182,
+        "key": 7,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10c",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5f67BMdyuOf0VNYFFnuwRs"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe10d",
       "canonicalTitle": "煽げや尊し",
-      "aliases": [],
+      "aliases": [
+        "煽げや尊し(Agitate)"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 217.1,
       "matchHints": [
-        "煽げや尊し"
+        "煽げや尊し",
+        "煽げや尊しagitate"
       ],
+      "audioFeature": {
+        "tempo": 131,
+        "energy": 0.926,
+        "danceability": 0.703,
+        "loudness": -1.803,
+        "valence": 0.55,
+        "acousticness": 0.00749,
+        "instrumentalness": 0.00000489,
+        "liveness": 0.361,
+        "key": 6,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10d",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2LeHTvjUmiR1A6L9txGDfm"
       }
     },
     {
@@ -8808,14 +9470,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 257.7,
       "matchHints": [
         "宵々古今"
       ],
+      "audioFeature": {
+        "tempo": 150,
+        "energy": 0.977,
+        "danceability": 0.46,
+        "loudness": -2.184,
+        "valence": 0.547,
+        "acousticness": 0.000423,
+        "instrumentalness": 0,
+        "liveness": 0.358,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10e",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3KLHSYHSmny4sJo2finqy9"
       }
     },
     {
@@ -8827,14 +9503,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 266.4,
       "matchHints": [
         "さよならのすゝめ今日のつづき"
       ],
+      "audioFeature": {
+        "tempo": 164,
+        "energy": 0.769,
+        "danceability": 0.592,
+        "loudness": -5.576,
+        "valence": 0.293,
+        "acousticness": 0.0436,
+        "instrumentalness": 0.0000652,
+        "liveness": 0.191,
+        "key": 8,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10f",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0MgMBO8GREfoOkr9mPFJRP"
       }
     },
     {
@@ -8846,33 +9536,64 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 284,
       "matchHints": [
         "染"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.713,
+        "danceability": 0.491,
+        "loudness": -4.325,
+        "valence": 0.404,
+        "acousticness": 0.253,
+        "instrumentalness": 0,
+        "liveness": 0.18,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe110",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4YEP26yNgvVHVT44QmttLL"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe111",
       "canonicalTitle": "切っ先",
-      "aliases": [],
+      "aliases": [
+        "切っ先(Edge)"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 210.1,
       "matchHints": [
-        "切っ先"
+        "切っ先",
+        "切っ先edge"
       ],
+      "audioFeature": {
+        "tempo": 120,
+        "energy": 0.917,
+        "danceability": 0.651,
+        "loudness": -3.328,
+        "valence": 0.379,
+        "acousticness": 0.00227,
+        "instrumentalness": 0,
+        "liveness": 0.271,
+        "key": 4,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
-        "spotifyTrackId": null
+        "spotifyTrackId": "4SfiyJGpbCj4CZD27gJooS"
       }
     },
     {
@@ -8884,14 +9605,28 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 251.8,
       "matchHints": [
         "boy"
       ],
+      "audioFeature": {
+        "tempo": 106,
+        "energy": 0.826,
+        "danceability": 0.76,
+        "loudness": -3.75,
+        "valence": 0.279,
+        "acousticness": 0.0132,
+        "instrumentalness": 0.00000654,
+        "liveness": 0.144,
+        "key": 0,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe112",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3rr6dGA0wrd3L5kqcP3yns"
       }
     },
     {
@@ -8903,71 +9638,135 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 174.6,
       "matchHints": [
         "ddd"
       ],
+      "audioFeature": {
+        "tempo": 100,
+        "energy": 0.963,
+        "danceability": 0.714,
+        "loudness": -2.077,
+        "valence": 0.879,
+        "acousticness": 0.0616,
+        "instrumentalness": 0.000475,
+        "liveness": 0.343,
+        "key": 11,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
-        "spotifyTrackId": null
+        "spotifyTrackId": "7rVwTKcjSm0IfZ0Jz8k7A9"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe114",
       "canonicalTitle": "TAKEOFF",
-      "aliases": [],
+      "aliases": [
+        "TAKE OFF"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 236,
       "matchHints": [
         "takeoff"
       ],
+      "audioFeature": {
+        "tempo": 140,
+        "energy": 0.88,
+        "danceability": 0.735,
+        "loudness": -4.494,
+        "valence": 0.567,
+        "acousticness": 0.0217,
+        "instrumentalness": 0.00000132,
+        "liveness": 0.344,
+        "key": 9,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1owuehstJOr079w8WoEKXw"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe115",
       "canonicalTitle": "綺羅綺羅",
-      "aliases": [],
+      "aliases": [
+        "綺羅綺羅(Glitter)"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 193.3,
       "matchHints": [
-        "綺羅綺羅"
+        "綺羅綺羅",
+        "綺羅綺羅glitter"
       ],
+      "audioFeature": {
+        "tempo": 129,
+        "energy": 0.921,
+        "danceability": 0.754,
+        "loudness": -3.271,
+        "valence": 0.673,
+        "acousticness": 0.0145,
+        "instrumentalness": 0,
+        "liveness": 0.308,
+        "key": 1,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe115",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1PYf8NPd7Q9xjtfjVCgPw1"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe116",
       "canonicalTitle": "赤裸裸",
-      "aliases": [],
+      "aliases": [
+        "赤裸裸(NAKED)"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 160.1,
       "matchHints": [
-        "赤裸裸"
+        "赤裸裸",
+        "赤裸裸naked"
       ],
+      "audioFeature": {
+        "tempo": 140,
+        "energy": 0.944,
+        "danceability": 0.576,
+        "loudness": -2.045,
+        "valence": 0.697,
+        "acousticness": 0.00456,
+        "instrumentalness": 0.000282,
+        "liveness": 0.377,
+        "key": 7,
+        "mode": 1,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe116",
-        "spotifyTrackId": null
+        "spotifyTrackId": "2fws0PJcupSLyCNCarcxGM"
       }
     },
     {
@@ -8979,33 +9778,63 @@
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 235.5,
       "matchHints": [
         "劣等上等"
       ],
+      "audioFeature": {
+        "tempo": 160,
+        "energy": 0.966,
+        "danceability": 0.52,
+        "loudness": -2.36,
+        "valence": 0.637,
+        "acousticness": 0.000446,
+        "instrumentalness": 0.000833,
+        "liveness": 0.591,
+        "key": 6,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe117",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5bnx5AjaF6nP6l85U3f8vb"
       }
     },
     {
       "schemaVersion": 1,
       "trackId": "song_01a2838c-f1d4-7b20-8f31-b129307fe118",
       "canonicalTitle": "Notitle",
-      "aliases": [],
+      "aliases": [
+        "No title"
+      ],
       "artistNames": [
         "Reol"
       ],
       "kind": "original",
+      "expectedDurationSec": 243.9,
       "matchHints": [
         "notitle"
       ],
+      "audioFeature": {
+        "tempo": 200,
+        "energy": 0.874,
+        "danceability": 0.502,
+        "loudness": -5.981,
+        "valence": 0.884,
+        "acousticness": 0.0933,
+        "instrumentalness": 0.000173,
+        "liveness": 0.0638,
+        "key": 1,
+        "mode": 0,
+        "timeSignature": 4
+      },
       "source": {
         "type": "fansite-discography-json",
         "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
         "songUuid": "01a2838c-f1d4-7b20-8f31-b129307fe118",
-        "spotifyTrackId": null
+        "spotifyTrackId": "5pZVsZ8TOGly1KnYFmZ61B"
       }
     },
     {
@@ -9122,7 +9951,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
         "songUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1w3bvVM9uo7Q5JWb2EV84f"
       }
     },
     {
@@ -9144,7 +9973,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
         "songUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
-        "spotifyTrackId": null
+        "spotifyTrackId": "0QoPVvzTo4i7dS2ChMFPPb"
       }
     },
     {
@@ -9182,7 +10011,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a29493-7f78-7a32-b8bf-8d499b65c493",
         "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
-        "spotifyTrackId": null
+        "spotifyTrackId": "3r3CCBGy7lsaGDPJT4ypmh"
       }
     },
     {
@@ -9201,7 +10030,7 @@
         "type": "fansite-discography-json",
         "discographyUuid": "01a29501-d564-7b7c-8934-516628d3c2f4",
         "songUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
-        "spotifyTrackId": null
+        "spotifyTrackId": "1GagNq9St5McGNWwnB9wO2"
       }
     }
   ]
