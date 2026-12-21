@@ -1796,11 +1796,20 @@
       "aliases": [],
       "headline": "ヘアスタイリング",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/_chapanese_/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 第六感 / THE FIRST TAKE",
           "url": "https://www.youtube.com/watch?v=uiZkYwiHRHI"
+        },
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
         }
       ]
     },
@@ -1823,16 +1832,31 @@
     {
       "uuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
       "slug": "shino-ariizumi",
-      "name": "Shino Ariizumi",
+      "name": "有泉志乃",
       "type": "person",
-      "aliases": [],
+      "aliases": [
+        "Shino Ariizumi"
+      ],
       "headline": "メイク",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/shinoizumiari/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 第六感 / THE FIRST TAKE",
           "url": "https://www.youtube.com/watch?v=uiZkYwiHRHI"
+        },
+        {
+          "label": "TRON management 有泉志乃 プロフィール",
+          "url": "https://www.tronmanagement.com/make-up/shino-ariizumi/profile"
+        },
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
         }
       ]
     },
@@ -5909,6 +5933,186 @@
         {
           "label": "rockin'on ROCK IN JAPAN FESTIVAL 2022開催概要",
           "url": "https://rockinon.com/news/detail/203988"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2996a-efe3-7002-878d-de6e5fd29f05",
+      "slug": "asuna-violin",
+      "name": "あすな",
+      "type": "person",
+      "aliases": [
+        "Asuna"
+      ],
+      "headline": "ヴァイオリニスト",
+      "summary": "ポップスの演奏とサポート活動を行うヴァイオリニスト。Reolの「音沙汰」でヴァイオリンを担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.asunaviolin.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "あすな ヴァイオリン オフィシャルサイト Biography",
+          "url": "https://www.asunaviolin.com/biography"
+        },
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」参加記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2996a-efe4-7003-8171-5609f7c746c6",
+      "slug": "naoko-kakutani",
+      "name": "角谷奈緒子",
+      "type": "person",
+      "aliases": [
+        "Naoko Kakutani"
+      ],
+      "headline": "ヴィオリスト",
+      "summary": "クラシックからポップスまでライブ、録音、撮影に参加するヴィオリスト。Reolの「音沙汰」でヴィオラを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "角谷奈緒子 アーティスト情報",
+          "url": "https://www.tunecore.co.jp/artists/naokokakutani?lang=ja"
+        },
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」参加記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2996a-efe5-7003-8b54-cda58fbbee87",
+      "slug": "masao-watanabe",
+      "name": "渡邉雅弦",
+      "type": "person",
+      "aliases": [
+        "Masao Watanabe"
+      ],
+      "headline": "チェリスト",
+      "summary": "レコーディングやライブサポートで活動するチェリスト。Reolの「音沙汰」でチェロを担当。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Masao_cello"
+        }
+      ],
+      "sources": [
+        {
+          "label": "渡邉雅弦 公式Xプロフィール",
+          "url": "https://x.com/Masao_cello"
+        },
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」参加記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2996a-efe6-7004-8538-454127b09649",
+      "slug": "jin-the-rampage",
+      "name": "陣",
+      "type": "person",
+      "aliases": [
+        "ZIN"
+      ],
+      "headline": "ダンサー・THE RAMPAGEリーダー",
+      "summary": "THE RAMPAGE from EXILE TRIBEのパフォーマー兼リーダー。ReolとはLIVE YEAH!!! vol.3の「第六感」でダンス共演。",
+      "links": [
+        {
+          "label": "LDH公式プロフィール",
+          "url": "https://www.ldh.co.jp/management/zin/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LDH 陣 公式プロフィール",
+          "url": "https://www.ldh.co.jp/management/zin/"
+        },
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2996a-efe7-7004-8f1b-bcdcbfa53e0a",
+      "slug": "rui-yonamine",
+      "name": "与那嶺瑠唯",
+      "type": "person",
+      "aliases": [
+        "RUI YONAMINE"
+      ],
+      "headline": "ダンサー・THE RAMPAGEパフォーマー",
+      "summary": "THE RAMPAGE from EXILE TRIBEのパフォーマー。ReolとはLIVE YEAH!!! vol.3の「第六感」でダンス共演。",
+      "links": [
+        {
+          "label": "LDH公式プロフィール",
+          "url": "https://www.ldh.co.jp/management/yonamine/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LDH 与那嶺瑠唯 公式プロフィール",
+          "url": "https://www.ldh.co.jp/management/yonamine/"
+        },
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-996ab3614a39",
+      "slug": "eriko-mori",
+      "name": "ERIKO MORI",
+      "type": "person",
+      "aliases": [],
+      "headline": "メイクアップアーティスト",
+      "summary": "Reolの横浜アリーナ公演「無題」でダンサーのメイクを担当。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/eriko_mr/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        },
+        {
+          "label": "池袋PARCO 55周年キャンペーン 制作クレジット",
+          "url": "https://ikebukuro.parco.jp/feature/detail/?id=49027"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-996bb308a0b7",
+      "slug": "rena-kobayashi",
+      "name": "Rena Kobayashi",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアスタイリスト",
+      "summary": "Reolの横浜アリーナ公演「無題」でダンサーのヘアスタイリングを担当。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/__renakobayashi/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        },
+        {
+          "label": "池袋PARCO 55周年キャンペーン 制作クレジット",
+          "url": "https://ikebukuro.parco.jp/feature/detail/?id=49027"
         }
       ]
     }
@@ -39168,6 +39372,751 @@
         }
       ],
       "order": 1624
+    },
+    {
+      "uuid": "01a2996a-efee-7009-8454-021de755d453",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "ゲスト出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ヒプノシスマイク公式 7th LIVEゲスト出演発表",
+          "url": "https://hypnosismic.com/news/hm7th210720/"
+        }
+      ],
+      "order": 1625
+    },
+    {
+      "uuid": "01a2996a-efef-7009-8e37-79b97f4a7c15",
+      "personUuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "HOT STUFF PROMOTION",
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ヒプノシスマイク公式 7th LIVEゲスト出演発表",
+          "url": "https://hypnosismic.com/news/hm7th210720/"
+        }
+      ],
+      "order": 1626
+    },
+    {
+      "uuid": "01a2996a-efec-7008-808d-12e6b76c84d1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1627
+    },
+    {
+      "uuid": "01a2996a-efed-7008-8a70-8a824f612c92",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        }
+      ],
+      "order": 1628
+    },
+    {
+      "uuid": "01a29901-1652-7011-8b80-c097248c1aeb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on Reol ROCK IN JAPAN FESTIVAL 2022ライブ写真＆セットリスト",
+          "url": "https://rockinon.com/quick/rijfes2022/detail/203515"
+        },
+        {
+          "label": "ROCK IN JAPAN FESTIVAL公式 HISTORY",
+          "url": "https://rijfes.jp/2026/history/"
+        }
+      ],
+      "order": 1629
+    },
+    {
+      "uuid": "01a29901-1653-7791-9112-9f86bf993cb4",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on ROCK IN JAPAN FESTIVAL 2022開催概要",
+          "url": "https://rockinon.com/news/detail/203988"
+        }
+      ],
+      "order": 1630
+    },
+    {
+      "uuid": "01a29901-1654-7f47-a44f-de09f0e6d085",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on ROCK IN JAPAN FESTIVAL 2022開催概要",
+          "url": "https://rockinon.com/news/detail/203988"
+        }
+      ],
+      "order": 1631
+    },
+    {
+      "uuid": "01a29901-1655-73e7-99a6-8fcdefcef658",
+      "personUuid": "01a29901-163b-7162-b479-2351777070b2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": "サンライズプロモーション東京",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on ROCK IN JAPAN FESTIVAL 2022開催概要",
+          "url": "https://rockinon.com/news/detail/203988"
+        }
+      ],
+      "order": 1632
+    },
+    {
+      "uuid": "01a29901-1650-7d3c-94e2-9e34de1ca765",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be85-772d-b969-a3665639b344",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 THE BONDS 2022タイムテーブル",
+          "url": "https://reol.jp/news/detail/103"
+        },
+        {
+          "label": "キョードー大阪 THE BONDS 2022公演詳細",
+          "url": "https://kyodo-osaka.co.jp/search/detail/5500"
+        }
+      ],
+      "order": 1633
+    },
+    {
+      "uuid": "01a29901-1651-7606-a11d-2e4ee52ba757",
+      "personUuid": "01a29901-163a-7b5a-9d2a-0cb0ac16e3c2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be85-772d-b969-a3665639b344",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": "キョードー大阪",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "THE BONDS 2022開催概要",
+          "url": "https://www.livefans.jp/news/amp/55749"
+        }
+      ],
+      "order": 1634
+    },
+    {
+      "uuid": "01a29901-164d-7d2a-928b-7cc3b32a871e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-befb-7381-80fa-8799207bbc7d",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "合同会社ライアットゲームズ Riot Games ONE開催レポート",
+          "url": "https://prtimes.com/main/html/rd/p/000000486.000024470.html"
+        },
+        {
+          "label": "Reol公式 Riot Games ONE出演決定",
+          "url": "https://reol.jp/news/detail/119"
+        },
+        {
+          "label": "VALORANT JAPAN Riot Games ONE DAY1アーカイブ",
+          "url": "https://www.youtube.com/watch?v=83VWrmFNiMk"
+        }
+      ],
+      "order": 1635
+    },
+    {
+      "uuid": "01a29901-164e-7ec6-b834-e2635c416052",
+      "personUuid": "01a29901-1638-7c61-bef6-e3a93aaa05d6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-befb-7381-80fa-8799207bbc7d",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": "Riot Games",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "合同会社ライアットゲームズ Riot Games ONE開催レポート",
+          "url": "https://prtimes.com/main/html/rd/p/000000486.000024470.html"
+        }
+      ],
+      "order": 1636
+    },
+    {
+      "uuid": "01a29901-164f-7ae2-8f03-0f76b5b7a943",
+      "personUuid": "01a29901-1639-7d63-9957-94721530624e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-befb-7381-80fa-8799207bbc7d",
+      "itemSongUuid": null,
+      "role": "制作・運営",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "RAGE「Riot Games ONE」開催告知",
+          "url": "https://prtimes.jp/main/html/rd/p/000000168.000059480.html"
+        }
+      ],
+      "order": 1637
+    },
+    {
+      "uuid": "01a2988c-4010-7e3b-b49a-6eac8ac1189b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c510-753a-a7ec-4103bcd81648",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1638
+    },
+    {
+      "uuid": "01a2988c-4010-77cc-8df0-43816c761891",
+      "personUuid": "01a29803-de60-731b-9619-39498e1ae30e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c510-753a-a7ec-4103bcd81648",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1639
+    },
+    {
+      "uuid": "01a29803-e102-7634-b80b-b9e09a364944",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cb94-763f-9fdc-83655af172d5",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1640
+    },
+    {
+      "uuid": "01a29803-de4c-7118-8b92-f1a17764f5a5",
+      "personUuid": "01a29803-de60-731b-9619-39498e1ae30e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cb94-763f-9fdc-83655af172d5",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "デューク松山",
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "株式会社デューク ABOUT",
+          "url": "https://www.duke.co.jp/about/"
+        }
+      ],
+      "order": 1641
+    },
+    {
+      "uuid": "01a29803-e156-7f98-91dc-328ddc8f217a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cbf8-7230-9a0a-834b66afd97e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1642
+    },
+    {
+      "uuid": "01a29803-e143-7f02-8b32-b6e005bee7f6",
+      "personUuid": "01a29803-de60-731b-9619-39498e1ae30e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cbf8-7230-9a0a-834b66afd97e",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "デューク高松",
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "株式会社デューク ABOUT",
+          "url": "https://www.duke.co.jp/about/"
+        }
+      ],
+      "order": 1643
+    },
+    {
+      "uuid": "01a2996a-f000-7014-8652-6b0e96899feb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol OFFICIAL アコースティック生配信終演後投稿",
+          "url": "https://x.com/RRReol_official/status/1365997075536613379"
+        }
+      ],
+      "order": 1644
+    },
+    {
+      "uuid": "01a2996a-efe8-7005-88ff-34785799e5cb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1645
+    },
+    {
+      "uuid": "01a2996a-efe9-7006-82e2-ac13ef8e8d8d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1646
+    },
+    {
+      "uuid": "01a2996a-efea-7006-8cc6-23af8783354e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10d",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1647
+    },
+    {
+      "uuid": "01a2996a-efeb-7007-86a9-9b4b1f77dd0f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1648
+    },
+    {
+      "uuid": "01a2996a-effa-7010-8afd-9d6906cdb163",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        },
+        {
+          "label": "Reol本人 LIVE YEAH!!! vol.3終演後投稿",
+          "url": "https://www.instagram.com/p/CMCycxzpMDm/"
+        }
+      ],
+      "order": 1649
+    },
+    {
+      "uuid": "01a2996a-effb-7011-84e1-15049ec25924",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 LIVE YEAH!!! vol.3終演後投稿",
+          "url": "https://www.instagram.com/p/CMCycxzpMDm/"
+        },
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        }
+      ],
+      "order": 1650
+    },
+    {
+      "uuid": "01a2996a-effc-7011-8ec4-8ca036b700e6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 LIVE YEAH!!! vol.3終演後投稿",
+          "url": "https://www.instagram.com/p/CMCycxzpMDm/"
+        },
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        }
+      ],
+      "order": 1651
+    },
+    {
+      "uuid": "01a2996a-effd-7012-88a8-043bceaba8a7",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 LIVE YEAH!!! vol.3終演後投稿",
+          "url": "https://www.instagram.com/p/CMCycxzpMDm/"
+        }
+      ],
+      "order": 1652
+    },
+    {
+      "uuid": "01a2996a-effe-7013-828b-7bd766a05068",
+      "personUuid": "01a2996a-efe6-7004-8538-454127b09649",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": "019e82a7-094c-7904-b06a-c7b3ae7fd1ee",
+      "role": "ダンスコラボ",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        }
+      ],
+      "order": 1653
+    },
+    {
+      "uuid": "01a2996a-efff-7013-8c6e-f372fe94f82a",
+      "personUuid": "01a2996a-efe7-7004-8f1b-bcdcbfa53e0a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": "019e82a7-094c-7904-b06a-c7b3ae7fd1ee",
+      "role": "ダンスコラボ",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Billboard JAPAN LIVE YEAH!!! vol.3レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/97694/2"
+        }
+      ],
+      "order": 1654
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-996ccbdf4351",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol本人を担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        }
+      ],
+      "order": 1655
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-996da759e26a",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ヘアスタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol本人を担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        }
+      ],
+      "order": 1656
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-996e8e147865",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "バンドメンバーを担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        }
+      ],
+      "order": 1657
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-996f338cc74c",
+      "personUuid": "01a2999d-749a-738c-8ec8-996ab3614a39",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "ダンサーを担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        }
+      ],
+      "order": 1658
+    },
+    {
+      "uuid": "01a2999d-749a-738c-8ec8-99705ce4d958",
+      "personUuid": "01a2999d-749a-738c-8ec8-996bb308a0b7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ヘアスタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "ダンサーを担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「横アリ無題」ヘアメイク担当（Instagram）",
+          "url": "https://www.instagram.com/p/DQ6ELoMk8kJ/"
+        }
+      ],
+      "order": 1659
     }
   ]
 }
