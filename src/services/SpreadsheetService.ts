@@ -46,17 +46,18 @@ const spreadsheetId = `${process.env.SPREADSHEET_ID}`;
  */
 const COL = {
   discography: {
-    range: "discography!A2:L",
+    // 2026-12-21 に H 列(Spotify)が挿入され、特設サイトから後ろが 1 つずつ右にずれた
+    range: "discography!A2:M",
     title: 1,
     releaseDate: 2,
     name: 3,
     format: 4,
     siteUrl: 5,
     xfdUrl: 6,
-    themeColorPrimary: 8,
-    themeColorSecondary: 9,
-    uuid: 10,
-    slug: 11,
+    themeColorPrimary: 9,
+    themeColorSecondary: 10,
+    uuid: 11,
+    slug: 12,
   },
   song: {
     range: "song!A2:T",
