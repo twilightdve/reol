@@ -62,3 +62,29 @@ it("同意したツアーだけ曲・コピー・再生を開き、別ツアー�
   rerender(<LiveItemPage {...props(context)} />);
   expect(screen.getByText("Fixture track")).toBeInTheDocument();
 });
+
+// 例B(plan/86): 公演が 1 つだけの LIVE に結んだ Instagram は、公演の行が 0 件でも公演ページに出す
+it("単独公演の LIVE に結んだ Instagram を、公演ページの関連ポストに出す(ネタバレの同意前は出さない)", () => {
+  const single: LiveItemPageContext = {
+    ...context,
+    liveUuid: "single-live",
+    siblingItems: [],
+    date: "2030-06-01",
+    singleLiveInstagramPosts: [
+      {
+        livePostUuid: "01900000-0000-7000-8000-000000000302",
+        livePostId: "ig:Demo_Xy-456",
+        livePostHTML: '{"handle":"demo.artist","mode":"link","postedAt":null,"url":"https://www.instagram.com/p/Demo_Xy-456/","v":1}',
+      },
+    ],
+  };
+  const { unmount } = render(<LiveItemPage {...props(single)} />);
+  expect(screen.getByText("@demo.artist")).toBeInTheDocument();
+  expect(screen.queryByRole("button", { name: "投稿を表示" })).toBeNull();
+  expect(screen.getAllByRole("link", { name: /Instagramで開く/ })).toHaveLength(1);
+  unmount();
+
+  // 開催中(今日 6/12、公演 6/11 と 6/13)で同意前は、関連ポストの欄ごと出さない
+  render(<LiveItemPage {...props({ ...context, singleLiveInstagramPosts: single.singleLiveInstagramPosts })} />);
+  expect(screen.queryByText("@demo.artist")).toBeNull();
+});

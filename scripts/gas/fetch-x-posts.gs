@@ -10,6 +10,11 @@
  * 既に HTML が入っている行はスキップ（取得済みを尊重）。
  * publish.twitter.com の oembed API で取得し、widgets.js の <script> を除去して保存する。
  *
+ * 同じタブに Instagram の行(ID が ig: で始まり、隣の列に小さな JSON が入る。plan/86)がある。
+ * X に送るのは数字だけの ID の行に限る。Instagram の行は、内容が空でも壊れていても X に送らず、セルにも書かない。
+ * 書き込みは、取得に成功した X の行のセルだけ。書く直前にその行の ID と内容をもう一度読み、
+ * ID が同じで内容がまだ空の時だけ書く(読んだ後にほかの人が直した行を、古い値で戻さないため)。
+ *
  * 使い方:
  *   メニュー [X ポスト取得] → [全ポストを取得] など
  *
@@ -59,9 +64,11 @@ function alertResult_(line) {
 // =====================================================
 /**
  * 指定シートの idColumn からポストID を読み、HTML 列 (idColumn+1) を埋める。
+ *   - X の ID(数字だけ)の行だけを対象にする。Instagram(ig:)などほかの行は送らず、書かない
  *   - HTML が既に入っている行はスキップ（取得済みを尊重）
  *   - ID が空の行は空のまま
- *   - 取得失敗時はその行だけ空にしてログに残し、処理は継続する
+ *   - 取得失敗時はその行に書かず、ログに残して処理は継続する
+ *   - 書く直前に、その行の ID と HTML をもう一度読み、変わっていなければその 1 セルだけ書く
  * @return {string} 結果サマリ
  */
 function fetchPostsIntoSheet_(sheetName, idColumn) {
@@ -84,37 +91,59 @@ function fetchPostsIntoSheet_(sheetName, idColumn) {
   var fetched = 0;
   var skipped = 0;
   var failed = 0;
-  var out = values.map(function (row, i) {
+  var notX = 0;
+  var changed = 0;
+  values.forEach(function (row, i) {
     var id = normId_(row[0]);
     var existingHtml = String(row[1] == null ? '' : row[1]).trim();
 
     // ID なし → 空のまま
-    if (id === '') return [existingHtml];
+    if (id === '') return;
+    // X 以外(Instagram の ig: など) → 送らない・書かない
+    if (!isXPostId_(id)) {
+      notX += 1;
+      return;
+    }
     // 取得済み → 尊重
     if (existingHtml.length > 0) {
       skipped += 1;
-      return [existingHtml];
+      return;
     }
 
     var html = fetchPostHtml_(id);
     if (html === null) {
       failed += 1;
       Logger.log('[' + sheetName + '] row ' + (startRow + i) + ': fetch failed (id=' + id + ')');
-      return [''];
+      return;
     }
-    fetched += 1;
-    return [html];
-  });
 
-  // HTML 列 (idColumn + 1) に書き戻す
-  sheet.getRange(startRow, idColumn + 1, numRows, 1).setValues(out);
+    // 書く直前に、その行をもう一度読む
+    var rowNumber = startRow + i;
+    var now = sheet.getRange(rowNumber, idColumn, 1, 2).getValues()[0];
+    var nowId = normId_(now[0]);
+    var nowHtml = String(now[1] == null ? '' : now[1]).trim();
+    if (nowId !== id || nowHtml.length > 0) {
+      changed += 1;
+      Logger.log('[' + sheetName + '] row ' + rowNumber + ': changed while fetching, not written (id=' + id + ')');
+      return;
+    }
+    sheet.getRange(rowNumber, idColumn + 1).setValue(html);
+    fetched += 1;
+  });
 
   var line =
     '[' + sheetName + '] 取得=' + fetched +
     ', スキップ=' + skipped +
-    ', 失敗=' + failed;
+    ', 失敗=' + failed +
+    ', X 以外=' + notX +
+    ', 途中で変わった行=' + changed;
   Logger.log(line);
   return line;
+}
+
+/** X のポストID か(数字だけ)。Instagram の ig: やほかの形は false */
+function isXPostId_(id) {
+  return /^[0-9]+$/.test(id);
 }
 
 /**

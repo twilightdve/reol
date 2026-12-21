@@ -183,3 +183,26 @@ export const mergeSingleLivePosts = (child: RawRelatedPost[], parentInstagram: R
     (a.rowUuid ?? "").localeCompare(b.rowUuid ?? "")
   );
 };
+
+/**
+ * 関連ポストの一覧データ(posts-index.json)の Instagram の 1 件を、表示の前にもう一度検査する。
+ * 正本の行と同じ決まり(URL と ID の一致、投稿者、日付、表示の形)に合わなければ null。
+ */
+export const instagramFromIndexEntry = (entry: {
+  id: string;
+  rowUuid?: string | null;
+  url?: string | null;
+  handle?: string | null;
+  postedAt?: string | null;
+  mode?: string | null;
+}): InstagramRelatedPost | null => {
+  const html = JSON.stringify({
+    handle: entry.handle ?? undefined,
+    mode: entry.mode ?? undefined,
+    postedAt: entry.postedAt ?? null,
+    url: entry.url ?? undefined,
+    v: 1,
+  });
+  const res = parseRelatedPost({ rowUuid: entry.rowUuid ?? null, id: entry.id, html });
+  return res.ok && res.post.platform === "instagram" ? res.post : null;
+};

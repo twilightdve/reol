@@ -101,9 +101,11 @@ type Props = {
   label: string | null;
   /** 開閉の状態を、表示元ごとに分けるためのキー */
   stateKey: string;
+  /** 罫線と上下の余白を付けない(/posts/ の 1 件の中に置く時) */
+  bare?: boolean;
 };
 
-const InstagramPost: React.FC<Props> = ({ post, label, stateKey }) => {
+const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false }) => {
   const dict = useDict();
   const t = dict.common.instagram;
   const [open, setOpen] = useState(false);
@@ -125,7 +127,7 @@ const InstagramPost: React.FC<Props> = ({ post, label, stateKey }) => {
   }, [open]);
 
   return (
-    <div className="border-b border-bx-line py-3" data-post-key={stateKey}>
+    <div className={bare ? "" : "border-b border-bx-line py-3"} data-post-key={stateKey}>
       {label && <p className="mb-1 text-[11px] font-bold text-bx-ink3">▸ {label}</p>}
       <p className="text-sm text-bx-ink">
         <span className="mr-2 text-[11px] font-extrabold tracking-[0.12em] text-bx-ink3">{t.label}</span>

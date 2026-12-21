@@ -7,7 +7,8 @@
  * - アカウント: services/authService.ts と supabase/migrations(パスワードは DB 側で bcrypt)。削除は delete_account
  * - 記事のいいね: services/articleLikeService.ts(ブラウザごとの無作為な ID)
  * - 外部の埋め込み: YouTube は押した時に読み込む。iPhone・iPad・Mac の Safari だけは、1回押すだけで流れるよう、
- *   枠が画面に入った時点で再生しないまま読み込む(GlobalPlayer、plan/60 の 5章)。Spotify・X・地図のタイルは表示時に読み込む
+ *   枠が画面に入った時点で再生しないまま読み込む(GlobalPlayer、plan/60 の 5章)。Spotify・X・地図のタイルは表示時に読み込む。
+ *   Instagram は「投稿を表示」を押した時だけ読み込む(plan/86)
  */
 import React from "react";
 import { HeadFC, Link } from "gatsby";
@@ -142,6 +143,10 @@ const PrivacyPage: React.FC = () => (
         </li>
         <li>Spotify: 曲のページなどの再生プレーヤーは、表示した時に読み込まれ、Spotify の Cookie が保存されることがあります。</li>
         <li>X(旧Twitter): トップページと誕生日企画(/letters/)の投稿の表示は、表示した時に読み込まれ、X の Cookie が保存されることがあります(誕生日企画の埋め込みは、X に追跡しないよう求める設定 dnt=true で読み込みます)。</li>
+        <li>
+          Instagram: 関連ポストの Instagram の投稿は、最初は投稿者とリンクだけを出し、Instagram には接続しません。「投稿を表示」を押した時に、Instagram
+          の公式の埋め込み(www.instagram.com)を読み込みます。その時に Instagram の Cookie が保存されることがあります。
+        </li>
         <li>OpenStreetMap: 地図のページでは、地図の画像を OpenStreetMap から読み込みます。</li>
         <li>Google Fonts: 手紙企画のページでは、書体を Google Fonts から読み込みます。</li>
       </ul>
