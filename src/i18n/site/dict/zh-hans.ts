@@ -105,6 +105,19 @@ const zhHans: SiteDict = {
     seeAll: "查看这一天的全部记录 →",
   },
   common: {
+    // 相关帖子的媒体(X・Instagram。plan/86)
+    relatedMedia: { aria: "帖子媒体", all: "全部", x: "X", instagram: "Instagram" },
+    instagram: {
+      label: "Instagram",
+      show: "显示帖子",
+      close: "关闭",
+      open: "在 Instagram 中打开",
+      loading: "正在加载 Instagram 帖子",
+      error: "无法加载帖子。请在 Instagram 上查看。",
+      narrow: "屏幕宽度不足，无法在此显示。请在 Instagram 上查看。",
+      postedOn: (y: number, m: number, d: number) => `${y}年${m}月${d}日`,
+      spoilerHidden: (n: number) => `为防止剧透，已隐藏 ${n} 条 Instagram 帖子`,
+    },
     // 一覧の「リスト／グリッド」の切り替え(plan/85)
     layout: { aria: "显示方式", list: "列表", grid: "网格" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {

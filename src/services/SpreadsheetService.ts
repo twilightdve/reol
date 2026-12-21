@@ -27,6 +27,7 @@ import { Recommend } from "../types/recommend";
 import { Place, PlaceItem } from "../types/places";
 import { stripTrackingParams } from "../utils/stripTrackingParams";
 import { spotifyAlbumIdOf } from "../utils/spotifyAlbum";
+import { parseRelatedPost, type RawRelatedPost } from "../utils/relatedPost";
 import { Credit, Person } from "../types/credits";
 import { CREDIT_COL, PERSON_COL, parseCredits, parsePeople } from "../utils/credits/parse";
 
@@ -188,6 +189,26 @@ const strOrNull = (v: unknown): string | null => {
   return s === "" ? null : s;
 };
 
+/**
+ * 投稿の 3 タブから、決まりに合わない Instagram の行(ID が ig: で始まる行)を外す(plan/86)。
+ * X の行には触らない。外した行はタブ・行 UUID・理由だけをログに出す(生のセルは出さない)。
+ */
+const dropInvalidInstagramRows = <T,>(tab: string, rows: T[], pick: (row: T) => RawRelatedPost): T[] => {
+  const dropped: string[] = [];
+  const kept = rows.filter((row) => {
+    const raw = pick(row);
+    if (!/^ig:/i.test(raw.id)) return true;
+    const res = parseRelatedPost(raw);
+    if (res.ok) return true;
+    dropped.push(`${raw.rowUuid}(${res.reason})`);
+    return false;
+  });
+  if (dropped.length > 0) {
+    console.warn(`[posts] ${tab}: 決まりに合わない Instagram の行を ${dropped.length} 件外しました: ${dropped.join(", ")}`);
+  }
+  return kept;
+};
+
 export class SheetService {
   sheets: sheets_v4.Sheets | undefined;
   constructor() {}
@@ -332,7 +353,7 @@ export class SheetService {
 
   async getDiscographyPosts(): Promise<DiscographyPost[]> {
     const values = await this.getValues(COL.discographyPost.range);
-    return values
+    const rows = values
       .map((row) => ({
         discographyPostUuid: str(row[COL.discographyPost.uuid]),
         discographyUuid: str(row[COL.discographyPost.discographyUuid]),
@@ -341,6 +362,11 @@ export class SheetService {
       }))
       // uuidだけ埋まってpostId未記入の空行(シート起票時のプレースホルダ)を除外
       .filter((v) => v.discographyPostUuid !== "" && v.discographyPostId !== "");
+    return dropInvalidInstagramRows("discography_post", rows, (v) => ({
+      rowUuid: v.discographyPostUuid,
+      id: v.discographyPostId,
+      html: v.discographyPostHTML,
+    }));
   }
 
   async getSongs(): Promise<Song[]> {
@@ -411,7 +437,7 @@ export class SheetService {
 
   async getLivePosts(): Promise<LivePost[]> {
     const values = await this.getValues(COL.livePost.range);
-    return values
+    const rows = values
       .map((row) => ({
         livePostUuid: str(row[COL.livePost.uuid]),
         liveUuid: str(row[COL.livePost.liveUuid]),
@@ -420,6 +446,11 @@ export class SheetService {
       }))
       // uuidだけ埋まってpostId未記入の空行(シート起票時のプレースホルダ)を除外
       .filter((v) => v.livePostUuid !== "" && v.livePostId !== "");
+    return dropInvalidInstagramRows("live_post", rows, (v) => ({
+      rowUuid: v.livePostUuid,
+      id: v.livePostId,
+      html: v.livePostHTML,
+    }));
   }
 
   async getLiveItems(): Promise<LiveItem[]> {
@@ -475,7 +506,7 @@ export class SheetService {
 
   async getLiveItemPosts(): Promise<LiveItemPost[]> {
     const values = await this.getValues(COL.liveItemPost.range);
-    return values
+    const rows = values
       .map((row) => ({
         liveItemPostUuid: str(row[COL.liveItemPost.uuid]),
         liveItemUuid: str(row[COL.liveItemPost.liveItemUuid]),
@@ -484,6 +515,11 @@ export class SheetService {
       }))
       // uuidだけ埋まってpostId未記入の空行(シート起票時のプレースホルダ)を除外
       .filter((v) => v.liveItemPostUuid !== "" && v.liveItemPostId !== "");
+    return dropInvalidInstagramRows("live_item_post", rows, (v) => ({
+      rowUuid: v.liveItemPostUuid,
+      id: v.liveItemPostId,
+      html: v.liveItemPostHTML,
+    }));
   }
 
   async getLiveReports(): Promise<LiveReport[]> {

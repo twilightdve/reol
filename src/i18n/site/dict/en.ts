@@ -107,6 +107,20 @@ const en: SiteDict = {
     seeAll: "See everything from this day →",
   },
   common: {
+    // Media of related posts (X / Instagram, plan/86)
+    relatedMedia: { aria: "Post source", all: "All", x: "X", instagram: "Instagram" },
+    instagram: {
+      label: "Instagram",
+      show: "Show post",
+      close: "Close",
+      open: "Open in Instagram",
+      loading: "Loading the Instagram post",
+      error: "Couldn't load the post. Please check it on Instagram.",
+      narrow: "The screen is too narrow to show it here. Please check it on Instagram.",
+      postedOn: (y: number, m: number, d: number) =>
+        `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1]} ${d}, ${y}`,
+      spoilerHidden: (n: number) => `${n} Instagram post${n === 1 ? " is" : "s are"} hidden to avoid spoilers`,
+    },
     // 一覧の「リスト／グリッド」の切り替え(plan/85)
     layout: { aria: "Layout", list: "List", grid: "Grid" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {

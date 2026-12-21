@@ -14,7 +14,8 @@ import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import EmptyState from "../components/common/EmptyState";
 import LazyComponent from "../components/modules/LazyComponent";
-import Tweets from "../components/modules/tweets";
+import RelatedPosts from "../components/modules/RelatedPosts";
+import { mergeSingleLivePosts } from "../utils/relatedPost";
 import PlayerSlot from "../components/player/PlayerSlot";
 import SetlistRows from "../components/index/live/SetlistRows";
 import ReportLinks from "../components/index/live/ReportLinks";
@@ -87,6 +88,8 @@ export interface LiveItemPageContext {
     liveItemPostId: string;
     liveItemPostHTML: string;
   }[];
+  /** 公演が 1 つだけの LIVE に結んだ Instagram(編集の決まりで LIVE 側に置く。plan/86)。ほかの公演では空 */
+  singleLiveInstagramPosts?: { livePostUuid: string; livePostId: string; livePostHTML: string }[];
   reports: LiveReport[];
   /** 同ツアー内の他公演(回遊用) */
   siblingItems: SiblingItem[];
@@ -121,6 +124,7 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
     youtubeVideoId,
     setList,
     posts,
+    singleLiveInstagramPosts = [],
     reports,
     siblingItems,
     credits = [],
@@ -128,6 +132,10 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
   } = pageContext;
 
   const { hideSpoilers, acceptSpoilers } = useTourSpoilers(pageContext.liveUuid, tourDates(pageContext));
+  const relatedPosts = mergeSingleLivePosts(
+    posts.map((post) => ({ rowUuid: post.liveItemPostUuid, id: post.liveItemPostId, html: post.liveItemPostHTML })),
+    singleLiveInstagramPosts.map((post) => ({ rowUuid: post.livePostUuid, id: post.livePostId, html: post.livePostHTML }))
+  );
   const tCommon = useDict().common;
   // 公式サイト(reol.jp)の記事は「公式情報」、それ以外は LIVE REPORT に分ける
   const { official: officialReports, others: mediaReports } = splitOfficial(reports, (r) => r.liveReportUrl);
@@ -415,16 +423,13 @@ const LiveItemPage: React.FC<PageProps<object, LiveItemPageContext>> = ({
         )}
 
         {/* ⑤''''関連ポスト */}
-        {!hideSpoilers && posts.length > 0 && (
+        {!hideSpoilers && relatedPosts.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">{t.relatedPosts}</Kicker>
-            <Tweets
+            <RelatedPosts
               parentId={`live-item-${slug}`}
               reference={{ kind: "live", date }}
-              posts={posts.map((post) => ({
-                id: post.liveItemPostId,
-                html: post.liveItemPostHTML,
-              }))}
+              posts={relatedPosts}
             />
           </section>
         )}

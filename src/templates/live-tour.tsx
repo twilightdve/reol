@@ -12,7 +12,7 @@ import { HeadFC, PageProps } from "gatsby";
 import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import LazyComponent from "../components/modules/LazyComponent";
-import Tweets from "../components/modules/tweets";
+import RelatedPosts from "../components/modules/RelatedPosts";
 import PlayerSlot from "../components/player/PlayerSlot";
 import ReportLinks from "../components/index/live/ReportLinks";
 import OfficialSiteCard from "../components/index/live/OfficialSiteCard";
@@ -292,10 +292,11 @@ const LiveTourPage: React.FC<PageProps<object, LiveTourPageContext>> = ({ pageCo
         {posts.length > 0 && (
           <section className="mb-10">
             <Kicker className="mb-4">{tShow.relatedPosts}</Kicker>
-            <Tweets
+            <RelatedPosts
               parentId={`live-tour-${slug}`}
               reference={{ kind: "live", date }}
-              posts={posts.map((post) => ({ id: post.livePostId, html: post.livePostHTML }))}
+              hideInstagram={hideSpoilers}
+              posts={posts.map((post) => ({ rowUuid: post.livePostUuid, id: post.livePostId, html: post.livePostHTML }))}
             />
           </section>
         )}

@@ -106,6 +106,19 @@ const ko: SiteDict = {
     seeAll: "이날의 모든 기록 보기 →",
   },
   common: {
+    // 관련 포스트의 매체(X・Instagram. plan/86)
+    relatedMedia: { aria: "포스트 매체", all: "전체", x: "X", instagram: "Instagram" },
+    instagram: {
+      label: "Instagram",
+      show: "포스트 보기",
+      close: "닫기",
+      open: "Instagram에서 열기",
+      loading: "Instagram 포스트를 불러오는 중",
+      error: "포스트를 불러오지 못했습니다. Instagram에서 확인해 주세요.",
+      narrow: "화면 폭이 좁아 여기서는 표시할 수 없습니다. Instagram에서 확인해 주세요.",
+      postedOn: (y: number, m: number, d: number) => `${y}년 ${m}월 ${d}일`,
+      spoilerHidden: (n: number) => `스포일러 방지를 위해 Instagram 포스트 ${n}건을 숨기고 있습니다`,
+    },
     // 一覧の「リスト／グリッド」の切り替え(plan/85)
     layout: { aria: "표시 형태", list: "목록", grid: "그리드" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {

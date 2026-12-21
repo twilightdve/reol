@@ -9,6 +9,10 @@
  * 投稿者の分類(本人/公式/メディア/その他)はハンドル名ベースの
  * ヒューリスティックで、確認が取れたハンドルのみ「本人/公式/メディア」に
  * 分類される(gatsby-node.ts側のリストで管理)。それ以外は「その他」扱い。
+ *
+ * Instagram の投稿も同じ一覧に入る(plan/86)。最初は投稿者とリンクだけを出し、
+ * 公式の埋め込みは押した時だけ読み込む。開催中のツアーの投稿は、ネタバレに同意するまで
+ * 投稿者・リンク・埋め込みを隠す(同意は LIVE 一覧・ツアーのページと共有し、ほかのツアーには広げない)。
  */
 import React, { useEffect, useMemo, useState } from "react";
 import { HeadFC } from "gatsby";
@@ -25,6 +29,9 @@ import { postsDict } from "../i18n/site/pages/posts";
 import { DEFAULT_LANG, isSiteLang } from "../i18n/site/langs";
 import { getDict } from "../i18n/site/dict";
 import { localizePath } from "../utils/i18nRoutes";
+import InstagramPost from "../components/modules/InstagramPost";
+import { instagramFromIndexEntry, isInstagramId, type InstagramRelatedPost } from "../utils/relatedPost";
+import { isOngoing, spoilerStorageKey } from "../utils/liveTour";
 
 type PostCategory = "本人" | "公式" | "メディア" | "その他";
 type SourceType = "discography" | "live" | "liveItem";
@@ -39,6 +46,42 @@ type PostEntry = {
   sourceType: SourceType;
   sourceTitle: string;
   sourceSlug: string;
+  /** 媒体。古い一覧データには無い(その時は数字の ID を X とする) */
+  platform?: "x" | "instagram";
+  rowUuid?: string | null;
+  /** Instagram だけ */
+  url?: string;
+  mode?: string;
+  /** LIVE に結びつく Instagram だけ(ネタバレの扱いに使う) */
+  liveUuid?: string;
+  tourDates?: string[];
+};
+
+type Platform = "x" | "instagram";
+
+/** 画面で使う 1 件。key は表示元と行 UUID で決める(絞り込み後の位置では決めない) */
+type ViewEntry = PostEntry & { platform: Platform; key: string; instagram: InstagramRelatedPost | null };
+
+const prepareEntries = (posts: PostEntry[]): ViewEntry[] => {
+  const seen = new Map<string, number>();
+  return posts.flatMap((p): ViewEntry[] => {
+    const platform: Platform = p.platform ?? (isInstagramId(p.id) ? "instagram" : "x");
+    let key: string;
+    if (p.rowUuid) {
+      key = `${p.sourceType}-${p.rowUuid}`;
+    } else {
+      // 行 UUID の無い古いデータは、表示元・ID と、同じ表示元の中での出てくる順で決める
+      const base = `${p.sourceType}-${p.sourceSlug}-${p.id}`;
+      const n = seen.get(base) ?? 0;
+      seen.set(base, n + 1);
+      key = `${base}-${n}`;
+    }
+    if (platform === "instagram") {
+      const instagram = instagramFromIndexEntry(p);
+      return instagram ? [{ ...p, platform, key, instagram }] : [];
+    }
+    return [{ ...p, platform, key, instagram: null }];
+  });
 };
 
 const BLOCKQUOTE_ALLOWED_TAGS = ["blockquote", "p", "a", "br"];
@@ -63,7 +106,7 @@ const StaticPostPreview: React.FC<{ html: string | null | undefined }> = ({ html
   );
 };
 
-type PostsIndexData = { posts: PostEntry[] };
+type PostsIndexData = { posts: ViewEntry[] };
 
 const fetchJson = async <T,>(url: string): Promise<T> => {
   const r = await fetch(url);
@@ -75,6 +118,8 @@ const SOURCE_TYPE_KEYS: ("ALL" | SourceType)[] = ["ALL", "discography", "live", 
 
 const CATEGORY_KEYS: ("ALL" | PostCategory)[] = ["ALL", "本人", "公式", "メディア", "その他"];
 
+const MEDIA_KEYS: ("ALL" | Platform)[] = ["ALL", "x", "instagram"];
+
 const PAGE_SIZE = 20;
 
 const PostsPage: React.FC = () => {
@@ -85,6 +130,7 @@ const PostsPage: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   const [sourceType, setSourceType] = useState<"ALL" | SourceType>("ALL");
   const [category, setCategory] = useState<"ALL" | PostCategory>("ALL");
+  const [media, setMedia] = useState<"ALL" | Platform>("ALL");
   const [year, setYear] = useState<string>("ALL");
   const [query, setQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
@@ -96,8 +142,8 @@ const PostsPage: React.FC = () => {
   }, []);
 
   useEffect(() => {
-    fetchJson<PostsIndexData>("/static/data/posts-index.json")
-      .then(setData)
+    fetchJson<{ posts: PostEntry[] }>("/static/data/posts-index.json")
+      .then((d) => setData({ posts: prepareEntries(d.posts) }))
       .catch((e) => setError(String(e)));
   }, []);
 
@@ -114,13 +160,45 @@ const PostsPage: React.FC = () => {
     if (!data) return [];
     const q = query.trim().toLowerCase();
     return data.posts.filter((p) => {
+      if (media !== "ALL" && p.platform !== media) return false;
       if (sourceType !== "ALL" && p.sourceType !== sourceType) return false;
       if (category !== "ALL" && p.category !== category) return false;
       if (year !== "ALL" && p.postedAt?.slice(0, 4) !== year) return false;
       if (q && !p.sourceTitle.toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [data, sourceType, category, year, query]);
+  }, [data, media, sourceType, category, year, query]);
+
+  // ネタバレの同意(LIVE ごと)。LIVE 一覧・ツアーのページと同じ sessionStorage のキーを読む
+  const [ackedTours, setAckedTours] = useState<Set<string>>(new Set());
+  useEffect(() => {
+    if (!data) return;
+    const acked = new Set<string>();
+    for (const p of data.posts) {
+      if (!p.liveUuid || acked.has(p.liveUuid)) continue;
+      try {
+        if (window.sessionStorage.getItem(spoilerStorageKey(p.liveUuid)) === "1") acked.add(p.liveUuid);
+      } catch {
+        // 読めない時は同意していない扱い
+      }
+    }
+    setAckedTours(acked);
+  }, [data]);
+  const acceptTour = (liveUuid: string) => {
+    setAckedTours((prev) => new Set(prev).add(liveUuid));
+    try {
+      window.sessionStorage.setItem(spoilerStorageKey(liveUuid), "1");
+    } catch {
+      // 覚えられなくても、この一覧では表示する
+    }
+  };
+  /** Instagram の LIVE の投稿を、今ここで見せてよいか */
+  const spoilerState = (p: ViewEntry): "open" | "hidden" | "nodata" => {
+    if (p.platform !== "instagram" || p.sourceType === "discography") return "open";
+    if (!p.liveUuid || !p.tourDates) return "nodata";
+    if (!isOngoing(p.tourDates)) return "open";
+    return ackedTours.has(p.liveUuid) ? "open" : "hidden";
+  };
 
   const visiblePosts = filtered.slice(0, visibleCount);
 
@@ -183,6 +261,28 @@ const PostsPage: React.FC = () => {
           <>
             {/* フィルタ */}
             <div className="sticky top-0 z-20 -mx-3 sm:-mx-4 px-3 sm:px-4 py-2 bg-bx-bg/90 backdrop-blur border-b border-bx-line space-y-2 mb-4">
+              <div className="flex flex-wrap gap-1" role="radiogroup" aria-label={t.mediaAria}>
+                {MEDIA_KEYS.map((k) => (
+                  <button
+                    key={k}
+                    type="button"
+                    role="radio"
+                    aria-checked={media === k}
+                    onClick={() => {
+                      setMedia(k);
+                      resetPaging();
+                      trackFilterChange("posts", "media", k);
+                    }}
+                    className={`px-3 py-1.5 text-xs rounded-full border transition-colors ${
+                      media === k
+                        ? "bg-bx-yellow text-bx-bg border-bx-yellow"
+                        : "bg-bx-surface/5 text-bx-ink border-bx-line hover:border-bx-blue"
+                    }`}
+                  >
+                    {k === "ALL" ? common.relatedMedia.all : common.relatedMedia[k]}
+                  </button>
+                ))}
+              </div>
               <div className="flex flex-wrap gap-1" role="radiogroup" aria-label={t.sourceAria}>
                 {SOURCE_TYPE_KEYS.map((k) => (
                   <button
@@ -264,8 +364,8 @@ const PostsPage: React.FC = () => {
               </p>
             ) : (
               <ul className="space-y-4">
-                {visiblePosts.map((p, i) => {
-                  const key = `${p.sourceType}-${p.id}-${i}`;
+                {visiblePosts.map((p) => {
+                  const key = p.key;
                   const showIframe = iframeKeys.has(key);
                   const iframeLoaded = loadedIframeKeys.has(key);
                   return (
@@ -286,6 +386,8 @@ const PostsPage: React.FC = () => {
                               {p.postedAt}
                             </span>
                           )}
+                          {/* ネタバレを隠している間は、分類(本人など)も投稿者の手がかりになるので出さない */}
+                          {spoilerState(p) === "open" && (
                           <span
                             className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                               p.category === "本人"
@@ -297,50 +399,77 @@ const PostsPage: React.FC = () => {
                           >
                             {t.categories[p.category]}
                           </span>
+                          )}
                         </span>
                       </div>
 
-                      {showIframe ? (
-                        <>
-                          {/* 読み込み完了までは通常フローでスケルトンを表示し、
-                              下の投稿と重ならないようにする(絶対配置にしない)。
-                              tweets.tsx と同じ方式。 */}
-                          <div
-                            className={
-                              iframeLoaded
-                                ? "hidden"
-                                : "animate-pulse space-y-2 p-3 border border-bx-line rounded-lg bg-bx-surface/5"
-                            }
-                          >
-                            <div className="flex items-center gap-2">
-                              <div className="w-8 h-8 rounded-full bg-bx-surface/10" />
-                              <div className="flex-1 space-y-1.5">
-                                <div className="h-2.5 bg-bx-surface/10 rounded w-1/3" />
-                                <div className="h-2.5 bg-bx-surface/10 rounded w-1/4" />
+                      {p.platform === "instagram" && p.instagram ? (
+                        (() => {
+                          const state = spoilerState(p);
+                          if (state === "nodata") {
+                            return <p className="text-xs text-bx-ink3">{t.spoilerNoData}</p>;
+                          }
+                          if (state === "hidden") {
+                            return (
+                              <div className="text-xs text-bx-ink2">
+                                <p>{t.spoilerHidden}</p>
+                                <button
+                                  type="button"
+                                  onClick={() => acceptTour(p.liveUuid!)}
+                                  className="mt-2 rounded-full border border-bx-line px-3 py-1 text-[11px] font-bold text-bx-ink hover:border-bx-ink3"
+                                >
+                                  {t.spoilerShow}
+                                </button>
                               </div>
-                            </div>
-                            <div className="h-2.5 bg-bx-surface/10 rounded" />
-                            <div className="h-2.5 bg-bx-surface/10 rounded w-5/6" />
-                          </div>
-                          <div className={iframeLoaded ? "" : "invisible h-0 overflow-hidden"}>
-                            <Tweet
-                              tweetId={p.id}
-                              options={{ theme }}
-                              onLoad={() => markIframeLoaded(key)}
-                            />
-                          </div>
-                        </>
+                            );
+                          }
+                          return <InstagramPost post={p.instagram} label={null} stateKey={key} bare />;
+                        })()
                       ) : (
-                        <StaticPostPreview html={p.html} />
-                      )}
+                        <>
+                        {showIframe ? (
+                          <>
+                            {/* 読み込み完了までは通常フローでスケルトンを表示し、
+                                下の投稿と重ならないようにする(絶対配置にしない)。
+                                tweets.tsx と同じ方式。 */}
+                            <div
+                              className={
+                                iframeLoaded
+                                  ? "hidden"
+                                  : "animate-pulse space-y-2 p-3 border border-bx-line rounded-lg bg-bx-surface/5"
+                              }
+                            >
+                              <div className="flex items-center gap-2">
+                                <div className="w-8 h-8 rounded-full bg-bx-surface/10" />
+                                <div className="flex-1 space-y-1.5">
+                                  <div className="h-2.5 bg-bx-surface/10 rounded w-1/3" />
+                                  <div className="h-2.5 bg-bx-surface/10 rounded w-1/4" />
+                                </div>
+                              </div>
+                              <div className="h-2.5 bg-bx-surface/10 rounded" />
+                              <div className="h-2.5 bg-bx-surface/10 rounded w-5/6" />
+                            </div>
+                            <div className={iframeLoaded ? "" : "invisible h-0 overflow-hidden"}>
+                              <Tweet
+                                tweetId={p.id}
+                                options={{ theme }}
+                                onLoad={() => markIframeLoaded(key)}
+                              />
+                            </div>
+                          </>
+                        ) : (
+                          <StaticPostPreview html={p.html} />
+                        )}
 
-                      <button
-                        type="button"
-                        onClick={() => toggleIframe(key)}
-                        className="mt-2 inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-bold rounded-full bg-bx-blue text-bx-bg hover:opacity-90 transition-opacity"
-                      >
-                        {showIframe ? t.showLight : t.showEmbed}
-                      </button>
+                        <button
+                          type="button"
+                          onClick={() => toggleIframe(key)}
+                          className="mt-2 inline-flex items-center gap-1 px-2.5 py-1 text-[11px] font-bold rounded-full bg-bx-blue text-bx-bg hover:opacity-90 transition-opacity"
+                        >
+                          {showIframe ? t.showLight : t.showEmbed}
+                        </button>
+                        </>
+                      )}
                     </li>
                   );
                 })}
