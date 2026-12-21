@@ -290,6 +290,7 @@ const zhHant: SiteDict = {
     noSetlistDesc: "確認資訊後將會補上。",
     venueTbd: "會場未定",
     relatedPosts: "相關貼文",
+    relatedPostsFromLive: "目前沒有僅關於本場演出的貼文，因此顯示整個 LIVE 的貼文。",
     toArchiveTitle: "前往 LIVE 資料庫",
     toArchiveDesc: "一次查看歷年演唱會的歌單、演出資訊。",
     toSearchTitle: "前往橫向搜尋",

@@ -296,6 +296,7 @@ const en: SiteDict = {
     noSetlistDesc: "We'll add it once it's confirmed.",
     venueTbd: "Venue TBA",
     relatedPosts: "Related posts",
+    relatedPostsFromLive: "There are no posts for this show alone yet, so posts about the whole live are shown.",
     toArchiveTitle: "Live archive",
     toArchiveDesc: "Setlists and details from every show.",
     toSearchTitle: "Search",
