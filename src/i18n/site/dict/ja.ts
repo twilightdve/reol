@@ -111,6 +111,8 @@ const ja = {
     seeAll: "この日の全記録を見る →",
   },
   common: {
+    // 一覧の「リスト／グリッド」の切り替え(plan/85)
+    layout: { aria: "表示の形", list: "リスト", grid: "グリッド" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {
       const ref = kind === "live" ? "公演" : "リリース";
       if (rel.unit === "same") return `${ref}当日`;

@@ -104,6 +104,8 @@ const zhHans: SiteDict = {
     seeAll: "查看这一天的全部记录 →",
   },
   common: {
+    // 一覧の「リスト／グリッド」の切り替え(plan/85)
+    layout: { aria: "显示方式", list: "列表", grid: "网格" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {
       const ref = kind === "live" ? "演出" : "发行";
       if (rel.unit === "same") return `${ref}当天`;

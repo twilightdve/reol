@@ -24,10 +24,13 @@ import CheckToggle from "../../collection/CheckToggle";
 
 type Props = {
   item: DiscographyWithSongs;
+  /** グリッドで押した升の下に開く時(plan/85)。開いた状態で始め、閉じる操作は升を閉じる */
+  defaultExpanded?: boolean;
+  onCollapse?: () => void;
 };
 
 // YouTubeのビデオIDを抽出する共通関数
-const getYouTubeVideoId = (url: string | null | undefined): string | null => {
+export const getYouTubeVideoId = (url: string | null | undefined): string | null => {
   if (!url) return null;
   
   // youtu.be形式
@@ -88,13 +91,13 @@ const SongCard: React.FC<SongCardProps> = ({ song, index, songSlugByUuid }) => {
 
 SongCard.displayName = 'SongCard';
 
-const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
+const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item, defaultExpanded = false, onCollapse }) => {
   const dict = useDict();
   const t = dict.discography;
   const tCommon = dict.common;
   const lang = useSiteLang();
 
-  const [isExpand, setIsExpand] = useState(false);
+  const [isExpand, setIsExpand] = useState(defaultExpanded);
 
   // 収録曲一覧のクリップボードコピー
   const [songsCopied, setSongsCopied] = useState(false);
@@ -194,8 +197,9 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item }) => {
   );
 
   const handleTitleClick = useCallback(() => {
-    setIsExpand(!isExpand);
-  }, [isExpand]);
+    if (isExpand && onCollapse) onCollapse();
+    else setIsExpand(!isExpand);
+  }, [isExpand, onCollapse]);
 
   const handlePlayClick = useCallback(() => {
     // Play処理は将来実装予定

@@ -106,6 +106,8 @@ const en: SiteDict = {
     seeAll: "See everything from this day →",
   },
   common: {
+    // 一覧の「リスト／グリッド」の切り替え(plan/85)
+    layout: { aria: "Layout", list: "List", grid: "Grid" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {
       const ref = kind === "live" ? "the show" : "the release";
       if (rel.unit === "same") return kind === "live" ? "Day of the show" : "Release day";
