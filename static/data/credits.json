@@ -34786,6 +34786,56 @@
         }
       ],
       "order": 1443
+    },
+    {
+      "uuid": "01a296a6-0448-7030-a835-41512f263f4a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d3ec-7c35-a331-581211218d18",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol公式 UNBOX pure札幌公演告知",
+          "url": "https://reol.jp/news/detail/287"
+        }
+      ],
+      "order": 1444
+    },
+    {
+      "uuid": "01a296a6-0448-7c7d-a36a-3075efe13526",
+      "personUuid": "01a296a6-0448-7767-bcd7-0d94c3072096",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d3ec-7c35-a331-581211218d18",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公演問い合わせ先として公式特設に明記。主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "WESS公式会社概要",
+          "url": "https://wess.jp/company/"
+        }
+      ],
+      "order": 1445
     }
   ]
 }
