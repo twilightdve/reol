@@ -10,7 +10,7 @@ import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { supabase } from "../../../lib/supabase";
 import PlayerSlot from "../../player/PlayerSlot";
 import PlayButton from "../../player/PlayButton";
-import Tweets from "../../modules/tweets";
+import RelatedPosts from "../../modules/RelatedPosts";
 import {
   timelineItemTheme,
   timelinePointTheme,
@@ -394,10 +394,11 @@ const EnhancedTimelineItem: React.FC<Props> = React.memo(({ item, defaultExpande
                       <h4 className="text-sm font-bold pb-3 text-bx-ink">
                         {t.relatedPosts}
                       </h4>
-                      <Tweets
+                      <RelatedPosts
                         parentId={`${item.discographyUuid}`}
                         reference={{ kind: "release", date: item.releaseDate ?? null }}
                         posts={item.posts.map((post) => ({
+                          rowUuid: post.discographyPostUuid,
                           id: post.discographyPostId,
                           html: post.discographyPostHTML,
                         }))}

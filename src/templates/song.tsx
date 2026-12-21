@@ -22,7 +22,7 @@ import Layout from "../components/modules/layout";
 import SEO from "../components/SEO";
 import EmptyState from "../components/common/EmptyState";
 import LazyComponent from "../components/modules/LazyComponent";
-import Tweets from "../components/modules/tweets";
+import RelatedPosts from "../components/modules/RelatedPosts";
 import { Kicker, LinkRows, LinkRow } from "../components/redesign";
 import ReportList from "../components/index/discography/ReportList";
 import { splitOfficial } from "../utils/officialSite";
@@ -492,10 +492,11 @@ const SongPage: React.FC<PageProps<object, SongPageContext>> = ({ pageContext })
         {albumPosts && albumPosts.length > 0 && (
           <section className="mb-8">
             <Kicker className="mb-4">{t.relatedPosts}</Kicker>
-            <Tweets
+            <RelatedPosts
               parentId={`song-${slug}`}
               reference={{ kind: "release", date: albumReleaseDate ?? null }}
               posts={albumPosts.map((post) => ({
+                rowUuid: post.discographyPostUuid,
                 id: post.discographyPostId,
                 html: post.discographyPostHTML,
               }))}

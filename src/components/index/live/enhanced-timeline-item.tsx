@@ -9,7 +9,7 @@ import { FaCalendarAlt } from "react-icons/fa";
 import { GoListUnordered, GoLinkExternal } from "react-icons/go";
 import { FiCopy, FiCheck } from "react-icons/fi";
 import { useColorPalette } from "../../../hooks/useColorPalette";
-import Tweets from "../../modules/tweets";
+import RelatedPosts from "../../modules/RelatedPosts";
 import PlayerSlot from "../../player/PlayerSlot";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { supabase } from "../../../lib/supabase";
@@ -739,10 +739,12 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                 <h4 className="text-sm font-bold pb-3 text-bx-ink">
                   {t.relatedPosts}
                 </h4>
-                <Tweets
+                <RelatedPosts
                   parentId={`${live.liveUuid}`}
                   reference={{ kind: "live", date: live.date }}
+                  hideInstagram={isOngoingTour && !spoilerAck}
                   posts={live.posts.map((post) => ({
+                    rowUuid: post.livePostUuid,
                     id: post.livePostId,
                     html: post.livePostHTML,
                   }))}

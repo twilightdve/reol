@@ -112,6 +112,19 @@ const ja = {
     seeAll: "この日の全記録を見る →",
   },
   common: {
+    // 関連ポストの媒体(X・Instagram。plan/86)
+    relatedMedia: { aria: "投稿の媒体", all: "すべて", x: "X", instagram: "Instagram" },
+    instagram: {
+      label: "Instagram",
+      show: "投稿を表示",
+      close: "閉じる",
+      open: "Instagramで開く",
+      loading: "Instagram の投稿を読み込んでいます",
+      error: "投稿を読み込めませんでした。Instagramでご確認ください。",
+      narrow: "画面の幅が足りないため、ここでは表示できません。Instagramでご確認ください。",
+      postedOn: (y: number, m: number, d: number) => `${y}年${m}月${d}日`,
+      spoilerHidden: (n: number) => `ネタバレを防ぐため、Instagram の投稿 ${n} 件を隠しています`,
+    },
     // 一覧の「リスト／グリッド」の切り替え(plan/85)
     layout: { aria: "表示の形", list: "リスト", grid: "グリッド" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {

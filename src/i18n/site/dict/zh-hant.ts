@@ -106,6 +106,19 @@ const zhHant: SiteDict = {
     seeAll: "查看這一天的所有紀錄 →",
   },
   common: {
+    // 相關貼文的媒體(X・Instagram。plan/86)
+    relatedMedia: { aria: "貼文媒體", all: "全部", x: "X", instagram: "Instagram" },
+    instagram: {
+      label: "Instagram",
+      show: "顯示貼文",
+      close: "關閉",
+      open: "在 Instagram 開啟",
+      loading: "正在載入 Instagram 貼文",
+      error: "無法載入貼文。請至 Instagram 確認。",
+      narrow: "螢幕寬度不足，無法在此顯示。請至 Instagram 確認。",
+      postedOn: (y: number, m: number, d: number) => `${y}年${m}月${d}日`,
+      spoilerHidden: (n: number) => `為避免劇透，已隱藏 ${n} 則 Instagram 貼文`,
+    },
     // 一覧の「リスト／グリッド」の切り替え(plan/85)
     layout: { aria: "顯示方式", list: "列表", grid: "網格" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {

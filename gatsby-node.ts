@@ -25,7 +25,7 @@ import { isOngoing } from "./src/utils/liveTour";
 import type { Credit, Person } from "./src/types/credits";
 import { parseCredits, parsePeople } from "./src/utils/credits/parse";
 import { assembleCredits, buildPeopleIndex, type AssembledCredits, type CreditCatalog } from "./src/utils/credits/assemble";
-import { ongoingItemIds, tourDates } from "./src/utils/tourSetlists";
+import { ongoingDates, ongoingItemIds, tourDates } from "./src/utils/tourSetlists";
 import { shiftMonthDay } from "./src/utils/monthDay";
 import { isLocalizedRoute, localizePath } from "./src/utils/i18nRoutes";
 import { ENABLED_LANGS } from "./src/i18n/site/langs";
@@ -53,7 +53,8 @@ import { ARTICLES_FEED_PATH, buildArticlesFeed } from "./src/utils/songArticles/
 import { articlePageViews, type PageViewsFile } from "./src/utils/songArticles/pageviews";
 import { GUIDE_ARTICLES } from "./src/utils/songArticles/guides";
 import { ARTICLE_SERIES, type ArticleSeries, HOME_ARTICLE_COUNT, SONG_ARTICLE_SERIES, RelatedCandidate, pickRelatedArticles, seriesBySlug, songArticleTags, groupingRelease } from "./src/utils/songArticles/series";
-import { classifyPostHandle, parsePostEmbedHtml, type PostCategory } from "./src/utils/postMeta";
+import { sortPostsIndex, toPostsIndexEntry, type PostsIndexEntry, type PostsSource } from "./src/utils/postsIndex";
+import { isInstagramId } from "./src/utils/relatedPost";
 
 // 楽曲記事の予約公開(plan/43)の判定に使うビルド時刻。公開日時が未来の記事は、静的HTMLの一覧等に出さず、
 // ページ側が JS で今の時刻と比べて、過ぎていれば出す(builtAt をページ情報で渡す)
@@ -318,38 +319,12 @@ const createLiveNodes = async (
 
 // 新規コンテンツ案J「/posts/ 関連ポスト独立セクション」用の集約データ。
 // discography/live/liveItem に散らばる関連ポスト(X埋め込み)を1つの
-// 時系列インデックスにまとめる。埋め込みHTML(Tweet標準の"copy embed code"形式)
+// 時系列インデックスにまとめる(Instagram も同じ一覧に入る。plan/86)。X は埋め込みHTML(Tweet標準の"copy embed code"形式)
 // から投稿者ハンドル・表示名・投稿日をパースする(表示にはtweetIdのみ使うため
 // HTML自体は保存しない)。
 //
-// 投稿者の分類とHTMLのパースは src/utils/postMeta.ts(各ページの日付差分ラベルと共用)。
-
-// 一覧では毎回widgets.jsのiframeを読み込まず、事前取得済みの
-// <blockquote>だけを軽量表示する。widgets.js は「ページ内の
-// class="twitter-tweet" を持つ blockquote 全部」を自動でiframe化する
-// 仕様のため、<script>タグを除去するだけでは不十分(他の投稿を
-// react-twitter-widgetsのTweetでiframe化した時点で、widgets.jsが
-// ロードされ、静的プレビュー中の同クラスも巻き込まれてしまう)。
-// class自体を静的表示用データから外し、widgets.jsの自動スキャン対象に
-// ならないようにする(iframe表示への切り替えは別途 react-twitter-widgets
-// の Tweet コンポーネントを使う)。
-const stripWidgetsScript = (html: string): string =>
-  html
-    .replace(/<script[^>]*widgets\.js[^>]*><\/script>/i, "")
-    .replace(/(<blockquote)\s+class="twitter-tweet"/i, "$1")
-    .trim();
-
-type PostsIndexEntry = {
-  id: string;
-  html: string;
-  handle: string | null;
-  displayName: string | null;
-  postedAt: string | null;
-  category: PostCategory;
-  sourceType: "discography" | "live" | "liveItem";
-  sourceTitle: string;
-  sourceSlug: string;
-};
+// X の軽量表示の作り方・投稿者の分類・Instagram の行の検査は src/utils/postsIndex.ts と
+// src/utils/relatedPost.ts(各ページの関連ポスト表示と共用。plan/86)。
 
 const createPostsIndexNode = async (
   sheet: SheetService,
@@ -375,50 +350,43 @@ const createPostsIndexNode = async (
     liveItems.map((it) => [it.liveItemUuid, it])
   );
 
-  const posts: PostsIndexEntry[] = [];
+  // ネタバレの扱いに使う、LIVE ごとの開催日(公演に日付があれば公演の日付だけ。LIVE 一覧と同じ決め方)
+  const datesByLive = new Map<string, string[]>(
+    lives.map((l) => [
+      l.liveUuid,
+      ongoingDates(
+        l.date,
+        liveItems.filter((it) => it.liveUuid === l.liveUuid).map((it) => it.date)
+      ).filter((d): d is string => !!d && !!d.trim()),
+    ])
+  );
 
-  const pushEntry = (
-    id: string,
-    html: string,
-    sourceType: PostsIndexEntry["sourceType"],
-    sourceTitle: string,
-    sourceSlug: string
-  ) => {
-    const parsed = parsePostEmbedHtml(html);
-    posts.push({
-      id,
-      html: stripWidgetsScript(html),
-      handle: parsed.handle,
-      displayName: parsed.displayName,
-      postedAt: parsed.postedAt,
-      category: classifyPostHandle(parsed.handle),
-      sourceType,
-      sourceTitle,
-      sourceSlug,
-    });
+  const posts: PostsIndexEntry[] = [];
+  const push = (row: { rowUuid: string; id: string; html: string }, source: PostsSource) => {
+    const entry = toPostsIndexEntry(row, source);
+    if (entry) posts.push(entry);
   };
 
   for (const p of discographyPosts as DiscographyPost[]) {
     const disc = discByUuid.get(p.discographyUuid);
     if (!disc) continue;
-    pushEntry(
-      p.discographyPostId,
-      p.discographyPostHTML,
-      "discography",
-      disc.title,
-      `/discography/#disc-${disc.slug}`
+    push(
+      { rowUuid: p.discographyPostUuid, id: p.discographyPostId, html: p.discographyPostHTML },
+      { sourceType: "discography", sourceTitle: disc.title, sourceSlug: `/discography/#disc-${disc.slug}` }
     );
   }
 
   for (const p of livePosts as LivePost[]) {
     const live = liveByUuid.get(p.liveUuid);
     if (!live) continue;
-    pushEntry(
-      p.livePostId,
-      p.livePostHTML,
-      "live",
-      live.title,
-      `/live/#live-${live.slug}`
+    push(
+      { rowUuid: p.livePostUuid, id: p.livePostId, html: p.livePostHTML },
+      {
+        sourceType: "live",
+        sourceTitle: live.title,
+        sourceSlug: `/live/#live-${live.slug}`,
+        live: { liveUuid: live.liveUuid, dates: datesByLive.get(live.liveUuid) ?? [] },
+      }
     );
   }
 
@@ -429,21 +397,18 @@ const createPostsIndexNode = async (
     const label = [parentLive?.title, item.liveItemName || item.place]
       .filter(Boolean)
       .join(" - ");
-    pushEntry(
-      p.liveItemPostId,
-      p.liveItemPostHTML,
-      "liveItem",
-      label || parentLive?.title || "LIVE",
-      `/live/${item.slug}/`
+    push(
+      { rowUuid: p.liveItemPostUuid, id: p.liveItemPostId, html: p.liveItemPostHTML },
+      {
+        sourceType: "liveItem",
+        sourceTitle: label || parentLive?.title || "LIVE",
+        sourceSlug: `/live/${item.slug}/`,
+        live: { liveUuid: item.liveUuid, dates: datesByLive.get(item.liveUuid) ?? [] },
+      }
     );
   }
 
-  // 新しい順(投稿日不明は末尾)
-  posts.sort(
-    (a, b) =>
-      (b.postedAt || "").localeCompare(a.postedAt || "") ||
-      b.id.localeCompare(a.id)
-  );
+  sortPostsIndex(posts);
 
   createNode({
     id: createNodeId("PostsIndex"),
@@ -455,7 +420,9 @@ const createPostsIndexNode = async (
     },
   });
   await writeDataJson("posts-index.json", { posts });
-  console.log(`[posts-index] total=${posts.length}`);
+  console.log(
+    `[posts-index] total=${posts.length}, instagram=${posts.filter((p) => p.platform === "instagram").length}`
+  );
 };
 
 const createRecommendNodes = async (
@@ -2918,6 +2885,22 @@ export const createPages: GatsbyNode["createPages"] = async ({
           place: it.place,
         }));
 
+      // 公演が 1 つだけの LIVE は、LIVE に結んだ Instagram を公演ページにも出す(plan/86)。
+      // 編集の決まりで単独公演の投稿は LIVE 側(live_post)に置くため。X は今までどおり公演の行だけ。
+      const singleLiveInstagramPosts =
+        live.items.length === 1 ? (live.posts ?? []).filter((p) => isInstagramId(p.livePostId)) : [];
+      if (singleLiveInstagramPosts.length > 0) {
+        const childIds = new Set((live.items[0].posts ?? []).map((p) => p.liveItemPostId));
+        const both = singleLiveInstagramPosts.filter((p) => childIds.has(p.livePostId));
+        if (both.length > 0) {
+          console.warn(
+            `[posts] ${live.slug}: 同じ Instagram が LIVE と公演の両方に登録されています(公演ページでは 1 件にまとめます): ${both
+              .map((p) => p.livePostUuid)
+              .join(", ")}`
+          );
+        }
+      }
+
       live.items.forEach((item) => {
         const songCount = item.setList.filter(
           (s) => !!s.liveItemSongName && s.type !== "segment"
@@ -2968,6 +2951,7 @@ export const createPages: GatsbyNode["createPages"] = async ({
             youtubeVideoId: item.youtubeVideoId || live.youtubeVideoId || null,
             setList,
             posts: item.posts,
+            singleLiveInstagramPosts,
             reports: live.reports,
             siblingItems: siblingItems.filter((s) => s.slug !== item.slug),
             credits: creditPages.byLiveItem.get(item.liveItemUuid) ?? [],
