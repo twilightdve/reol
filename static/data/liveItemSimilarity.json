@@ -8,7 +8,7 @@
       "date": "2022-05-08",
       "place": "仙台PIT",
       "sharedCount": 10,
-      "score": 0.303,
+      "score": 0.294,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -30,7 +30,7 @@
       "date": "2020-01-22",
       "place": "YouTube Space Tokyo",
       "sharedCount": 7,
-      "score": 0.292,
+      "score": 0.28,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -49,7 +49,7 @@
       "date": "2022-04-27",
       "place": "Zepp Nagoya",
       "sharedCount": 10,
-      "score": 0.286,
+      "score": 0.278,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -71,7 +71,7 @@
       "date": "2022-04-28",
       "place": "Zepp Osaka Bayside",
       "sharedCount": 10,
-      "score": 0.286,
+      "score": 0.278,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -93,7 +93,7 @@
       "date": "2022-05-13",
       "place": "Zepp Haneda",
       "sharedCount": 10,
-      "score": 0.278,
+      "score": 0.27,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -278,7 +278,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 4,
-      "score": 0.222,
+      "score": 0.211,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -485,7 +485,7 @@
       "date": "2020-08-16",
       "place": "LINE CUBE SHIBUYA",
       "sharedCount": 9,
-      "score": 0.237,
+      "score": 0.231,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -598,7 +598,7 @@
       "date": "2020-08-16",
       "place": "LINE CUBE SHIBUYA",
       "sharedCount": 9,
-      "score": 0.237,
+      "score": 0.231,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -14091,24 +14091,6 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
-      "liveItemSlug": "liveyoutube",
-      "liveTitle": "Reol Oneman Live 2020「ハーメルンの大号令」",
-      "liveItemName": "接続編（無観客LiveYouTube）",
-      "date": "2020-08-16",
-      "place": "LINE CUBE SHIBUYA",
-      "sharedCount": 6,
-      "score": 0.24,
-      "sharedSongUuids": [
-        "019e8282-8424-7cc7-a286-7bf3738631d1",
-        "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
-        "019e8282-91d8-7397-a5fd-4aa163c238ca",
-        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
-        "019e8282-acdf-79e4-b6be-f1de4e78e657"
-      ]
-    },
-    {
       "liveItemUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
       "liveItemSlug": "miyagi-2",
       "liveTitle": "Reol Oneman Live 2022「激情アラート」",
@@ -14123,6 +14105,24 @@
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e"
+      ]
+    },
+    {
+      "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "liveItemSlug": "liveyoutube",
+      "liveTitle": "Reol Oneman Live 2020「ハーメルンの大号令」",
+      "liveItemName": "接続編（無観客LiveYouTube）",
+      "date": "2020-08-16",
+      "place": "LINE CUBE SHIBUYA",
+      "sharedCount": 6,
+      "score": 0.231,
+      "sharedSongUuids": [
+        "019e8282-8424-7cc7-a286-7bf3738631d1",
+        "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+        "019e8282-91d8-7397-a5fd-4aa163c238ca",
+        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+        "019e8282-acdf-79e4-b6be-f1de4e78e657"
       ]
     }
   ],
@@ -14197,7 +14197,7 @@
       "date": "2020-08-16",
       "place": "LINE CUBE SHIBUYA",
       "sharedCount": 7,
-      "score": 0.292,
+      "score": 0.28,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -14838,8 +14838,8 @@
       "liveItemName": "-西の塔-",
       "date": "2019-07-14",
       "place": "梅田バナナホール",
-      "sharedCount": 12,
-      "score": 0.667,
+      "sharedCount": 13,
+      "score": 0.684,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14852,7 +14852,8 @@
         "019e8282-916c-7afe-ad65-19e75b32b017",
         "019e8282-a763-7a98-ab53-31b9a3d16b68",
         "019e8282-a7d9-7308-98f9-05fe78d54b53",
-        "019e8282-872d-7ca7-ad90-7fdc19b21e83"
+        "019e8282-872d-7ca7-ad90-7fdc19b21e83",
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
       ]
     },
     {
@@ -14863,7 +14864,7 @@
       "date": "2019-10-06",
       "place": "松下IMPホール",
       "sharedCount": 9,
-      "score": 0.31,
+      "score": 0.3,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14884,7 +14885,7 @@
       "date": "2019-10-11",
       "place": "ReNY limited",
       "sharedCount": 9,
-      "score": 0.31,
+      "score": 0.3,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14905,7 +14906,7 @@
       "date": "2019-10-19",
       "place": "新木場スタジオコースト",
       "sharedCount": 9,
-      "score": 0.31,
+      "score": 0.3,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14919,19 +14920,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
-      "liveItemSlug": "onrain",
-      "liveTitle": "JAPAN ONLINE FESTIVAL 2020",
-      "liveItemName": "オンライン",
-      "date": "2020-11-07",
-      "place": null,
-      "sharedCount": 4,
-      "score": 0.222,
+      "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "liveItemSlug": "liveyoutube",
+      "liveTitle": "Reol Oneman Live 2020「ハーメルンの大号令」",
+      "liveItemName": "接続編（無観客LiveYouTube）",
+      "date": "2020-08-16",
+      "place": "LINE CUBE SHIBUYA",
+      "sharedCount": 7,
+      "score": 0.212,
       "sharedSongUuids": [
-        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+        "019e8282-a112-7a3a-9938-28cc87cc9f00",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-a484-7754-947a-b329bcd014cd"
+        "019e8282-acdf-79e4-b6be-f1de4e78e657",
+        "019e8282-a484-7754-947a-b329bcd014cd",
+        "019e8282-916c-7afe-ad65-19e75b32b017",
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
       ]
     }
   ],
@@ -14943,8 +14947,8 @@
       "liveItemName": "-東の塔-",
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
-      "sharedCount": 12,
-      "score": 0.667,
+      "sharedCount": 13,
+      "score": 0.684,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14957,7 +14961,8 @@
         "019e8282-916c-7afe-ad65-19e75b32b017",
         "019e8282-a763-7a98-ab53-31b9a3d16b68",
         "019e8282-a7d9-7308-98f9-05fe78d54b53",
-        "019e8282-872d-7ca7-ad90-7fdc19b21e83"
+        "019e8282-872d-7ca7-ad90-7fdc19b21e83",
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
       ]
     },
     {
@@ -14968,7 +14973,7 @@
       "date": "2019-10-06",
       "place": "松下IMPホール",
       "sharedCount": 9,
-      "score": 0.29,
+      "score": 0.281,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14989,7 +14994,7 @@
       "date": "2019-10-11",
       "place": "ReNY limited",
       "sharedCount": 9,
-      "score": 0.29,
+      "score": 0.281,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15010,7 +15015,7 @@
       "date": "2019-10-19",
       "place": "新木場スタジオコースト",
       "sharedCount": 9,
-      "score": 0.29,
+      "score": 0.281,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15024,19 +15029,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
-      "liveItemSlug": "onrain",
-      "liveTitle": "JAPAN ONLINE FESTIVAL 2020",
-      "liveItemName": "オンライン",
-      "date": "2020-11-07",
-      "place": null,
-      "sharedCount": 4,
+      "liveItemUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "liveItemSlug": "liveyoutube",
+      "liveTitle": "Reol Oneman Live 2020「ハーメルンの大号令」",
+      "liveItemName": "接続編（無観客LiveYouTube）",
+      "date": "2020-08-16",
+      "place": "LINE CUBE SHIBUYA",
+      "sharedCount": 7,
       "score": 0.2,
       "sharedSongUuids": [
-        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+        "019e8282-a112-7a3a-9938-28cc87cc9f00",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-a484-7754-947a-b329bcd014cd"
+        "019e8282-acdf-79e4-b6be-f1de4e78e657",
+        "019e8282-a484-7754-947a-b329bcd014cd",
+        "019e8282-916c-7afe-ad65-19e75b32b017",
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
       ]
     }
   ],
@@ -15146,7 +15154,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 9,
-      "score": 0.31,
+      "score": 0.3,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15167,7 +15175,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 9,
-      "score": 0.29,
+      "score": 0.281,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15287,7 +15295,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 9,
-      "score": 0.31,
+      "score": 0.3,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15308,7 +15316,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 9,
-      "score": 0.29,
+      "score": 0.281,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15428,7 +15436,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 9,
-      "score": 0.31,
+      "score": 0.3,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15449,7 +15457,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 9,
-      "score": 0.29,
+      "score": 0.281,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15795,7 +15803,7 @@
       "date": "2020-08-16",
       "place": "LINE CUBE SHIBUYA",
       "sharedCount": 6,
-      "score": 0.24,
+      "score": 0.231,
       "sharedSongUuids": [
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
         "019e8282-a043-72e8-a2e5-fe78da7ab58c",
@@ -15878,7 +15886,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 5,
-      "score": 0.192,
+      "score": 0.185,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -15977,7 +15985,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 5,
-      "score": 0.192,
+      "score": 0.185,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",

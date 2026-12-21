@@ -37648,8 +37648,8 @@
             "liveItemSongName": "Winners feat. Reol & Giga",
             "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+            "matchSource": "exact"
           },
           {
             "liveItemSongUuid": "019e82a6-f1fd-755f-87ce-e4e9c98cb8a0",
@@ -39658,8 +39658,8 @@
             "liveItemSongName": "Winners feat. Reol & Giga",
             "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+            "matchSource": "exact"
           },
           {
             "liveItemSongUuid": "019e82a6-a697-7a66-b94d-7f7f94f5cd31",
@@ -39846,8 +39846,8 @@
             "liveItemSongName": "Winners feat. Reol & Giga",
             "type": "song",
             "youtubeVideoId": null,
-            "songUuid": null,
-            "matchSource": "none"
+            "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+            "matchSource": "exact"
           },
           {
             "liveItemSongUuid": "019e82a6-b3d2-740d-a8ce-4e393ad1e746",

@@ -77,8 +77,12 @@
       "policy": "required",
       "afterglowTailSec": 8,
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "candidate",
+        "score": 0.6,
+        "candidates": [
+          "song_01a29493-7f7d-716f-8a0f-4ef8695d928a"
+        ],
+        "reason": "partial_title_match"
       }
     },
     {

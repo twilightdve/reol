@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T03:02:09.477Z",
+  "generatedAt": "2026-12-21T04:02:05.722Z",
   "source": {
     "liveJsonPath": "static/data/live.json",
     "discographyJsonPath": "static/data/discography.json",
     "venueEnrichmentPath": "static/data/relive-venue-enrichment.json",
     "venueLayoutOverridesPath": "src/data/relive/venue-layout-overrides.json",
-    "liveJsonHash": "d7e6d596920bb8ec07d34b566bd313d2caa094a368889d674b96325961795193",
-    "discographyJsonHash": "e2bdaea830e50d06a05b585ebbff85d19a436fdf9f0f7bedf2e019c10274ad57",
+    "liveJsonHash": "25dd477c576fb28cec1af7a69a413f55573d03e34e357ee2dcb54c9f47577e7f",
+    "discographyJsonHash": "c2bc2be89d5311289304da1a7790883ab81e6ff1d69b00688555a7361577e99c",
     "venueEnrichmentHash": "a521d6485a1898eb30b3681e62fe9e87146caa06d66979a76fc15bd2e9105c9d",
     "venueLayoutOverridesHash": "f0ecd8853c39c173bcacab76e0b5b172db41164a14f44b9d8e16d1515ec3bc68"
   },
   "counts": {
-    "tracks": 336,
+    "tracks": 341,
     "venues": 126,
     "setlists": 192,
     "setlistEntries": 2484

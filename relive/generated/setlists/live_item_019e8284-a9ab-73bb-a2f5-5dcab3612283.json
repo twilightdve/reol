@@ -147,10 +147,13 @@
       "displayTitle": "Winners feat. Reol & Giga",
       "normalizedTitle": "winnersfeatgiga",
       "policy": "required",
+      "trackId": "song_01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "aliases": [],
       "afterglowTailSec": 8,
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:exact"
       }
     },
     {
@@ -213,8 +216,12 @@
       "policy": "required",
       "afterglowTailSec": 8,
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "candidate",
+        "score": 0.6,
+        "candidates": [
+          "song_01a2945c-f754-75f0-a54e-b915a703f2ca"
+        ],
+        "reason": "partial_title_match"
       }
     },
     {

@@ -9105,6 +9105,104 @@
         "songUuid": "01a28f35-52bb-7003-9152-acfc824ca66f",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a293ef-137d-7477-88b9-6c631fce2c91",
+      "canonicalTitle": "虚像のCarousel",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "虚像のcarousel"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
+        "songUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "canonicalTitle": "21世紀難民 feat. れをる（from REOL）",
+      "aliases": [
+        "21世紀難民 feat. れをる"
+      ],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "21世紀難民featれをるfrom",
+        "21世紀難民featれをる"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
+        "songUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a29493-7f7d-7102-b661-39ae4618e0e8",
+      "canonicalTitle": "モザイク feat. Reol",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "モザイクfeat"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a29493-7f77-705d-a549-317a1ea974ef",
+        "songUuid": "01a29493-7f7d-7102-b661-39ae4618e0e8",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "canonicalTitle": "Winners feat. Reol & Giga",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "winnersfeatgiga"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a29493-7f78-7a32-b8bf-8d499b65c493",
+        "songUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a29501-d574-749d-959e-83a248fb2f5b",
+      "canonicalTitle": "COMPLEX",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "complex"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a29501-d564-7b7c-8934-516628d3c2f4",
+        "songUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

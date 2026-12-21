@@ -4615,6 +4615,831 @@
           "url": "https://linktr.ee/NCT2024"
         }
       ]
+    },
+    {
+      "uuid": "01a2936c-7b90-71fc-ad6a-8db7e5de466f",
+      "slug": "hip",
+      "name": "H.I.P.",
+      "type": "team",
+      "aliases": [],
+      "headline": "コンサート企画・制作",
+      "summary": "コンサートの企画・制作や招聘に携わる公演制作会社。Reolが出演した対バンツアーの企画・制作を担当。",
+      "links": [
+        {
+          "label": "公式公演情報",
+          "url": "https://www.hipjpn.co.jp/live/charlieputh2024/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "H.I.P. 公式公演情報",
+          "url": "https://www.hipjpn.co.jp/live/charlieputh2024/"
+        },
+        {
+          "label": "Sony Music Labels 公開プレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000004260.000013546.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2936c-7b90-7517-ab4f-ac36fd39acc6",
+      "slug": "yama",
+      "name": "yama",
+      "type": "person",
+      "aliases": [],
+      "headline": "シンガー",
+      "summary": "2020年に「春を告げる」でデビューしたソロシンガー。Reolとは対バン公演で共演。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://yamaofficial.com/en/biography/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "yama 公式プロフィール",
+          "url": "https://yamaofficial.com/en/biography/"
+        },
+        {
+          "label": "Sony Music yama 対バン出演発表",
+          "url": "https://www.sonymusic.co.jp/artist/yama/info/565217"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2936c-7b90-7910-93d4-51cc5de87cc9",
+      "slug": "sony-music-labels",
+      "name": "株式会社ソニー・ミュージックレーベルズ",
+      "type": "team",
+      "aliases": [
+        "ソニー・ミュージックレーベルズ",
+        "Sony Music Labels Inc."
+      ],
+      "headline": "音楽レーベル",
+      "summary": "音楽・映像ソフトやアーティスト活動の企画制作を担うレコード会社。Reolが出演した公演の企画・制作にも関わる。",
+      "links": [
+        {
+          "label": "公式会社情報",
+          "url": "https://www.sme.co.jp/company/groupcompanies/sml/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ソニーミュージックグループ 会社情報",
+          "url": "https://www.sme.co.jp/company/groupcompanies/sml/"
+        },
+        {
+          "label": "Sony Music Labels 公開プレスリリース",
+          "url": "https://prtimes.jp/main/html/rd/p/000004260.000013546.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293a3-050a-7b39-acd6-5e311cb5f282",
+      "slug": "houshou-marine",
+      "name": "宝鐘マリン",
+      "type": "virtual",
+      "aliases": [
+        "Houshou Marine"
+      ],
+      "headline": "VTuber・歌手",
+      "summary": "ホロライブ3期生のVTuber。生誕3DライブでReolと歌唱共演した。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://hololive.hololivepro.com/talents/houshou-marine/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@HoushouMarine"
+        }
+      ],
+      "sources": [
+        {
+          "label": "hololive公式 宝鐘マリン プロフィール",
+          "url": "https://hololive.hololivepro.com/talents/houshou-marine/"
+        },
+        {
+          "label": "宝鐘マリン公式 生誕祭3D LIVE",
+          "url": "https://www.youtube.com/watch?v=NxtHvRVLzXM"
+        },
+        {
+          "label": "AppBank 宝鐘マリン生誕祭2024 公演レポート",
+          "url": "https://www.appbank.net/2024/08/05/vtuber/2737347.php"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c586-73b5-bcbb-e2c1c4499af3",
+      "slug": "pierre-nakano",
+      "name": "ピエール中野",
+      "type": "person",
+      "aliases": [
+        "KAMATA",
+        "Pierre Nakano"
+      ],
+      "headline": "ドラマー",
+      "summary": "凛として時雨のドラマー。FZMZのKAMATA名義でReolとVRライブで共演。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://www.pinakano.jp/profile"
+        }
+      ],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "ソニーミュージック FZMZメンバーの公表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/557156"
+        },
+        {
+          "label": "FZMZ公式プロフィール",
+          "url": "https://fzmz.jp/about/"
+        },
+        {
+          "label": "ピエール中野 公式プロフィール",
+          "url": "https://www.pinakano.jp/profile"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c586-7d60-b409-f90c4b37da4d",
+      "slug": "ivan-fzmz",
+      "name": "Ivan",
+      "type": "person",
+      "aliases": [
+        "GAVI"
+      ],
+      "headline": "ギタリスト",
+      "summary": "2024年当時Survive Said The Prophetのギタリスト。FZMZではGAVI名義でReolが客演したVRライブに出演。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "ソニーミュージック FZMZメンバーの公表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/557156"
+        },
+        {
+          "label": "FZMZ公式プロフィール",
+          "url": "https://fzmz.jp/about/"
+        },
+        {
+          "label": "ソニーミュージック Survive Said The Prophetプロフィール",
+          "url": "https://www.sonymusic.co.jp/artist/SurviveSaidTheProphet/profile/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c587-7f92-ac71-0da5050feedb",
+      "slug": "reeeznd",
+      "name": "ReeeznD",
+      "type": "person",
+      "aliases": [],
+      "headline": "映像監督・XRデベロッパー",
+      "summary": "音楽とCG、XRを組み合わせた映像・VRライヴの演出を担う。Reol客演のFZMZ初VRライヴで総監督。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        },
+        {
+          "label": "ソニーミュージック FZMZ初公演告知",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/564845"
+        },
+        {
+          "label": "映像作家100人 ReeeznD",
+          "url": "https://eizo100.jp/creators/reeeznd"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c588-7d32-8a29-e3ce1212fd0c",
+      "slug": "kinu",
+      "name": "キヌ",
+      "type": "person",
+      "aliases": [
+        "kinu"
+      ],
+      "headline": "バーチャルクリエイター",
+      "summary": "バーチャルクリエイター。FZMZのVRライヴで演出監修を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        },
+        {
+          "label": "ソニーミュージック FZMZ初公演告知",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/564845"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c589-75c6-b606-e42a38eab63f",
+      "slug": "capu",
+      "name": "capu",
+      "type": "person",
+      "aliases": [],
+      "headline": "3Dモデリング",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」の3Dモデリングを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c589-779f-980b-000f8e6ad53c",
+      "slug": "kaas",
+      "name": "KAAS",
+      "type": "person",
+      "aliases": [],
+      "headline": "3Dモデリング",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」の3Dモデリングを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58a-71cd-a112-25a68a890997",
+      "slug": "tanitta",
+      "name": "tanitta",
+      "type": "person",
+      "aliases": [],
+      "headline": "エンジニア",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のエンジニアを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58b-7c91-95cc-90d6c4e67b8b",
+      "slug": "pinieon",
+      "name": "Pinieon",
+      "type": "person",
+      "aliases": [],
+      "headline": "グラフィックデザイン",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のグラフィックデザインを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58b-7da5-adba-6285bb589d47",
+      "slug": "rakurai",
+      "name": "rakurai",
+      "type": "person",
+      "aliases": [],
+      "headline": "エンジニア",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のエンジニアを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58c-7f94-924e-fe377aff12e4",
+      "slug": "sakana-fzmz",
+      "name": "Sakana",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライヴミックス",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のライヴミックスを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58d-7e96-a0c7-80380ddf9b7e",
+      "slug": "tamada-deniro",
+      "name": "Tamada Deniro",
+      "type": "person",
+      "aliases": [],
+      "headline": "VR音響",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のVR音響を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58e-74b0-95c5-98599076158d",
+      "slug": "kouko-emma",
+      "name": "kouko (emma)",
+      "type": "person",
+      "aliases": [],
+      "headline": "プロデューサー",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のプロデューサーを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58e-7888-83e4-539dbe56ceb6",
+      "slug": "osirasekita",
+      "name": "osirasekita",
+      "type": "person",
+      "aliases": [],
+      "headline": "配信技術",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」の配信技術を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c58f-7c4e-82f0-4626fe42dfdb",
+      "slug": "konuta-tomohiro",
+      "name": "Konuta Tomohiro",
+      "type": "person",
+      "aliases": [],
+      "headline": "プロジェクトマネージャー",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のプロジェクトマネージャーを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c590-7a20-b60c-ff53555a0500",
+      "slug": "kaoru-fukuyori",
+      "name": "Kaoru Fukuyori",
+      "type": "person",
+      "aliases": [],
+      "headline": "スタジオオペレーター",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のスタジオオペレーターを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c591-7178-949e-30fc8d52babb",
+      "slug": "mikiya-tsurumizu",
+      "name": "Mikiya Tsurumizu",
+      "type": "person",
+      "aliases": [],
+      "headline": "スタジオオペレーター",
+      "summary": "FZMZのVRライヴ「DEEP:DAWN」のスタジオオペレーターを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c591-7a69-b981-62c4fa306abd",
+      "slug": "activ8",
+      "name": "Activ8株式会社",
+      "type": "team",
+      "aliases": [
+        "Activ8 Inc.",
+        "Activ8"
+      ],
+      "headline": "モーションキャプチャスタジオ",
+      "summary": "バーチャルライブ・XR制作とモーションキャプチャを手がける制作会社。FZMZ初VRライブでモーションキャプチャスタジオを担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://activ8.co.jp/about/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        },
+        {
+          "label": "Activ8 会社概要",
+          "url": "https://activ8.co.jp/about/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c592-7a44-bcd1-feb0bc9f7ca5",
+      "slug": "maxilla",
+      "name": "maxilla",
+      "type": "team",
+      "aliases": [],
+      "headline": "クリエイティブ制作・監修",
+      "summary": "映像や舞台演出を制作するクリエイティブスタジオ。FZMZ初VRライブで制作監修を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://maxilla.jp/about"
+        }
+      ],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        },
+        {
+          "label": "maxilla 公式ABOUT",
+          "url": "https://maxilla.jp/about"
+        }
+      ]
+    },
+    {
+      "uuid": "01a293dd-c593-74df-8f32-18440b3f5b41",
+      "slug": "sony-music-entertainment",
+      "name": "株式会社ソニー・ミュージックエンタテインメント",
+      "type": "team",
+      "aliases": [
+        "Sony Music Entertainment (Japan) Inc."
+      ],
+      "headline": "総合エンタテインメント・制作支援",
+      "summary": "ソニーミュージックグループの統括会社。FZMZ初VRライブの支援として公式クレジットに記載。",
+      "links": [
+        {
+          "label": "会社概要",
+          "url": "https://www.sme.co.jp/company/overview/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "USEN encore DEEP:DAWN 公演レポート",
+          "url": "https://e.usen.com/news/news-release/fzmzvrdeepdawn360.html"
+        },
+        {
+          "label": "FZMZ公式 DEEP:DAWN Recap",
+          "url": "https://www.youtube.com/watch?v=TYp8WALjEqk"
+        },
+        {
+          "label": "ReeeznD 制作実績 DEEP:DAWN",
+          "url": "https://eizo100.jp/video/93541"
+        },
+        {
+          "label": "ソニーミュージックグループ 会社概要",
+          "url": "https://www.sme.co.jp/company/overview/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29414-f131-73a6-a472-d7f40ca3786c",
+      "slug": "masanori-fujikawa",
+      "name": "藤川正典",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": "Reolの福岡対バン公演の終演後公式投稿に写真撮影担当としてクレジットされた。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol OFFICIAL 福岡 終演後公開投稿",
+          "url": "https://x.com/RRReol_official/status/1804512538694144236"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "slug": "kyodo-west",
+      "name": "キョードー西日本",
+      "type": "team",
+      "aliases": [
+        "株式会社キョードー西日本"
+      ],
+      "headline": "公演プロモーション・企画制作",
+      "summary": "西日本を中心にライブなどの興行を扱う会社。Reolが出演した福岡公演で問い合わせ窓口として案内された。",
+      "links": [
+        {
+          "label": "公式会社案内",
+          "url": "https://www.kyodo-west.co.jp/company"
+        }
+      ],
+      "sources": [
+        {
+          "label": "キョードー西日本 公式会社案内",
+          "url": "https://www.kyodo-west.co.jp/company"
+        },
+        {
+          "label": "フレデリック公式 特設サイト",
+          "url": "https://frederic-official.com/feature/homepartytour_umimoyasu2024"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29414-f131-7b88-a7c8-2d716da37761",
+      "slug": "frederic",
+      "name": "フレデリック",
+      "type": "group",
+      "aliases": [],
+      "headline": "ロックバンド",
+      "summary": "神戸で結成された4人組ロックバンド。2024年の対バンツアーでReolと福岡公演を行った。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://frederic-official.com/feature/biography"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/frederitter"
+        }
+      ],
+      "sources": [
+        {
+          "label": "フレデリック公式 BIOGRAPHY",
+          "url": "https://frederic-official.com/feature/biography"
+        },
+        {
+          "label": "フレデリック公式 特設サイト",
+          "url": "https://frederic-official.com/feature/homepartytour_umimoyasu2024"
+        },
+        {
+          "label": "フレデリック公式 ゲスト発表",
+          "url": "https://frederic-official.com/news/detail/3043"
+        },
+        {
+          "label": "Reol OFFICIAL 福岡 終演後公開投稿",
+          "url": "https://x.com/RRReol_official/status/1804512538694144236"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2944a-a4cb-7c06-8539-01d803045484",
+      "slug": "chouongakusai-executive-committee",
+      "name": "超音楽祭実行委員会",
+      "type": "team",
+      "aliases": [],
+      "headline": "公演主催",
+      "summary": "ニコニコ超会議2024の企画「超音楽祭」の主催実行委員会。Reolが出演した2024年の大会を主催した。",
+      "links": [
+        {
+          "label": "超音楽祭公式サイト",
+          "url": "https://www.choongakusai.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "超音楽祭公式 開催概要",
+          "url": "https://www.choongakusai.jp/"
+        },
+        {
+          "label": "ニコニコ超会議2024公式 振り返りレポート",
+          "url": "https://chokaigi.jp/2024/plan/choongakusai/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29527-57c9-735d-aa4d-22118284c8a4",
+      "slug": "kyodo-hokuriku",
+      "name": "キョードー北陸",
+      "type": "team",
+      "aliases": [
+        "株式会社キョードー北陸",
+        "キョードー北陸チケットセンター"
+      ],
+      "headline": "コンサート企画・制作・運営会社",
+      "summary": "北陸を中心にコンサートなどの企画・制作・運営・チケット販売を担う会社。ReolのUNBOX pure金沢・新潟公演の問い合わせ窓口として案内された。",
+      "links": [
+        {
+          "label": "公式会社概要",
+          "url": "https://recruit.kyodo-hokuriku.co.jp/company/"
+        },
+        {
+          "label": "公式チケットサイト",
+          "url": "https://hokurikuticket.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "キョードー北陸 公式会社概要",
+          "url": "https://recruit.kyodo-hokuriku.co.jp/company/"
+        },
+        {
+          "label": "ホクチケ 事業者表示",
+          "url": "https://hokurikuticket.com/ticket_rule.php"
+        },
+        {
+          "label": "Reol公式 UNBOX 特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 pure新潟・金沢振替公演チケット一般販売開始",
+          "url": "https://reol.jp/news/1/?page=25"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29596-6070-7768-8ec0-53c0e55bbf9d",
+      "slug": "sony-music-taiwan",
+      "name": "Sony Music Taiwan",
+      "type": "team",
+      "aliases": [
+        "台灣索尼音樂娛樂股份有限公司"
+      ],
+      "headline": "台湾の音楽レーベル・公演協力",
+      "summary": "台湾のソニーミュージック。Reolの台北公演の告知と公演協力を行った。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.sonymusic.com.tw/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Sony Music Taiwan UNBOX 台北公演",
+          "url": "https://www.sonymusic.com.tw/event/reol-2024-taipei/"
+        },
+        {
+          "label": "Sony Music Taiwan 公式サイト",
+          "url": "https://www.sonymusic.com.tw/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29596-6070-78ed-9edf-b0b290a99fb7",
+      "slug": "sme-records",
+      "name": "SME Records",
+      "type": "team",
+      "aliases": [],
+      "headline": "レコードレーベル",
+      "summary": "ソニーミュージックのレーベル。Reolの台北公演で公演協力としてクレジットされている。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Sony Music Taiwan UNBOX 台北公演",
+          "url": "https://www.sonymusic.com.tw/event/reol-2024-taipei/"
+        },
+        {
+          "label": "ソニーミュージック公式 レーベル移籍のお知らせ",
+          "url": "https://ssl.sme.co.jp/artist/aimer/info/533481"
+        }
+      ]
     }
   ],
   "credits": [
@@ -30782,6 +31607,1426 @@
         }
       ],
       "order": 1326
+    },
+    {
+      "uuid": "01a29635-a08e-752f-9ef2-0dacc427c1ca",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d6bc-7539-be29-89a0cfb4c64f",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol本人 広州公演終演報告",
+          "url": "https://x.com/RRReol/status/1764298923924127871"
+        }
+      ],
+      "order": 1327
+    },
+    {
+      "uuid": "01a29635-a08e-7429-8c41-294b1878ddd4",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d6bc-7539-be29-89a0cfb4c64f",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式の問い合わせ窓口。主催・制作と同一視しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 ASIA TOUR UNBOX Ticket Info",
+          "url": "https://reol.jp/news/detail/286"
+        }
+      ],
+      "order": 1328
+    },
+    {
+      "uuid": "01a29602-c272-7125-94ea-e42ca6a66e54",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d723-76c0-9e37-051edda5a343",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol本人 上海公演終演報告",
+          "url": "https://x.com/RRReol/status/1765398727131631823"
+        }
+      ],
+      "order": 1329
+    },
+    {
+      "uuid": "01a29602-c272-7e0e-ba5b-dca00df1bd0b",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d723-76c0-9e37-051edda5a343",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式の問い合わせ先。主催・制作と同一視しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 ASIA TOUR UNBOX Ticket Info",
+          "url": "https://reol.jp/news/detail/286"
+        }
+      ],
+      "order": 1330
+    },
+    {
+      "uuid": "01a295c7-329b-7032-8aa3-6a37122f6246",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d782-7066-80d0-30752536a677",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 北京公演詳細",
+          "url": "https://reol.jp/news/detail/294"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol本人 北京公演終演報告",
+          "url": "https://x.com/RRReol/status/1766118155183948235"
+        }
+      ],
+      "order": 1331
+    },
+    {
+      "uuid": "01a295c7-329b-78d9-a6d9-d12e43abd9d8",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d782-7066-80d0-30752536a677",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式の問い合わせ先。主催・制作と同一視しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 ASIA TOUR UNBOX Ticket Info",
+          "url": "https://reol.jp/news/detail/286"
+        }
+      ],
+      "order": 1332
+    },
+    {
+      "uuid": "01a294ee-4bf8-73e4-80fd-dad54c24f3f8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d84b-78d4-a049-b704738b3b83",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "NEWSIS ソウル公演終演記事",
+          "url": "https://www.newsis.com/view/NISX20240325_0002673841"
+        },
+        {
+          "label": "Reol公式 UNBOX 特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ],
+      "order": 1333
+    },
+    {
+      "uuid": "01a294ee-4bf8-78a2-9970-46bb1d56dbd5",
+      "personUuid": "01a28c25-c418-70f9-a01e-56706ca707ba",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d84b-78d4-a049-b704738b3b83",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式告知の問い合わせ先。主催・制作と断定しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX 特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 ASIA TOUR UNBOX in SEOUL Ticket Info",
+          "url": "https://reol.jp/news/detail/273"
+        },
+        {
+          "label": "NEWSIS ソウル公演終演記事",
+          "url": "https://www.newsis.com/view/NISX20240325_0002673841"
+        }
+      ],
+      "order": 1334
+    },
+    {
+      "uuid": "01a294b5-6929-7083-9101-10d8ddab78fd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d8b1-724c-b430-ca48389886e9",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Reol公式 大阪BIGCAT開催情報",
+          "url": "https://reol.jp/news/detail/295"
+        },
+        {
+          "label": "Reol公式 極秘LEGIT特設",
+          "url": "https://reol.jp/feature/secret_LEGIT"
+        }
+      ],
+      "order": 1335
+    },
+    {
+      "uuid": "01a2947d-64e0-7fd5-a85d-dd30aab52292",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d90e-715d-8ca3-5bb5c3855258",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY",
+          "url": "https://reol.jp/feature/history_of_reol"
+        },
+        {
+          "label": "Spotify O-EAST公式公演ページ",
+          "url": "https://shibuya-o.com/east/schedule/reol-secret-live-%E6%A5%B5%E7%A7%98legit-%E6%9D%B1%E3%81%AE%E5%AE%B4/"
+        },
+        {
+          "label": "Reol公式 極秘LEGIT特設",
+          "url": "https://reol.jp/feature/secret_LEGIT"
+        }
+      ],
+      "order": 1336
+    },
+    {
+      "uuid": "01a2944a-a4cb-76b2-97ab-50ddaf817524",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d978-7444-bec2-7ce4b9e8cba0",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ超会議2024公式 振り返りレポート",
+          "url": "https://chokaigi.jp/2024/plan/choongakusai/"
+        },
+        {
+          "label": "超音楽祭公式 開催概要",
+          "url": "https://www.choongakusai.jp/"
+        },
+        {
+          "label": "Reol公式 出演決定",
+          "url": "https://reol.jp/news/detail/322"
+        }
+      ],
+      "order": 1337
+    },
+    {
+      "uuid": "01a294b5-6928-7383-b98c-883e5f47449b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d7de-75c0-a3c6-5c8de967a70c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "映像版の導入曲の作曲。2024-08-17武道館の同公演音源版および原曲で確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 DVD/BD作品情報",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 No title 特設",
+          "url": "https://reol.jp/feature/no_title"
+        },
+        {
+          "label": "Sony Music Labels提供 -Ending- Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=RkgXoEXml1I"
+        },
+        {
+          "label": "Qobuz レーベル提供武道館ライヴ音源情報",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "G4L提供 No title＋ 配信情報",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        }
+      ],
+      "order": 1338
+    },
+    {
+      "uuid": "01a294ee-4bf8-7b5c-9822-5fb951247bb2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 武道館ライヴ音源発表",
+          "url": "https://reol.jp/news/detail/448"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 日本武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        },
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=eiNuMrn2O6w"
+        }
+      ],
+      "order": 1339
+    },
+    {
+      "uuid": "01a294ee-4bf8-7d91-9d30-9f26d6fe1051",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ゲストボーカル",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 武道館ライヴ音源発表",
+          "url": "https://reol.jp/news/detail/448"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 日本武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        },
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=eiNuMrn2O6w"
+        }
+      ],
+      "order": 1340
+    },
+    {
+      "uuid": "01a294ee-4bf8-7daf-a188-efa99cb2173a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作詞。別収録版の制作担当を意味しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=eiNuMrn2O6w"
+        },
+        {
+          "label": "The Orchard Enterprises提供 No title＋ オオエドランヴ",
+          "url": "https://www.youtube.com/watch?v=kSukletR2NE"
+        }
+      ],
+      "order": 1341
+    },
+    {
+      "uuid": "01a294ee-4bf8-7cbd-a123-81a163839a81",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作詞。別収録版の制作担当を意味しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=eiNuMrn2O6w"
+        },
+        {
+          "label": "The Orchard Enterprises提供 No title＋ オオエドランヴ",
+          "url": "https://www.youtube.com/watch?v=kSukletR2NE"
+        }
+      ],
+      "order": 1342
+    },
+    {
+      "uuid": "01a294ee-4bf8-7d2f-9fdf-d34b343d6a10",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作曲。別収録版の制作担当を意味しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Sony Music Labels提供 オオエドランヴ Live at NIPPON BUDOKAN 2024.08.17",
+          "url": "https://www.youtube.com/watch?v=eiNuMrn2O6w"
+        },
+        {
+          "label": "The Orchard Enterprises提供 No title＋ オオエドランヴ",
+          "url": "https://www.youtube.com/watch?v=kSukletR2NE"
+        }
+      ],
+      "order": 1343
+    },
+    {
+      "uuid": "01a29527-57c9-7f1f-a572-b2cad457b9db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d91e-7394-b823-685663763d88",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "武道館ワンマン映像版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "TBSチャンネル 武道館公演",
+          "url": "https://akasaka-or.xc-gslb.tbs.co.jp/tbs-ch/item/o2896/"
+        }
+      ],
+      "order": 1344
+    },
+    {
+      "uuid": "01a29527-57c9-7595-8646-5795a3114788",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d91e-7394-b823-685663763d88",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作詞。映像版固有の制作担当を意味しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット insider 作家表記",
+          "url": "https://api.uta-net.com/song/280140/"
+        },
+        {
+          "label": "音楽ナタリー 金字塔収録曲発表（ぴあ掲載）",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1345
+    },
+    {
+      "uuid": "01a29527-57c9-775c-b83d-9bb1f14e1386",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d91e-7394-b823-685663763d88",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の共同作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット insider 作家表記",
+          "url": "https://api.uta-net.com/song/280140/"
+        },
+        {
+          "label": "音楽ナタリー 金字塔収録曲発表（ぴあ掲載）",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1346
+    },
+    {
+      "uuid": "01a29527-57c9-77a3-9ad1-2da130f0b1b2",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d91e-7394-b823-685663763d88",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の共同作曲。映像版固有の編曲・演奏を意味しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット insider 作家表記",
+          "url": "https://api.uta-net.com/song/280140/"
+        },
+        {
+          "label": "音楽ナタリー 金字塔収録曲発表（ぴあ掲載）",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        },
+        {
+          "label": "Real Sound 金字塔発表時のMasayoshi Iimori本人コメント",
+          "url": "https://realsound.jp/2019/12/post-461175.html"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1347
+    },
+    {
+      "uuid": "01a2955b-8bfd-7647-bb5f-15529c6cb757",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "日本武道館ワンマン映像版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 武道館映像商品発売発表",
+          "url": "https://reol.jp/news/detail/395"
+        },
+        {
+          "label": "水中めがね∞ 宵々古今 参加報告",
+          "url": "https://www.suichumegane.com/post/%E3%80%90live%E3%80%91reol-%E5%AE%B5%E3%80%85%E5%8F%A4%E4%BB%8A"
+        }
+      ],
+      "order": 1348
+    },
+    {
+      "uuid": "01a2955b-8bfd-7fa4-ae4d-99d2e273c307",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作詞。映像版固有の制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット 宵々古今 作家表記",
+          "url": "https://www.uta-net.com/song/216930/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1349
+    },
+    {
+      "uuid": "01a2955b-8bfd-7be7-9ff1-4936b4109424",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の共同作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット 宵々古今 作家表記",
+          "url": "https://www.uta-net.com/song/216930/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1350
+    },
+    {
+      "uuid": "01a2955b-8bfd-749e-98c5-7c5bad00da13",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の共同作曲。映像版固有の編曲・演奏は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット 宵々古今 作家表記",
+          "url": "https://www.uta-net.com/song/216930/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1351
+    },
+    {
+      "uuid": "01a29596-6070-7b69-98e2-c3e2ff30570a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-da0b-75e5-9430-f8c49ba7c2f8",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "日本武道館ワンマン映像版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 武道館映像商品発売発表",
+          "url": "https://reol.jp/news/detail/395"
+        },
+        {
+          "label": "公開ファンサイト 生命線",
+          "url": "https://reol.twilightea.com/songs/seimei-sen/"
+        }
+      ],
+      "order": 1352
+    },
+    {
+      "uuid": "01a29596-6070-7475-8bb6-3cc32e912c9c",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-da0b-75e5-9430-f8c49ba7c2f8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作詞。映像版固有の制作担当とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JVCビクター 極彩色 特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        },
+        {
+          "label": "歌ネット 生命線 作家表記",
+          "url": "https://www.uta-net.com/song/190971/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1353
+    },
+    {
+      "uuid": "01a29596-6070-7763-b42d-e812f3c031fa",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-da0b-75e5-9430-f8c49ba7c2f8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の作曲。映像版固有の制作担当とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JVCビクター 極彩色 特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        },
+        {
+          "label": "歌ネット 生命線 作家表記",
+          "url": "https://www.uta-net.com/song/190971/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1354
+    },
+    {
+      "uuid": "01a295c7-329b-7ecd-812d-15b3d11fadc1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-da6a-75b5-9e10-5fc0ca768d00",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "日本武道館ワンマン映像版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 武道館映像商品発売発表",
+          "url": "https://reol.jp/news/detail/395"
+        },
+        {
+          "label": "Sony Music Labels提供 武道館公演配信音源 asymmetry",
+          "url": "https://www.youtube.com/watch?v=HV8Ku4lEIkI"
+        },
+        {
+          "label": "JOYSOUND 音楽ニュース 武道館公演レポート",
+          "url": "https://news.joysound.com/article/587038"
+        }
+      ],
+      "order": 1355
+    },
+    {
+      "uuid": "01a295c7-329b-7630-947a-3426e087faaf",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-da6a-75b5-9e10-5fc0ca768d00",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作詞。武道館公演収録音源でもクレジット確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 武道館公演配信音源 asymmetry",
+          "url": "https://www.youtube.com/watch?v=HV8Ku4lEIkI"
+        },
+        {
+          "label": "TOY’S FACTORY提供 No title- アシンメトリー",
+          "url": "https://www.youtube.com/watch?v=sz-yVfChwNU"
+        },
+        {
+          "label": "歌ネット アシンメトリー 作家表記",
+          "url": "https://www.uta-net.com/song/205596/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1356
+    },
+    {
+      "uuid": "01a295c7-329b-7a45-83b8-708e1d203dbf",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-da6a-75b5-9e10-5fc0ca768d00",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作曲。武道館公演収録音源でもクレジット確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 武道館公演配信音源 asymmetry",
+          "url": "https://www.youtube.com/watch?v=HV8Ku4lEIkI"
+        },
+        {
+          "label": "TOY’S FACTORY提供 No title- アシンメトリー",
+          "url": "https://www.youtube.com/watch?v=sz-yVfChwNU"
+        },
+        {
+          "label": "歌ネット アシンメトリー 作家表記",
+          "url": "https://www.uta-net.com/song/205596/"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1357
+    },
+    {
+      "uuid": "01a29602-c272-7065-b9ef-f86be5074bbf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dc75-711e-84b2-232f2036ea58",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "日本武道館公演の映像収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Sony Music Labels提供 Echo 武道館公演配信音源",
+          "url": "https://www.youtube.com/watch?v=hEqmj-sL9yo"
+        },
+        {
+          "label": "Qobuz 武道館公演配信アルバム",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        }
+      ],
+      "order": 1358
+    },
+    {
+      "uuid": "01a29602-c272-7f72-841c-4bc420d378b6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dc75-711e-84b2-232f2036ea58",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲・同公演配信音源・正本Nで一致する作曲者。作曲全員の確定ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOY’S FACTORY提供 Echo 原曲",
+          "url": "https://www.youtube.com/watch?v=RkSmInXd_7E"
+        },
+        {
+          "label": "Sony Music Labels提供 Echo 武道館公演配信音源",
+          "url": "https://www.youtube.com/watch?v=hEqmj-sL9yo"
+        },
+        {
+          "label": "Qobuz 武道館公演配信アルバム",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1359
+    },
+    {
+      "uuid": "01a29635-a08e-794f-9e88-cb4438f9526c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dd52-7b66-8588-b09abaa187b4",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2024-08-17武道館のためのREOL楽曲リミックス。通常DVD/BD第14演目の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館映像作品発売発表",
+          "url": "https://reol.jp/news/detail/395"
+        },
+        {
+          "label": "Reol公式 武道館映像作品",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 1360
+    },
+    {
+      "uuid": "01a2936c-7b90-7b6d-bbf0-507e81e3d3bf",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ec13-7582-b6fa-f7144821060f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 武道館ライヴ音源",
+          "url": "https://www.youtube.com/watch?v=HV8Ku4lEIkI"
+        },
+        {
+          "label": "Qobuz 武道館ライヴアルバム 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 No title 特設",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1361
+    },
+    {
+      "uuid": "01a2936c-7b90-7e61-ad65-437bd455d772",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ec13-7582-b6fa-f7144821060f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 武道館ライヴ音源",
+          "url": "https://www.youtube.com/watch?v=HV8Ku4lEIkI"
+        },
+        {
+          "label": "Qobuz 武道館ライヴアルバム 配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 No title 特設",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1362
+    },
+    {
+      "uuid": "01a293a3-050a-7ce4-88dd-ebfcd8218877",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ec73-750c-b731-b1d449385609",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz レーベル配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 武道館ライヴアルバム特設サイト",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1363
+    },
+    {
+      "uuid": "01a293a3-050a-7648-a1ea-013f7969620a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ec73-750c-b731-b1d449385609",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz レーベル配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 武道館ライヴアルバム特設サイト",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1364
+    },
+    {
+      "uuid": "01a293dd-c593-7426-a36f-f13ea0bc4cb0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ecdb-74be-b14b-5e13018dc56c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz レーベル配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Apple Music -Opening- 武道館ライヴ音源",
+          "url": "https://music.apple.com/us/song/1831937839"
+        },
+        {
+          "label": "Reol公式 武道館ライヴアルバム特設サイト",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1365
+    },
+    {
+      "uuid": "01a293dd-c593-742a-ae59-f7c09e6cab11",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ecdb-74be-b14b-5e13018dc56c",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music -Opening- 武道館ライヴ音源",
+          "url": "https://music.apple.com/us/song/1831937839"
+        },
+        {
+          "label": "Reol公式 武道館ライヴアルバム特設サイト",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 1366
+    },
+    {
+      "uuid": "01a29414-f132-7ede-849d-8d2b90b56ae9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed35-7c17-93b9-556bfa8e6476",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2025-08-17配信版の追加曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 公式音源",
+          "url": "https://www.youtube.com/watch?v=PVgwfZCF3mA"
+        },
+        {
+          "label": "Qobuz レーベル配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Bugs 配信曲クレジット",
+          "url": "https://music.bugs.co.kr/track/126741401?wl_ref=list_tr_08_ab"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム配信開始",
+          "url": "https://reol.jp/news/detail/463"
+        }
+      ],
+      "order": 1367
+    },
+    {
+      "uuid": "01a29414-f132-7ea5-9650-85bbcf597596",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed35-7c17-93b9-556bfa8e6476",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2025-08-17配信版の追加曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 公式音源",
+          "url": "https://www.youtube.com/watch?v=PVgwfZCF3mA"
+        },
+        {
+          "label": "Qobuz レーベル配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Bugs 配信曲クレジット",
+          "url": "https://music.bugs.co.kr/track/126741401?wl_ref=list_tr_08_ab"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム配信開始",
+          "url": "https://reol.jp/news/detail/463"
+        }
+      ],
+      "order": 1368
+    },
+    {
+      "uuid": "01a29414-f132-79e1-9af2-8d9a801dc8ee",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed35-7c17-93b9-556bfa8e6476",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2025-08-17配信版の追加曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music Labels提供 公式音源",
+          "url": "https://www.youtube.com/watch?v=PVgwfZCF3mA"
+        },
+        {
+          "label": "Qobuz レーベル配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Bugs 配信曲クレジット",
+          "url": "https://music.bugs.co.kr/track/126741401?wl_ref=list_tr_08_ab"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム配信開始",
+          "url": "https://reol.jp/news/detail/463"
+        }
+      ],
+      "order": 1369
+    },
+    {
+      "uuid": "01a2944a-a4ca-7b24-a6d5-364500b1d14c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed93-72b8-9544-795de5f380de",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2025-08-17一般配信版のボーナストラック。公演での演奏者には転用しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Bugs 配信曲クレジット",
+          "url": "https://music.bugs.co.kr/track/126741405?wl_ref=list_tr_08_ab"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム配信開始",
+          "url": "https://reol.jp/news/detail/463"
+        },
+        {
+          "label": "Spotify 配信曲",
+          "url": "https://open.spotify.com/track/4af8LFCiyB7EUxNxYaVAaP"
+        }
+      ],
+      "order": 1370
+    },
+    {
+      "uuid": "01a2944a-a4ca-78ff-a521-7c2313f0a844",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed93-72b8-9544-795de5f380de",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2025-08-17一般配信版のボーナストラック。公演での演奏者には転用しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム配信開始",
+          "url": "https://reol.jp/news/detail/463"
+        },
+        {
+          "label": "Spotify 配信曲",
+          "url": "https://open.spotify.com/track/4af8LFCiyB7EUxNxYaVAaP"
+        }
+      ],
+      "order": 1371
+    },
+    {
+      "uuid": "01a2944a-a4ca-7320-9bd0-b03f1f272e2d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed93-72b8-9544-795de5f380de",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "2025-08-17一般配信版のボーナストラック。公演での演奏者には転用しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Bugs 配信曲クレジット",
+          "url": "https://music.bugs.co.kr/track/126741405?wl_ref=list_tr_08_ab"
+        },
+        {
+          "label": "Reol公式 ライヴアルバム配信開始",
+          "url": "https://reol.jp/news/detail/463"
+        },
+        {
+          "label": "Spotify 配信曲",
+          "url": "https://open.spotify.com/track/4af8LFCiyB7EUxNxYaVAaP"
+        }
+      ],
+      "order": 1372
+    },
+    {
+      "uuid": "01a2944a-a4ca-7f7b-a107-4b69155c0c6d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ed93-72b8-9544-795de5f380de",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025-08-17一般配信版のボーナストラック。公演での演奏者には転用しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz Sony Music Labels配信クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/no-title-in-nippon-budokan-reol/gmcfrh7yoa0pa"
+        },
+        {
+          "label": "Reol公式 Official Audio",
+          "url": "https://www.youtube.com/watch?v=X7NCCRXCOP4"
+        },
+        {
+          "label": "Spotify 配信曲",
+          "url": "https://open.spotify.com/track/4af8LFCiyB7EUxNxYaVAaP"
+        }
+      ],
+      "order": 1373
+    },
+    {
+      "uuid": "01a2947d-64df-74b4-9a1f-df975ef75572",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "A-Sketch公式 参加者発表",
+          "url": "https://www.a-sketch.com/information/suda_news_250221/"
+        },
+        {
+          "label": "Reol公式 配信開始",
+          "url": "https://reol.jp/news/detail/432"
+        },
+        {
+          "label": "バルーン「Fall Apart」公式特設サイト",
+          "url": "https://fallapart.jp/"
+        },
+        {
+          "label": "Sony Music Labels提供「レディーレ」公式音源",
+          "url": "https://www.youtube.com/watch?v=u6ZHqVPqCOs"
+        }
+      ],
+      "order": 1374
+    },
+    {
+      "uuid": "01a2947d-64df-7b9b-824d-2228c85b5ef8",
+      "personUuid": "01a2906b-1aa0-7b1f-aabe-8a0465cfc08d",
+      "targetKind": "song",
+      "targetUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "バルーン",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「レディーレ Prod. by 椎乃味醂」",
+          "url": "https://www.uta-net.com/song/371558/"
+        },
+        {
+          "label": "Sony Music Labels提供「レディーレ」公式音源",
+          "url": "https://www.youtube.com/watch?v=u6ZHqVPqCOs"
+        },
+        {
+          "label": "A-Sketch公式 参加者発表",
+          "url": "https://www.a-sketch.com/information/suda_news_250221/"
+        }
+      ],
+      "order": 1375
+    },
+    {
+      "uuid": "01a2947d-64df-79d9-a664-718bb45d6018",
+      "personUuid": "01a2906b-1aa0-7b1f-aabe-8a0465cfc08d",
+      "targetKind": "song",
+      "targetUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "バルーン",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「レディーレ Prod. by 椎乃味醂」",
+          "url": "https://www.uta-net.com/song/371558/"
+        },
+        {
+          "label": "Sony Music Labels提供「レディーレ」公式音源",
+          "url": "https://www.youtube.com/watch?v=u6ZHqVPqCOs"
+        },
+        {
+          "label": "A-Sketch公式 参加者発表",
+          "url": "https://www.a-sketch.com/information/suda_news_250221/"
+        }
+      ],
+      "order": 1376
+    },
+    {
+      "uuid": "01a2947d-64df-721b-81e2-06e1835b1c4f",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "A-Sketch公式 参加者発表",
+          "url": "https://www.a-sketch.com/information/suda_news_250221/"
+        },
+        {
+          "label": "歌ネット「レディーレ Prod. by 椎乃味醂」",
+          "url": "https://www.uta-net.com/song/371558/"
+        },
+        {
+          "label": "バルーン「Fall Apart」公式特設サイト",
+          "url": "https://fallapart.jp/"
+        }
+      ],
+      "order": 1377
+    },
+    {
+      "uuid": "01a2947d-64df-7d99-a304-7b7b111c2e16",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 配信開始",
+          "url": "https://reol.jp/news/detail/432"
+        },
+        {
+          "label": "バルーン「Fall Apart」公式特設サイト",
+          "url": "https://fallapart.jp/"
+        }
+      ],
+      "order": 1378
     }
   ]
 }

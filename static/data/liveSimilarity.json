@@ -6,7 +6,7 @@
       "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
       "date": "2023-11-18〜2024-03-20",
       "sharedCount": 20,
-      "score": 0.339,
+      "score": 0.333,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -36,7 +36,7 @@
       "title": "Reol Oneman Live 2022「激情アラート」",
       "date": "2022-04-27〜2022-05-13",
       "sharedCount": 12,
-      "score": 0.324,
+      "score": 0.316,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -58,7 +58,7 @@
       "title": "Reol「金字塔 リリース記念ライヴ」from YouTube Space Tokyo",
       "date": "2020-01-22",
       "sharedCount": 7,
-      "score": 0.292,
+      "score": 0.28,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -75,7 +75,7 @@
       "title": "Sakura-Con 2025",
       "date": "2025-04-18〜2025-04-20",
       "sharedCount": 8,
-      "score": 0.276,
+      "score": 0.267,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -93,7 +93,7 @@
       "title": "Anime Boston",
       "date": "2025-05-23-2025-05-25",
       "sharedCount": 8,
-      "score": 0.276,
+      "score": 0.267,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -365,22 +365,6 @@
       ]
     },
     {
-      "liveUuid": "019e8284-769c-725d-b466-ae659843b954",
-      "liveSlug": "reol-oneman-live-2020",
-      "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
-      "date": "2020-02-08〜2020-08-16",
-      "sharedCount": 6,
-      "score": 0.231,
-      "sharedSongUuids": [
-        "019e8282-b248-7b59-943b-c6976419cc36",
-        "019e8282-a0ad-7f0c-8601-1254a08351e9",
-        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-adad-7bc0-9325-9fe96e85c651",
-        "019e8282-a484-7754-947a-b329bcd014cd",
-        "019e8282-b012-7b78-8e55-fa91bc320dd8"
-      ]
-    },
-    {
       "liveUuid": "019e8284-7aab-752e-926c-e7c32e2ace07",
       "liveSlug": "rock-in-japan-festival-2022-hillside-stage",
       "title": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
@@ -391,6 +375,22 @@
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf"
+      ]
+    },
+    {
+      "liveUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "liveSlug": "reol-oneman-live-2020",
+      "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
+      "date": "2020-02-08〜2020-08-16",
+      "sharedCount": 6,
+      "score": 0.222,
+      "sharedSongUuids": [
+        "019e8282-b248-7b59-943b-c6976419cc36",
+        "019e8282-a0ad-7f0c-8601-1254a08351e9",
+        "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-adad-7bc0-9325-9fe96e85c651",
+        "019e8282-a484-7754-947a-b329bcd014cd",
+        "019e8282-b012-7b78-8e55-fa91bc320dd8"
       ]
     },
     {
@@ -447,7 +447,7 @@
       "title": "Reol Secret Live 2019「文明ココロミー」",
       "date": "2019-07-13〜2019-07-19",
       "sharedCount": 4,
-      "score": 0.182,
+      "score": 0.174,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -785,7 +785,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 9,
-      "score": 0.231,
+      "score": 0.225,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -895,7 +895,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 12,
-      "score": 0.324,
+      "score": 0.316,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -1279,7 +1279,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 9,
-      "score": 0.225,
+      "score": 0.22,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
@@ -2130,7 +2130,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 20,
-      "score": 0.339,
+      "score": 0.333,
       "sharedSongUuids": [
         "019e8282-b248-7b59-943b-c6976419cc36",
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -4527,7 +4527,7 @@
       "title": "Reol Secret Live 2019「文明ココロミー」",
       "date": "2019-07-13〜2019-07-19",
       "sharedCount": 7,
-      "score": 0.233,
+      "score": 0.226,
       "sharedSongUuids": [
         "019e8282-979d-7961-bd68-1a04724184bb",
         "019e8282-80f0-74e0-9c8b-0191e39556a8",
@@ -4627,7 +4627,7 @@
       "title": "Reol Secret Live 2019「文明ココロミー」",
       "date": "2019-07-13〜2019-07-19",
       "sharedCount": 8,
-      "score": 0.242,
+      "score": 0.235,
       "sharedSongUuids": [
         "019e8282-979d-7961-bd68-1a04724184bb",
         "019e8282-80f0-74e0-9c8b-0191e39556a8",
@@ -4927,7 +4927,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 6,
-      "score": 0.24,
+      "score": 0.231,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -5012,7 +5012,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 7,
-      "score": 0.292,
+      "score": 0.28,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -5262,7 +5262,7 @@
       "title": "Reol Oneman Live 2019「侵攻アップグレード」",
       "date": "2019-10-06〜2019-10-19",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -5281,7 +5281,7 @@
       "title": "REOL LAST LIVE「終楽章」",
       "date": "2017-10-20〜2017-10-22",
       "sharedCount": 8,
-      "score": 0.242,
+      "score": 0.235,
       "sharedSongUuids": [
         "019e8282-979d-7961-bd68-1a04724184bb",
         "019e8282-80f0-74e0-9c8b-0191e39556a8",
@@ -5299,7 +5299,7 @@
       "title": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
       "date": "2017-02-26〜2017-03-12",
       "sharedCount": 7,
-      "score": 0.233,
+      "score": 0.226,
       "sharedSongUuids": [
         "019e8282-979d-7961-bd68-1a04724184bb",
         "019e8282-80f0-74e0-9c8b-0191e39556a8",
@@ -5316,7 +5316,7 @@
       "title": "Reol Oneman Live 2023/24「UNBOX black/pure」",
       "date": "2023-11-18〜2024-03-20",
       "sharedCount": 13,
-      "score": 0.217,
+      "score": 0.213,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -5334,17 +5334,20 @@
       ]
     },
     {
-      "liveUuid": "019e8284-775f-7687-aa9a-96d8800107b6",
-      "liveSlug": "japan-online-festival-2020",
-      "title": "JAPAN ONLINE FESTIVAL 2020",
-      "date": "2020-11-07",
-      "sharedCount": 4,
-      "score": 0.182,
+      "liveUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "liveSlug": "reol-oneman-live-2020",
+      "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
+      "date": "2020-02-08〜2020-08-16",
+      "sharedCount": 7,
+      "score": 0.189,
       "sharedSongUuids": [
-        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+        "019e8282-a112-7a3a-9938-28cc87cc9f00",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
-        "019e8282-a484-7754-947a-b329bcd014cd"
+        "019e8282-acdf-79e4-b6be-f1de4e78e657",
+        "019e8282-a484-7754-947a-b329bcd014cd",
+        "019e8282-916c-7afe-ad65-19e75b32b017",
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
       ]
     }
   ],
@@ -5395,7 +5398,7 @@
       "title": "Reol Secret Live 2019「文明ココロミー」",
       "date": "2019-07-13〜2019-07-19",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -5683,7 +5686,7 @@
       "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "date": "2020-02-08〜2020-08-16",
       "sharedCount": 6,
-      "score": 0.24,
+      "score": 0.231,
       "sharedSongUuids": [
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
         "019e8282-a043-72e8-a2e5-fe78da7ab58c",
@@ -5758,7 +5761,7 @@
       "title": "Reol Secret Live 2019「文明ココロミー」",
       "date": "2019-07-13〜2019-07-19",
       "sharedCount": 5,
-      "score": 0.179,
+      "score": 0.172,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",

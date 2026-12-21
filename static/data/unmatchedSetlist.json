@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2189,
-    "unmatchedInstances": 286,
-    "uniqueSongsPlayed": 117,
-    "uniqueUnmatched": 141
+    "matchedInstances": 2192,
+    "unmatchedInstances": 283,
+    "uniqueSongsPlayed": 118,
+    "uniqueUnmatched": 140
   },
   "unmatched": [
     {
@@ -136,28 +136,6 @@
           "date": "2014-02-01",
           "liveTitle": "amphead nico nico singer music live vol.03",
           "liveItemName": null
-        }
-      ]
-    },
-    {
-      "name": "Winners feat. Reol & Giga",
-      "count": 3,
-      "type": "song",
-      "samples": [
-        {
-          "date": "2019-07-13",
-          "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-          "liveItemName": "-東の塔-"
-        },
-        {
-          "date": "2019-07-14",
-          "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-          "liveItemName": "-西の塔-"
-        },
-        {
-          "date": "2020-08-16",
-          "liveTitle": "Reol Oneman Live 2020「ハーメルンの大号令」",
-          "liveItemName": "接続編（無観客LiveYouTube）"
         }
       ]
     },

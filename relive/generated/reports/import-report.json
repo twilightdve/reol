@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T03:02:09.477Z",
+  "generatedAt": "2026-12-21T04:02:05.722Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 106,
-    "sourceSongs": 336,
-    "generatedTracks": 336,
+    "sourceDiscographies": 111,
+    "sourceSongs": 341,
+    "generatedTracks": 341,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2178,
-    "candidateEntries": 20,
+    "matchedEntries": 2181,
+    "candidateEntries": 23,
     "specialEntries": 120,
-    "unmatchedEntries": 166
+    "unmatchedEntries": 160
   },
   "unmatchedRawTitles": [
     {
@@ -28,17 +28,6 @@
         "live_item_019e8284-f332-7d51-a5a3-f8a90b94113c",
         "live_item_019e8284-f255-7f05-a5de-574ac6f9b6f6",
         "live_item_019e8284-f1e4-7eb6-afe7-88639d68c221"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "Winners feat. Reol & Giga",
-      "normalizedTitle": "winnersfeatgiga",
-      "count": 3,
-      "exampleSetlistIds": [
-        "live_item_019e8284-b3e6-7700-a8f3-930cd4f8c114",
-        "live_item_019e8284-aa1a-7693-9934-f043910ff12e",
-        "live_item_019e8284-a9ab-73bb-a2f5-5dcab3612283"
       ],
       "reason": "no_discography_match"
     },
@@ -94,16 +83,6 @@
         "live_item_019e8284-acc2-7e20-8699-e0223343a086",
         "live_item_019e8284-ac60-7813-98eb-70bbaa71b61a",
         "live_item_019e8284-abf6-7eed-be01-8b053a8f7927"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "21世紀難民",
-      "normalizedTitle": "21世紀難民",
-      "count": 2,
-      "exampleSetlistIds": [
-        "live_item_019e8284-aa1a-7693-9934-f043910ff12e",
-        "live_item_019e8284-a9ab-73bb-a2f5-5dcab3612283"
       ],
       "reason": "no_discography_match"
     },
@@ -425,15 +404,6 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "Winners",
-      "normalizedTitle": "winners",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-d8b1-724c-b430-ca48389886e9"
       ],
       "reason": "no_discography_match"
     },
