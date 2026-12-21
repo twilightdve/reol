@@ -34316,6 +34316,87 @@
         }
       ],
       "order": 1429
+    },
+    {
+      "uuid": "01a2966d-cde5-74e6-a24b-8ae4552fe9d6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ddcd-7a6d-b9b0-bdf8c9d7c4b7",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": "原曲の著作者。通常DVD/BD第15演目の正本作詞・作曲欄と一致。公演版アレンジや録音の担当を示すものではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOY’S FACTORY提供 B12（エンドレスEP）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "TOY’S FACTORY エンドレスEP公式ディスコグラフィ",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/discography/endless/"
+        }
+      ],
+      "order": 1430
+    },
+    {
+      "uuid": "01a2966d-cde5-7acc-8d0f-6614978d3367",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ddcd-7a6d-b9b0-bdf8c9d7c4b7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": "原曲の著作者。通常DVD/BD第15演目の正本作詞・作曲欄と一致。公演版アレンジや録音の担当を示すものではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOY’S FACTORY提供 B12（エンドレスEP）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "TOY’S FACTORY エンドレスEP公式ディスコグラフィ",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/discography/endless/"
+        }
+      ],
+      "order": 1431
+    },
+    {
+      "uuid": "01a2966d-cde5-7752-a8e2-776bcbf4517d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ddcd-7a6d-b9b0-bdf8c9d7c4b7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の著作者。通常DVD/BD第15演目の正本作詞・作曲欄と一致。公演版アレンジや録音の担当を示すものではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOY’S FACTORY提供 B12（エンドレスEP）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        },
+        {
+          "label": "Reol公式 武道館映像作品ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "TOY’S FACTORY エンドレスEP公式ディスコグラフィ",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/discography/endless/"
+        }
+      ],
+      "order": 1432
     }
   ]
 }
