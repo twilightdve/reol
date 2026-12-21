@@ -44,7 +44,7 @@ const LiveTile: React.FC<{ live: LiveInfo }> = ({ live }) => {
         youtubeId={videoIdOf(live.youtubeVideoId)}
         src={live.siteOgImage}
         fallback={
-          <span className={`flex h-full w-full items-start p-2.5 text-[13px] font-extrabold leading-snug ${titleClass}`} style={titleStyle}>
+          <span className={`flex h-full w-full items-center justify-center p-2.5 text-center text-[13px] font-extrabold leading-snug ${titleClass}`} style={titleStyle}>
             <span className="line-clamp-3">{live.title}</span>
           </span>
         }
