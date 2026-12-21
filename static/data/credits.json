@@ -5440,6 +5440,138 @@
           "url": "https://ssl.sme.co.jp/artist/aimer/info/533481"
         }
       ]
+    },
+    {
+      "uuid": "01a296a6-0448-7767-bcd7-0d94c3072096",
+      "slug": "wess",
+      "name": "WESS",
+      "type": "team",
+      "aliases": [
+        "株式会社ウエス",
+        "ウエス"
+      ],
+      "headline": "コンサートプロモーター",
+      "summary": "北海道でコンサート・イベントの企画、制作、運営を手がける会社。Reolの札幌公演では問い合わせ窓口として公式案内に掲載された。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://wess.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "WESS 公式会社概要",
+          "url": "https://wess.jp/company/"
+        },
+        {
+          "label": "Reol公式 UNBOX特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ]
+    },
+    {
+      "uuid": "01a296e0-7c4a-7af1-bb89-7a5aa003812e",
+      "slug": "magens",
+      "name": "小绵羊magens",
+      "type": "person",
+      "aliases": [
+        "Magens"
+      ],
+      "headline": "作曲家・編曲家",
+      "summary": "楽曲制作を行うクリエイター。Reol歌唱の「BBBang」の作曲と編曲を担当。",
+      "links": [
+        {
+          "label": "bilibili 公式アカウント",
+          "url": "https://space.bilibili.com/200066507"
+        }
+      ],
+      "sources": [
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        },
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        },
+        {
+          "label": "小绵羊magens 本人投稿",
+          "url": "https://www.bilibili.com/video/BV1N5411U73x/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a296e0-7c4a-7f9d-a0ef-a0b6fd4e2425",
+      "slug": "mes",
+      "name": "Mes",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞家",
+      "summary": "Reol歌唱の「BBBang」で作詞を担当したクリエイター。",
+      "links": [
+        {
+          "label": "bilibili 公式アカウント",
+          "url": "https://space.bilibili.com/109216"
+        }
+      ],
+      "sources": [
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        },
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        }
+      ]
+    },
+    {
+      "uuid": "01a296e0-7c4b-75e7-ab6b-4cf0e77da359",
+      "slug": "luo-xiaofei",
+      "name": "洛小飞",
+      "type": "person",
+      "aliases": [],
+      "headline": "イラストレーター",
+      "summary": "Reol歌唱の「BBBang」の楽曲映像用イラスト（曲绘）を担当。",
+      "links": [
+        {
+          "label": "bilibili 公式アカウント",
+          "url": "https://space.bilibili.com/1405421"
+        }
+      ],
+      "sources": [
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ]
+    },
+    {
+      "uuid": "01a296e0-7c4b-7750-8bf6-c60ce2912504",
+      "slug": "alice-eiga",
+      "name": "Alice映画_艾酱",
+      "type": "team",
+      "aliases": [
+        "ALICE映画"
+      ],
+      "headline": "映像制作",
+      "summary": "PV・MVやイベント映像等を制作するチーム。Reol歌唱の「BBBang」の映像制作に参加。",
+      "links": [
+        {
+          "label": "bilibili 公式アカウント",
+          "url": "https://space.bilibili.com/400839605"
+        }
+      ],
+      "sources": [
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        },
+        {
+          "label": "Alice映画公式投稿 Everyday Magic",
+          "url": "https://www.bilibili.com/video/BV1Zd4y1T7DC/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -34397,6 +34529,263 @@
         }
       ],
       "order": 1432
+    },
+    {
+      "uuid": "01a296e0-7c4c-72a7-8d68-3afa745daccd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2254-7dfe-836f-f01e2d86e736",
+      "itemSongUuid": "01a256e3-2255-724a-8b0e-f12c6f66b429",
+      "role": "歌唱参加",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "公式の番組公開映像での歌唱参加を確認。会場での登壇・現地歌唱は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        },
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ],
+      "order": 1433
+    },
+    {
+      "uuid": "01a296e0-7c4b-764c-a0dd-b287075d5148",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-de39-73a2-bd46-329895b231b6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の著作者。映像版の制作担当ではない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館DVD/BD収録曲",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 drop pop candy MV",
+          "url": "https://www.youtube.com/watch?v=9eyyhtOrKPI"
+        },
+        {
+          "label": "Sony Music Labels提供 武道館公演の配信音源",
+          "url": "https://www.youtube.com/watch?v=hE71JhviLW4"
+        }
+      ],
+      "order": 1434
+    },
+    {
+      "uuid": "01a296e0-7c4b-7f28-bca5-a4ab0c42d1f9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-de39-73a2-bd46-329895b231b6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "楽曲の著作者。映像版の編曲・歌唱は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 武道館DVD/BD収録曲",
+          "url": "https://reol.jp/discography/detail/46/"
+        },
+        {
+          "label": "Reol公式 drop pop candy MV",
+          "url": "https://www.youtube.com/watch?v=9eyyhtOrKPI"
+        },
+        {
+          "label": "Sony Music Labels提供 武道館公演の配信音源",
+          "url": "https://www.youtube.com/watch?v=hE71JhviLW4"
+        }
+      ],
+      "order": 1435
+    },
+    {
+      "uuid": "01a296e0-7c4c-7782-a881-ea332826e71a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        },
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ],
+      "order": 1436
+    },
+    {
+      "uuid": "01a296e0-7c4c-79a6-aa6b-5dd6afd1baa3",
+      "personUuid": "01a296e0-7c4a-7af1-bb89-7a5aa003812e",
+      "targetKind": "song",
+      "targetUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        },
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ],
+      "order": 1437
+    },
+    {
+      "uuid": "01a296e0-7c4c-70d4-bea7-c494f1cb180d",
+      "personUuid": "01a296e0-7c4a-7af1-bb89-7a5aa003812e",
+      "targetKind": "song",
+      "targetUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        }
+      ],
+      "order": 1438
+    },
+    {
+      "uuid": "01a296e0-7c4c-7822-9229-fa6e0e555618",
+      "personUuid": "01a296e0-7c4a-7f9d-a0ef-a0b6fd4e2425",
+      "targetKind": "song",
+      "targetUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 2024 bilibili拜年紀 歌唱参加告知",
+          "url": "https://reol.jp/news/detail/290"
+        },
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ],
+      "order": 1439
+    },
+    {
+      "uuid": "01a296e0-7c4c-7330-9cc9-fe17b9f4075d",
+      "personUuid": "01a296e0-7c4b-7750-8bf6-c60ce2912504",
+      "targetKind": "song",
+      "targetUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "2024拜年紀のReol歌唱版公式映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ],
+      "order": 1440
+    },
+    {
+      "uuid": "01a296e0-7c4c-7dff-ab6f-a3f46810d342",
+      "personUuid": "01a296e0-7c4b-75e7-ab6b-4cf0e77da359",
+      "targetKind": "song",
+      "targetUuid": "019e8e7b-b836-76a3-a999-abcf1e076fff",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "原文「曲绘」。2024拜年紀公式映像の楽曲用イラスト。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "bilibili 2024拜年纪 BBBang公式参加映像",
+          "url": "https://www.bilibili.com/festival/bnj2024?bvid=BV1tt421p7jt"
+        }
+      ],
+      "order": 1441
+    },
+    {
+      "uuid": "01a296a6-0448-7591-abcb-8242fb84cb83",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-7102-b661-39ae4618e0e8",
+      "itemSongUuid": null,
+      "role": "客演歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "StudioGnu 解釈系・ハーモニー 公式特設",
+          "url": "https://www.studiognu.org/2ndAL%26EP"
+        },
+        {
+          "label": "椎乃味醂公式ストア feat EP ハーモニー",
+          "url": "https://official-goods-store.jp/SheenoMirin/v2/product/detail/MRN013"
+        },
+        {
+          "label": "Amazon Music 配信トラック情報",
+          "url": "https://music.amazon.co.jp/tracks/B0G1SGCYZG"
+        }
+      ],
+      "order": 1442
+    },
+    {
+      "uuid": "01a296a6-0448-776d-8a9b-b7d73ecab771",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-7102-b661-39ae4618e0e8",
+      "itemSongUuid": null,
+      "role": "メインアーティスト",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "椎乃味醂名義のEP収録曲。個別の作詞・作曲・編曲の分担は未確定。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "StudioGnu 解釈系・ハーモニー 公式特設",
+          "url": "https://www.studiognu.org/2ndAL%26EP"
+        },
+        {
+          "label": "椎乃味醂公式ストア feat EP ハーモニー",
+          "url": "https://official-goods-store.jp/SheenoMirin/v2/product/detail/MRN013"
+        },
+        {
+          "label": "Amazon Music 配信トラック情報",
+          "url": "https://music.amazon.co.jp/tracks/B0G1SGCYZG"
+        }
+      ],
+      "order": 1443
     }
   ]
 }
