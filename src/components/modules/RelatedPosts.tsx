@@ -13,6 +13,7 @@ import InstagramPost from "./InstagramPost";
  * - 両方ある時は、見出しの下に「すべて・X・Instagram」を件数つきで出す。絞ってから先頭 3 件を出し、
  *   残りは「もっと見る」。絞り込みを変えたら 3 件に戻す。並びは正本の行 UUID の順のまま。
  * - 決まりに合わない Instagram の行は出さない(X の埋め込みにも流さない)。
+ * - Instagram の埋め込みは X と同じく、枠が画面に入った時に読み込む(一覧では展開した時)。
  */
 interface Props {
   parentId: string;
@@ -127,7 +128,7 @@ const RelatedPosts: React.FC<Props> = ({ parentId, posts, reference, hideInstagr
         return post.platform === "x" ? (
           <XPost key={key} parentId={parentId} id={post.id} label={label} />
         ) : (
-          <InstagramPost key={key} post={post} label={label} stateKey={key} />
+          <InstagramPost key={key} post={post} label={label} stateKey={key} autoOpen />
         );
       })}
 

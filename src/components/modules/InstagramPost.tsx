@@ -3,12 +3,15 @@ import { useDict } from "../../i18n/site/SiteLangContext";
 import { instagramEmbeddable, type InstagramRelatedPost } from "../../utils/relatedPost";
 import { loadInstagramEmbedScript } from "../../utils/instagramEmbedScript";
 import UtilityService from "../../services/UtilityService";
+import LazyComponent from "./LazyComponent";
 
 /**
  * 関連ポストの Instagram の 1 件(plan/86)。
  *
- * 最初は投稿者・日付・リンクだけの行で出し、Instagram へは通信しない。写真・本文・サムネイルは自前で出さない。
- * 承認が「埋め込み可」の投稿だけ「投稿を表示」を出し、押した時に公式の埋め込みを読み込む。
+ * 投稿者・日付・リンクの行の下に、承認が「埋め込み可」の投稿だけ公式の埋め込みを出す。写真・本文・サムネイルは自前で出さない。
+ * 各ページの関連ポスト(autoOpen)は、X と同じく枠が画面に入った時に埋め込みを読み込む。LIVE・作品の一覧では
+ * 行を展開した時に関連ポストが出るので、展開した時が読み込む時になる(展開した=見るつもりがある。2026-12-21 運営者の決定)。
+ * 関連ポストの一覧(/posts/)は X と同じく、押した時だけ読み込む。
  * 原投稿へのリンクは、埋め込みの外にいつも残す(読み込めない・ログインを求められる時も開ける)。
  */
 
@@ -103,12 +106,14 @@ type Props = {
   stateKey: string;
   /** 罫線と上下の余白を付けない(/posts/ の 1 件の中に置く時) */
   bare?: boolean;
+  /** 埋め込みを開いた状態で始める(枠が画面に入った時に読み込む) */
+  autoOpen?: boolean;
 };
 
-const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false }) => {
+const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false, autoOpen = false }) => {
   const dict = useDict();
   const t = dict.common.instagram;
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(autoOpen);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const panelId = `ig-${useId().replace(/:/g, "")}`;
   const embeddable = instagramEmbeddable(post);
@@ -156,7 +161,15 @@ const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false })
           {t.open} ↗
         </a>
       </div>
-      {embeddable && open && <InstagramEmbed id={panelId} url={post.url} />}
+      {embeddable &&
+        open &&
+        (autoOpen ? (
+          <LazyComponent>
+            <InstagramEmbed id={panelId} url={post.url} />
+          </LazyComponent>
+        ) : (
+          <InstagramEmbed id={panelId} url={post.url} />
+        ))}
     </div>
   );
 };

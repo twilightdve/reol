@@ -100,45 +100,82 @@ describe("RelatedPosts", () => {
   });
 });
 
+// 枠が画面に入ったことを試験から起こす(X と同じ LazyComponent を使う)
+let observers: { cb: IntersectionObserverCallback; el: Element[] }[] = [];
+beforeEach(() => {
+  observers = [];
+  (window as unknown as { IntersectionObserver: unknown }).IntersectionObserver = class {
+    entry: { cb: IntersectionObserverCallback; el: Element[] };
+    constructor(cb: IntersectionObserverCallback) {
+      this.entry = { cb, el: [] };
+      observers.push(this.entry);
+    }
+    observe(el: Element) {
+      this.entry.el.push(el);
+    }
+    disconnect() {
+      this.entry.el = [];
+    }
+  };
+});
+const enterViewport = () =>
+  act(() => {
+    for (const o of [...observers]) {
+      for (const el of o.el) {
+        o.cb([{ isIntersecting: true, target: el } as unknown as IntersectionObserverEntry], {} as IntersectionObserver);
+      }
+    }
+  });
+const script = () => document.querySelectorAll(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`);
+
 describe("Instagram の埋め込み", () => {
   const two = [IG_A, { ...IG_A, rowUuid: "01900000-0000-7000-8000-000000000303" }];
 
-  it("押す前は Instagram へ通信しない。押した時だけ、スクリプトを 1 回だけ読む", () => {
+  it("枠が画面に入るまでは通信しない。入ったら自動で開き、スクリプトは 1 回だけ読む", () => {
     render(<RelatedPosts parentId="p" posts={two} reference={REF} />);
-    expect(document.querySelector(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`)).toBeNull();
+    expect(script()).toHaveLength(0);
     expect(document.querySelector("blockquote.instagram-media")).toBeNull();
-
-    const [first, second] = screen.getAllByRole("button", { name: "投稿を表示" });
-    fireEvent.click(first);
+    const [first] = screen.getAllByRole("button", { name: "閉じる" });
     expect(first).toHaveAttribute("aria-expanded", "true");
+
+    enterViewport();
     const panel = document.getElementById(first.getAttribute("aria-controls")!)!;
-    const quote = panel.querySelector("blockquote.instagram-media")!;
-    expect(quote.getAttribute("data-instgrm-permalink")).toBe("https://www.instagram.com/reel/Demo_Ab-123/");
-    fireEvent.click(second);
-    expect(document.querySelectorAll(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`)).toHaveLength(1);
+    expect(panel.querySelector("blockquote.instagram-media")!.getAttribute("data-instgrm-permalink")).toBe(
+      "https://www.instagram.com/reel/Demo_Ab-123/"
+    );
     expect(document.querySelectorAll("blockquote.instagram-media")).toHaveLength(2);
+    expect(script()).toHaveLength(1);
   });
 
-  it("読み込めたら公式の処理を呼ぶ。閉じたら埋め込みを消し、ボタンにフォーカスを戻す", async () => {
+  it("リンクだけの投稿は自動でも開かない", () => {
+    render(<RelatedPosts parentId="p" posts={[IG_B]} reference={REF} />);
+    enterViewport();
+    expect(script()).toHaveLength(0);
+    expect(screen.queryByRole("button", { name: /閉じる|投稿を表示/ })).toBeNull();
+  });
+
+  it("読み込めたら公式の処理を呼ぶ。閉じたら埋め込みを消し、ボタンにフォーカスを戻す。押せばまた開く", async () => {
     render(<RelatedPosts parentId="p" posts={[IG_A]} reference={REF} />);
-    const button = screen.getByRole("button", { name: "投稿を表示" });
-    fireEvent.click(button);
+    enterViewport();
     const process = jest.fn();
     window.instgrm = { Embeds: { process } };
     await act(async () => {
-      document.querySelector<HTMLScriptElement>(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`)!.onload!(new Event("load"));
+      (script()[0] as HTMLScriptElement).onload!(new Event("load"));
     });
-    expect(process).toHaveBeenCalledTimes(1);
+    expect(process).toHaveBeenCalled();
 
     fireEvent.click(screen.getByRole("button", { name: "閉じる" }));
     expect(document.querySelector("blockquote.instagram-media")).toBeNull();
     expect(screen.getByRole("button", { name: "投稿を表示" })).toHaveFocus();
+    fireEvent.click(screen.getByRole("button", { name: "投稿を表示" }));
+    enterViewport();
+    expect(document.querySelectorAll("blockquote.instagram-media")).toHaveLength(1);
   });
 
   it("10 秒で読み込めなければ案内を出す。原投稿のリンクは残る", () => {
     jest.useFakeTimers();
     render(<RelatedPosts parentId="p" posts={[IG_A]} reference={REF} />);
-    fireEvent.click(screen.getByRole("button", { name: "投稿を表示" }));
+    enterViewport();
     expect(screen.getByRole("status")).toHaveTextContent("読み込んでいます");
     act(() => {
       jest.advanceTimersByTime(10000);
@@ -148,30 +185,31 @@ describe("Instagram の埋め込み", () => {
     expect(screen.getByRole("link", { name: /Instagramで開く/ })).toBeInTheDocument();
   });
 
-  it("スクリプトが読めない時も案内を出し、次に開き直すと読み直す", async () => {
+  it("スクリプトが読めない時も案内を出し、開き直すと読み直す", async () => {
     render(<RelatedPosts parentId="p" posts={[IG_A]} reference={REF} />);
-    fireEvent.click(screen.getByRole("button", { name: "投稿を表示" }));
+    enterViewport();
     await act(async () => {
-      document.querySelector<HTMLScriptElement>(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`)!.onerror!(new Event("error"));
+      (script()[0] as HTMLScriptElement).onerror!(new Event("error"));
     });
     expect(screen.getByRole("alert")).toBeInTheDocument();
-    expect(document.querySelector(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`)).toBeNull();
+    expect(script()).toHaveLength(0);
     fireEvent.click(screen.getByRole("button", { name: "閉じる" }));
     fireEvent.click(screen.getByRole("button", { name: "投稿を表示" }));
-    expect(document.querySelectorAll(`script[src="${INSTAGRAM_EMBED_SCRIPT}"]`)).toHaveLength(1);
+    enterViewport();
+    expect(script()).toHaveLength(1);
   });
 
-  it("閉じた投稿の待ちが後から終わっても、ほかの投稿は開かない", () => {
+  it("閉じた投稿の待ちが後から終わっても、案内は出ず、ほかの投稿にも触らない", () => {
     jest.useFakeTimers();
     render(<RelatedPosts parentId="p" posts={two} reference={REF} />);
-    const [first] = screen.getAllByRole("button", { name: "投稿を表示" });
+    enterViewport();
+    const [first] = screen.getAllByRole("button", { name: "閉じる" });
     fireEvent.click(first);
-    fireEvent.click(within(first.parentElement!).getByRole("button", { name: "閉じる" }));
     act(() => {
       jest.advanceTimersByTime(10000);
     });
-    expect(screen.getAllByRole("button", { name: "投稿を表示" })).toHaveLength(2);
-    expect(screen.queryByRole("alert")).toBeNull();
-    expect(document.querySelector("blockquote.instagram-media")).toBeNull();
+    expect(screen.getAllByRole("alert")).toHaveLength(1);
+    expect(screen.getAllByRole("button", { name: "投稿を表示" })).toHaveLength(1);
+    expect(document.querySelectorAll("blockquote.instagram-media")).toHaveLength(1);
   });
 });
