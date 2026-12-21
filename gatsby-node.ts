@@ -58,7 +58,7 @@ import { classifyPostHandle, parsePostEmbedHtml, type PostCategory } from "./src
 // 楽曲記事の予約公開(plan/43)の判定に使うビルド時刻。公開日時が未来の記事は、静的HTMLの一覧等に出さず、
 // ページ側が JS で今の時刻と比べて、過ぎていれば出す(builtAt をページ情報で渡す)
 const BUILT_AT = Date.now();
-import { resolveSongArtworkUrls } from "./scripts/resolve-song-artwork-urls";
+import { resolveAlbumArtworkUrls, resolveSongArtworkUrls } from "./scripts/resolve-song-artwork-urls";
 import { resolveReportOgp, isImageOff, SITE_IMAGE_OFF } from "./scripts/resolve-report-ogp";
 import {
   MusicBrainzService,
@@ -159,6 +159,17 @@ const createDiscographyNodes = async (
         (b.releaseDate || "").localeCompare(a.releaseDate || "") ||
         b.discographyUuid.localeCompare(a.discographyUuid)
     );
+
+  // グリッドの画像に使う Spotify の作品のジャケット(plan/85)。読めない作品は null で、YouTube の画像に替わる
+  const albumArtwork = await resolveAlbumArtworkUrls(
+    discographyWithSongs.map((d) => d.spotifyAlbumId ?? "")
+  );
+  for (const d of discographyWithSongs) {
+    d.spotifyArtworkUrl = d.spotifyAlbumId ? albumArtwork.urlByAlbumId.get(d.spotifyAlbumId) ?? null : null;
+  }
+  console.log(
+    `[album-artwork] withId=${discographyWithSongs.filter((d) => d.spotifyAlbumId).length}, resolved=${albumArtwork.resolved}, failed=${albumArtwork.failed}`
+  );
 
   createNode({
     id: createNodeId("Discography"),
@@ -1557,6 +1568,9 @@ export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] 
     type DiscographyDiscographyWithSongs {
       themeColorPrimary: String
       themeColorSecondary: String
+      # Spotify の作品(全件 null のビルドでもクエリできるよう明示定義。plan/85)
+      spotifyAlbumId: String
+      spotifyArtworkUrl: String
     }
 
     # 楽曲ソーターのジャケット画像URL(全曲nullのビルドでもクエリできるよう明示定義)

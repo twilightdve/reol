@@ -21,10 +21,10 @@ export interface ResolveSongArtworkResult {
 
 const CONCURRENCY = 5;
 
-const resolveOne = async (spotifyTrackId: string): Promise<string | null> => {
+const resolveOne = async (spotifyId: string, kind: "track" | "album" = "track"): Promise<string | null> => {
   try {
     const oembedUrl = `https://open.spotify.com/oembed?url=${encodeURIComponent(
-      `https://open.spotify.com/track/${spotifyTrackId}`
+      `https://open.spotify.com/${kind}/${spotifyId}`
     )}`;
     const res = await fetch(oembedUrl);
     if (!res.ok) return null;
@@ -58,5 +58,28 @@ export const resolveSongArtworkUrls = async (
     });
   }
 
+  return result;
+};
+
+// DISCOGRAPHY のグリッドの画像用に、作品(アルバム・シングル・EP)のジャケット画像の URL を解決する(plan/85)。
+// 作品の ID は正本の discography タブの M 列。曲の ID からは引かない(先に出たシングルの画像に当たることがあるため)。
+export const resolveAlbumArtworkUrls = async (
+  albumIds: string[]
+): Promise<{ urlByAlbumId: Map<string, string>; resolved: number; failed: number }> => {
+  const result = { urlByAlbumId: new Map<string, string>(), resolved: 0, failed: 0 };
+  const queue = [...new Set(albumIds.filter(Boolean))];
+  for (let i = 0; i < queue.length; i += CONCURRENCY) {
+    const chunk = queue.slice(i, i + CONCURRENCY);
+    const urls = await Promise.all(chunk.map((id) => resolveOne(id, "album")));
+    chunk.forEach((id, j) => {
+      const url = urls[j];
+      if (url) {
+        result.urlByAlbumId.set(id, url);
+        result.resolved++;
+      } else {
+        result.failed++;
+      }
+    });
+  }
   return result;
 };
