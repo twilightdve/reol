@@ -25,7 +25,7 @@ const todayMonthDay = (): string => {
 
 const FeaturesPage: React.FC = () => {
   const t = usePageDict(featuresDict);
-  const { home } = useDict();
+  const { home, person } = useDict();
   // On This Day は閲覧日の日付ページへ。ビルド時の日付で静的HTMLを作り、マウント後に閲覧日へ差し替える
   const [monthDay, setMonthDay] = useState<string>(todayMonthDay);
   useEffect(() => setMonthDay(todayMonthDay()), []);
@@ -67,6 +67,7 @@ const FeaturesPage: React.FC = () => {
       heading: t.groups.more,
       items: [
         { to: "/cgraph/", title: home.cgraphTitle, desc: home.cgraphDesc, label: "相関図" },
+        { to: "/people/", title: person.index.title, desc: home.peopleDesc, label: "人物一覧" },
         { to: "/timemachine/", title: home.timemachineTitle, desc: home.timemachineDesc, label: "タイムマシン" },
         { to: `/on-this-day/${monthDay}/`, title: t.onThisDayTitle, desc: t.onThisDayDesc, label: "On This Day" },
         { to: "/posts/", title: home.postsTitle, desc: home.postsDesc, label: "関連ポスト" },

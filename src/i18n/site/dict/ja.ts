@@ -67,6 +67,7 @@ const ja = {
     timemachineDesc: "年月スライダーで、当時の楽曲数・ライブ数・演奏数を再現。",
     cgraphTitle: "相関図",
     cgraphDesc: "楽曲に関わったクリエイター同士のつながりを可視化。",
+    peopleDesc: "曲と LIVE のクレジットに載っている人を、参加作の数や担当で探せる一覧。",
     heatmapTitle: "開催地マップ",
     heatmapDesc: "都道府県別の公演数を色分けしたヒートマップ。",
     sorterTitle: "楽曲ソーター",
