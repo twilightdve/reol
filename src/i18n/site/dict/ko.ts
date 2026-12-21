@@ -61,6 +61,7 @@ const ko: SiteDict = {
     timemachineDesc: "연월 슬라이더로 당시의 곡 수·공연 수·연주 횟수를 재현.",
     cgraphTitle: "크리에이터 관계도",
     cgraphDesc: "곡 제작에 참여한 크리에이터들의 관계를 시각화.",
+    peopleDesc: "곡과 LIVE의 크레딧에 실린 사람을 참여작 수와 담당으로 찾을 수 있는 목록.",
     heatmapTitle: "공연 지역 지도",
     heatmapDesc: "도도부현별 공연 수를 색으로 구분한 히트맵.",
     sorterTitle: "곡 소터",

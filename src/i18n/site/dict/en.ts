@@ -62,6 +62,7 @@ const en: SiteDict = {
     timemachineDesc: "Slide through the years to see how many songs, shows and performances there were at the time.",
     cgraphTitle: "Creator Relations",
     cgraphDesc: "See how the creators behind the songs are connected.",
+    peopleDesc: "Everyone credited on Reol's songs and lives, searchable by role and number of works.",
     heatmapTitle: "Venue Map",
     heatmapDesc: "A heat map of shows by prefecture.",
     sorterTitle: "Song Sorter",

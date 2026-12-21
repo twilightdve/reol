@@ -259,6 +259,7 @@ const HomeSection: React.FC<HomeSectionProps> = ({ recommend, siteStats, homeArt
           {(
             [
               { to: "/cgraph/", title: t.cgraphTitle, desc: t.cgraphDesc, label: "相関図", cardType: "cgraph" },
+              { to: "/people/", title: dict.person.index.title, desc: t.peopleDesc, label: "人物一覧", cardType: "people" },
               { to: "/live/heatmap/", title: t.heatmapTitle, desc: t.heatmapDesc, label: "開催地マップ", cardType: "heatmap" },
               { to: "/songs/sorter/", title: t.sorterTitle, desc: t.sorterDesc, label: "楽曲ソーター", cardType: "song_sorter" },
               { to: "/live/setlist-grammar/", title: t.grammarTitle, desc: t.grammarDesc, label: "セトリの文法", cardType: "setlist_grammar" },

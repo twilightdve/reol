@@ -61,6 +61,7 @@ const zhHant: SiteDict = {
     timemachineDesc: "用年月滑桿重現當時的歌曲數、演出場數、演出次數。",
     cgraphTitle: "創作者關係圖",
     cgraphDesc: "將參與歌曲製作的創作者之間的關係視覺化。",
+    peopleDesc: "可依參與作品數與擔當查找歌曲和 LIVE 署名人員的一覽。",
     heatmapTitle: "演出地點地圖",
     heatmapDesc: "依都道府縣以顏色區分演出場數的熱度地圖。",
     sorterTitle: "歌曲排序器",
