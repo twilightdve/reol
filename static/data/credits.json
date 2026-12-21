@@ -5737,6 +5737,180 @@
           "url": "https://reol.jp/feature/unbox_2324"
         }
       ]
+    },
+    {
+      "uuid": "01a29803-de60-731b-9619-39498e1ae30e",
+      "slug": "duke",
+      "name": "株式会社デューク",
+      "type": "team",
+      "aliases": [
+        "デューク",
+        "DUKE"
+      ],
+      "headline": "コンサートプロモーター",
+      "summary": "四国各地でコンサートの企画・運営やチケット販売を行う会社。ReolのUNBOX愛媛・香川公演で問い合わせ窓口を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.duke.co.jp/"
+        },
+        {
+          "label": "会社情報",
+          "url": "https://www.duke.co.jp/about/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "株式会社デューク ABOUT",
+          "url": "https://www.duke.co.jp/about/"
+        },
+        {
+          "label": "Reol公式 UNBOX特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ]
+    },
+    {
+      "uuid": "01a298c2-d4b8-7a8e-8d08-d5cace5ead4d",
+      "slug": "tk-from-ling-tosite-sigure",
+      "name": "TK from 凛として時雨",
+      "type": "person",
+      "aliases": [
+        "TK",
+        "Toru Kitajima"
+      ],
+      "headline": "シンガーソングライター・ギタリスト・音楽プロデューサー",
+      "summary": "凛として時雨のボーカル＆ギター。ソロ名義でも作詞・作曲・エンジニアリングやサウンドプロデュースを手がける。Reolがカバーした「Signal」の作詞・作曲者。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://tkofficial.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TK from 凛として時雨 公式プロフィール",
+          "url": "https://tkofficial.jp/s/n150/artist/2/profile"
+        },
+        {
+          "label": "TK from 凛として時雨 15th Anniversary Special site",
+          "url": "https://www.15th.tkofficial.jp/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29901-1638-7c61-bef6-e3a93aaa05d6",
+      "slug": "riot-games-japan",
+      "name": "合同会社ライアットゲームズ",
+      "type": "team",
+      "aliases": [
+        "Riot Games Japan",
+        "ライアットゲームズ"
+      ],
+      "headline": "ゲーム開発・運営会社",
+      "summary": "Riot Gamesの日本法人。2022年の公式イベント「Riot Games ONE」を主催し、Reolがオープニングアクトに出演した。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.riotgames.com/ja"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Riot Games 特定商取引について",
+          "url": "https://www.riotgames.com/ja/commercial-transactions"
+        },
+        {
+          "label": "合同会社ライアットゲームズ「Riot Games ONE」開催レポート",
+          "url": "https://prtimes.com/main/html/rd/p/000000486.000024470.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29901-1639-7d63-9957-94721530624e",
+      "slug": "rage-esports",
+      "name": "RAGE",
+      "type": "team",
+      "aliases": [
+        "RAGE（レイジ）"
+      ],
+      "headline": "eスポーツイベントブランド",
+      "summary": "eスポーツ大会・イベントの企画、制作、運営を行うブランド。2022年の「Riot Games ONE」の制作・運営を担当した。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://rage-esports.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "RAGE公式サイト",
+          "url": "https://rage-esports.jp/"
+        },
+        {
+          "label": "RAGE「Riot Games ONE」開催告知",
+          "url": "https://prtimes.jp/main/html/rd/p/000000168.000059480.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29901-163a-7b5a-9d2a-0cb0ac16e3c2",
+      "slug": "kyodo-osaka",
+      "name": "株式会社キョードー大阪",
+      "type": "team",
+      "aliases": [
+        "キョードー大阪"
+      ],
+      "headline": "ライブ・エンタテインメント企画・運営会社",
+      "summary": "コンサートや舞台、各種イベントの企画・運営を行う会社。2022年のTHE BONDS 2022 -EXCITEMENT OSAKA-を主催した。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.m-kyodo-osaka.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "キョードー大阪 会社情報",
+          "url": "https://www.m-kyodo-osaka.jp/about/"
+        },
+        {
+          "label": "キョードー大阪 THE BONDS 2022 公演詳細",
+          "url": "https://kyodo-osaka.co.jp/search/detail/5500"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29901-163b-7162-b479-2351777070b2",
+      "slug": "sunrise-promotion",
+      "name": "株式会社サンライズプロモーション",
+      "type": "team",
+      "aliases": [
+        "株式会社サンライズプロモーション東京",
+        "サンライズプロモーション東京"
+      ],
+      "headline": "公演・イベント企画制作会社",
+      "summary": "コンサート、舞台、スポーツ等のイベントを企画・制作・運営する会社。2022年当時は株式会社サンライズプロモーション東京の名義でROCK IN JAPAN FESTIVAL 2022を共同主催した。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://sunrisetokyo.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "サンライズプロモーション 会社概要",
+          "url": "https://sunrisetokyo.com/company/"
+        },
+        {
+          "label": "サンライズプロモーション 社名変更のお知らせ",
+          "url": "https://sunrisetokyo.com/news/31930/"
+        },
+        {
+          "label": "rockin'on ROCK IN JAPAN FESTIVAL 2022開催概要",
+          "url": "https://rockinon.com/news/detail/203988"
+        }
+      ]
     }
   ],
   "credits": [
@@ -35988,6 +36162,3012 @@
         }
       ],
       "order": 1486
+    },
+    {
+      "uuid": "01a29931-abc3-7dee-92d5-e22f36faf946",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1487
+    },
+    {
+      "uuid": "01a29931-abc4-779a-b737-fee984de3b4e",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        }
+      ],
+      "order": 1488
+    },
+    {
+      "uuid": "01a29931-abc1-7568-90bf-7f452c1ab9a6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1489
+    },
+    {
+      "uuid": "01a29931-abc2-7f0b-b63c-fffb3487026f",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        }
+      ],
+      "order": 1490
+    },
+    {
+      "uuid": "01a29931-abbf-753d-9363-a784725f3f9c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1491
+    },
+    {
+      "uuid": "01a29931-abc0-77b3-8112-c356fbcaf23f",
+      "personUuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        }
+      ],
+      "order": 1492
+    },
+    {
+      "uuid": "01a29931-abbd-7bd5-951f-2be3e80c00a4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1493
+    },
+    {
+      "uuid": "01a29931-abbe-7ec0-8eda-e6e1a3c8daae",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 激情アラート特設",
+          "url": "https://reol.jp/feature/tour2022"
+        }
+      ],
+      "order": 1494
+    },
+    {
+      "uuid": "01a29901-1648-7c1e-ad27-4ab58d80169d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bf63-7355-aae9-2f580cb39a14",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on Reol COUNTDOWN JAPAN 22/23ライブ写真＆セットリスト",
+          "url": "https://rockinon.com/quick/cdj2223/detail/205045"
+        },
+        {
+          "label": "COUNTDOWN JAPAN公式 HISTORY",
+          "url": "https://countdownjapan.jp/2526/history/"
+        }
+      ],
+      "order": 1495
+    },
+    {
+      "uuid": "01a29901-1649-784b-9824-cc05f710e6cc",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bf63-7355-aae9-2f580cb39a14",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on COUNTDOWN JAPAN 22/23開催概要",
+          "url": "https://rockinon.com/news/detail/204593"
+        }
+      ],
+      "order": 1496
+    },
+    {
+      "uuid": "01a29901-164a-7ccc-af41-b0140acf10ea",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bf63-7355-aae9-2f580cb39a14",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on COUNTDOWN JAPAN 22/23開催概要",
+          "url": "https://rockinon.com/news/detail/204593"
+        }
+      ],
+      "order": 1497
+    },
+    {
+      "uuid": "01a29901-164b-7326-9fe7-29161386a908",
+      "personUuid": "01a297b1-af04-72f9-afd6-dbbbff025322",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bf63-7355-aae9-2f580cb39a14",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on COUNTDOWN JAPAN 22/23開催概要",
+          "url": "https://rockinon.com/news/detail/204593"
+        }
+      ],
+      "order": 1498
+    },
+    {
+      "uuid": "01a29901-164c-7849-8a08-89aff0a4cc8a",
+      "personUuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bf63-7355-aae9-2f580cb39a14",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "rockin'on COUNTDOWN JAPAN 22/23開催概要",
+          "url": "https://rockinon.com/news/detail/204593"
+        }
+      ],
+      "order": 1499
+    },
+    {
+      "uuid": "01a29901-1646-7717-82ac-aca85677ed60",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bfd4-72b5-adf2-d41e0cf0b883",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1500
+    },
+    {
+      "uuid": "01a29901-1647-7f41-9f35-f7a8227f768f",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bfd4-72b5-adf2-d41e0cf0b883",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1501
+    },
+    {
+      "uuid": "01a298c2-d4b8-7c93-9cce-b7da309d1ae6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c1e0-770a-a065-f7898b03c036",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1502
+    },
+    {
+      "uuid": "01a298c2-d4b8-76c9-8749-044f7d4b2291",
+      "personUuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c1e0-770a-a065-f7898b03c036",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1503
+    },
+    {
+      "uuid": "01a298c2-d4b8-7b79-8e4d-e6f3906c01db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c246-7903-bb46-b41acb18f4f3",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1504
+    },
+    {
+      "uuid": "01a298c2-d4b8-7886-85dc-17f08ff6b7ad",
+      "personUuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c246-7903-bb46-b41acb18f4f3",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1505
+    },
+    {
+      "uuid": "01a298c2-d4b8-7b98-886f-23ee2cc1f58e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c3e3-79b5-bbe7-36fc1e5ff9d4",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1506
+    },
+    {
+      "uuid": "01a298c2-d4b8-7621-8815-24bbfa265150",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c3e3-79b5-bbe7-36fc1e5ff9d4",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1507
+    },
+    {
+      "uuid": "01a298c2-d4b8-7a9b-b142-ebef9f5c4fdd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c441-7fbe-b556-d41a75b30cf2",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1508
+    },
+    {
+      "uuid": "01a298c2-d4b8-71f8-98d2-999abc1bc939",
+      "personUuid": "01a29784-6506-7d29-b16d-8b444909206c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c441-7fbe-b556-d41a75b30cf2",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1509
+    },
+    {
+      "uuid": "01a298c2-d4b8-78fa-8d7e-c697eb52394c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c4a8-7d1a-95c9-fea5b06ac38e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1510
+    },
+    {
+      "uuid": "01a298c2-d4b8-7949-95d1-e593490077f8",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c4a8-7d1a-95c9-fea5b06ac38e",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "YUMEBANCHI（大阪）",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1511
+    },
+    {
+      "uuid": "01a2988c-4010-7d1a-83ef-c301c55617ae",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c56f-750c-8925-8de26e1151b8",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1512
+    },
+    {
+      "uuid": "01a2988c-4010-76ab-9b45-99d7a70b17a4",
+      "personUuid": "01a29527-57c9-735d-aa4d-22118284c8a4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c56f-750c-8925-8de26e1151b8",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 新式浪漫 Neo Nostalgia特設",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 1513
+    },
+    {
+      "uuid": "01a2988c-4010-748a-aa99-ee2ce3a117b8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c5dd-7801-a88e-dd2b973f0b77",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 ARABAKI ROCK FEST.23出演情報",
+          "url": "https://reol.jp/news/list/1/4/?page=7&range=past&sort=desc"
+        },
+        {
+          "label": "ARABAKI ROCK FEST.23公式ラインナップ",
+          "url": "https://2023.arabaki.com/lineup/"
+        }
+      ],
+      "order": 1514
+    },
+    {
+      "uuid": "01a29859-02e0-7847-8c8f-6f1b24bc68f7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「LuckyFes'23」出演決定",
+          "url": "https://reol.jp/news/detail/190"
+        }
+      ],
+      "order": 1515
+    },
+    {
+      "uuid": "01a29859-02e0-7a0e-83c1-d0e3ab02e9ad",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c793-7d38-804e-ee0da3207283",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 OSAKA GIGANTIC MUSIC FESTIVAL2023",
+          "url": "https://reol.jp/news/detail/171"
+        }
+      ],
+      "order": 1516
+    },
+    {
+      "uuid": "01a29859-02e0-74d1-837b-32ac31496a63",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Impactnation Japan Festival 2023",
+          "url": "https://reol.jp/news/detail/183"
+        }
+      ],
+      "order": 1517
+    },
+    {
+      "uuid": "01a29859-02e0-72a7-85cf-a82bed8c7fb7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c84c-7b17-b592-fc88201ab426",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「SUMMER SONIC 2023」出演決定",
+          "url": "https://reol.jp/news/detail/175"
+        }
+      ],
+      "order": 1518
+    },
+    {
+      "uuid": "01a29803-de24-7c14-af09-d2d9102fc593",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ca4e-748b-99f9-2e91d44a5dbe",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1519
+    },
+    {
+      "uuid": "01a29803-deef-7951-a0ed-c7acdcfede3f",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ca4e-748b-99f9-2e91d44a5dbe",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "キョードー西日本 公式会社案内",
+          "url": "https://www.kyodo-west.co.jp/company"
+        }
+      ],
+      "order": 1520
+    },
+    {
+      "uuid": "01a29803-dec5-7ecd-b8f5-c9ca7cd310f5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cabc-7172-9f48-27d4b0b032c5",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1521
+    },
+    {
+      "uuid": "01a29803-e18b-79b8-8e13-70b1135035e5",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cabc-7172-9f48-27d4b0b032c5",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "サンデーフォークプロモーション静岡",
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "サンデーフォークプロモーション 会社概要",
+          "url": "https://www.sundayfolk-p.co.jp/outline/sfp.html"
+        }
+      ],
+      "order": 1522
+    },
+    {
+      "uuid": "01a29803-e09c-7a4c-b982-5ed1d233c789",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cb29-73f0-b6a5-f671b79962bc",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1523
+    },
+    {
+      "uuid": "01a29803-de1f-7fee-8fbb-4166451b4dc0",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cb29-73f0-b6a5-f671b79962bc",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "YUMEBANCHI（大阪）",
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設 日程別問い合わせ先",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "夢番地 公式公演一覧",
+          "url": "https://www.yumebanchi.jp/live/"
+        }
+      ],
+      "order": 1524
+    },
+    {
+      "uuid": "01a29859-02e0-709c-8695-46636745ff01",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1525
+    },
+    {
+      "uuid": "01a29859-02e0-76d5-8763-e49ae0ff7e4b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1526
+    },
+    {
+      "uuid": "01a29859-02e0-7402-8029-82d25ab8fd95",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1527
+    },
+    {
+      "uuid": "01a29859-02e0-7a7b-80f7-2109d4727cdf",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "THE FIRST TAKE オリジナルアレンジ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1528
+    },
+    {
+      "uuid": "01a29859-02e0-7bb0-81bd-bf414e2bfc29",
+      "personUuid": "01a28f5c-4f7e-769a-aa1a-aeb13cb4e523",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "ディレクター/クリエイティブディレクター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1529
+    },
+    {
+      "uuid": "01a29859-02e0-79e9-820b-5d78c7e57b73",
+      "personUuid": "01a28f5c-4f7e-7c95-b589-9b96516aa069",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "アートディレクター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1530
+    },
+    {
+      "uuid": "01a29859-02e0-7f26-82d1-fbb0419efabd",
+      "personUuid": "01a28f5c-4f7e-738f-8268-27001315e0d3",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "コピーライター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1531
+    },
+    {
+      "uuid": "01a29859-02e0-7d1f-839f-99e7bb587a07",
+      "personUuid": "01a28f5c-4f7f-7347-a1bb-4c477946ecb0",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "撮影監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1532
+    },
+    {
+      "uuid": "01a29859-02e0-7354-8c65-381f3511f951",
+      "personUuid": "01a28f5c-4f7f-71a6-975b-e38ea5e95190",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "テクニカルコーディネーター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1533
+    },
+    {
+      "uuid": "01a29859-02e0-708d-8d33-d656aecb789b",
+      "personUuid": "01a28f5c-4f7f-7cc3-8f6b-404106c071a8",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "撮影チーフアシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1534
+    },
+    {
+      "uuid": "01a29859-02e0-76fa-8df9-748e2884f7e5",
+      "personUuid": "01a28f5c-4f7f-72b6-bc0c-80ea5d159ef3",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "撮影アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1535
+    },
+    {
+      "uuid": "01a29859-02e0-7433-8e47-12c5a23e772f",
+      "personUuid": "01a28f5c-4f7f-7ef9-9dea-618bc58231e2",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "撮影アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1536
+    },
+    {
+      "uuid": "01a29859-02e0-7a68-8f0d-b0fd1bf7f679",
+      "personUuid": "01a28f5c-4f7f-7221-9602-f0060fc48346",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "データ管理",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1537
+    },
+    {
+      "uuid": "01a29859-02e0-7ba1-8fdb-4f3495b175c3",
+      "personUuid": "01a28f5c-4f7f-7976-bbd1-36655699d3ca",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1538
+    },
+    {
+      "uuid": "01a29859-02e0-799e-88a1-ed6c0f6af50d",
+      "personUuid": "01a28f5c-4f7f-7c7a-85d5-d3a0f429692a",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明チーフアシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1539
+    },
+    {
+      "uuid": "01a29859-02e0-7fd7-896f-8ba389247457",
+      "personUuid": "01a28f5c-4f80-798f-894e-852c5b6e5049",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1540
+    },
+    {
+      "uuid": "01a29859-02e0-7d0c-8a35-29db02ddf3a1",
+      "personUuid": "01a28f5c-4f80-740e-8659-5d3ab489ea0d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1541
+    },
+    {
+      "uuid": "01a29859-02e0-7345-8a83-c8127c9772eb",
+      "personUuid": "01a28f5c-4f80-7922-bd98-808a298f7153",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1542
+    },
+    {
+      "uuid": "01a29859-02e0-70b2-8b49-6649f650f235",
+      "personUuid": "01a28f5c-4f80-7a38-bbaa-61e3e2b50ecf",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1543
+    },
+    {
+      "uuid": "01a29859-02e0-76eb-8417-0481700a717f",
+      "personUuid": "01a28f5c-4f80-7e72-94d6-aed3332d2018",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1544
+    },
+    {
+      "uuid": "01a29859-02e0-7420-84dd-a2b8e9c3f0c9",
+      "personUuid": "01a28f5c-4f80-7d37-8c35-e78a9686bfd0",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "舞台美術",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1545
+    },
+    {
+      "uuid": "01a29859-02e0-7a19-85ab-40f0637d7013",
+      "personUuid": "01a28f5c-4f80-7086-9f25-4aaeaf5bbd97",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "編集・カラリスト",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1546
+    },
+    {
+      "uuid": "01a29859-02e0-7856-8671-df27dd36ef5d",
+      "personUuid": "01a28f5c-4f80-7838-8266-07316e42ba79",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "制作アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1547
+    },
+    {
+      "uuid": "01a29859-02e0-798f-873f-7d5f56f06ea7",
+      "personUuid": "01a28f5c-4f81-7db0-9780-fe52f52e5c7c",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "制作アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1548
+    },
+    {
+      "uuid": "01a29859-02e0-7fc4-8785-1b96d0a9edf1",
+      "personUuid": "01a28f5c-4f81-745c-a60b-e28114fd14c1",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "制作アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1549
+    },
+    {
+      "uuid": "01a29859-02e0-7d3d-8053-b9ce4a636d3b",
+      "personUuid": "01a28f5c-4f81-76b9-a62e-eae4e7acf813",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "プロデューサー",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1550
+    },
+    {
+      "uuid": "01a29859-02e0-736a-8119-5805c41cec85",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "スタイリスト",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1551
+    },
+    {
+      "uuid": "01a29859-02e0-70a3-81e7-f63d3dd66bcf",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "ヘアスタイリング",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1552
+    },
+    {
+      "uuid": "01a29859-02e0-7698-82ad-9474b78feb19",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ead-7c90-8e59-209834b5e50a",
+      "itemSongUuid": "01a24731-7eb1-7753-bcda-a834ae9bf254",
+      "role": "メイク",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1553
+    },
+    {
+      "uuid": "01a29803-e077-7f6d-baeb-0a75b5f8033e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c544-7022-aca9-7853bcc97d06",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Opening-（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=0eoOANsE7t0"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1554
+    },
+    {
+      "uuid": "01a29803-de42-7317-8514-efb407e6f8cb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c544-7022-aca9-7853bcc97d06",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Opening-（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=0eoOANsE7t0"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1555
+    },
+    {
+      "uuid": "01a29803-e14f-75a1-89fb-32f6576cd690",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c544-7022-aca9-7853bcc97d06",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Opening-（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=0eoOANsE7t0"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1556
+    },
+    {
+      "uuid": "01a29803-df69-7469-9682-68f4c57a92da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c5b6-7e2d-8a31-7086d0f67f48",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1557
+    },
+    {
+      "uuid": "01a29803-e06b-75f1-9602-3d1f1c94ab5e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c5b6-7e2d-8a31-7086d0f67f48",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1558
+    },
+    {
+      "uuid": "01a29803-decd-76a3-963f-7c6a78a12ee7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c5b6-7e2d-8a31-7086d0f67f48",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1559
+    },
+    {
+      "uuid": "01a29803-e16c-7c07-8d9d-1de702eb1c0c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c5b6-7e2d-8a31-7086d0f67f48",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1560
+    },
+    {
+      "uuid": "01a29803-dfb0-7d90-a2c0-366c5074057f",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c5b6-7e2d-8a31-7086d0f67f48",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        }
+      ],
+      "order": 1561
+    },
+    {
+      "uuid": "01a29803-de62-7996-a1f7-f74a6155398c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c5b6-7e2d-8a31-7086d0f67f48",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        }
+      ],
+      "order": 1562
+    },
+    {
+      "uuid": "01a29859-02e0-7b92-8c89-9f5abf2108f5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c9c3-711c-b056-d3658d052286",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1563
+    },
+    {
+      "uuid": "01a29859-02e0-79cb-8d57-3d9238da883f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c9c3-711c-b056-d3658d052286",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1564
+    },
+    {
+      "uuid": "01a29859-02e0-7f00-8e1d-dbc9b2940789",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ca2a-7039-91a9-49bd6143fa7a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1565
+    },
+    {
+      "uuid": "01a29859-02e0-7d79-8eeb-7a012c4d86d3",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ca2a-7039-91a9-49bd6143fa7a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1566
+    },
+    {
+      "uuid": "01a29859-02e0-72b6-8fb1-1838a607061d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ca2a-7039-91a9-49bd6143fa7a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1567
+    },
+    {
+      "uuid": "01a29859-02e0-70ef-887f-b6701fc08567",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-caa6-74e2-bbe4-773774d0918d",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1568
+    },
+    {
+      "uuid": "01a29859-02e0-7624-88c5-54a7997a04b1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-caa6-74e2-bbe4-773774d0918d",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1569
+    },
+    {
+      "uuid": "01a29859-02e0-741d-8993-f2df133383fb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-caa6-74e2-bbe4-773774d0918d",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1570
+    },
+    {
+      "uuid": "01a29859-02e0-7a4a-8a59-91168ced0345",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cb18-7f28-ad19-f080cbe51a14",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1571
+    },
+    {
+      "uuid": "01a29859-02e0-7b83-8b27-2f4e06a6828f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cb18-7f28-ad19-f080cbe51a14",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1572
+    },
+    {
+      "uuid": "01a29859-02e0-79f8-8bed-cd85806001d9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cb86-7e1a-953a-06e37c04d2ed",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Opening-（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=0eoOANsE7t0"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1573
+    },
+    {
+      "uuid": "01a29859-02e0-7f31-84bb-6bbcfa198123",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cb86-7e1a-953a-06e37c04d2ed",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Opening-（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=0eoOANsE7t0"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1574
+    },
+    {
+      "uuid": "01a29859-02e0-7d6e-8501-09f473d3006d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cb86-7e1a-953a-06e37c04d2ed",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Opening-（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=0eoOANsE7t0"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1575
+    },
+    {
+      "uuid": "01a2988c-4010-777b-90e3-45849df80df0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cbf4-7669-902e-dc0db9590020",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1576
+    },
+    {
+      "uuid": "01a2988c-4010-700b-a938-1b5980ad0de6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cbf4-7669-902e-dc0db9590020",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1577
+    },
+    {
+      "uuid": "01a2988c-4010-799c-828e-f02e62620ddd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cbf4-7669-902e-dc0db9590020",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1578
+    },
+    {
+      "uuid": "01a2988c-4010-722c-9ae4-c50344180dd3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cbf4-7669-902e-dc0db9590020",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1579
+    },
+    {
+      "uuid": "01a2988c-4010-7bbd-b339-9ad926cd0ec9",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cbf4-7669-902e-dc0db9590020",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        }
+      ],
+      "order": 1580
+    },
+    {
+      "uuid": "01a2988c-4010-744d-8c8f-70ae08820ebf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cbf4-7669-902e-dc0db9590020",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] REOL - ヒビカセ / Hibikase",
+          "url": "https://www.youtube.com/watch?v=UC_qla6FQwM"
+        }
+      ],
+      "order": 1581
+    },
+    {
+      "uuid": "01a2988c-4010-7cde-a5e5-4583ea370eb6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cc55-7543-9e46-501ed645c21b",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1582
+    },
+    {
+      "uuid": "01a2988c-4010-756e-be3b-1a58cded0fac",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cc55-7543-9e46-501ed645c21b",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1583
+    },
+    {
+      "uuid": "01a2988c-4010-7eff-9690-f02eafa20fa2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cc55-7543-9e46-501ed645c21b",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1584
+    },
+    {
+      "uuid": "01a2988c-4010-778f-afe6-c50391570f98",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cc55-7543-9e46-501ed645c21b",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1585
+    },
+    {
+      "uuid": "01a2988c-4010-7020-883c-9ad8730c108f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cc55-7543-9e46-501ed645c21b",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1586
+    },
+    {
+      "uuid": "01a2988c-4010-79b0-a191-6fad55c21085",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cc55-7543-9e46-501ed645c21b",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1587
+    },
+    {
+      "uuid": "01a2988c-4010-7241-bae7-45833777107b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ccca-7efd-9e2c-94d4bc0e9f9a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1588
+    },
+    {
+      "uuid": "01a2988c-4010-7bd1-923d-1a581a2c1171",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ccca-7efd-9e2c-94d4bc0e9f9a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1589
+    },
+    {
+      "uuid": "01a2988c-4010-7462-ab93-ef2dfce21168",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ccca-7efd-9e2c-94d4bc0e9f9a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1590
+    },
+    {
+      "uuid": "01a2988c-4010-7df2-84e8-c403de97115e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ccca-7efd-9e2c-94d4bc0e9f9a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1591
+    },
+    {
+      "uuid": "01a2988c-4010-7582-9d3e-9ad8c04c1254",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ccca-7efd-9e2c-94d4bc0e9f9a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1592
+    },
+    {
+      "uuid": "01a2988c-4010-7e13-b694-6fada201124a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cd29-73f2-ac10-20f49741fb8c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz No title+ 公開配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1593
+    },
+    {
+      "uuid": "01a2988c-4010-77a3-8ee9-448285b71240",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cd29-73f2-ac10-20f49741fb8c",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz No title+ 公開配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1594
+    },
+    {
+      "uuid": "01a2988c-4010-7034-a73f-1a58676c1337",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cd9d-7d2d-bfc4-e4c39421b837",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1595
+    },
+    {
+      "uuid": "01a2988c-4010-79c4-8095-ef2d4921132d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cd9d-7d2d-bfc4-e4c39421b837",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1596
+    },
+    {
+      "uuid": "01a2988c-4010-7255-99ea-c4022bd71323",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cd9d-7d2d-bfc4-e4c39421b837",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1597
+    },
+    {
+      "uuid": "01a2988c-4010-7be5-b240-99d70d8c1319",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-cd9d-7d2d-bfc4-e4c39421b837",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1598
+    },
+    {
+      "uuid": "01a298c2-d4b8-7f72-9a69-bf16257ba5a3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d0b1-7f11-814d-693e3c260390",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1599
+    },
+    {
+      "uuid": "01a298c2-d4b8-75d4-acde-4837440fde6a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d0b1-7f11-814d-693e3c260390",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1600
+    },
+    {
+      "uuid": "01a298c2-d4b8-7272-9e4a-00ded380453e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d0b1-7f11-814d-693e3c260390",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1601
+    },
+    {
+      "uuid": "01a298c2-d4b8-7db6-8c04-709e99036c6a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d113-7beb-8d99-e6e17ac0c771",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1602
+    },
+    {
+      "uuid": "01a298c2-d4b8-76cc-9a1d-3f5b108114c3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d113-7beb-8d99-e6e17ac0c771",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1603
+    },
+    {
+      "uuid": "01a298c2-d4b8-7be9-bc2d-0da32864d762",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d187-7da8-8b21-a6d9d5dd6528",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1604
+    },
+    {
+      "uuid": "01a298c2-d4b8-7869-98f4-730d7c63debd",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d187-7da8-8b21-a6d9d5dd6528",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1605
+    },
+    {
+      "uuid": "01a298c2-d4b8-7954-809e-09b6447315ae",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d187-7da8-8b21-a6d9d5dd6528",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1606
+    },
+    {
+      "uuid": "01a298c2-d4b8-74ed-bdf2-27290aa7228e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d1f4-7c0c-9d34-4b32b931e8a6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1607
+    },
+    {
+      "uuid": "01a298c2-d4b8-7d1a-ba76-ca838bf57ed3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d1f4-7c0c-9d34-4b32b931e8a6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1608
+    },
+    {
+      "uuid": "01a298c2-d4b8-7c81-b514-37e0a650d8dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d1f4-7c0c-9d34-4b32b931e8a6",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1609
+    },
+    {
+      "uuid": "01a298c2-d4b8-7869-a5ab-372dbd48ab7b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d276-793b-9b58-e8e8eb7a7715",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1610
+    },
+    {
+      "uuid": "01a298c2-d4b8-72fb-bbe1-3ed35f59aafa",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d276-793b-9b58-e8e8eb7a7715",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz「No title＋」配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "Sony Music No title+ 完全生産限定盤",
+          "url": "https://ssl.sme.co.jp/artist/Reol/discography/SEJL-74"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1611
+    },
+    {
+      "uuid": "01a29803-df1d-7421-bd42-8d7fc0a3e8e1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 秘色録クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1612
+    },
+    {
+      "uuid": "01a29803-df12-74fa-a9a2-4c30308cb7cd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz 秘色録クレジット",
+          "url": "https://www.qobuz.com/jp-ja/album/hidden-blues-reol/e4k0nu4ghk59a"
+        }
+      ],
+      "order": 1613
+    },
+    {
+      "uuid": "01a29901-1642-7dea-907d-97cc1edf97ae",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe101",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1614
+    },
+    {
+      "uuid": "01a29901-1643-7cd9-bdeb-49e3fdade576",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe102",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1615
+    },
+    {
+      "uuid": "01a29901-1644-7c92-965d-a2814ed2330b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe103",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1616
+    },
+    {
+      "uuid": "01a29901-1645-7d1d-9315-ffdfab6f4f52",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe104",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1617
+    },
+    {
+      "uuid": "01a29931-abb8-76a7-9328-cb7251976950",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe105",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1618
+    },
+    {
+      "uuid": "01a29931-abb9-7191-ad5e-3a2896e43dab",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe106",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1619
+    },
+    {
+      "uuid": "01a29931-abba-7599-8325-a2da78691f31",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe107",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1620
+    },
+    {
+      "uuid": "01a29931-abbb-7fe6-a1ae-331fba06fe5d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe108",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1621
+    },
+    {
+      "uuid": "01a29931-abbc-7ec0-9205-ea5f5c0fadea",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe109",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1622
+    },
+    {
+      "uuid": "01a298c2-d4b8-7793-94e1-1971d45a317c",
+      "personUuid": "01a298c2-d4b8-7a8e-8d08-d5cace5ead4d",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "TK",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "USEN encore Reol「Signal」参加曲発表",
+          "url": "https://e.usen.com/news/news-release/reoltk-from-15tribute-to-khaossignal.html"
+        },
+        {
+          "label": "TK from 凛として時雨 15th Anniversary Special site",
+          "url": "https://www.15th.tkofficial.jp/"
+        },
+        {
+          "label": "TK from 凛として時雨 公式プロフィール",
+          "url": "https://tkofficial.jp/s/n150/artist/2/profile"
+        }
+      ],
+      "order": 1623
+    },
+    {
+      "uuid": "01a298c2-d4b8-747e-a5d9-63e1c94ddfb0",
+      "personUuid": "01a298c2-d4b8-7a8e-8d08-d5cace5ead4d",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "TK",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "USEN encore Reol「Signal」参加曲発表",
+          "url": "https://e.usen.com/news/news-release/reoltk-from-15tribute-to-khaossignal.html"
+        },
+        {
+          "label": "TK from 凛として時雨 15th Anniversary Special site",
+          "url": "https://www.15th.tkofficial.jp/"
+        },
+        {
+          "label": "TK from 凛として時雨 公式プロフィール",
+          "url": "https://tkofficial.jp/s/n150/artist/2/profile"
+        }
+      ],
+      "order": 1624
     }
   ]
 }
