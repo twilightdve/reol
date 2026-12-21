@@ -5,6 +5,9 @@ import { FlowbiteTimelinePointTheme } from "flowbite-react/lib/esm/components/Ti
 import { FlowbiteTimelineContentTheme } from "flowbite-react/lib/esm/components/Timeline/TimelineContent";
 import { FlowbiteTimelineItemTheme } from "flowbite-react/lib/esm/components/Timeline/TimelineItem";
 import EnhancedTimelineItem from "./enhanced-timeline-item";
+import DiscographyGrid from "./DiscographyGrid";
+import LayoutToggle from "../../common/LayoutToggle";
+import { ListLayout, useListLayout } from "../../../hooks/useListLayout";
 import { useDict } from "../../../i18n/site/SiteLangContext";
 import { formatLabel, SiteDict } from "../../../i18n/site/dict";
 
@@ -12,6 +15,9 @@ type Props = {
   data: DiscographyWithSongs[];
   /** 表示言語の辞書(クラスコンポーネントのためラッパーから渡す) */
   dict: SiteDict;
+  /** リスト／グリッド(plan/85。覚える仕組みはフックなのでラッパーから渡す) */
+  layout: ListLayout;
+  onLayoutChange: (v: ListLayout) => void;
 };
 
 type State = {
@@ -20,6 +26,8 @@ type State = {
   currentNames: string[];
   currentYears: string[];
   currentFormats: string[];
+  /** グリッドで開いている作品 */
+  openUuid: string | null;
 };
 
 const timelinePointTheme: FlowbiteTimelinePointTheme = {
@@ -102,6 +110,7 @@ class Discography extends Component<Props, State> {
       currentNames: [],
       currentYears: [],
       currentFormats: [],
+      openUuid: null,
     };
   }
 
@@ -246,7 +255,10 @@ class Discography extends Component<Props, State> {
             );
           })}
         </div>
-        <p className="text-xs text-right pt-2 text-bx-ink2">{this.props.dict.discography.count(list.length)}</p>
+        <div className="flex items-center justify-end gap-3 pt-2">
+          <p className="text-xs text-bx-ink2">{this.props.dict.discography.count(list.length)}</p>
+          <LayoutToggle value={this.props.layout} onChange={this.props.onLayoutChange} />
+        </div>
 
         {/* 年ジャンプ索引(スティッキー) */}
         {groupedByYear.length > 1 && (
@@ -275,17 +287,25 @@ class Discography extends Component<Props, State> {
                   {this.props.dict.discography.count(items.length)}
                 </span>
               </h2>
-              <Timeline theme={timelineRootTheme}>
-                {items.map((item) => (
-                  <div
-                    key={`disco-timeline-${item.discographyUuid}`}
-                    id={item.slug ? `disc-${item.slug}` : undefined}
-                    className="scroll-mt-24"
-                  >
-                    <EnhancedTimelineItem item={item} />
-                  </div>
-                ))}
-              </Timeline>
+              {this.props.layout === "grid" ? (
+                <DiscographyGrid
+                  items={items}
+                  openUuid={this.state.openUuid}
+                  onOpen={(openUuid) => this.setState({ openUuid })}
+                />
+              ) : (
+                <Timeline theme={timelineRootTheme}>
+                  {items.map((item) => (
+                    <div
+                      key={`disco-timeline-${item.discographyUuid}`}
+                      id={item.slug ? `disc-${item.slug}` : undefined}
+                      className="scroll-mt-24"
+                    >
+                      <EnhancedTimelineItem item={item} />
+                    </div>
+                  ))}
+                </Timeline>
+              )}
             </div>
           ))}
         </div>
@@ -295,8 +315,9 @@ class Discography extends Component<Props, State> {
 }
 
 // クラスコンポーネントでは useDict を使えないため、辞書をラッパーから props で渡す
-const DiscographyWithDict: React.FC<{ data: DiscographyWithSongs[] }> = ({ data }) => (
-  <Discography data={data} dict={useDict()} />
-);
+const DiscographyWithDict: React.FC<{ data: DiscographyWithSongs[] }> = ({ data }) => {
+  const [layout, setLayout] = useListLayout("discography", "disc-");
+  return <Discography data={data} dict={useDict()} layout={layout} onLayoutChange={setLayout} />;
+};
 
 export default DiscographyWithDict;

@@ -105,6 +105,8 @@ const ko: SiteDict = {
     seeAll: "이날의 모든 기록 보기 →",
   },
   common: {
+    // 一覧の「リスト／グリッド」の切り替え(plan/85)
+    layout: { aria: "표시 형태", list: "목록", grid: "그리드" },
     postTiming: (kind: "live" | "release", rel: RelativeDate): string => {
       const ref = kind === "live" ? "공연" : "발매";
       if (rel.unit === "same") return `${ref} 당일`;

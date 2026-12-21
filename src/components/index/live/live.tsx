@@ -5,6 +5,9 @@ import { FlowbiteTimelineContentTheme } from "flowbite-react/lib/esm/components/
 import { FlowbiteTimelineItemTheme } from "flowbite-react/lib/esm/components/Timeline/TimelineItem";
 import { LiveInfo } from "../../../types/live";
 import EnhancedLiveTimelineItem from "./enhanced-timeline-item";
+import LiveGrid from "./LiveGrid";
+import LayoutToggle from "../../common/LayoutToggle";
+import { useListLayout } from "../../../hooks/useListLayout";
 import { useDict } from "../../../i18n/site/SiteLangContext";
 import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import {
@@ -87,6 +90,8 @@ const tags = {
 
 const Live: React.FC<LiveProps> = ({ data }) => {
   const t = useDict().live;
+  // リスト／グリッド(plan/85)。#live-… のリンクで来た時はリストで開く
+  const [layout, setLayout] = useListLayout("live", "live-");
   const [currentList, setCurrentList] = useState<LiveInfo[]>(data);
   const [currentNames, setCurrentNames] = useState<string[]>([]);
   const [currentYears, setCurrentYears] = useState<string[]>([]);
@@ -310,9 +315,12 @@ const Live: React.FC<LiveProps> = ({ data }) => {
           })}
         </div>
         {/* 公演の数(年見出しと同じ数え方。ツアー・イベントの数ではない) */}
-        <p className="text-xs text-right text-bx-ink2">
-          {t.showCount(currentList.reduce((sum, live) => sum + (live.items?.length ?? 0), 0))}
-        </p>
+        <div className="flex items-center justify-end gap-3">
+          <p className="text-xs text-bx-ink2">
+            {t.showCount(currentList.reduce((sum, live) => sum + (live.items?.length ?? 0), 0))}
+          </p>
+          <LayoutToggle value={layout} onChange={setLayout} />
+        </div>
 
         <div ref={listRef} style={{ isolation: "isolate" }}>
           {groupedByYear.map(({ year, items }) => (
@@ -329,11 +337,15 @@ const Live: React.FC<LiveProps> = ({ data }) => {
                 </span>
                 <AttendedInYear lives={items} />
               </h2>
-              <Timeline theme={timelineRootTheme}>
-                {items.map((live) => (
-                  <EnhancedLiveTimelineItem key={`timeline-item-${live.liveUuid}`} live={live} />
-                ))}
-              </Timeline>
+              {layout === "grid" ? (
+                <LiveGrid lives={items} />
+              ) : (
+                <Timeline theme={timelineRootTheme}>
+                  {items.map((live) => (
+                    <EnhancedLiveTimelineItem key={`timeline-item-${live.liveUuid}`} live={live} />
+                  ))}
+                </Timeline>
+              )}
             </div>
           ))}
         </div>

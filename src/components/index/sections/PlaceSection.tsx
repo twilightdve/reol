@@ -23,6 +23,10 @@ import { useCollectionOwned } from "../../../hooks/useCollectionOwned";
 import { LangLink, usePageDict } from "../../../i18n/site/SiteLangContext";
 import { placeDict } from "../../../i18n/site/pages/place";
 import CheckToggle from "../../collection/CheckToggle";
+import GridThumb from "../../common/GridThumb";
+import LayoutToggle from "../../common/LayoutToggle";
+import { useListLayout } from "../../../hooks/useListLayout";
+import { panelAfterIndex, useGridColumns } from "../../../hooks/useGridColumns";
 import { SHIBUYA_GUIDE, guidePath } from "../../../utils/songArticles/guides";
 
 // Leaflet はビルド時(Node)には動かないので、ブラウザで動的に読み込む
@@ -100,11 +104,15 @@ const extractPrefecture = (address: string): string | null => {
   return best;
 };
 
-// YouTube URL → サムネイル URL(mqdefault は 16:9 で、上下の黒帯が入らない)
-const getYoutubeThumb = (url: string): string | null => {
+const getYoutubeId = (url: string): string | null => {
   if (!url) return null;
   const m = url.match(/youtu\.be\/([\w-]+)/) || url.match(/v=([\w-]+)/);
-  return m ? `https://i.ytimg.com/vi/${m[1]}/mqdefault.jpg` : null;
+  return m ? m[1] : null;
+};
+// YouTube URL → サムネイル URL(mqdefault は 16:9 で、上下の黒帯が入らない)
+const getYoutubeThumb = (url: string): string | null => {
+  const id = getYoutubeId(url);
+  return id ? `https://i.ytimg.com/vi/${id}/mqdefault.jpg` : null;
 };
 
 const markerKeyOf = (place: Place, item: PlaceItem) =>
@@ -129,6 +137,10 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
   const [expandedPlaceIds, setExpandedPlaceIds] = useState<Set<string>>(
     new Set()
   );
+  // リスト／グリッド(plan/85)。グリッドは種類別の時だけで、開くのは 1 作品ずつ(押した段の下に開く)
+  const [layout, setLayout] = useListLayout("place", "place-");
+  const [gridOpenId, setGridOpenId] = useState<string | null>(null);
+  const [gridRef, gridColumns] = useGridColumns();
 
   // 新規コンテンツ案I「聖地スタンプラリー」。DISCOGRAPHY/LIVEと同じ仕組み
   // (namespace="visited")。巡礼済みはPlace単位(全16箇所)で記録する。
@@ -325,6 +337,7 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
         setExpandedPlaceIds((prev) =>
           prev.has(marker.place.placeUuid) ? prev : new Set(prev).add(marker.place.placeUuid)
         );
+        setGridOpenId(marker.place.placeUuid);
       }
       trackEvent("place_show_in_list", { category: "navigation", label: marker.item.slug });
       // 作品を開いた後の描画を待ってから、そのスポットの行へ
@@ -430,6 +443,105 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
   };
 
   const mapHeightCls = "h-[46vh] min-h-[320px] lg:h-[min(calc(100vh_-_1.5rem),760px)]";
+
+  // 作品を開いた中身(動画とスポットの一覧)。リストとグリッドで同じものを使う
+  const renderPanelBody = (place: Place) => (
+    <>
+      {place.url && place.url.indexOf("youtu.be") !== -1 && (
+        <div className="border-b border-bx-line py-4">
+          <PlayerSlot
+            videoId={place.url.replace("https://youtu.be/", "").split("?")[0]}
+            title={place.title}
+            className="rounded-lg"
+          />
+        </div>
+      )}
+      <ol>
+        {place.items?.map((item, itemIdx) =>
+          renderSpot(place, item, { index: itemIdx })
+        )}
+      </ol>
+    </>
+  );
+
+  const prefecturesOf = (place: Place) =>
+    Array.from(
+      new Set(
+        (place.items ?? [])
+          .map((it) => extractPrefecture(it.address))
+          .filter((p): p is string => !!p)
+      )
+    );
+
+  // グリッドの升。押すと段のすぐ下に開く
+  const gridOpenIndex = filteredPlaces.findIndex((p) => p.placeUuid === gridOpenId);
+  const gridPanelAfter = gridOpenIndex >= 0 ? panelAfterIndex(gridOpenIndex, gridColumns, filteredPlaces.length) : -1;
+  const renderGrid = () => (
+    <ul ref={gridRef} className="grid grid-cols-2 gap-x-3 gap-y-6 pt-4">
+      {filteredPlaces.map((place, i) => {
+        const isOpen = i === gridOpenIndex;
+        const prefectures = prefecturesOf(place);
+        const isVisited = visitedMounted && visited.has(place.placeUuid);
+        return (
+          <React.Fragment key={`place-grid-${place.placeUuid}`}>
+            <li className="min-w-0">
+              <button
+                type="button"
+                onClick={() => setGridOpenId(isOpen ? null : place.placeUuid)}
+                aria-expanded={isOpen}
+                aria-controls={isOpen ? `place-grid-panel-${place.slug}` : undefined}
+                className="group block w-full rounded-md text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-bx-yellow"
+              >
+                <GridThumb
+                  shape="wide"
+                  youtubeId={getYoutubeId(place.url)}
+                  selected={isOpen}
+                  fallback={
+                    <span className="flex h-full w-full items-center justify-center text-2xl text-bx-ink3">
+                      <TbMapPinHeart aria-hidden="true" />
+                    </span>
+                  }
+                />
+                <span className="mt-2 line-clamp-2 text-sm font-bold leading-snug text-bx-ink transition-colors group-hover:text-bx-blueLight">
+                  {place.title}
+                </span>
+                <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-bx-ink3">
+                  <TypeTag type={place.type} />
+                  <span>{t.spots(place.items?.length ?? 0)}</span>
+                </span>
+                {prefectures.length > 0 && (
+                  <span className="mt-0.5 block truncate text-[11px] text-bx-ink3">
+                    {prefectures.slice(0, 3).join(t.prefectureSeparator)}
+                    {prefectures.length > 3 ? t.morePrefectures(prefectures.length - 3) : ""}
+                  </span>
+                )}
+              </button>
+              <CheckToggle
+                checked={isVisited}
+                onToggle={() => toggleVisited(place.placeUuid)}
+                label={t.markVisited}
+                checkedLabel={t.visited}
+                uncheckTitle={t.unmarkVisited}
+                itemName={place.title}
+                className="mt-1.5"
+              />
+            </li>
+            {i === gridPanelAfter && gridOpenIndex >= 0 && (
+              <li
+                id={`place-grid-panel-${filteredPlaces[gridOpenIndex].slug}`}
+                className="col-span-full border-y border-bx-line"
+              >
+                <h3 className="pt-3 text-[15px] font-bold leading-snug text-bx-ink">
+                  {filteredPlaces[gridOpenIndex].title}
+                </h3>
+                {renderPanelBody(filteredPlaces[gridOpenIndex])}
+              </li>
+            )}
+          </React.Fragment>
+        );
+      })}
+    </ul>
+  );
 
   return (
     <section
@@ -628,7 +740,7 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
         <div className="mt-3 min-w-0 lg:order-1 lg:mt-0">
           {/* 検索と並べ方 */}
           <div className="flex flex-wrap items-center gap-2">
-            <label className="relative block min-w-0 flex-1 basis-full sm:basis-0">
+            <label className="relative block min-w-0 flex-1 basis-full sm:basis-0 lg:basis-full">
               <span className="sr-only">{t.searchLabel}</span>
               <TbSearch
                 className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-bx-ink3"
@@ -666,6 +778,7 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
                 );
               })}
             </div>
+            {viewMode === "type" && <LayoutToggle value={layout} onChange={setLayout} />}
             <span className="ml-auto text-xs tabular-nums text-bx-ink3">
               {t.count(filteredPlaces.length, places.length)}
             </span>
@@ -734,6 +847,8 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
                     onAction={clearFilters}
                     tone="dark"
                   />
+                ) : layout === "grid" ? (
+                  renderGrid()
                 ) : (
                   filteredPlaces.map((place) => {
                     const isExpanded = expandedPlaceIds.has(place.placeUuid);
@@ -822,20 +937,7 @@ const PlaceSection: React.FC<PlaceSectionProps> = ({ places }) => {
                             id={`place-panel-${place.slug}`}
                             className="border-t border-bx-line"
                           >
-                            {place.url && place.url.indexOf("youtu.be") !== -1 && (
-                              <div className="border-b border-bx-line py-4">
-                                <PlayerSlot
-                                  videoId={place.url.replace("https://youtu.be/", "").split("?")[0]}
-                                  title={place.title}
-                                  className="rounded-lg"
-                                />
-                              </div>
-                            )}
-                            <ol>
-                              {place.items?.map((item, itemIdx) =>
-                                renderSpot(place, item, { index: itemIdx })
-                              )}
-                            </ol>
+                            {renderPanelBody(place)}
                           </div>
                         )}
                       </div>
