@@ -154,9 +154,11 @@ export const validRelatedPosts = (rows: RawRelatedPost[]): RelatedPost[] =>
     return res.ok ? [res.post] : [];
   });
 
-/** 画面で埋め込みを出してよいか(承認された mode と、サイト全体の設定) */
-export const instagramEmbeddable = (post: InstagramRelatedPost): boolean =>
-  INSTAGRAM_EMBED_ENABLED && post.mode === "embed";
+/**
+ * 画面で埋め込みを出すか。mode が link の行も出す(2026-12-22)。link は「埋め込みの可否が未確認」の行にも付き、
+ * 最初に登録された 14 件はすべて link だったが、実際には全件埋め込めた。埋め込めない投稿は、画面で案内とリンクに替わる。
+ */
+export const instagramEmbeddable = (_post: InstagramRelatedPost): boolean => INSTAGRAM_EMBED_ENABLED;
 
 // Instagram の投稿者の分類。確認できたアカウントだけ(X の表とは別。名前が同じでも流用しない)
 const INSTAGRAM_HERSELF = new Set(["rrreol999"]);
