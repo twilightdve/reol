@@ -772,12 +772,20 @@
         {
           "label": "X",
           "url": "https://x.com/peruchi_phoba"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/peruchi_phoba/"
         }
       ],
       "sources": [
         {
           "label": "公開投稿 @peruchi_phoba",
           "url": "https://x.com/peruchi_phoba/status/2127016798793142348"
+        },
+        {
+          "label": "Reol 極秘LEGIT #2 大阪終演報告（Instagram）",
+          "url": "https://www.instagram.com/p/DgU0N52E2xf/"
         }
       ]
     },
@@ -1346,11 +1354,20 @@
       ],
       "headline": "作詞",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/_23ki_/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - '感情御中 -WANT U LUV IT-' Music Video",
           "url": "https://www.youtube.com/watch?v=l7DyQ1GDatA"
+        },
+        {
+          "label": "The Orchard Japan「ルール」発売案内・ツミキのプロフィール",
+          "url": "https://prtimes.jp/main/html/rd/p/000000724.000055377.html"
         }
       ]
     },
@@ -6115,6 +6132,273 @@
           "url": "https://ikebukuro.parco.jp/feature/detail/?id=49027"
         }
       ]
+    },
+    {
+      "uuid": "01a29a16-326c-742b-a65e-8e257a1fef8f",
+      "slug": "tophamhat-kyo",
+      "name": "トップハムハット狂",
+      "type": "person",
+      "aliases": [
+        "TOPHAMHAT-KYO",
+        "AO"
+      ],
+      "headline": "ラッパー・作詞家",
+      "summary": "FAKE TYPE.のラッパー・作詞家。Reol「煽げや尊し(FAKE TYPE. Remix)」で追加ラップを担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.tophamhatkyo.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "トップハムハット狂 公式プロフィール",
+          "url": "https://www.tophamhatkyo.com/biography"
+        },
+        {
+          "label": "Reol「切っ先」収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a16-326d-79f9-a715-1107cf171eac",
+      "slug": "dyes-iwasaki",
+      "name": "DYES IWASAKI",
+      "type": "person",
+      "aliases": [
+        "ダイス イワサキ"
+      ],
+      "headline": "音楽プロデューサー・トラックメイカー",
+      "summary": "FAKE TYPE.の作編曲・トラックメイクを担う音楽プロデューサー。Reol「煽げや尊し(FAKE TYPE. Remix)」でトラックを再構築。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.dyesiwasaki.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "DYES IWASAKI 公式プロフィール",
+          "url": "https://www.dyesiwasaki.com/profile"
+        },
+        {
+          "label": "Reol「切っ先」収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a16-326e-7a02-9075-79eff24434d9",
+      "slug": "hiromu-inimi",
+      "name": "Hiromu",
+      "type": "person",
+      "aliases": [
+        "Hiromu (INIMI)"
+      ],
+      "headline": "作曲家・アレンジャー",
+      "summary": "東京の音楽制作チームINIMIに所属する作曲家・アレンジャー。Reol「さよならのすゝめ、今日のつづき」の共同作曲を担当。",
+      "links": [
+        {
+          "label": "INIMI公式サイト",
+          "url": "https://inimi.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "INIMI公式サイト",
+          "url": "https://inimi.jp/"
+        },
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a16-326f-7125-8679-c72bdfbaf67c",
+      "slug": "kayoko-kusano",
+      "name": "草野華余子",
+      "type": "person",
+      "aliases": [
+        "カヨコ"
+      ],
+      "headline": "シンガーソングライター・作詞作曲家",
+      "summary": "シンガーソングライター／作詞作曲家。Reol『金字塔』発売記念360°フロアライブにゲスト参加し、ギターでサポート。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://kusanokayoko.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "草野華余子 公式プロフィール",
+          "url": "https://kusanokayoko.com/profile/"
+        },
+        {
+          "label": "Reol『金字塔』360°フロアライブ開催記事",
+          "url": "https://realsound.jp/2020/01/post-486772.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a4b-209b-77f4-ba88-784e3ca9f34d",
+      "slug": "mori-calliope",
+      "name": "Mori Calliope",
+      "type": "virtual",
+      "aliases": [
+        "森カリオペ"
+      ],
+      "headline": "バーチャルアーティスト・ラッパー",
+      "summary": "hololive English所属のバーチャルアーティスト。Reolとのコラボレーション楽曲「虚像のCarousel」で歌唱・作詞に参加。",
+      "links": [
+        {
+          "label": "hololive公式プロフィール",
+          "url": "https://hololive.hololivepro.com/talents/mori-calliope/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "hololive公式プロフィール Mori Calliope",
+          "url": "https://hololive.hololivepro.com/talents/mori-calliope/"
+        },
+        {
+          "label": "Mori Calliope公式「虚像のCarousel」リリース告知",
+          "url": "https://www.universal-music.co.jp/mori-calliope/news/2023-08-18-3/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a4b-209c-7072-b70b-f0e73cae3bdb",
+      "slug": "yuki-tsujimura",
+      "name": "辻村有記",
+      "type": "person",
+      "aliases": [
+        "Yuki Tsujimura"
+      ],
+      "headline": "作詞家・作曲家・音楽プロデューサー",
+      "summary": "作詞・作曲・編曲を手がける音楽家。Reol×Mori Calliope「虚像のCarousel」で作詞・作曲・編曲・プログラミング・全楽器を担当。",
+      "links": [
+        {
+          "label": "Universal Music公式プロフィール",
+          "url": "https://www.universal-music.co.jp/tsujimurayuki/biography/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Universal Music 辻村有記プロフィール",
+          "url": "https://www.universal-music.co.jp/tsujimurayuki/biography/"
+        },
+        {
+          "label": "Reol×Mori Calliope「虚像のCarousel」公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "slug": "meg-guitarist",
+      "name": "MEG",
+      "type": "person",
+      "aliases": [],
+      "headline": "ギタリスト・作曲家・編曲家",
+      "summary": "ギター演奏と楽曲制作を行う音楽家。Reol×Mori Calliope「虚像のCarousel」で共同編曲とギターを担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.megthemusic.com/about"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MEG公式サイト About",
+          "url": "https://www.megthemusic.com/about"
+        },
+        {
+          "label": "Reol×Mori Calliope「虚像のCarousel」公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a4b-209e-71de-ab42-03ae436074bc",
+      "slug": "hikakin",
+      "name": "HIKAKIN",
+      "type": "person",
+      "aliases": [
+        "ヒカキン"
+      ],
+      "headline": "動画クリエイター",
+      "summary": "UUUM所属の動画クリエイター。YouTube FanFest Japan 2019のCreator Award授賞パートで司会を担当。",
+      "links": [
+        {
+          "label": "UUUM公式プロフィール",
+          "url": "https://uuum.jp/creator/hikakin"
+        }
+      ],
+      "sources": [
+        {
+          "label": "UUUM公式 HIKAKINプロフィール",
+          "url": "https://uuum.jp/creator/hikakin"
+        },
+        {
+          "label": "YouTube FanFest Japan 2019 Creator Award",
+          "url": "https://www.youtube.com/watch?v=Us8zDXVCozk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a4b-209f-7cbc-bd57-c51b78c257d6",
+      "slug": "maika-fujii",
+      "name": "藤井舞香",
+      "type": "person",
+      "aliases": [],
+      "headline": "コンテンポラリーダンサー",
+      "summary": "クラシックバレエとコンテンポラリーダンスを軸に活動するダンサー。Reol『侵攻アップグレード』東京公演にダンサーとして出演。",
+      "links": [
+        {
+          "label": "Studio Jupinusプロフィール",
+          "url": "https://www.jupinus.com/flow_gallery/gallery_list-1650-8516-1.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Studio Jupinus 藤井舞香プロフィール",
+          "url": "https://www.jupinus.com/flow_gallery/gallery_list-1650-8516-1.html"
+        },
+        {
+          "label": "Real Sound『侵攻アップグレード』東京公演レポート",
+          "url": "https://realsound.jp/2019/11/post-446011_2.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29a4b-20a0-70bb-b6da-327fb07b80cb",
+      "slug": "maria-abe",
+      "name": "阿部真理亜",
+      "type": "person",
+      "aliases": [
+        "Maria Abe"
+      ],
+      "headline": "ダンサー・振付家",
+      "summary": "コンテンポラリーダンスを中心に活動するダンサー・振付家。Reol『侵攻アップグレード』東京公演にダンサーとして出演。",
+      "links": [
+        {
+          "label": "Bunkamuraプロフィール",
+          "url": "https://www.bunkamura.co.jp/cocoon/lineup/26_umidoku/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bunkamura 阿部真理亜プロフィール",
+          "url": "https://www.bunkamura.co.jp/cocoon/lineup/26_umidoku/"
+        },
+        {
+          "label": "Real Sound『侵攻アップグレード』東京公演レポート",
+          "url": "https://realsound.jp/2019/11/post-446011_2.html"
+        }
+      ]
     }
   ],
   "credits": [
@@ -10236,6 +10520,10 @@
         {
           "label": "公開投稿 @RRReol",
           "url": "https://x.com/RRReol/status/2127017438164480127"
+        },
+        {
+          "label": "Reol 極秘LEGIT #2 大阪終演報告（Instagram）",
+          "url": "https://www.instagram.com/p/DgU0N52E2xf/"
         }
       ],
       "order": 205
@@ -40117,6 +40405,3097 @@
         }
       ],
       "order": 1659
+    },
+    {
+      "uuid": "01a29afe-8060-71ca-894b-fecd3fedafd6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 公式 LIVE REPORT",
+          "url": "https://www.rockmatsuri.com/2018/roar/"
+        }
+      ],
+      "order": 1660
+    },
+    {
+      "uuid": "01a29afe-8060-7901-8d3c-fba942d0d5f4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a3e5-708f-a9b3-30be6dc3e62f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース『刮目相待 -六の宴-』ライブレポート",
+          "url": "https://news.joysound.com/article/285143"
+        }
+      ],
+      "order": 1661
+    },
+    {
+      "uuid": "01a29afe-8060-7237-9ac6-2d28a97aa1cd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a3e5-708f-a9b3-30be6dc3e62f",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "エレキギターおよびアンコールでアコースティックギターを演奏。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース『刮目相待 -六の宴-』ライブレポート",
+          "url": "https://news.joysound.com/article/285143"
+        }
+      ],
+      "order": 1662
+    },
+    {
+      "uuid": "01a29afe-8060-79c8-8058-a7801fce5dd3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a3e5-708f-a9b3-30be6dc3e62f",
+      "itemSongUuid": null,
+      "role": "トランペット",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "『ROXY』でトランペットソロを演奏。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース『刮目相待 -六の宴-』ライブレポート",
+          "url": "https://news.joysound.com/article/285143"
+        }
+      ],
+      "order": 1663
+    },
+    {
+      "uuid": "01a29a97-0c00-7017-9fb2-69b4df2c1d02",
+      "personUuid": "01a28f5c-4fa6-78f4-9927-a0006270a2f2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a9ab-73bb-a2f5-5dcab3612283",
+      "itemSongUuid": "019e82a6-a94b-7f54-a48f-076877d80aed",
+      "role": "ダンサー",
+      "scope": "stage",
+      "creditedAs": "MIKUNANA",
+      "detail": "アンコール「ウテナ」・2名編成",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ「Reol、秘密のライブ『文明ココロミー』で見せたもの」",
+          "url": "https://lp.p.pia.jp/article/news/64945/index.html"
+        }
+      ],
+      "order": 1664
+    },
+    {
+      "uuid": "01a29a16-3291-74a0-8a93-a13886ca0f87",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 19/20 Reol ライブ写真＆セットリスト",
+          "url": "https://rockinon.com/quick/cdj1920/detail/191351"
+        }
+      ],
+      "order": 1665
+    },
+    {
+      "uuid": "01a29a16-3289-7fa4-8964-9bfc62a5d77d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 広島公演終演報告",
+          "url": "https://x.com/RRReol/status/1226140676452048896"
+        }
+      ],
+      "order": 1666
+    },
+    {
+      "uuid": "01a29a16-328a-7284-bd7d-af57fac684c4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol OFFICIAL 広島公演報告",
+          "url": "https://x.com/RRReol_official/status/1226741149450194944"
+        }
+      ],
+      "order": 1667
+    },
+    {
+      "uuid": "01a29a16-328b-7af5-8d22-5f9aa4f1fa9a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol OFFICIAL 広島公演報告",
+          "url": "https://x.com/RRReol_official/status/1226741149450194944"
+        }
+      ],
+      "order": 1668
+    },
+    {
+      "uuid": "01a29a16-328c-7621-be66-2a208d01e26e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b08f-70ee-a81c-e8b48b81a298",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 福岡公演終演報告",
+          "url": "https://x.com/RRReol/status/1226937816497545228"
+        }
+      ],
+      "order": 1669
+    },
+    {
+      "uuid": "01a299cd-f882-72a6-add8-7225421f90dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b0fd-7243-b17e-17da81ebcf81",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "Reol Japan Tour 2020「ハーメルンの大号令」の開催済み公演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol?_normalbrowse_=1"
+        }
+      ],
+      "order": 1670
+    },
+    {
+      "uuid": "01a299cd-f882-762f-b724-a47e71f16692",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b179-7b31-9b41-f89775761f42",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "Reol Japan Tour 2020「ハーメルンの大号令」の開催済み公演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol?_normalbrowse_=1"
+        }
+      ],
+      "order": 1671
+    },
+    {
+      "uuid": "01a299cd-f882-7995-8573-1925253e93da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": null,
+      "role": "映像出演・歌唱",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "無観客YouTube Liveおよび映像作品収録。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Reol LIVE 2019-2020」DVD/BD",
+          "url": "https://reol.jp/discography/detail/17/"
+        },
+        {
+          "label": "Reol公式「第六感」Live at ハーメルンの大号令 -接続編-",
+          "url": "https://www.youtube.com/watch?v=UbeG_GmPZlY"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol?_normalbrowse_=1"
+        }
+      ],
+      "order": 1672
+    },
+    {
+      "uuid": "01a299cd-f882-7c30-9381-8e2a19bc0386",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b450-7304-88a4-ef4a5d9b8cdc",
+      "itemSongUuid": "019e82a6-ff8d-7a6a-b598-50fc647776f9",
+      "role": "映像出演・歌唱",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "「第六感」のアーティストパフォーマンス。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube公式ブログ「YouTube FanFest Japan 2020 日本ステージ プログラム発表」",
+          "url": "https://blog.youtube/intl/ja-jp/news-and-events/2020_10_youtube-fanfest-japan-2020/"
+        },
+        {
+          "label": "Reol公式「第六感」Live from YouTube FanFest 2020",
+          "url": "https://www.youtube.com/watch?v=ieF_TtJhAxo"
+        }
+      ],
+      "order": 1673
+    },
+    {
+      "uuid": "01a299cd-f882-79c1-97ab-c31a42d940b2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "itemSongUuid": "01a24731-7e74-7d1f-80fb-a19bfd71cc94",
+      "role": "スタジオ歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "番組内スタジオライブ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "日本テレビ「バズリズム02」2020年9月25日放送内容",
+          "url": "https://www.ntv.co.jp/buzzrhythm/oa/20200925.html"
+        }
+      ],
+      "order": 1674
+    },
+    {
+      "uuid": "01a299ab-1d99-774d-8d47-89ea4e381a5f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e7c-7d6f-9861-f58f6ff53e0e",
+      "itemSongUuid": "01a24731-7e80-7e73-b6cf-e070cd3db546",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "東京ゲゲゲイとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TV LIFE 出演発表",
+          "url": "https://www.tvlife.jp/music/323922"
+        },
+        {
+          "label": "ぴあ音楽／音楽ナタリー 出演者・歌唱曲",
+          "url": "https://lp.p.pia.jp/article/news/138066/index.html"
+        }
+      ],
+      "order": 1675
+    },
+    {
+      "uuid": "01a299ab-1d9a-7b1e-8d47-89ea8ffe9905",
+      "personUuid": "01a28f5c-4fa1-76ff-b7f6-16f0431d6187",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e7c-7d6f-9861-f58f6ff53e0e",
+      "itemSongUuid": "01a24731-7e80-7e73-b6cf-e070cd3db546",
+      "role": "ダンス共演",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "Reol feat. 東京ゲゲゲイとして共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TV LIFE 出演発表",
+          "url": "https://www.tvlife.jp/music/323922"
+        },
+        {
+          "label": "ぴあ音楽／音楽ナタリー 出演者・歌唱曲",
+          "url": "https://lp.p.pia.jp/article/news/138066/index.html"
+        }
+      ],
+      "order": 1676
+    },
+    {
+      "uuid": "01a29a16-3290-7cb7-9ca7-bac11c7386ee",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2244-7af9-86ab-076261f6409c",
+      "itemSongUuid": null,
+      "role": "映像出演・歌唱",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "YouTube Live配信映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ゆーれいずみー / Phanto(me) [Special Live from YouTube Space Tokyo]",
+          "url": "https://www.youtube.com/watch?v=K4pUnClQJNA"
+        }
+      ],
+      "order": 1677
+    },
+    {
+      "uuid": "01a29cab-e241-7237-ae10-7a285af7d7a0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 2nd Full Album『金字塔』公式ディスコグラフィー",
+          "url": "https://reol.jp/discography/detail/13/"
+        }
+      ],
+      "order": 1678
+    },
+    {
+      "uuid": "01a29cab-e242-705b-8f30-e1d956f47389",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1679
+    },
+    {
+      "uuid": "01a29cab-e243-7ea8-9a32-7b91b0a1bd5a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1680
+    },
+    {
+      "uuid": "01a29cab-e244-782b-a43f-5a1320dfb897",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1681
+    },
+    {
+      "uuid": "01a29cab-e245-73a5-bb6f-171cb57aa1af",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-aede-7f64-a17b-7b73662a8470",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1682
+    },
+    {
+      "uuid": "01a29cab-e246-751d-92b6-f26e4fc51fe6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-aede-7f64-a17b-7b73662a8470",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1683
+    },
+    {
+      "uuid": "01a29cab-e247-7cae-bc61-040b62e2e01c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 2nd Full Album『金字塔』公式ディスコグラフィー",
+          "url": "https://reol.jp/discography/detail/13/"
+        }
+      ],
+      "order": 1684
+    },
+    {
+      "uuid": "01a29cab-e248-78c5-bd21-702e1d80b7db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1685
+    },
+    {
+      "uuid": "01a29cab-e249-77f1-8c9c-ad727da85790",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1686
+    },
+    {
+      "uuid": "01a29cab-e24a-759e-8350-aa73b1714086",
+      "personUuid": "01a28f5c-4f84-75ae-9ea8-996bfe5da141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ケンモチヒデフミ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1687
+    },
+    {
+      "uuid": "01a29cab-e24b-7eda-9e38-6dda8b978638",
+      "personUuid": "01a28f5c-4f84-75ae-9ea8-996bfe5da141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "トラックメイク",
+      "scope": "audio",
+      "creditedAs": "ケンモチヒデフミ",
+      "detail": "本人コメントでトラックメイキングを明記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1688
+    },
+    {
+      "uuid": "01a29cab-e24c-7145-a929-ab943e02f4ba",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1689
+    },
+    {
+      "uuid": "01a29cab-e24d-7656-8cf7-fbe22b98e201",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 2nd Full Album『金字塔』公式ディスコグラフィー",
+          "url": "https://reol.jp/discography/detail/13/"
+        }
+      ],
+      "order": 1690
+    },
+    {
+      "uuid": "01a29cab-e24e-76cf-b40b-ab2e1309efc6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1691
+    },
+    {
+      "uuid": "01a29cab-e24f-7738-8251-f2ab48e72590",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1692
+    },
+    {
+      "uuid": "01a29cab-e250-7553-befa-f757a6fc552b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1693
+    },
+    {
+      "uuid": "01a29cab-e251-7686-8108-3d4487a755d2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 2nd Full Album『金字塔』公式ディスコグラフィー",
+          "url": "https://reol.jp/discography/detail/13/"
+        }
+      ],
+      "order": 1694
+    },
+    {
+      "uuid": "01a29cab-e252-7b54-9317-474ab84c02d5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1695
+    },
+    {
+      "uuid": "01a29cab-e253-7b84-956c-9c47f90efa25",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1696
+    },
+    {
+      "uuid": "01a29cab-e254-7b06-b20b-a5ed544ddebd",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Masayoshi Iimori",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1697
+    },
+    {
+      "uuid": "01a29cab-e255-7c37-a4cf-9cf6459fe5ce",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "ビート制作",
+      "scope": "audio",
+      "creditedAs": "Masayoshi Iimori",
+      "detail": "本人コメントでビートを制作したと明記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1698
+    },
+    {
+      "uuid": "01a29cab-e256-7608-b5d7-205ff5db6939",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1699
+    },
+    {
+      "uuid": "01a29afe-8060-79df-afb6-2a83b2b20424",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 2nd Full Album『金字塔』公式ディスコグラフィー",
+          "url": "https://reol.jp/discography/detail/13/"
+        }
+      ],
+      "order": 1700
+    },
+    {
+      "uuid": "01a29afe-8060-74c6-9f83-94250759f2cd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1701
+    },
+    {
+      "uuid": "01a29afe-8060-7961-90d6-2cb8f31e14c6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1702
+    },
+    {
+      "uuid": "01a29afe-8060-7ca2-b94c-1c4374300622",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1703
+    },
+    {
+      "uuid": "01a29afe-8060-7af5-9d65-599d763dbaaa",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1704
+    },
+    {
+      "uuid": "01a29afe-8060-77b3-ba51-fe87fba2ce62",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b0ed-76e9-a147-07373358994e",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1705
+    },
+    {
+      "uuid": "01a29afe-8060-7920-afe3-29e7b4758ebe",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b0ed-76e9-a147-07373358994e",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1706
+    },
+    {
+      "uuid": "01a29afe-8060-7e72-ba6a-14ba9def832e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 2nd Full Album『金字塔』公式ディスコグラフィー",
+          "url": "https://reol.jp/discography/detail/13/"
+        }
+      ],
+      "order": 1707
+    },
+    {
+      "uuid": "01a29afe-8060-78bd-b272-a2dc615d69e3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1708
+    },
+    {
+      "uuid": "01a29afe-8060-7ba1-8c0d-0ed52692dd24",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』全曲トラックリスト・曲別クレジット",
+          "url": "https://lp.p.pia.jp/article/news/93604/index.html"
+        }
+      ],
+      "order": 1709
+    },
+    {
+      "uuid": "01a29afe-8060-7f7c-a98b-c37f4058fd9f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "アルバム全曲のMIX。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『金字塔』参加アーティストコメント",
+          "url": "https://lp.p.pia.jp/article/news/85751/index.html"
+        }
+      ],
+      "order": 1710
+    },
+    {
+      "uuid": "01a29a97-0c00-7009-b984-1356cd729b18",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Ms.CONTROL」Official Audio",
+          "url": "https://www.youtube.com/watch?v=uJLCdufljGw"
+        }
+      ],
+      "order": 1711
+    },
+    {
+      "uuid": "01a29a97-0c00-700a-9b3e-85203f0c7de2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Ms.CONTROL」Official Audio",
+          "url": "https://www.youtube.com/watch?v=uJLCdufljGw"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1712
+    },
+    {
+      "uuid": "01a29a97-0c00-700b-b72a-81ec03a021d6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Ms.CONTROL」Official Audio",
+          "url": "https://www.youtube.com/watch?v=uJLCdufljGw"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1713
+    },
+    {
+      "uuid": "01a29a97-0c00-700c-8954-a3a6596ec734",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Ms.CONTROL」Official Audio",
+          "url": "https://www.youtube.com/watch?v=uJLCdufljGw"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1714
+    },
+    {
+      "uuid": "01a29a97-0c00-700d-85a0-7fd2858a9370",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b4cf-7347-9d12-536f29d4cf12",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "Sound Produced",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Ms.CONTROL」Official Audio",
+          "url": "https://www.youtube.com/watch?v=uJLCdufljGw"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1715
+    },
+    {
+      "uuid": "01a29a97-0c00-700e-816c-db7ea156cfdc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b52b-7686-826a-df43d94c74c5",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「白夜 / White Midnight」Music Video",
+          "url": "https://www.youtube.com/watch?v=YVIvnYFsfXM"
+        }
+      ],
+      "order": 1716
+    },
+    {
+      "uuid": "01a29a97-0c00-700f-b376-5d183b3899ae",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b52b-7686-826a-df43d94c74c5",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「白夜 / White Midnight」Music Video",
+          "url": "https://www.youtube.com/watch?v=YVIvnYFsfXM"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1717
+    },
+    {
+      "uuid": "01a29a97-0c00-7010-9fb2-69b487f4858a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b52b-7686-826a-df43d94c74c5",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「白夜 / White Midnight」Music Video",
+          "url": "https://www.youtube.com/watch?v=YVIvnYFsfXM"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1718
+    },
+    {
+      "uuid": "01a29a97-0c00-7011-bd38-372a61168f9c",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b52b-7686-826a-df43d94c74c5",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "KOTONOHOUSE",
+      "detail": "Sound Produced",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「白夜 / White Midnight」Music Video",
+          "url": "https://www.youtube.com/watch?v=YVIvnYFsfXM"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1719
+    },
+    {
+      "uuid": "01a29a97-0c00-7012-a6cd-c88712bbb819",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Nd60」Official Audio",
+          "url": "https://www.youtube.com/watch?v=jR-o0f-H9pg"
+        }
+      ],
+      "order": 1720
+    },
+    {
+      "uuid": "01a29a97-0c00-7013-a8a7-da711425aa33",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Nd60」Official Audio",
+          "url": "https://www.youtube.com/watch?v=jR-o0f-H9pg"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1721
+    },
+    {
+      "uuid": "01a29a97-0c00-7014-94a3-a6cd0001362f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Nd60」Official Audio",
+          "url": "https://www.youtube.com/watch?v=jR-o0f-H9pg"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1722
+    },
+    {
+      "uuid": "01a29a97-0c00-7015-9af1-9c4b1e3764b5",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Geek Boy Al Swettenham",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Nd60」Official Audio",
+          "url": "https://www.youtube.com/watch?v=jR-o0f-H9pg"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1723
+    },
+    {
+      "uuid": "01a29a97-0c00-7016-ae35-102fea73d011",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b65d-763b-bc27-2fbe2ae62a8a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Geek Boy Al Swettenham",
+      "detail": "Sound Produced",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Nd60」Official Audio",
+          "url": "https://www.youtube.com/watch?v=jR-o0f-H9pg"
+        },
+        {
+          "label": "SPICE『第六感』全楽曲クレジット",
+          "url": "https://spice.eplus.jp/articles/296157"
+        }
+      ],
+      "order": 1724
+    },
+    {
+      "uuid": "01a29a97-0c00-7005-b4c3-46ed20a156cf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b998-719f-8189-4b4c8920f44a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「COLORED DISC」収録内容公開",
+          "url": "https://reol.jp/news/detail/115"
+        },
+        {
+          "label": "タワーレコード「COLORED DISC」商品情報",
+          "url": "https://tower.jp/item/5528583"
+        }
+      ],
+      "order": 1725
+    },
+    {
+      "uuid": "01a29a97-0c00-7006-9ee5-005fea73d011",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b998-719f-8189-4b4c8920f44a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "タワーレコード「COLORED DISC」商品情報",
+          "url": "https://tower.jp/item/5528583"
+        }
+      ],
+      "order": 1726
+    },
+    {
+      "uuid": "01a29a97-0c00-7007-8e55-b04f9ae30001",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b998-719f-8189-4b4c8920f44a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Masayoshi Iimori",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「COLORED DISC」収録内容公開",
+          "url": "https://reol.jp/news/detail/115"
+        },
+        {
+          "label": "タワーレコード「COLORED DISC」商品情報",
+          "url": "https://tower.jp/item/5528583"
+        }
+      ],
+      "order": 1727
+    },
+    {
+      "uuid": "01a29a97-0c00-7008-bad1-fc2b2e87f485",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b998-719f-8189-4b4c8920f44a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Masayoshi Iimori",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「COLORED DISC」収録内容公開",
+          "url": "https://reol.jp/news/detail/115"
+        },
+        {
+          "label": "タワーレコード「COLORED DISC」商品情報",
+          "url": "https://tower.jp/item/5528583"
+        }
+      ],
+      "order": 1728
+    },
+    {
+      "uuid": "01a29a16-3283-73ed-8495-f887bcf13ac9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ],
+      "order": 1729
+    },
+    {
+      "uuid": "01a29a16-3284-731c-9c34-fc6b4dfe8be2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作詞。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」特設サイト",
+          "url": "https://reol.jp/feature/kissaki"
+        },
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ],
+      "order": 1730
+    },
+    {
+      "uuid": "01a29a16-3285-7a3a-8cc5-8ee5c915ce24",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」特設サイト",
+          "url": "https://reol.jp/feature/kissaki"
+        },
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ],
+      "order": 1731
+    },
+    {
+      "uuid": "01a29a16-3286-7914-b9f1-bfd4fa9f71fd",
+      "personUuid": "01a29a16-326c-742b-a65e-8e257a1fef8f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "ラップ",
+      "scope": "vocal",
+      "creditedAs": "TOPHAMHAT-KYO",
+      "detail": "追加ラップバース。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ],
+      "order": 1732
+    },
+    {
+      "uuid": "01a29a16-3287-70c7-a032-cce7fe189146",
+      "personUuid": "01a29a16-326c-742b-a65e-8e257a1fef8f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "追加ラップ作詞",
+      "scope": "audio",
+      "creditedAs": "TOPHAMHAT-KYO",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ],
+      "order": 1733
+    },
+    {
+      "uuid": "01a29a16-3288-7e93-ae86-c12ca387d73f",
+      "personUuid": "01a29a16-326d-79f9-a715-1107cf171eac",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "リミックス・編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "トラックを再構築。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ],
+      "order": 1734
+    },
+    {
+      "uuid": "01a29a4b-20a1-78ef-a477-4fe6275d226d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bc2f-7368-8f62-51d3721d74a2",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1735
+    },
+    {
+      "uuid": "01a29a4b-20a2-78ba-ae10-e17455e59176",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bc2f-7368-8f62-51d3721d74a2",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1736
+    },
+    {
+      "uuid": "01a29a4b-20a3-7c4b-b632-eb5eeeea0c51",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bc2f-7368-8f62-51d3721d74a2",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1737
+    },
+    {
+      "uuid": "01a29a4b-20a4-7925-9b0b-4836ab8eb184",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bc2f-7368-8f62-51d3721d74a2",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Naoki Itai",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1738
+    },
+    {
+      "uuid": "01a29a4b-20a5-7094-9e1b-b57832751f40",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bc93-7d99-aece-45b1e7ea8717",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        },
+        {
+          "label": "Reol公式シングル「切っ先」ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/34/"
+        }
+      ],
+      "order": 1739
+    },
+    {
+      "uuid": "01a29a4b-20a6-7722-bba4-1313757b4fcd",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bc93-7d99-aece-45b1e7ea8717",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Naoki Itai",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        },
+        {
+          "label": "Reol公式シングル「切っ先」ディスコグラフィ",
+          "url": "https://reol.jp/discography/detail/34/"
+        }
+      ],
+      "order": 1740
+    },
+    {
+      "uuid": "01a29a4b-20a7-708d-986f-5bdf95949c59",
+      "personUuid": "01a28f5c-4f84-75ae-9ea8-996bfe5da141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bcf6-7878-b322-75944fe394c8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ケンモチヒデフミ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先」CD収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        },
+        {
+          "label": "綺羅綺羅（Sony Music Labels提供音源）",
+          "url": "https://www.youtube.com/watch?v=0Uz9zWvHx2M"
+        }
+      ],
+      "order": 1741
+    },
+    {
+      "uuid": "01a29a4b-20a8-7ced-9c94-200038797a4b",
+      "personUuid": "01a28f5c-4f84-75ae-9ea8-996bfe5da141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bcf6-7878-b322-75944fe394c8",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ケンモチヒデフミ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先」CD収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        },
+        {
+          "label": "綺羅綺羅（Sony Music Labels提供音源）",
+          "url": "https://www.youtube.com/watch?v=0Uz9zWvHx2M"
+        }
+      ],
+      "order": 1742
+    },
+    {
+      "uuid": "01a299cd-f882-7ff0-8fa1-6e15584961db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bd6b-7747-9245-2e75cfa1eda2",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "曲別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Final Call（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=9s1gEUeEZK4"
+        }
+      ],
+      "order": 1743
+    },
+    {
+      "uuid": "01a299cd-f882-725b-8579-495b769622d2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bd6b-7747-9245-2e75cfa1eda2",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1744
+    },
+    {
+      "uuid": "01a299cd-f882-7fc6-a193-0c435a01a8c3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bd6b-7747-9245-2e75cfa1eda2",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1745
+    },
+    {
+      "uuid": "01a299cd-f882-70f6-8fdf-650bd103425d",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bd6b-7747-9245-2e75cfa1eda2",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジットと配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "Final Call（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=9s1gEUeEZK4"
+        }
+      ],
+      "order": 1746
+    },
+    {
+      "uuid": "01a299cd-f882-7bd4-839b-247b75bd629e",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bd6b-7747-9245-2e75cfa1eda2",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジットと配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "Final Call（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=9s1gEUeEZK4"
+        }
+      ],
+      "order": 1747
+    },
+    {
+      "uuid": "01a299cd-f882-7645-9fd4-22aba9abc710",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "曲別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TAKE OFF（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=_obXLr57EQE"
+        }
+      ],
+      "order": 1748
+    },
+    {
+      "uuid": "01a299cd-f882-7326-8c85-e97023230fac",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1749
+    },
+    {
+      "uuid": "01a299cd-f882-72f3-96da-bd956d76bd21",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1750
+    },
+    {
+      "uuid": "01a299cd-f882-72b8-a4a2-0def41f434fc",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジットと配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "TAKE OFF（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=_obXLr57EQE"
+        }
+      ],
+      "order": 1751
+    },
+    {
+      "uuid": "01a299cd-f882-7130-a137-e99c5debd9f8",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bdd1-7295-9bf8-64d7d0ce5e4e",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジットと配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "TAKE OFF（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=_obXLr57EQE"
+        }
+      ],
+      "order": 1752
+    },
+    {
+      "uuid": "01a29a16-3270-7ff4-9606-a0bae374b4f4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bf28-7f63-8d0a-0c63f32097aa",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "曲別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-Neo Nostalgia-（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=o4RZdUekBb4"
+        }
+      ],
+      "order": 1753
+    },
+    {
+      "uuid": "01a29a16-3271-7c2e-85c7-5f1cb27b46d5",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bf28-7f63-8d0a-0c63f32097aa",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "-Neo Nostalgia-（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=o4RZdUekBb4"
+        }
+      ],
+      "order": 1754
+    },
+    {
+      "uuid": "01a29a16-3272-7626-aecc-b3ec7d407a74",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bf28-7f63-8d0a-0c63f32097aa",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "-Neo Nostalgia-（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=o4RZdUekBb4"
+        }
+      ],
+      "order": 1755
+    },
+    {
+      "uuid": "01a29a16-3273-7b65-ad3d-556de137361f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "Reol名義の収録曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「BLACK BOX」特設サイト",
+          "url": "https://reol.jp/feature/al_blackbox"
+        }
+      ],
+      "order": 1756
+    },
+    {
+      "uuid": "01a29a16-3274-77d4-b174-5a32551aab35",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1757
+    },
+    {
+      "uuid": "01a29a16-3275-749a-9bc2-8bb8c7cfb1a4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1758
+    },
+    {
+      "uuid": "01a29a16-3276-7f15-8fbb-2874fea3515d",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1759
+    },
+    {
+      "uuid": "01a29a16-3277-7eb6-9c53-beb1cd52d6e6",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1760
+    },
+    {
+      "uuid": "01a29a16-3278-7770-ad05-b5e6183e66cb",
+      "personUuid": "01a29a16-326e-7a02-9075-79eff24434d9",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Hiromu (INIMI)",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1761
+    },
+    {
+      "uuid": "01a29a16-3279-7484-8599-824180b1be3b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c0bf-7b4a-a2ca-c7b4da46bd3d",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "曲別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-#000000-（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=OrP0UjNboJM"
+        }
+      ],
+      "order": 1762
+    },
+    {
+      "uuid": "01a29a16-327a-7ebb-8817-3b5f17d674b9",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c0bf-7b4a-a2ca-c7b4da46bd3d",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "-#000000-（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=OrP0UjNboJM"
+        }
+      ],
+      "order": 1763
+    },
+    {
+      "uuid": "01a29a16-327b-72c3-b15d-4d90ffc4312e",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c0bf-7b4a-a2ca-c7b4da46bd3d",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "-#000000-（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=OrP0UjNboJM"
+        }
+      ],
+      "order": 1764
+    },
+    {
+      "uuid": "01a299cd-f881-7a90-b2c6-5969c0509db7",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Anime Size)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=JdTnQBBHATw"
+        }
+      ],
+      "order": 1765
+    },
+    {
+      "uuid": "01a299cd-f881-7ef3-8da6-e427f1d49b34",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Anime Size)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=JdTnQBBHATw"
+        }
+      ],
+      "order": 1766
+    },
+    {
+      "uuid": "01a299cd-f881-721b-abe6-8d52a5e6d872",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Anime Size)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=JdTnQBBHATw"
+        }
+      ],
+      "order": 1767
+    },
+    {
+      "uuid": "01a299cd-f881-7205-b82d-d4024137a6bd",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Anime Size)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=JdTnQBBHATw"
+        }
+      ],
+      "order": 1768
+    },
+    {
+      "uuid": "01a299cd-f881-74d6-9e25-da05dbc9d0aa",
+      "personUuid": "01a28f5c-4f78-7d41-9e47-e073c7095049",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Anime Size)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=JdTnQBBHATw"
+        }
+      ],
+      "order": 1769
+    },
+    {
+      "uuid": "01a299cd-f881-775f-ac49-eeeb77e1cdfe",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "FZMZ feat. icyとして歌唱。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Anime Size)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=JdTnQBBHATw"
+        },
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1770
+    },
+    {
+      "uuid": "01a299cd-f881-7fda-86ba-4add3a4691f7",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Instrumental)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rQcr7Us5B9s"
+        }
+      ],
+      "order": 1771
+    },
+    {
+      "uuid": "01a299cd-f881-77f3-a400-dcfbf2cc0638",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Instrumental)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rQcr7Us5B9s"
+        }
+      ],
+      "order": 1772
+    },
+    {
+      "uuid": "01a299cd-f881-740c-bc1d-0377094df26b",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Instrumental)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rQcr7Us5B9s"
+        }
+      ],
+      "order": 1773
+    },
+    {
+      "uuid": "01a299cd-f881-72c4-89ae-46d5eb3f9166",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Instrumental)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rQcr7Us5B9s"
+        }
+      ],
+      "order": 1774
+    },
+    {
+      "uuid": "01a299cd-f881-7f30-9694-16885eef65d8",
+      "personUuid": "01a28f5c-4f78-7d41-9e47-e073c7095049",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "版別の配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Danger Danger (Instrumental)（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rQcr7Us5B9s"
+        }
+      ],
+      "order": 1775
+    },
+    {
+      "uuid": "01a29afe-8060-7fe0-8152-a88fa46754d9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a240e2-83a2-7d70-b629-52db20863585",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "宮下遊 feat. Reolの客演ボーカル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "KAI-YOU『幸福の致死量 feat. Reol』公開報道",
+          "url": "https://kai-you.net/article/81609"
+        }
+      ],
+      "order": 1776
+    },
+    {
+      "uuid": "01a29a4b-20b4-713b-8fae-9314a0f3e7a4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1777
+    },
+    {
+      "uuid": "01a29a4b-20b5-7c3f-bbfc-04a51e64a634",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1778
+    },
+    {
+      "uuid": "01a29a4b-20b6-7a6e-91f8-1b9bb6da9a87",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1779
+    },
+    {
+      "uuid": "01a29a4b-20b7-7c65-a9b0-3c1e0e9a927b",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Naoki Itai",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「切っ先 -Anime Ver.-」配信告知",
+          "url": "https://reol.jp/news/detail/186"
+        }
+      ],
+      "order": 1780
+    },
+    {
+      "uuid": "01a29a16-327c-7838-b8ad-979ca9e62487",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1781
+    },
+    {
+      "uuid": "01a29a16-327d-70c3-bdb8-00b486331a6c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1782
+    },
+    {
+      "uuid": "01a29a16-327e-7b7a-b968-f1c06ea2323c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1783
+    },
+    {
+      "uuid": "01a29a16-327f-7227-85fe-dc4af53caf6e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1784
+    },
+    {
+      "uuid": "01a29a16-3280-7f17-b25a-ddd8fa15fc2c",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "THE FIRST TAKEオリジナルアレンジ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        },
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 1785
+    },
+    {
+      "uuid": "01a29a16-3281-7219-a7e2-907db7199dd9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": "Ryosuke Nikamoto",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1786
+    },
+    {
+      "uuid": "01a29a16-3282-7106-8e1d-a737ec86fc59",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7a98-8a6e-0fc59aae805f",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": "Shunsuke Uehara",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE FIRST TAKE",
+          "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        }
+      ],
+      "order": 1787
+    },
+    {
+      "uuid": "01a299cd-f881-7c74-820d-7c1343b61027",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表のクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1788
+    },
+    {
+      "uuid": "01a299cd-f881-71dc-8a5a-249aa04ba805",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表のクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1789
+    },
+    {
+      "uuid": "01a299cd-f881-7240-a9ea-e27c3ad03998",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表のクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1790
+    },
+    {
+      "uuid": "01a299cd-f881-7f1d-8abb-c20aba7a116b",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表のクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1791
+    },
+    {
+      "uuid": "01a299cd-f881-79eb-b858-c295ea959e01",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表のクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1792
+    },
+    {
+      "uuid": "01a299cd-f881-7eac-af5b-b159468d8bff",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表のクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        }
+      ],
+      "order": 1793
+    },
+    {
+      "uuid": "01a299cd-f881-77da-9370-9a5746dae16c",
+      "personUuid": "01a28f5c-4f78-7d41-9e47-e073c7095049",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式発表と版別配信メタデータ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        },
+        {
+          "label": "Danger Danger（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rvFfHgNlj-I"
+        }
+      ],
+      "order": 1794
+    },
+    {
+      "uuid": "01a299cd-f881-78b2-9e68-c3fd05bc5823",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "FZMZ feat. icyのゲストボーカル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger」配信・CD発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559545"
+        },
+        {
+          "label": "Danger Danger（Sony Music Labels提供）",
+          "url": "https://www.youtube.com/watch?v=rvFfHgNlj-I"
+        }
+      ],
+      "order": 1795
+    },
+    {
+      "uuid": "01a29a97-0c00-7001-8279-8413d27b78d9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo公式 ULTRAPANIC「仇なす光 feat. Reol」",
+          "url": "https://ultrapanic.com/archives/59"
+        }
+      ],
+      "order": 1796
+    },
+    {
+      "uuid": "01a29a97-0c00-7002-9ab1-5c0b362fbced",
+      "personUuid": "01a28c56-a4d7-76ed-a24d-4daeaaf65543",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "ぬゆり",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo公式 ULTRAPANIC「仇なす光 feat. Reol」",
+          "url": "https://ultrapanic.com/archives/59"
+        },
+        {
+          "label": "Uta-Net「仇なす光 feat. Reol」",
+          "url": "https://www.uta-net.com/song/329390/"
+        }
+      ],
+      "order": 1797
+    },
+    {
+      "uuid": "01a29a97-0c00-7003-86ed-68a712bbb819",
+      "personUuid": "01a28c56-a4d7-76ed-a24d-4daeaaf65543",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ぬゆり",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo公式 ULTRAPANIC「仇なす光 feat. Reol」",
+          "url": "https://ultrapanic.com/archives/59"
+        },
+        {
+          "label": "Uta-Net「仇なす光 feat. Reol」",
+          "url": "https://www.uta-net.com/song/329390/"
+        }
+      ],
+      "order": 1798
+    },
+    {
+      "uuid": "01a29a97-0c00-7004-92c9-94e3e69fecdd",
+      "personUuid": "01a28c56-a4d7-76ed-a24d-4daeaaf65543",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ぬゆり",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo公式 ULTRAPANIC「仇なす光 feat. Reol」",
+          "url": "https://ultrapanic.com/archives/59"
+        }
+      ],
+      "order": 1799
+    },
+    {
+      "uuid": "01a299ab-1d96-7bda-8d47-89e988e49e6d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe116",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 1800
+    },
+    {
+      "uuid": "01a299ab-1d98-737c-8d47-89ea0c719bb9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe118",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 1801
+    },
+    {
+      "uuid": "01a29a4b-20a9-7f37-a8f2-c6b1b4f9e73d",
+      "personUuid": "01a29a4b-209b-77f4-ba88-784e3ca9f34d",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Mori Calliope",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        },
+        {
+          "label": "Universal Music Japan「虚像のCarousel」配信告知",
+          "url": "https://www.universal-music.co.jp/mori-calliope/news/2023-08-18-3/"
+        }
+      ],
+      "order": 1802
+    },
+    {
+      "uuid": "01a29a4b-20aa-78cf-b903-0edf099fbf36",
+      "personUuid": "01a29a4b-209b-77f4-ba88-784e3ca9f34d",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Mori Calliope",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        },
+        {
+          "label": "Universal Music Japan「虚像のCarousel」配信告知",
+          "url": "https://www.universal-music.co.jp/mori-calliope/news/2023-08-18-3/"
+        }
+      ],
+      "order": 1803
+    },
+    {
+      "uuid": "01a29a4b-20ab-7ea0-ae16-fc8e1f35d6e0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        },
+        {
+          "label": "Universal Music Japan「虚像のCarousel」配信告知",
+          "url": "https://www.universal-music.co.jp/mori-calliope/news/2023-08-18-3/"
+        }
+      ],
+      "order": 1804
+    },
+    {
+      "uuid": "01a29a4b-20ac-79c5-aaff-c97616528695",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        },
+        {
+          "label": "Universal Music Japan「虚像のCarousel」配信告知",
+          "url": "https://www.universal-music.co.jp/mori-calliope/news/2023-08-18-3/"
+        }
+      ],
+      "order": 1805
+    },
+    {
+      "uuid": "01a29a4b-20ad-7c5b-8aee-44520f12fbf3",
+      "personUuid": "01a29a4b-209c-7072-b70b-f0e73cae3bdb",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Yuki Tsujimura",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        },
+        {
+          "label": "Universal Music Japan「虚像のCarousel」配信告知",
+          "url": "https://www.universal-music.co.jp/mori-calliope/news/2023-08-18-3/"
+        }
+      ],
+      "order": 1806
+    },
+    {
+      "uuid": "01a29a4b-20ae-744b-9056-2936e5260224",
+      "personUuid": "01a29a4b-209c-7072-b70b-f0e73cae3bdb",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Yuki Tsujimura",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 1807
+    },
+    {
+      "uuid": "01a29a4b-20af-7f42-8acf-40adc57a8d93",
+      "personUuid": "01a29a4b-209c-7072-b70b-f0e73cae3bdb",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Yuki Tsujimura",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 1808
+    },
+    {
+      "uuid": "01a29a4b-20b0-761d-8f93-cab11269b198",
+      "personUuid": "01a29a4b-209c-7072-b70b-f0e73cae3bdb",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "プログラミング",
+      "scope": "audio",
+      "creditedAs": "Yuki Tsujimura",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 1809
+    },
+    {
+      "uuid": "01a29a4b-20b1-70ee-b181-13061fe2ba24",
+      "personUuid": "01a29a4b-209c-7072-b70b-f0e73cae3bdb",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "全楽器",
+      "scope": "audio",
+      "creditedAs": "Yuki Tsujimura",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 1810
+    },
+    {
+      "uuid": "01a29a4b-20b2-7a34-b772-577a3f20ac01",
+      "personUuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "MEG",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 1811
+    },
+    {
+      "uuid": "01a29a4b-20b3-79d0-aff1-5c6cd7ea3b91",
+      "personUuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "audio",
+      "creditedAs": "MEG",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Mori Calliope × Reol『虚像のCarousel』公式MV",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 1812
     }
   ]
 }
