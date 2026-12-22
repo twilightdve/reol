@@ -6853,6 +6853,118 @@
           "url": "https://x.com/RRReol_official/status/2129974024533131453"
         }
       ]
+    },
+    {
+      "uuid": "01a29bab-cba8-75b1-894d-25c0dec1baea",
+      "slug": "narasaki",
+      "name": "NARASAKI",
+      "type": "person",
+      "aliases": [],
+      "headline": "ギタリスト・ボーカリスト・音楽プロデューサー",
+      "summary": "COALTAR OF THE DEEPERSでボーカル／ギターを務める音楽家。Reol「あ可よろし」のギターを担当。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/NACKIEeeee"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        },
+        {
+          "label": "COALTAR OF THE DEEPERS 公演プロフィール",
+          "url": "https://www.creativeman.co.jp/event/cod21/"
+        },
+        {
+          "label": "NARASAKI Xプロフィール",
+          "url": "https://x.com/NACKIEeeee"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29c6b-cc01-7e7e-9f56-228b5066deff",
+      "slug": "denpa-girl",
+      "name": "電波少女",
+      "type": "group",
+      "aliases": [],
+      "headline": "ヒップホップグループ",
+      "summary": "日本のヒップホップグループ。アルバム『HEALTH』の「21世紀難民」にれをる（from REOL）を客演に迎えた。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://ssl.sme.co.jp/artist/denpagirl/profile/"
+        },
+        {
+          "label": "TuneCore Japan",
+          "url": "https://www.tunecore.co.jp/artists/Denpa-Girl"
+        }
+      ],
+      "sources": [
+        {
+          "label": "電波少女 公式プロフィール",
+          "url": "https://ssl.sme.co.jp/artist/denpagirl/profile/"
+        },
+        {
+          "label": "電波少女『HEALTH』ディスコグラフィー",
+          "url": "https://www.sonymusic.co.jp/artist/denpagirl/info/485796"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29c6b-cc02-7c1a-902d-7a8ee639af2e",
+      "slug": "hashishi",
+      "name": "ハシシ",
+      "type": "person",
+      "aliases": [],
+      "headline": "ラッパー・作詞家・作曲家",
+      "summary": "電波少女のMC。『HEALTH』収録「21世紀難民 feat. れをる（from REOL）」の作詞とYohji Igarashiとの共同作曲を担当。",
+      "links": [
+        {
+          "label": "電波少女 公式プロフィール",
+          "url": "https://ssl.sme.co.jp/artist/denpagirl/profile/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "電波少女 公式プロフィール",
+          "url": "https://ssl.sme.co.jp/artist/denpagirl/profile/"
+        },
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29c6b-cc03-79af-b43c-337f846646aa",
+      "slug": "yohji-igarashi",
+      "name": "Yohji Igarashi",
+      "type": "person",
+      "aliases": [],
+      "headline": "プロデューサー・トラックメイカー・DJ",
+      "summary": "プロデューサー／トラックメイカー／DJ。「21世紀難民 feat. れをる（from REOL）」でハシシとの共同作曲と編曲を担当。",
+      "links": [
+        {
+          "label": "TuneCore Japan",
+          "url": "https://www.tunecore.co.jp/artists/Yohji-Igarashi?lang=en"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/yohji_igarashi/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Yohji Igarashi Artist Profile",
+          "url": "https://www.tunecore.co.jp/artists/Yohji-Igarashi?lang=en"
+        },
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -47479,6 +47591,742 @@
         }
       ],
       "order": 1983
+    },
+    {
+      "uuid": "01a29c6b-cc1a-7484-a5bc-a9163f671224",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9100-7de6-b068-abb907e16395",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "VIP KID（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=yrcE6JOWuwc"
+        }
+      ],
+      "order": 1984
+    },
+    {
+      "uuid": "01a29c6b-cc1b-74af-a309-42e1de4f4332",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9100-7de6-b068-abb907e16395",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "VIP KID（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=yrcE6JOWuwc"
+        }
+      ],
+      "order": 1985
+    },
+    {
+      "uuid": "01a29c6b-cc1c-77f2-bb47-e43cac7baf9a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9100-7de6-b068-abb907e16395",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "VIP KID（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=yrcE6JOWuwc"
+        }
+      ],
+      "order": 1986
+    },
+    {
+      "uuid": "01a29c6b-cc0d-745a-81e6-abf4020e01df",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "B12（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        }
+      ],
+      "order": 1987
+    },
+    {
+      "uuid": "01a29c6b-cc0e-70fd-b2c7-b834ff944919",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "B12（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        }
+      ],
+      "order": 1988
+    },
+    {
+      "uuid": "01a29c6b-cc0f-7c45-9d3e-04f9b495b167",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "B12（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        }
+      ],
+      "order": 1989
+    },
+    {
+      "uuid": "01a29c6b-cc10-7e43-a560-100aa2a1dc61",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-99bf-77c9-99cd-be2effc99c23",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "B12（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P1zz5OZ4ljU"
+        }
+      ],
+      "order": 1990
+    },
+    {
+      "uuid": "01a29c6b-cc11-7dbf-aa68-ffab90e93aed",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9a62-7eca-bbc3-b00a4788ccf0",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Endless Line（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=iYKhxpBLZ-c"
+        }
+      ],
+      "order": 1991
+    },
+    {
+      "uuid": "01a29c6b-cc12-7b85-ab9f-a5ec364da801",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9a62-7eca-bbc3-b00a4788ccf0",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Endless Line（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=iYKhxpBLZ-c"
+        }
+      ],
+      "order": 1992
+    },
+    {
+      "uuid": "01a29c6b-cc13-79a7-93d8-344b0e65a8b5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9a62-7eca-bbc3-b00a4788ccf0",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Endless Line（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=iYKhxpBLZ-c"
+        }
+      ],
+      "order": 1993
+    },
+    {
+      "uuid": "01a29bab-cbac-770a-b5b4-a83b21042410",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE「平面鏡」配信記事",
+          "url": "https://spice.eplus.jp/articles/166594"
+        }
+      ],
+      "order": 1994
+    },
+    {
+      "uuid": "01a29bab-cbad-7280-ae34-86a2fe75c0b8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE「平面鏡」配信記事",
+          "url": "https://spice.eplus.jp/articles/166594"
+        }
+      ],
+      "order": 1995
+    },
+    {
+      "uuid": "01a29bab-cbae-714c-adfb-9f2a3edec0e5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE「平面鏡」配信記事",
+          "url": "https://spice.eplus.jp/articles/166594"
+        }
+      ],
+      "order": 1996
+    },
+    {
+      "uuid": "01a29c6b-cc0a-7491-a393-e0947ee69378",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9bf7-794d-9501-a2010051b8f9",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        }
+      ],
+      "order": 1997
+    },
+    {
+      "uuid": "01a29c6b-cc0b-75d7-8b15-e06c5ca0c8d0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9bf7-794d-9501-a2010051b8f9",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        }
+      ],
+      "order": 1998
+    },
+    {
+      "uuid": "01a29c6b-cc0c-7d66-80a5-2cc0a082e307",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9bf7-794d-9501-a2010051b8f9",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "『虚構集』収録版。サウンドプロデュースも担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 1999
+    },
+    {
+      "uuid": "01a29bab-cbaf-7f33-9bef-2efbeae7b4bf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9d1d-7bc5-ab4f-5fd4f07c6c92",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2000
+    },
+    {
+      "uuid": "01a29bab-cbb0-7550-9704-c026facea1c7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9d1d-7bc5-ab4f-5fd4f07c6c92",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2001
+    },
+    {
+      "uuid": "01a29bab-cbb1-75ee-b469-fd07b502615a",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9d1d-7bc5-ab4f-5fd4f07c6c92",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "瀬恒啓",
+      "detail": "当時表記は瀬恒啓。正本personの既存UUID Satoshi Setsuneに名寄せ済み。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2002
+    },
+    {
+      "uuid": "01a29bab-cbb2-75cf-90d7-c86cf87989b8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9db9-780c-8bac-8a5af7dc20a4",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2003
+    },
+    {
+      "uuid": "01a29bab-cbb3-79c1-bef7-3d53dbdd0844",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9db9-780c-8bac-8a5af7dc20a4",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2004
+    },
+    {
+      "uuid": "01a29bab-cbb4-7860-a8dd-e46ab7e0a6cc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9db9-780c-8bac-8a5af7dc20a4",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": "Reolとの共作編曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2005
+    },
+    {
+      "uuid": "01a29bab-cbb5-7ad2-8b4b-59e3fb2f9035",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9db9-780c-8bac-8a5af7dc20a4",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": "Gigaとの共作編曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2006
+    },
+    {
+      "uuid": "01a29bab-cbb6-724b-95d0-59160742e7d5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9e1a-7177-9501-7ac3e24ed303",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2007
+    },
+    {
+      "uuid": "01a29bab-cbb7-783f-8002-8ea9e83142a7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9e1a-7177-9501-7ac3e24ed303",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2008
+    },
+    {
+      "uuid": "01a29bab-cbb8-7987-a5cc-5c3fda5dfe58",
+      "personUuid": "01a28f5c-4fab-71f0-8b3c-d8e63c885ab3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9e1a-7177-9501-7ac3e24ed303",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ミト",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2009
+    },
+    {
+      "uuid": "01a29bab-cbb9-7909-a85d-5c08be524f66",
+      "personUuid": "01a29bab-cba8-75b1-894d-25c0dec1baea",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9e1a-7177-9501-7ac3e24ed303",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "audio",
+      "creditedAs": "NARASAKI",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JOYSOUND 音楽ニュース「虚構集」",
+          "url": "https://news.joysound.com/article/267593"
+        },
+        {
+          "label": "Reol オフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 2010
+    },
+    {
+      "uuid": "01a29bab-cba9-7b75-b206-fca315e43f8e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 2011
+    },
+    {
+      "uuid": "01a29bab-cbaa-7cf8-bb55-6d16e0c8d98b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 2012
+    },
+    {
+      "uuid": "01a29bab-cbab-7246-b308-5947f3ed7aed",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 2013
+    },
+    {
+      "uuid": "01a29c6b-cc14-70ed-b26d-e34766f46926",
+      "personUuid": "01a29c6b-cc01-7e7e-9f56-228b5066deff",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "vocal",
+      "creditedAs": "電波少女",
+      "detail": "主アーティスト。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "電波少女メジャーデビューアルバム「HEALTH」収録内容決定！",
+          "url": "https://www.sonymusic.co.jp/artist/denpagirl/info/485796"
+        },
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) 歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ],
+      "order": 2014
+    },
+    {
+      "uuid": "01a29c6b-cc15-7b79-ad69-6c72cbfb1755",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "客演",
+      "scope": "vocal",
+      "creditedAs": "れをる（from REOL）",
+      "detail": "フィーチャリング歌唱。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "電波少女メジャーデビューアルバム「HEALTH」収録内容決定！",
+          "url": "https://www.sonymusic.co.jp/artist/denpagirl/info/485796"
+        },
+        {
+          "label": "電波少女『HEALTH』インタビュー",
+          "url": "https://e.usen.com/archive/sub-archive/19082.html"
+        }
+      ],
+      "order": 2015
+    },
+    {
+      "uuid": "01a29c6b-cc16-71e4-b1ff-e295b97846a4",
+      "personUuid": "01a29c6b-cc02-7c1a-902d-7a8ee639af2e",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "ハシシ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) 歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ],
+      "order": 2016
+    },
+    {
+      "uuid": "01a29c6b-cc17-7a48-a579-f3e0a5a1d1be",
+      "personUuid": "01a29c6b-cc02-7c1a-902d-7a8ee639af2e",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ハシシ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) 歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ],
+      "order": 2017
+    },
+    {
+      "uuid": "01a29c6b-cc18-7624-a583-d63073b6f15d",
+      "personUuid": "01a29c6b-cc03-79af-b43c-337f846646aa",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Yohji Igarashi",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) 歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ],
+      "order": 2018
+    },
+    {
+      "uuid": "01a29c6b-cc19-70bb-b3bb-fc1a6be1acc4",
+      "personUuid": "01a29c6b-cc03-79af-b43c-337f846646aa",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Yohji Igarashi",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "21世紀難民 feat.れをる(from REOL) 歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/237073/"
+        }
+      ],
+      "order": 2019
     }
   ]
 }
