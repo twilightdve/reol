@@ -62,14 +62,15 @@ export const XPost: React.FC<XPostProps> = ({ parentId, id, label }) => {
             <div className="h-3 bg-bx-surface/10 rounded w-4/6"></div>
           </div>
         </div>
-        {/* ローディングスピナー */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+        {/* ローディングスピナー。枠が画面より高い時も見えるよう、高さを合わせている間は上に置く */}
+        <div className={`absolute left-1/2 -translate-x-1/2 -translate-y-1/2 ${fit ? "top-24" : "top-1/2"}`}>
           <Spinner aria-label="post" color="info" size="xl" />
         </div>
       </div>
       <article
-        // 高さを合わせている間は、読み込み中の埋め込みで枠が伸びないよう、枠の下端に重ねて隠す
-        className={fit ? "absolute inset-x-0 bottom-0 h-10 overflow-hidden opacity-0" : ""}
+        // 高さを合わせている間は、読み込み中の埋め込みで枠が伸びないよう、枠の上端に重ねて隠す。
+        // 読み込みはここが画面に入った時に始まるので、枠が画面より高くても始まるよう、下ではなく上に置く
+        className={fit ? "pointer-events-none absolute inset-x-0 top-0 h-10 overflow-hidden opacity-0" : ""}
         key={`post-${parentId}-${id}`}
         onClick={handlePostClick}
       >
