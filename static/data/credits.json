@@ -6507,6 +6507,204 @@
           "url": "https://realsound.jp/2019/11/post-446011_2.html"
         }
       ]
+    },
+    {
+      "uuid": "01a2982d-2821-7677-9b8c-63535d1b89d2",
+      "slug": "yukio-nagoshi",
+      "name": "名越由貴夫",
+      "type": "person",
+      "aliases": [
+        "Yukio Nagoshi"
+      ],
+      "headline": "ギタリスト・作曲家・編曲家",
+      "summary": "ギタリスト、作曲家・編曲家・音楽プロデューサー。Reolの「切っ先 / THE FIRST TAKE」でギター演奏に参加。",
+      "links": [
+        {
+          "label": "Elara Straps アーティスト紹介",
+          "url": "https://www.elarastraps.jp/menu2/yukio_nagoshi/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Elara Straps 名越由貴夫 アーティスト紹介",
+          "url": "https://www.elarastraps.jp/menu2/yukio_nagoshi/"
+        },
+        {
+          "label": "THE FIRST TIMES Reol「切っ先 / THE FIRST TAKE」",
+          "url": "https://www.thefirsttimes.jp/news/0000320470/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2988c-4010-755a-9e37-9bd9d98d0c04",
+      "slug": "ziyoou-vachi",
+      "name": "女王蜂",
+      "type": "group",
+      "aliases": [
+        "QUEEN BEE"
+      ],
+      "headline": "ロックバンド",
+      "summary": "独自の音楽性と舞台表現で活動するロックバンド。Reolとは2023年の「さよなら中野サンプラザ音楽祭」で初の対バンを行った。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.ziyoou-vachi.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ソニーミュージック 女王蜂プロフィール",
+          "url": "https://www.sonymusic.co.jp/artist/ziyoou-vachi/profile/"
+        },
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2988c-4010-7eeb-b78d-70aebb420cfa",
+      "slug": "osaka-metropolitan-rock-festival-office",
+      "name": "OSAKA METROPOLITAN ROCK FESTIVAL事務局",
+      "type": "team",
+      "aliases": [],
+      "headline": "音楽フェス主催",
+      "summary": "大阪で開催されるMETROCKの主催事務局。Reolが出演した2023年大阪公演を主催した。",
+      "links": [
+        {
+          "label": "METROCK 2023公式アーカイブ",
+          "url": "https://metrock.jp/backnumber/2023/index.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "METROCK 2023公式アーカイブ",
+          "url": "https://metrock.jp/backnumber/2023/index.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "slug": "loco-kinoshita",
+      "name": "Loco Kinoshita",
+      "type": "person",
+      "aliases": [
+        "木下ロコ"
+      ],
+      "headline": "フォトグラファー",
+      "summary": "人物撮影、広告・商業写真、作品制作を行うフォトグラファー。Reolの極秘LEGIT #2 東京公演を撮影。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/locokinoshita/"
+        },
+        {
+          "label": "オンラインショップ",
+          "url": "https://kinoloco.theshop.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Loco Kinoshita Instagramプロフィール",
+          "url": "https://www.instagram.com/locokinoshita/"
+        },
+        {
+          "label": "FEELSEEN 木下ロコ写真展プロフィール",
+          "url": "https://feelseen.jp/blogs/news/kobe-loco-kinoshita-boundary"
+        }
+      ]
+    },
+    {
+      "uuid": "01a299ab-1d92-7c96-8d47-89e881caa3d5",
+      "slug": "riho-saito",
+      "name": "RIHO SAITO",
+      "type": "person",
+      "aliases": [
+        "齋藤 利保",
+        "Saito Manaty Riho"
+      ],
+      "headline": "デザイナー・スタイリスト",
+      "summary": "衣装制作とデザインを中心に活動するデザイナー／スタイリスト。Reolの極秘LEGIT #2東京・大阪公演でスタイリングを担当。",
+      "links": [
+        {
+          "label": "Instagram（作品）",
+          "url": "https://www.instagram.com/rihosaitooo/"
+        },
+        {
+          "label": "Instagram（個人）",
+          "url": "https://www.instagram.com/yes_manaita/"
+        },
+        {
+          "label": "プロフィール",
+          "url": "https://idetachi.com/member/riho-saito/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "イデタチ東京 RIHO SAITOプロフィール",
+          "url": "https://idetachi.com/member/riho-saito/"
+        },
+        {
+          "label": "Saito Manaty Riho Instagramプロフィール",
+          "url": "https://www.instagram.com/yes_manaita/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a299ab-1d93-7067-8d47-89e8c391227b",
+      "slug": "tenta-goto",
+      "name": "後藤天太",
+      "type": "person",
+      "aliases": [
+        "Tenta Goto"
+      ],
+      "headline": "サックス・フルート奏者",
+      "summary": "サックスを軸にフルートやクラリネットも演奏し、レコーディングやライブサポートで活動する奏者。Reolの「音沙汰」2027に参加。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://tentagoto.wa-sanbon.com/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tenta_gm/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "後藤天太 公式プロフィール",
+          "url": "https://tentagoto.wa-sanbon.com/profile/profile.html"
+        },
+        {
+          "label": "Reol「音沙汰」2027メンバー発表（Instagram）",
+          "url": "https://www.instagram.com/p/DfhBHhoz58_/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "slug": "reol-unit",
+      "name": "REOL",
+      "type": "group",
+      "aliases": [],
+      "headline": "音楽ユニット",
+      "summary": "れをる、ギガ、お菊による音楽ユニット。2016年に結成され、2017年のLAST LIVE「終楽章」をもって発展的解散。",
+      "links": [
+        {
+          "label": "旧公式サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "REOL Official Site プロフィール",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/"
+        },
+        {
+          "label": "REOL LAST LIVE「終楽章」開催決定",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170801_2/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -43604,6 +43802,1693 @@
         }
       ],
       "order": 1812
+    },
+    {
+      "uuid": "01a29a4b-20b9-784f-83cd-4b212cd3040e",
+      "personUuid": "01a29a4b-209f-7cbc-bd57-c51b78c257d6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-acc2-7e20-8699-e0223343a086",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "藤井舞香",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound『侵攻アップグレード』東京公演レポート",
+          "url": "https://realsound.jp/2019/11/post-446011_2.html"
+        }
+      ],
+      "order": 1813
+    },
+    {
+      "uuid": "01a29a4b-20ba-740e-ae3f-e8bb6bfa44ec",
+      "personUuid": "01a29a4b-20a0-70bb-b6da-327fb07b80cb",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-acc2-7e20-8699-e0223343a086",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "阿部真理亜",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound『侵攻アップグレード』東京公演レポート",
+          "url": "https://realsound.jp/2019/11/post-446011_2.html"
+        }
+      ],
+      "order": 1814
+    },
+    {
+      "uuid": "01a29a4b-20b8-75ea-8fab-17eb882b5fc2",
+      "personUuid": "01a29a4b-209e-71de-ab42-03ae436074bc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aeaf-712a-9927-2e2feb5ec614",
+      "itemSongUuid": null,
+      "role": "司会",
+      "scope": "staff",
+      "creditedAs": "HIKAKIN",
+      "detail": "Creator Award授賞パート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube FanFest Japan 2019 Creator Award",
+          "url": "https://www.youtube.com/watch?v=Us8zDXVCozk"
+        }
+      ],
+      "order": 1815
+    },
+    {
+      "uuid": "01a29a0b-fe60-7826-a797-807d87dcebd0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": null,
+      "role": "映像出演・歌唱",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "事前収録のオンラインライヴ",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JAPAN ONLINE FESTIVAL 2020 公式サイト",
+          "url": "https://japanonlinefes.jp/2020/"
+        }
+      ],
+      "order": 1816
+    },
+    {
+      "uuid": "01a29a0b-fe61-78b3-8f1a-038be9fb6e9e",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "JAPAN ONLINE FESTIVAL 2020 公式サイト",
+          "url": "https://japanonlinefes.jp/2020/"
+        }
+      ],
+      "order": 1817
+    },
+    {
+      "uuid": "01a29a0b-fe5f-78b9-82d5-b3f26a11247d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b525-7323-8153-ac56616348a4",
+      "itemSongUuid": null,
+      "role": "コンサート映像出演",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "Reol公式アーティストチャンネルでコンサート映像をプレミア公開",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube Blog「YouTube Music Weekend 開催決定」",
+          "url": "https://blog.youtube/intl/ja-jp/news-and-events/2020_11_youtube-music-weekend/"
+        }
+      ],
+      "order": 1818
+    },
+    {
+      "uuid": "01a2982d-2821-7eca-850b-dfa418678190",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 MIRRORBALL PARADE vol.3",
+          "url": "https://reol.jp/news/detail/172"
+        }
+      ],
+      "order": 1819
+    },
+    {
+      "uuid": "01a2982d-2821-7607-95e8-3d59f5f3b7da",
+      "personUuid": "01a2936c-7b90-7517-ab4f-ac36fd39acc6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
+      "itemSongUuid": null,
+      "role": "対バン出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 MIRRORBALL PARADE vol.3",
+          "url": "https://reol.jp/news/detail/172"
+        }
+      ],
+      "order": 1820
+    },
+    {
+      "uuid": "01a2982d-2821-7e01-8f6e-eca43c142a42",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c91b-7a1b-af1e-40bda47b0c1c",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Simple Life Shanghai出演決定",
+          "url": "https://reol.jp/news/detail/228"
+        }
+      ],
+      "order": 1821
+    },
+    {
+      "uuid": "01a2982d-2821-7516-9b11-2e0c5ad08c24",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c98c-76af-8d99-c0380da22a1d",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1822
+    },
+    {
+      "uuid": "01a2982d-2821-70f2-ac5a-3bd9ecac6a1b",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c98c-76af-8d99-c0380da22a1d",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "夢番地 公式公演一覧",
+          "url": "https://www.yumebanchi.jp/live/"
+        }
+      ],
+      "order": 1823
+    },
+    {
+      "uuid": "01a2982d-2821-78db-a996-bc323268440d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "Reol公式 HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1824
+    },
+    {
+      "uuid": "01a2982d-2821-7c1c-8a48-a3ef4d974697",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 UNBOX特設",
+          "url": "https://reol.jp/feature/unbox_2324"
+        },
+        {
+          "label": "キョードー西日本 公式会社案内",
+          "url": "https://www.kyodo-west.co.jp/company"
+        }
+      ],
+      "order": 1825
+    },
+    {
+      "uuid": "01a29a0b-fe62-7de6-83d5-99633ea43029",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e88-79f8-829f-3cf21ccbce24",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "「第六感」を歌唱",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テレビ東京 プレミアMelodiX! 出演者リスト",
+          "url": "https://www.tv-tokyo.co.jp/melodix_premium/artistlist/index.html"
+        }
+      ],
+      "order": 1826
+    },
+    {
+      "uuid": "01a29a0b-fe5e-792d-a7bb-a339bee61616",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "白組で「第六感」を歌唱",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "第4回 ももいろ歌合戦 公式特設",
+          "url": "https://www.momoclo.net/momoiroutagassen_4/"
+        }
+      ],
+      "order": 1827
+    },
+    {
+      "uuid": "01a29a0b-fe5d-7dca-ad6a-a03b6a685e97",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ea1-7b0e-a318-9655738c6b6e",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "「第六感」を歌唱",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TBSテレビ CDTVライブ！ライブ！2020年12月31日出演アーティスト",
+          "url": "https://www.xc-gslb.tbs.co.jp/cdtv_livelive/archives/20201231.html"
+        }
+      ],
+      "order": 1828
+    },
+    {
+      "uuid": "01a29a16-328d-7752-88cc-3e00d4e28551",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+      "itemSongUuid": null,
+      "role": "出演・歌唱",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol『金字塔』360°フロアライブ開催記事",
+          "url": "https://realsound.jp/2020/01/post-486772.html"
+        }
+      ],
+      "order": 1829
+    },
+    {
+      "uuid": "01a29a16-328e-7c18-a6f2-997f32db332d",
+      "personUuid": "01a29a16-326f-7125-8679-c72bdfbaf67c",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol『金字塔』360°フロアライブ開催記事",
+          "url": "https://realsound.jp/2020/01/post-486772.html"
+        }
+      ],
+      "order": 1830
+    },
+    {
+      "uuid": "01a29a16-328f-76fd-b27b-350557b6c29a",
+      "personUuid": "01a29a16-326f-7125-8679-c72bdfbaf67c",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-224d-75b8-a1fe-aeae4fb0f94f",
+      "itemSongUuid": null,
+      "role": "ゲスト出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol『金字塔』360°フロアライブ開催記事",
+          "url": "https://realsound.jp/2020/01/post-486772.html"
+        }
+      ],
+      "order": 1831
+    },
+    {
+      "uuid": "01a29b5c-4444-7003-8123-1a29b5c5a6c3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「たい」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264848/"
+        }
+      ],
+      "order": 1832
+    },
+    {
+      "uuid": "01a29b5c-4444-7004-8184-1a29b5c78904",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「たい」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264848/"
+        }
+      ],
+      "order": 1833
+    },
+    {
+      "uuid": "01a29b5c-4444-7005-81e5-1a29b5c96b45",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「たい」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264848/"
+        }
+      ],
+      "order": 1834
+    },
+    {
+      "uuid": "01a29b5c-4444-7006-8246-1a29b5cb4d86",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「たい」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264848/"
+        }
+      ],
+      "order": 1835
+    },
+    {
+      "uuid": "01a29b5c-4444-7007-82a7-1a29b5cd2fc7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a763-7a98-ab53-31b9a3d16b68",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「シンカロン」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264847/"
+        }
+      ],
+      "order": 1836
+    },
+    {
+      "uuid": "01a29b5c-4444-7008-8308-1a29b5cf1208",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a763-7a98-ab53-31b9a3d16b68",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「シンカロン」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264847/"
+        }
+      ],
+      "order": 1837
+    },
+    {
+      "uuid": "01a29b5c-4444-7009-8369-1a29b5d0f449",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a763-7a98-ab53-31b9a3d16b68",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「シンカロン」歌詞・クレジット",
+          "url": "https://www.uta-net.com/song/264847/"
+        }
+      ],
+      "order": 1838
+    },
+    {
+      "uuid": "01a29b5c-4444-7011-8671-1a29b5e00651",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a84b-7f6f-9674-6ab390e000d5",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1839
+    },
+    {
+      "uuid": "01a29b5c-4444-7012-86d2-1a29b5e1e892",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a84b-7f6f-9674-6ab390e000d5",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1840
+    },
+    {
+      "uuid": "01a29b2b-3337-7771-8759-313a27f498b0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a97a-7ffa-978a-cf6e2da01794",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1841
+    },
+    {
+      "uuid": "01a29b2b-3337-7be4-90b3-9c77b0732a62",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a97a-7ffa-978a-cf6e2da01794",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1842
+    },
+    {
+      "uuid": "01a29b2b-3337-7f58-a5a3-5d226036ff1f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a97a-7ffa-978a-cf6e2da01794",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": "Shuichi Bamba",
+      "detail": "『MADE IN FACTION』東京公演の公開ライヴ映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 十中八九 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=mYRIuZDupME"
+        }
+      ],
+      "order": 1843
+    },
+    {
+      "uuid": "01a29b2b-3337-7547-ad20-e904d7345937",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ab52-7a08-9023-17f161d82b58",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1844
+    },
+    {
+      "uuid": "01a29b2b-3337-773d-b2f9-3328cb4cc75a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ab52-7a08-9023-17f161d82b58",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1845
+    },
+    {
+      "uuid": "01a29b2b-3337-76a0-9d08-c0ac14588fcc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-abbb-7c61-8254-bb4ca1430aec",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1846
+    },
+    {
+      "uuid": "01a29b2b-3337-75d1-a751-7f7ba263fd82",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-abbb-7c61-8254-bb4ca1430aec",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1847
+    },
+    {
+      "uuid": "01a29b2b-3337-7a90-bbe0-98bbbfbdc7a1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ac1f-7df3-ba5f-fbe003d87166",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'SAIREN' Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        }
+      ],
+      "order": 1848
+    },
+    {
+      "uuid": "01a29b2b-3337-7254-a92f-e3f69c8f8125",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ac1f-7df3-ba5f-fbe003d87166",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'SAIREN' Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        }
+      ],
+      "order": 1849
+    },
+    {
+      "uuid": "01a29b2b-3337-7071-9c63-f7fa82939653",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ac1f-7df3-ba5f-fbe003d87166",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'SAIREN' Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        }
+      ],
+      "order": 1850
+    },
+    {
+      "uuid": "01a29b2b-3338-7eb1-91ff-a251c9aac579",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ac1f-7df3-ba5f-fbe003d87166",
+      "itemSongUuid": null,
+      "role": "MV監督",
+      "scope": "mv",
+      "creditedAs": "Shuichi Bamba",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'SAIREN' Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        }
+      ],
+      "order": 1851
+    },
+    {
+      "uuid": "01a29b5c-4444-7001-8061-1a29b5c1e241",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ac87-71db-8447-b08d2da6217b",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1852
+    },
+    {
+      "uuid": "01a29b5c-4444-7002-80c2-1a29b5c3c482",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ac87-71db-8447-b08d2da6217b",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1853
+    },
+    {
+      "uuid": "01a2982d-2821-7faa-9db0-31495b4c0b13",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c760-7ae6-b2b2-fc2bcbc79b96",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1854
+    },
+    {
+      "uuid": "01a2982d-2821-7bc9-8738-1a8aa9dd13ee",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c760-7ae6-b2b2-fc2bcbc79b96",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1855
+    },
+    {
+      "uuid": "01a2982d-2821-766f-b065-abf1a6739c70",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c760-7ae6-b2b2-fc2bcbc79b96",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1856
+    },
+    {
+      "uuid": "01a2982d-2821-7c9b-a7a1-a9f222800dc5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c760-7ae6-b2b2-fc2bcbc79b96",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1857
+    },
+    {
+      "uuid": "01a2982d-2821-796f-ab43-5d3a37142b9d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c760-7ae6-b2b2-fc2bcbc79b96",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1858
+    },
+    {
+      "uuid": "01a2982d-2821-7ec9-8090-662d99ab674d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c760-7ae6-b2b2-fc2bcbc79b96",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1859
+    },
+    {
+      "uuid": "01a2982d-2821-74f5-b876-910d8f10a53c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c7ce-755a-9d84-ae4b5a34f010",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1860
+    },
+    {
+      "uuid": "01a2982d-2821-72d0-b2ff-747ae940a43d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c7ce-755a-9d84-ae4b5a34f010",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1861
+    },
+    {
+      "uuid": "01a2982d-2821-7ec4-ba4d-d192b4a4842d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c7ce-755a-9d84-ae4b5a34f010",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1862
+    },
+    {
+      "uuid": "01a2982d-2821-782d-8709-9b8915e7dc9b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c7ce-755a-9d84-ae4b5a34f010",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1863
+    },
+    {
+      "uuid": "01a2982d-2821-7912-b270-9b0df015830a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c7ce-755a-9d84-ae4b5a34f010",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "drop pop candy（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=HJhoXsXcUUA"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1864
+    },
+    {
+      "uuid": "01a2982d-2821-7b6e-ab65-e8ebdf445724",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c82c-7262-a65a-211b2147ab6c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz No title+ 公開配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1865
+    },
+    {
+      "uuid": "01a2982d-2821-73f0-9ef9-950a814c227d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c82c-7262-a65a-211b2147ab6c",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Qobuz No title+ 公開配信クレジット",
+          "url": "https://www.qobuz.com/dk-en/album/no-title-giga/z34ltyionicga"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1866
+    },
+    {
+      "uuid": "01a2982d-2821-7ab1-8d5a-b33ddee50cb4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c8ee-74f3-9761-d58233179e6b",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1867
+    },
+    {
+      "uuid": "01a2982d-2821-742a-b10e-49e24fd708b2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c8ee-74f3-9761-d58233179e6b",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1868
+    },
+    {
+      "uuid": "01a2982d-2821-76ee-8290-e751daa24f62",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c8ee-74f3-9761-d58233179e6b",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1869
+    },
+    {
+      "uuid": "01a2982d-2821-7f8a-9016-6df431e194b0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c8ee-74f3-9761-d58233179e6b",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "No Title（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=s-xD1jMPrfw"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1870
+    },
+    {
+      "uuid": "01a2982d-2821-741e-bb77-9861da9d9db8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c954-7e5d-81cf-12a4499a3a26",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Echo（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=RkSmInXd_7E"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1871
+    },
+    {
+      "uuid": "01a2982d-2821-71d7-8eaa-5c9b4cef9b00",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c954-7e5d-81cf-12a4499a3a26",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Echo（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=RkSmInXd_7E"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1872
+    },
+    {
+      "uuid": "01a2982d-2821-7f7e-9714-fe144eb1953a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c954-7e5d-81cf-12a4499a3a26",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Echo（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=RkSmInXd_7E"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1873
+    },
+    {
+      "uuid": "01a2982d-2821-7cce-bc23-440ac686cbd3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c954-7e5d-81cf-12a4499a3a26",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Echo（公式YouTube Topic）",
+          "url": "https://www.youtube.com/watch?v=RkSmInXd_7E"
+        },
+        {
+          "label": "TOWER RECORDS No title- 完全生産限定アナログ盤",
+          "url": "https://tower.jp/item/6286169"
+        },
+        {
+          "label": "Reol公式「No title+」アナログ盤リリース決定",
+          "url": "https://reol.jp/news/detail/298"
+        }
+      ],
+      "order": 1874
+    },
+    {
+      "uuid": "01a29a0b-fe58-77f6-9171-f2887cb5e5c0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe10f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1875
+    },
+    {
+      "uuid": "01a29a0b-fe59-7e5a-84c5-968dcf8cc115",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe110",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1876
+    },
+    {
+      "uuid": "01a29a0b-fe5a-7167-8984-9f5a1a118306",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1877
+    },
+    {
+      "uuid": "01a29a0b-fe5b-7dbf-9ec3-4b2a8bd36c47",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe112",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1878
+    },
+    {
+      "uuid": "01a29a0b-fe5c-71bf-9816-47de757556e5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        }
+      ],
+      "order": 1879
+    },
+    {
+      "uuid": "01a299ab-1d94-7438-8d47-89e90557a121",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 1880
+    },
+    {
+      "uuid": "01a299ab-1d95-7809-8d47-89e9471e1fc7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe115",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 1881
+    },
+    {
+      "uuid": "01a299ab-1d97-7fab-8d47-89e9caab1d13",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe117",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "神奈川県民ホール公演のライブ映像収録",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「UNBOX black」DVD/BD",
+          "url": "https://reol.jp/discography/detail/40/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 1882
+    },
+    {
+      "uuid": "01a29b5c-4444-700a-83ca-1a29b5d2d68a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニメ『ファイトリーグ ギア・ガジェット・ジェネレーターズ』音楽公式ページ",
+          "url": "https://anime.fight-league.com/ggg/music/"
+        },
+        {
+          "label": "Winners feat. Reol & Giga 公式トピック動画",
+          "url": "https://www.youtube.com/watch?v=E8HOMeAA1jk"
+        }
+      ],
+      "order": 1883
+    },
+    {
+      "uuid": "01a29b5c-4444-700b-842b-1a29b5d4b8cb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Winners feat. Reol & Giga 公式トピック動画",
+          "url": "https://www.youtube.com/watch?v=E8HOMeAA1jk"
+        }
+      ],
+      "order": 1884
+    },
+    {
+      "uuid": "01a29b5c-4444-700c-848c-1a29b5d69b0c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニメ『ファイトリーグ ギア・ガジェット・ジェネレーターズ』音楽公式ページ",
+          "url": "https://anime.fight-league.com/ggg/music/"
+        },
+        {
+          "label": "Winners feat. Reol & Giga 公式トピック動画",
+          "url": "https://www.youtube.com/watch?v=E8HOMeAA1jk"
+        }
+      ],
+      "order": 1885
+    },
+    {
+      "uuid": "01a29b5c-4444-700d-84ed-1a29b5d87d4d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Winners feat. Reol & Giga 公式トピック動画",
+          "url": "https://www.youtube.com/watch?v=E8HOMeAA1jk"
+        }
+      ],
+      "order": 1886
+    },
+    {
+      "uuid": "01a29b5c-4444-700e-854e-1a29b5da5f8e",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニメ『ファイトリーグ ギア・ガジェット・ジェネレーターズ』音楽公式ページ",
+          "url": "https://anime.fight-league.com/ggg/music/"
+        },
+        {
+          "label": "Winners feat. Reol & Giga 公式トピック動画",
+          "url": "https://www.youtube.com/watch?v=E8HOMeAA1jk"
+        }
+      ],
+      "order": 1887
+    },
+    {
+      "uuid": "01a29b5c-4444-700f-85af-1a29b5dc41cf",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Winners feat. Reol & Giga 公式トピック動画",
+          "url": "https://www.youtube.com/watch?v=E8HOMeAA1jk"
+        }
+      ],
+      "order": 1888
+    },
+    {
+      "uuid": "01a29b5c-4444-7010-8610-1a29b5de2410",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "映像監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Winners feat. Reol & Giga 公式MV",
+          "url": "https://www.youtube.com/watch?v=uZS7eZIit7o"
+        }
+      ],
+      "order": 1889
     }
   ]
 }

@@ -1974,6 +1974,25 @@
       "rowUuid": "01a2306b-da74-792d-a9de-5a504f47a5f3"
     },
     {
+      "id": "ig:DflhOrqEijQ",
+      "rowUuid": "01a29b56-9f48-7ce1-ac6d-af15181daad5",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DflhOrqEijQ/",
+      "mode": "link",
+      "handle": "jfes_official",
+      "displayName": null,
+      "postedAt": "2026-11-11",
+      "category": "その他",
+      "sourceType": "live",
+      "sourceTitle": "COUNTDOWN JAPAN 26/27",
+      "sourceSlug": "/live/#live-countdown-japan-2627",
+      "liveUuid": "01a15a41-73e9-73ed-b56e-bd87bc966a76",
+      "tourDates": [
+        "2026-12-26"
+      ]
+    },
+    {
       "id": "2120358726792274085",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">🔹出演時間発表🔹<br><br>「COUNTDOWN JAPAN 26/27」のタイムテーブルが発表されました！<br> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> は 12/26 COSMO STAGE にて 15:00〜出演💫<br><br>🗓2026/12/26(土)〜31(木)※Reolは12/26(土)の出演<br>📍幕張メッセ国際展示場1～11ホール・イベントホール　<br>(26日は国際展示場1〜11ホールのみ)… <a href=\"https://t.co/QkMbP40ZGA\">pic.twitter.com/QkMbP40ZGA</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2120358726792274085?ref_src=twsrc%5Etfw\">November 11, 2026</a></blockquote>",
       "handle": "RRReol_official",
@@ -2984,6 +3003,25 @@
       "sourceSlug": "/live/#live-reol-oneman-liveno-title",
       "platform": "x",
       "rowUuid": "01a2306b-da82-7f99-afff-af9935e76f5c"
+    },
+    {
+      "id": "ig:DclJsKmhcXv",
+      "rowUuid": "01a29ab2-8014-7537-95c0-a3658a2e6503",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DclJsKmhcXv/",
+      "mode": "link",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2026-08-28",
+      "category": "公式",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live in YOKOHAMA ARENA「無題」",
+      "sourceSlug": "/live/#live-reol-oneman-live-in-yokohama-arena",
+      "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
+      "tourDates": [
+        "2025-11-09"
+      ]
     },
     {
       "id": "2092356347014586873",
