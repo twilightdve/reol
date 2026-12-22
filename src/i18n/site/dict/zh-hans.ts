@@ -105,6 +105,7 @@ const zhHans: SiteDict = {
     seeAll: "查看这一天的全部记录 →",
   },
   common: {
+    postStrip: { prev: "上一条帖子", next: "下一条帖子" },
     // 相关帖子的媒体(X・Instagram。plan/86)
     relatedMedia: { aria: "帖子媒体", all: "全部", x: "X", instagram: "Instagram" },
     instagram: {

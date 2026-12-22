@@ -106,6 +106,7 @@ const zhHant: SiteDict = {
     seeAll: "查看這一天的所有紀錄 →",
   },
   common: {
+    postStrip: { prev: "上一則貼文", next: "下一則貼文" },
     // 相關貼文的媒體(X・Instagram。plan/86)
     relatedMedia: { aria: "貼文媒體", all: "全部", x: "X", instagram: "Instagram" },
     instagram: {

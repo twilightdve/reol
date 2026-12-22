@@ -1,14 +1,15 @@
-import React, { useCallback, useMemo, useState } from "react";
+import React, { useMemo } from "react";
 import { useDict } from "../../i18n/site/SiteLangContext";
 import { classifyPostHandle, parsePostEmbedHtml, relativeDate } from "../../utils/postMeta";
 import { classifyInstagramHandle, validRelatedPosts, type RawRelatedPost, type RelatedPost } from "../../utils/relatedPost";
 import { XPost } from "./tweets";
 import InstagramPost from "./InstagramPost";
+import PostStrip from "./PostStrip";
 
 /**
  * 作品・曲・LIVE・ツアー・公演の「関連ポスト」(plan/86)。X と Instagram を同じ並びで出す。
  *
- * - X と Instagram は別の欄に分ける(2026-12-22 運営者の指示)。欄ごとに先頭 3 件を出し、残りは「もっと見る」。
+ * - X と Instagram は別の欄に分ける(2026-12-22 運営者の指示)。欄ごとに横に並べ、1 件ずつ送って見る(PostStrip)。
  *   並びは正本の行 UUID の順のまま。X だけの時は、今までと同じ見た目(小見出しを出さない)。
  * - 決まりに合わない Instagram の行は出さない(X の埋め込みにも流さない)。
  * - Instagram の埋め込みは X と同じく、枠が画面に入った時に読み込む(一覧では展開した時)。
@@ -27,11 +28,8 @@ interface Props {
 
 type Platform = RelatedPost["platform"];
 
-const INITIAL_SHOW_COUNT = 3;
-
 const RelatedPosts: React.FC<Props> = ({ parentId, posts, reference, hideInstagram = false }) => {
   const dict = useDict();
-  const [showAll, setShowAll] = useState<Record<Platform, boolean>>({ x: false, instagram: false });
 
   const parsed = useMemo(() => validRelatedPosts(posts), [posts]);
   const xPosts = parsed.filter((p) => p.platform === "x");
@@ -68,42 +66,41 @@ const RelatedPosts: React.FC<Props> = ({ parentId, posts, reference, hideInstagr
     return parts.length > 0 ? parts.join(" · ") : null;
   };
 
-  const handleShowMore = useCallback((platform: Platform) => (e: React.MouseEvent) => {
-    e.stopPropagation();
-    setShowAll((prev) => ({ ...prev, [platform]: true }));
-  }, []);
-
   const section = (platform: Platform, items: RelatedPost[], note: React.ReactNode = null) => {
     if (items.length === 0 && !note) return null;
-    const displayed = showAll[platform] ? items : items.slice(0, INITIAL_SHOW_COUNT);
     const headingId = `${parentId}-${platform}-posts`;
     return (
-      <section aria-labelledby={withHeadings ? headingId : undefined} className={withHeadings ? "mb-6 last:mb-0" : ""}>
+      <section
+        aria-labelledby={withHeadings ? headingId : undefined}
+        className={withHeadings ? "mb-6 last:mb-0" : ""}
+        // 一覧では行全体を押すと開閉するので、送るボタンなどの操作は行に伝えない
+        onClick={(e) => e.stopPropagation()}
+      >
         {withHeadings && (
           <p id={headingId} className="mb-3 text-[11px] font-extrabold tracking-[0.2em] text-bx-ink3">
             {dict.common.relatedMedia[platform]} <span className="tabular-nums">{items.length}</span>
           </p>
         )}
         {note}
-        {displayed.map((post, i) => {
-          // 開閉の状態は行 UUID で分ける(古いデータで無い時は ID と並びの位置)
-          const key = `${parentId}-${post.rowUuid ?? `${post.id}-${i}`}`;
-          const label = labelFor(post);
-          return post.platform === "x" ? (
-            <XPost key={key} parentId={parentId} id={post.id} label={label} />
-          ) : (
-            <InstagramPost key={key} post={post} label={label} stateKey={key} autoOpen />
-          );
-        })}
-        {!showAll[platform] && items.length > INITIAL_SHOW_COUNT && (
-          <div className="flex justify-center mt-4">
-            <button
-              onClick={handleShowMore(platform)}
-              className="px-6 py-2 bg-gray-600 hover:bg-gray-700 text-white rounded-lg transition-colors font-medium"
-            >
-              {dict.common.showMore(items.length - INITIAL_SHOW_COUNT)}
-            </button>
-          </div>
+        {items.length > 0 && (
+          <PostStrip
+            labelledBy={withHeadings ? headingId : undefined}
+            label={dict.common.relatedMedia[platform]}
+            slides={items.map((post, i) => {
+              // 開閉の状態は行 UUID で分ける(古いデータで無い時は ID と並びの位置)
+              const key = `${parentId}-${post.rowUuid ?? `${post.id}-${i}`}`;
+              const label = labelFor(post);
+              return {
+                key,
+                node:
+                  post.platform === "x" ? (
+                    <XPost parentId={parentId} id={post.id} label={label} />
+                  ) : (
+                    <InstagramPost post={post} label={label} stateKey={key} bare autoOpen />
+                  ),
+              };
+            })}
+          />
         )}
       </section>
     );

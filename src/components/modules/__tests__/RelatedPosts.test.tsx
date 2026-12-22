@@ -49,6 +49,7 @@ describe("RelatedPosts", () => {
     expect(screen.queryByRole("region")).toBeNull();
     expect(screen.queryByText(/^X \d/)).toBeNull();
     expect(screen.getAllByTestId("x-post")).toHaveLength(3);
+    expect(screen.getByText("1 / 3")).toBeInTheDocument();
   });
 
   it("例A: X と Instagram は別の欄。X の欄に X 3 件、Instagram の欄に例A", () => {
@@ -62,19 +63,25 @@ describe("RelatedPosts", () => {
     const link = within(igs).getByRole("link", { name: /Instagramで開く/ });
     expect(link).toHaveAttribute("href", "https://www.instagram.com/reel/Demo_Ab-123/");
     expect(link).toHaveAttribute("rel", "noopener noreferrer");
-    expect(screen.queryByText(/もっと見る/)).toBeNull();
+    expect(within(xs).getByRole("button", { name: "次の投稿" })).toBeEnabled();
+    // 1 件だけの欄には送るボタンを出さない
+    expect(within(igs).queryByRole("button", { name: "次の投稿" })).toBeNull();
   });
 
-  it("「もっと見る」は欄ごと", () => {
-    const ig = (n: number) => ({ ...IG_A, rowUuid: `01900000-0000-7000-8000-00000000040${n}` });
-    render(<RelatedPosts parentId="p" posts={[...X3, x(4), ig(1), ig(2), ig(3), ig(4), ig(5)]} reference={REF} />);
-    const xs = section(/^X 4/);
-    const igs = section(/^Instagram 5/);
-    expect(within(xs).getByText("もっと見る (1件)")).toBeInTheDocument();
-    expect(within(igs).getByText("もっと見る (2件)")).toBeInTheDocument();
-    fireEvent.click(within(xs).getByText("もっと見る (1件)"));
-    expect(within(xs).getAllByTestId("x-post")).toHaveLength(4);
-    expect(within(igs).getAllByText("@demo.artist")).toHaveLength(3);
+  it("投稿が多い時は、見ている位置の少し先までだけを描き、送ると続きを描く", () => {
+    const many = Array.from({ length: 9 }, (_, i) => ({ ...x(1), rowUuid: `row-${i}` }));
+    const { container } = render(<RelatedPosts parentId="p" posts={many} reference={REF} />);
+    expect(screen.getByText("1 / 9")).toBeInTheDocument();
+    expect(screen.getAllByTestId("x-post")).toHaveLength(5);
+    expect(screen.getByRole("button", { name: "前の投稿" })).toBeDisabled();
+    const track = container.querySelector("ul")!;
+    Array.from(track.children).forEach((li, i) => Object.defineProperty(li, "offsetLeft", { value: i * 300, configurable: true }));
+    Object.defineProperty(track, "scrollWidth", { value: 1500 });
+    Object.defineProperty(track, "clientWidth", { value: 320 });
+    track.scrollLeft = 600;
+    fireEvent.scroll(track);
+    expect(screen.getByText("3 / 9")).toBeInTheDocument();
+    expect(screen.getAllByTestId("x-post")).toHaveLength(7);
   });
 
   it("例B: 日付不明の投稿は、日付を出さない", () => {

@@ -107,6 +107,7 @@ const en: SiteDict = {
     seeAll: "See everything from this day →",
   },
   common: {
+    postStrip: { prev: "Previous post", next: "Next post" },
     // Media of related posts (X / Instagram, plan/86)
     relatedMedia: { aria: "Post source", all: "All", x: "X", instagram: "Instagram" },
     instagram: {
