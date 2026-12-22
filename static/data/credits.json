@@ -7151,6 +7151,33 @@
           "url": "https://www.jvcmusic.co.jp/reol/"
         }
       ]
+    },
+    {
+      "uuid": "01a29dc4-0900-7993-8dcb-a2c364387ecf",
+      "slug": "lisa",
+      "name": "LiSA",
+      "type": "person",
+      "aliases": [
+        "リサ"
+      ],
+      "headline": "歌手",
+      "summary": "国内外で活動する歌手。Reol「DEAD CENTER feat. LiSA」に客演参加。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://www.sonymusic.co.jp/Animation/lxixsxa/profile/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LiSA OFFiCiAL WEBSiTE｜PROFiLE",
+          "url": "https://www.sonymusic.co.jp/Animation/lxixsxa/profile/"
+        },
+        {
+          "label": "Reol公式｜「DEAD CENTER feat. LiSA」MV公開",
+          "url": "https://reol.jp/news/detail/495"
+        }
+      ]
     }
   ],
   "credits": [
@@ -26622,6 +26649,10 @@
         {
           "label": "天井の街",
           "url": "https://www.youtube.com/watch?v=kAuCs-6CPVY"
+        },
+        {
+          "label": "水槽「天井の街」共同投稿（Instagram）",
+          "url": "https://www.instagram.com/reel/DclOKvizq_P/"
         }
       ],
       "order": 1003
@@ -26676,6 +26707,10 @@
         {
           "label": "天井の街",
           "url": "https://www.youtube.com/watch?v=kAuCs-6CPVY"
+        },
+        {
+          "label": "水槽「天井の街」共同投稿（Instagram）",
+          "url": "https://www.instagram.com/reel/DclOKvizq_P/"
         }
       ],
       "order": 1005
@@ -38709,6 +38744,10 @@
         {
           "label": "Reol - 第六感 / THE FIRST TAKE",
           "url": "https://www.youtube.com/watch?v=1loHO_ehrio"
+        },
+        {
+          "label": "sakai THE FIRST TAKE担当報告（Instagram）",
+          "url": "https://www.instagram.com/p/Cwm8bTFpSh-/"
         }
       ],
       "order": 1552
@@ -47017,6 +47056,10 @@
         {
           "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
           "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        },
+        {
+          "label": "sakai THE FIRST TAKE担当報告（Instagram）",
+          "url": "https://www.instagram.com/p/Cwm8bTFpSh-/"
         }
       ],
       "order": 1944
@@ -49988,6 +50031,1167 @@
         }
       ],
       "order": 2096
+    },
+    {
+      "uuid": "01a29d4d-1c52-7b15-80b0-41a9a35eb7f1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2097
+    },
+    {
+      "uuid": "01a29d4d-1c52-7cf8-9dc3-fb0000e72e97",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2098
+    },
+    {
+      "uuid": "01a29d4d-1c52-7f32-b4aa-e160dce8ec49",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2099
+    },
+    {
+      "uuid": "01a29d4d-1c52-78cc-b03b-b63b73711d9a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a79-7924-be2a-2ae51e764636",
+      "itemSongUuid": null,
+      "role": "トラック制作",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2100
+    },
+    {
+      "uuid": "01a29d4d-1c52-7547-9b44-7bdfe2d0b210",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8b44-7bc7-9a6e-e263b24876f2",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2101
+    },
+    {
+      "uuid": "01a29d4d-1c52-75a2-a398-38f9b6af1826",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8b44-7bc7-9a6e-e263b24876f2",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2102
+    },
+    {
+      "uuid": "01a29d4d-1c52-7c4b-9435-32cd74852c02",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ba5-7d40-902b-e994975bf05a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2103
+    },
+    {
+      "uuid": "01a29d4d-1c52-7148-9297-ee58e7f4f39e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ba5-7d40-902b-e994975bf05a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2104
+    },
+    {
+      "uuid": "01a29d4d-1c52-796c-a47e-92a915fedaf6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ba5-7d40-902b-e994975bf05a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2105
+    },
+    {
+      "uuid": "01a29d4d-1c52-7600-b1a0-679e124b8a23",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ba5-7d40-902b-e994975bf05a",
+      "itemSongUuid": null,
+      "role": "トラック制作",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2106
+    },
+    {
+      "uuid": "01a29d4d-1c52-7d23-bd7a-76ad535564da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8bff-7dd2-846d-ed1e8b78c431",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2107
+    },
+    {
+      "uuid": "01a29d4d-1c52-781a-972e-eba3f286b2f5",
+      "personUuid": "01a29d4d-1c52-7503-9370-b5c1e8786a30",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8bff-7dd2-846d-ed1e8b78c431",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2108
+    },
+    {
+      "uuid": "01a29d4d-1c52-724e-a708-ac1159386419",
+      "personUuid": "01a29d4d-1c52-7503-9370-b5c1e8786a30",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8bff-7dd2-846d-ed1e8b78c431",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2109
+    },
+    {
+      "uuid": "01a29d4d-1c52-7bae-b9ec-f8f95461e42e",
+      "personUuid": "01a29d4d-1c52-7503-9370-b5c1e8786a30",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8bff-7dd2-846d-ed1e8b78c431",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2110
+    },
+    {
+      "uuid": "01a29d4d-1c52-71ba-af8d-25d3e59eb1e6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2111
+    },
+    {
+      "uuid": "01a29d4d-1c52-7e9b-a9a0-0d19ca882ddc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2112
+    },
+    {
+      "uuid": "01a29d4d-1c52-7dbe-a150-2298e0dbd89f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2113
+    },
+    {
+      "uuid": "01a29d4d-1c52-7085-8d74-e9d8410d49d0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d1b-7746-a03c-6168be0b3d0e",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2114
+    },
+    {
+      "uuid": "01a29d85-d140-7f65-8524-c2776e3ab506",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d77-7522-a885-d14a4873ca1f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2115
+    },
+    {
+      "uuid": "01a29d85-d141-78d1-94b3-c9b90b76a0c2",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d77-7522-a885-d14a4873ca1f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "EZFG",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2116
+    },
+    {
+      "uuid": "01a29d85-d142-72ee-a536-40114860f2e3",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d77-7522-a885-d14a4873ca1f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "EZFG",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2117
+    },
+    {
+      "uuid": "01a29d85-d143-7197-9795-4f0592585b50",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8d77-7522-a885-d14a4873ca1f",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "EZFG",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2118
+    },
+    {
+      "uuid": "01a29d85-d144-7431-9541-d6839b2cd6f8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2119
+    },
+    {
+      "uuid": "01a29d85-d145-70d5-b29a-c7c2963aedf1",
+      "personUuid": "01a29d85-d13c-7d31-982b-ddc1bb48a399",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "takamatt",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2120
+    },
+    {
+      "uuid": "01a29d85-d146-7bfe-87d2-7af8628a8f54",
+      "personUuid": "01a29d85-d13c-7d31-982b-ddc1bb48a399",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "takamatt",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2121
+    },
+    {
+      "uuid": "01a29d85-d147-7c4e-a111-0351a0a3fc6b",
+      "personUuid": "01a29d85-d13c-7d31-982b-ddc1bb48a399",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8ee8-73ac-ac5f-6c399eac0fd3",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "takamatt",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2122
+    },
+    {
+      "uuid": "01a29d85-d148-746c-be46-e5d657c872b2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2123
+    },
+    {
+      "uuid": "01a29d85-d149-7811-8806-c4eada2fd232",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2124
+    },
+    {
+      "uuid": "01a29d85-d14a-7840-ab0b-d040106a483a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2125
+    },
+    {
+      "uuid": "01a29d85-d14b-76f7-bc8f-f8f2f43df454",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8f59-75cf-9359-ad35a0cb40ad",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2126
+    },
+    {
+      "uuid": "01a29d85-d14d-7b62-8a6e-4b283ab7581b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8fbe-71e0-ba7e-d57f82126212",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2127
+    },
+    {
+      "uuid": "01a29d85-d14e-7289-bd67-91a0affa291c",
+      "personUuid": "01a29d85-d13d-736c-a38e-8751c2b3cdba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8fbe-71e0-ba7e-d57f82126212",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "やいり",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2128
+    },
+    {
+      "uuid": "01a29d85-d14f-7517-9951-9fc0947a05fd",
+      "personUuid": "01a29d85-d13d-736c-a38e-8751c2b3cdba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8fbe-71e0-ba7e-d57f82126212",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "やいり",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2129
+    },
+    {
+      "uuid": "01a29d85-d150-7056-969d-32164d103240",
+      "personUuid": "01a29d85-d13d-736c-a38e-8751c2b3cdba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8fbe-71e0-ba7e-d57f82126212",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "やいり",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2130
+    },
+    {
+      "uuid": "01a29d85-d151-7384-8fea-158abb5fcd2a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9020-7457-9b15-125dc38bee15",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2131
+    },
+    {
+      "uuid": "01a29d85-d152-7a03-a8d7-ed8809a7231e",
+      "personUuid": "01a29d85-d13f-7987-a21b-b229c94ccdae",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9020-7457-9b15-125dc38bee15",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "梅とら",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2132
+    },
+    {
+      "uuid": "01a29d85-d153-7325-9da3-079915ac1f65",
+      "personUuid": "01a29d85-d13f-7987-a21b-b229c94ccdae",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9020-7457-9b15-125dc38bee15",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "梅とら",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2133
+    },
+    {
+      "uuid": "01a29d85-d154-72b4-a886-123485a106dc",
+      "personUuid": "01a29d85-d13f-7987-a21b-b229c94ccdae",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9020-7457-9b15-125dc38bee15",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "梅とら",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2134
+    },
+    {
+      "uuid": "01a29dc4-0901-7cc1-980d-8c05c468749b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2135
+    },
+    {
+      "uuid": "01a29dc4-0902-7d49-85b3-c95ce7b3ca7b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2136
+    },
+    {
+      "uuid": "01a29dc4-0903-7632-8ab1-5bd891908548",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2137
+    },
+    {
+      "uuid": "01a29dc4-0904-718e-b9d0-1713f7527507",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-908f-7915-a305-74f7c9d6efcc",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2138
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000007000",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MONJOE Instagram 制作報告",
+          "url": "https://www.instagram.com/p/DRWGcF4gSem/"
+        }
+      ],
+      "order": 2139
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000008000",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Naoki Itai Instagram 制作報告",
+          "url": "https://www.instagram.com/p/DTxSHSsjyhh/"
+        }
+      ],
+      "order": 2140
+    },
+    {
+      "uuid": "01a29dc4-0905-733b-a27c-f9309d5f20af",
+      "personUuid": "01a28f5c-4f74-7862-8ad4-892f88473d9c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eef7-72ba-beb4-fc9d404110ef",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜美辞学／収録曲クレジット",
+          "url": "https://reol.jp/feature/bijigaku"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2141
+    },
+    {
+      "uuid": "01a29dc4-0906-7395-bfa1-7c310e5e4343",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜「DEAD CENTER feat. LiSA」MV公開",
+          "url": "https://reol.jp/news/detail/495"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2142
+    },
+    {
+      "uuid": "01a29dc4-0907-7b44-8f08-b0ad0031d9d6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜「DEAD CENTER feat. LiSA」MV公開",
+          "url": "https://reol.jp/news/detail/495"
+        },
+        {
+          "label": "Reol公式｜美辞学／収録曲クレジット",
+          "url": "https://reol.jp/feature/bijigaku"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2143
+    },
+    {
+      "uuid": "01a29dc4-0908-7122-b44b-602c49d32ea5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜「DEAD CENTER feat. LiSA」MV公開",
+          "url": "https://reol.jp/news/detail/495"
+        },
+        {
+          "label": "Reol公式｜美辞学／収録曲クレジット",
+          "url": "https://reol.jp/feature/bijigaku"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2144
+    },
+    {
+      "uuid": "01a29dc4-0909-7b01-abc0-4c7f4b194ad7",
+      "personUuid": "01a29dc4-0900-7993-8dcb-a2c364387ecf",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "客演",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜「DEAD CENTER feat. LiSA」MV公開",
+          "url": "https://reol.jp/news/detail/495"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2145
+    },
+    {
+      "uuid": "01a29dc4-090a-768f-bfd4-54853725e1b8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-efb9-7c6f-9b6a-d09e11f67b28",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜美辞学／収録曲クレジット",
+          "url": "https://reol.jp/feature/bijigaku"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2146
+    },
+    {
+      "uuid": "01a29dc4-090b-7be7-9921-ff3936b97393",
+      "personUuid": "01a28f5c-4f6c-769d-93f5-d321ccb2024b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f083-7d2a-aea0-683e4252df4e",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Shota Horie",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜美辞学／収録曲クレジット",
+          "url": "https://reol.jp/feature/bijigaku"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2147
+    },
+    {
+      "uuid": "01a29dc4-090c-76a5-b812-8d5929fb72a9",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f1d0-762a-8341-562f4b122f0b",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜美辞学／収録曲クレジット",
+          "url": "https://reol.jp/feature/bijigaku"
+        },
+        {
+          "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
+          "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        }
+      ],
+      "order": 2148
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000009000",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f23c-7c2b-a500-b62ec40367d4",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Naoki Itai Instagram 制作報告",
+          "url": "https://www.instagram.com/p/DTxSHSsjyhh/"
+        }
+      ],
+      "order": 2149
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000001000",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「ぴんこすてぃっくLuv ver れをる」",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2150
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000002000",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「ぴんこすてぃっくLuv ver れをる」",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2151
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000003000",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「ぴんこすてぃっくLuv ver れをる」",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2152
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000004000",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「ぴんこすてぃっくLuv ver れをる」",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2153
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000005000",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「ぴんこすてぃっくLuv ver れをる」",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2154
+    },
+    {
+      "uuid": "01a29df2-ba20-7000-8000-000000006000",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「ぴんこすてぃっくLuv ver れをる」",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2155
     }
   ]
 }
