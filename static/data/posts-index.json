@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2134993537561178219",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">Reol、TK from 凛として時雨、ソロ活動15周年記念トリビュート作品「Tribute to Khaos」に「Signal」にて参加決定<a href=\"https://t.co/R6Tb3XwKBU\">https://t.co/R6Tb3XwKBU</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/TKfrom%E5%87%9B%E3%81%A8%E3%81%97%E3%81%A6%E6%99%82%E9%9B%A8?src=hash&amp;ref_src=twsrc%5Etfw\">#TKfrom凛として時雨</a> <a href=\"https://t.co/WjErvf0OH1\">pic.twitter.com/WjErvf0OH1</a></p>&mdash; USENの音楽情報サイト「encore（アンコール）」 (@encore_inf) <a href=\"https://x.com/encore_inf/status/2134993537561178219?ref_src=twsrc%5Etfw\">December 21, 2026</a></blockquote>",
+      "handle": "encore_inf",
+      "displayName": "USENの音楽情報サイト「encore（アンコール）」",
+      "postedAt": "2026-12-21",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "Tribute to Khaos",
+      "sourceSlug": "/discography/#disc-tribute-to-khaos",
+      "platform": "x",
+      "rowUuid": "01a298a6-ec00-7194-b778-50e65f6795ab"
+    },
+    {
       "id": "2134563392673431765",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">春はあけぼの、夏は一枚、冬はインナー<br>一枚で着るとこんな感じに　コクーンシアートップスとっても良い出来🌫️🌫️<br>近年わたくしスカーフ狂いゆえスカーフも作れてうれしい　寒さから守ってご自愛ください <a href=\"https://t.co/SprOUPXsol\">pic.twitter.com/SprOUPXsol</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/2134563392673431765?ref_src=twsrc%5Etfw\">December 20, 2026</a></blockquote>",
       "handle": "RRReol",
@@ -62,6 +75,19 @@
       "sourceSlug": "/discography/#disc-tribute-to-khaos",
       "platform": "x",
       "rowUuid": "01a2898c-5865-735f-8a3e-a39769a074aa"
+    },
+    {
+      "id": "2133849882419167400",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">【12月23日はTK誕生日】<br>ReolがTK from 凛として時雨「Signal」カバー<br><br>残るカバー曲未発表アーティストは<br>澤野弘之×HYDE、-真天地開闢集団-ジグザグ、斎藤宏介、稲葉浩志<br><br>👇️TKトリビュートアルバム詳細<a href=\"https://t.co/60QCiyt5og\">https://t.co/60QCiyt5og</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/2133849882419167400?ref_src=twsrc%5Etfw\">December 18, 2026</a></blockquote>",
+      "handle": "natalie_mu",
+      "displayName": "音楽ナタリー",
+      "postedAt": "2026-12-18",
+      "category": "メディア",
+      "sourceType": "discography",
+      "sourceTitle": "Tribute to Khaos",
+      "sourceSlug": "/discography/#disc-tribute-to-khaos",
+      "platform": "x",
+      "rowUuid": "01a298a6-eb47-70ef-b5bc-efaf5ae78305"
     },
     {
       "id": "2133849778500804657",
@@ -3139,6 +3165,25 @@
       "sourceSlug": "/live/toukyou-9/",
       "platform": "x",
       "rowUuid": "01a2306b-da74-7fa4-a44c-7d28688fcf4d"
+    },
+    {
+      "id": "ig:DcVk4ToB6au",
+      "rowUuid": "01a29ae9-a892-7d4e-9e20-ec06feae55d7",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DcVk4ToB6au/",
+      "mode": "link",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2026-08-22",
+      "category": "公式",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live in YOKOHAMA ARENA「無題」",
+      "sourceSlug": "/live/#live-reol-oneman-live-in-yokohama-arena",
+      "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
+      "tourDates": [
+        "2025-11-09"
+      ]
     },
     {
       "id": "2091125734651695220",
@@ -8173,6 +8218,21 @@
       "sourceSlug": "/live/#live-reol-oneman-live-2026",
       "platform": "x",
       "rowUuid": "01a23ac6-3d13-7014-8c57-488ee396d0ab"
+    },
+    {
+      "id": "ig:DW1I7v5jcir",
+      "rowUuid": "01a29ae9-a892-7511-b60c-c3364a97688a",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DW1I7v5jcir/",
+      "mode": "link",
+      "handle": "_chapanese_",
+      "displayName": null,
+      "postedAt": "2026-04-07",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
     },
     {
       "id": "2041416607269027987",

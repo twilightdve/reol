@@ -6705,6 +6705,121 @@
           "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170801_2/"
         }
       ]
+    },
+    {
+      "uuid": "01a29b97-499f-7ebc-99e1-2e63adb6096c",
+      "slug": "sunny-boy",
+      "name": "SUNNY BOY",
+      "type": "person",
+      "aliases": [],
+      "headline": "音楽プロデューサー・作詞作曲家",
+      "summary": "プロデュース、作曲、編曲、サウンドエンジニアリング等を手がける音楽家。Reol「煽げや尊し」のサウンドプロデュースに参加。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://www.tinyvoice.com/creator/sunny-boy/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/_sunnyboy/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TinyVoice Production SUNNY BOYプロフィール",
+          "url": "https://www.tinyvoice.com/creator/sunny-boy/"
+        },
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29b97-49a0-75d3-a73e-941f632969de",
+      "slug": "cocoa-nanase",
+      "name": "七瀬恋彩",
+      "type": "person",
+      "aliases": [
+        "Nanase Cocoa",
+        "COCOA"
+      ],
+      "headline": "ダンサー・俳優",
+      "summary": "ブレイクダンス、アクロバット、アクションを得意とするダンサー・俳優。Reol「煽げや尊し」MVにダンサーとして出演。",
+      "links": [
+        {
+          "label": "公式プロフィール",
+          "url": "https://horipro-digital-entertainment.co.jp/artist/nanase_cocoa/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/bgirlcocoa/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ホリプロデジタルエンターテインメント 七瀬恋彩プロフィール",
+          "url": "https://horipro-digital-entertainment.co.jp/artist/nanase_cocoa/"
+        },
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29bc8-b601-7001-83d1-9f95e271c94b",
+      "slug": "alfakyun",
+      "name": "＋α／あるふぁきゅん。",
+      "type": "person",
+      "aliases": [
+        "+α/あるふぁきゅん。"
+      ],
+      "headline": "歌手",
+      "summary": "幅広い声色で活動する歌手。2014年にメジャーデビューし、ライヴや動画で歌唱活動を行う。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://alfakyun.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "＋α／あるふぁきゅん。公式プロフィール",
+          "url": "https://alfakyun.com/profile/"
+        },
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29bc8-b602-7002-87a2-3dcc68ba4896",
+      "slug": "rerulili",
+      "name": "れるりり",
+      "type": "person",
+      "aliases": [
+        "rerulili"
+      ],
+      "headline": "ボカロP・音楽プロデューサー",
+      "summary": "VOCALOID楽曲を中心に作詞・作曲・プロデュースを行うクリエイター。",
+      "links": [
+        {
+          "label": "公式YouTube",
+          "url": "https://www.youtube.com/@rerulili"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ソニーミュージック れるりりプロフィール",
+          "url": "https://www.sonymusic.co.jp/artist/rerulili/profile/"
+        },
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -45489,6 +45604,1399 @@
         }
       ],
       "order": 1889
+    },
+    {
+      "uuid": "01a299ab-1da2-79a6-8d47-89ec9e328e35",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live",
+      "targetUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "6開催回共通メンバーとして発表。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「音沙汰」2027メンバー発表（Instagram）",
+          "url": "https://www.instagram.com/p/DfhBHhoz58_/"
+        },
+        {
+          "label": "Reol公式「音沙汰」2027特設",
+          "url": "https://reol.jp/feature/otosata_2027"
+        }
+      ],
+      "order": 1890
+    },
+    {
+      "uuid": "01a299ab-1da3-7d77-8d47-89ecdff90cdb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live",
+      "targetUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "6開催回共通メンバーとして発表。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「音沙汰」2027メンバー発表（Instagram）",
+          "url": "https://www.instagram.com/p/DfhBHhoz58_/"
+        },
+        {
+          "label": "Reol公式「音沙汰」2027特設",
+          "url": "https://reol.jp/feature/otosata_2027"
+        }
+      ],
+      "order": 1891
+    },
+    {
+      "uuid": "01a299ab-1da4-7148-8d47-89ed21bf8b81",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live",
+      "targetUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "6開催回共通メンバーとして発表。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「音沙汰」2027メンバー発表（Instagram）",
+          "url": "https://www.instagram.com/p/DfhBHhoz58_/"
+        },
+        {
+          "label": "Reol公式「音沙汰」2027特設",
+          "url": "https://reol.jp/feature/otosata_2027"
+        }
+      ],
+      "order": 1892
+    },
+    {
+      "uuid": "01a299ab-1da5-7519-8d47-89ed63860a27",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live",
+      "targetUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "6開催回共通メンバーとして発表。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「音沙汰」2027メンバー発表（Instagram）",
+          "url": "https://www.instagram.com/p/DfhBHhoz58_/"
+        },
+        {
+          "label": "Reol公式「音沙汰」2027特設",
+          "url": "https://reol.jp/feature/otosata_2027"
+        }
+      ],
+      "order": 1893
+    },
+    {
+      "uuid": "01a299ab-1da6-78ea-8d47-89eda54c88cd",
+      "personUuid": "01a299ab-1d93-7067-8d47-89e8c391227b",
+      "targetKind": "live",
+      "targetUuid": "01a1d88f-bca9-7a48-8cf9-c518ed593bdb",
+      "itemSongUuid": null,
+      "role": "サックス・フルート",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "6開催回共通メンバーとして発表。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「音沙汰」2027メンバー発表（Instagram）",
+          "url": "https://www.instagram.com/p/DfhBHhoz58_/"
+        },
+        {
+          "label": "Reol公式「音沙汰」2027特設",
+          "url": "https://reol.jp/feature/otosata_2027"
+        }
+      ],
+      "order": 1894
+    },
+    {
+      "uuid": "01a29bc8-b617-7017-97c7-37597462d9b1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-95dd-7e5d-9579-6754d29cd09c",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぐー公開ライヴスケジュール（nico nico Spirit.）",
+          "url": "https://ameblo.jp/goodrums/page-2.html"
+        }
+      ],
+      "order": 1895
+    },
+    {
+      "uuid": "01a29b97-49a7-782e-bcd1-cd1aa7294811",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": "れをる単独公演の開催回。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1896
+    },
+    {
+      "uuid": "01a29b97-49a6-7843-aaea-c0262ef236e5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9998-73ba-9d7c-ecb64e09dc3a",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": "れをる単独公演の開催回。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1897
+    },
+    {
+      "uuid": "01a29b97-49a5-7ff3-b50e-a01d0da2843c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a1c-7fe1-982e-0ccb2ec4e42e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": "れをる単独公演の開催回。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HISTORY OF Reol",
+          "url": "https://reol.jp/feature/history_of_reol"
+        }
+      ],
+      "order": 1898
+    },
+    {
+      "uuid": "01a29b5c-4444-7016-8856-1a29b5e97196",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 1899
+    },
+    {
+      "uuid": "01a29b5c-4444-7013-8733-1a29b5e3cad3",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "公式ワンマン開催回の出演名義。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL ワンマンライブ『テンカイノコウシキ』公式ページ",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 1900
+    },
+    {
+      "uuid": "01a29b5c-4444-7014-8794-1a29b5e5ad14",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "公式ワンマン開催回の出演名義。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL ワンマンライブ『テンカイノコウシキ』公式ページ",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 1901
+    },
+    {
+      "uuid": "01a29b5c-4444-7015-87f5-1a29b5e78f55",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9f02-766e-bae7-3359761e8a68",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "公式ワンマン開催回の出演名義。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL ワンマンライブ『テンカイノコウシキ』公式ページ",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 1902
+    },
+    {
+      "uuid": "01a29b2b-3338-70c1-8ab3-cc51b1ed3f44",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9f67-7bef-9f49-35cd1b52476b",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 1903
+    },
+    {
+      "uuid": "01a29b2b-3338-741e-8225-32485c7ad708",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a138-7d20-914e-b4ddee02d581",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "4/28（金）AIR-G’ 35th Anniversary New Music Lab 2に出演！",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170213/"
+        }
+      ],
+      "order": 1904
+    },
+    {
+      "uuid": "01a29b2b-3338-7260-9172-9eca8d00cfd8",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a19f-7cae-95a8-9799ae0e0c6e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "UK Anime Network - Hyper Japan Festival 2017 unveils numerous guests",
+          "url": "https://uk-anime.net/newsitem/Hyper_Japan_Festival_2017_unveils_numerous_guests.html"
+        }
+      ],
+      "order": 1905
+    },
+    {
+      "uuid": "01a29b2b-3338-741d-8d29-2d3ccf392060",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a20c-7fa9-8858-b25b14d2993a",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL LAST LIVE「終楽章」開催決定",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170801_2/"
+        }
+      ],
+      "order": 1906
+    },
+    {
+      "uuid": "01a29b2b-3338-7ba9-97cf-999480ee946b",
+      "personUuid": "01a29b2b-3337-7175-bd5a-df5f910423c7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL LAST LIVE「終楽章」開催決定",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170801_2/"
+        }
+      ],
+      "order": 1907
+    },
+    {
+      "uuid": "01a2988c-4010-7597-bc41-1957b4ac14fc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        },
+        {
+          "label": "ぴあ さよなら中野サンプラザ音楽祭 追加出演発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000002600.000011710.html"
+        }
+      ],
+      "order": 1908
+    },
+    {
+      "uuid": "01a2988c-4010-7e27-9597-ee2c966115f2",
+      "personUuid": "01a2988c-4010-755a-9e37-9bd9d98d0c04",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "対バン出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        },
+        {
+          "label": "ぴあ さよなら中野サンプラザ音楽祭 追加出演発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000002600.000011710.html"
+        }
+      ],
+      "order": 1909
+    },
+    {
+      "uuid": "01a2988c-4010-77b8-aeed-c402781615e9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        }
+      ],
+      "order": 1910
+    },
+    {
+      "uuid": "01a2988c-4010-7048-8742-99d75acc15df",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        }
+      ],
+      "order": 1911
+    },
+    {
+      "uuid": "01a2988c-4010-79d9-9f98-6eac3d8116d5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        },
+        {
+          "label": "水中めがね∞ メンバー紹介",
+          "url": "https://www.suichumegane.com/about"
+        }
+      ],
+      "order": 1912
+    },
+    {
+      "uuid": "01a2988c-4010-7269-b8ee-44811f3616cb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        },
+        {
+          "label": "水中めがね∞ メンバー紹介",
+          "url": "https://www.suichumegane.com/about"
+        }
+      ],
+      "order": 1913
+    },
+    {
+      "uuid": "01a2988c-4010-7bf9-9143-195701eb16c2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        }
+      ],
+      "order": 1914
+    },
+    {
+      "uuid": "01a2988c-4010-7476-8a96-6fadef411410",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c6bf-790d-bda0-a7a4977b1503",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 MET ROCK 2023 OSAKA出演決定",
+          "url": "https://reol.jp/news/detail/162"
+        },
+        {
+          "label": "METROCK 2023公式アーカイブ",
+          "url": "https://metrock.jp/backnumber/2023/index.html"
+        }
+      ],
+      "order": 1915
+    },
+    {
+      "uuid": "01a2988c-4010-7d06-a3ec-4482d2f61406",
+      "personUuid": "01a2988c-4010-7eeb-b78d-70aebb420cfa",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c6bf-790d-bda0-a7a4977b1503",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "METROCK 2023公式アーカイブ",
+          "url": "https://metrock.jp/backnumber/2023/index.html"
+        }
+      ],
+      "order": 1916
+    },
+    {
+      "uuid": "01a2982d-2821-7e4c-aa9c-a33fa5085f34",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "THE FIRST TIMES Reol「切っ先 / THE FIRST TAKE」",
+          "url": "https://www.thefirsttimes.jp/news/0000320470/"
+        }
+      ],
+      "order": 1917
+    },
+    {
+      "uuid": "01a2982d-2821-7005-99c6-a53b3d9996a3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "THE FIRST TIMES Reol「切っ先 / THE FIRST TAKE」",
+          "url": "https://www.thefirsttimes.jp/news/0000320470/"
+        }
+      ],
+      "order": 1918
+    },
+    {
+      "uuid": "01a2982d-2821-7215-aa0b-09316a2b98db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "THE FIRST TIMES Reol「切っ先 / THE FIRST TAKE」",
+          "url": "https://www.thefirsttimes.jp/news/0000320470/"
+        }
+      ],
+      "order": 1919
+    },
+    {
+      "uuid": "01a2982d-2821-72c8-9f9c-9c40e8e6f38b",
+      "personUuid": "01a2982d-2821-7677-9b8c-63535d1b89d2",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "THE FIRST TIMES Reol「切っ先 / THE FIRST TAKE」",
+          "url": "https://www.thefirsttimes.jp/news/0000320470/"
+        }
+      ],
+      "order": 1920
+    },
+    {
+      "uuid": "01a2982d-2821-7c97-8492-d56a1537d55f",
+      "personUuid": "01a28f5c-4f7e-769a-aa1a-aeb13cb4e523",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "ディレクター/クリエイティブディレクター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1921
+    },
+    {
+      "uuid": "01a2982d-2821-7719-afc0-3d211e6040ca",
+      "personUuid": "01a28f5c-4f7e-7c95-b589-9b96516aa069",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "アートディレクター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1922
+    },
+    {
+      "uuid": "01a2982d-2821-7781-8e3c-e89af2a466c8",
+      "personUuid": "01a28f5c-4f7e-738f-8268-27001315e0d3",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "コピーライター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1923
+    },
+    {
+      "uuid": "01a2982d-2821-7d74-b5bb-dd9d8bec84b6",
+      "personUuid": "01a28f5c-4f7f-7347-a1bb-4c477946ecb0",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "撮影監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1924
+    },
+    {
+      "uuid": "01a2982d-2821-71cc-a1ad-bacb0cfffa3e",
+      "personUuid": "01a28f5c-4f7f-71a6-975b-e38ea5e95190",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "テクニカルコーディネーター",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1925
+    },
+    {
+      "uuid": "01a2982d-2821-7d8d-a5c2-21419e521f38",
+      "personUuid": "01a28f5c-4f7f-7cc3-8f6b-404106c071a8",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "撮影チーフアシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1926
+    },
+    {
+      "uuid": "01a2982d-2821-7cdc-8c90-620b132b2a00",
+      "personUuid": "01a28f5c-4f7f-72b6-bc0c-80ea5d159ef3",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "撮影アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1927
+    },
+    {
+      "uuid": "01a2982d-2821-7d21-a46b-0218333299e4",
+      "personUuid": "01a28f5c-4f7f-7ef9-9dea-618bc58231e2",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "撮影アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1928
+    },
+    {
+      "uuid": "01a2982d-2821-7d3a-991b-241f869e01c1",
+      "personUuid": "01a28f5c-4f7f-7221-9602-f0060fc48346",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "データ管理",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1929
+    },
+    {
+      "uuid": "01a2982d-2821-75f7-95c3-fd4b913140be",
+      "personUuid": "01a28f5c-4f7f-7976-bbd1-36655699d3ca",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1930
+    },
+    {
+      "uuid": "01a2982d-2821-7cc2-86f4-e0c0e48b2f44",
+      "personUuid": "01a28f5c-4f7f-7c7a-85d5-d3a0f429692a",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明チーフアシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1931
+    },
+    {
+      "uuid": "01a2982d-2821-7aeb-9bde-774fde714b20",
+      "personUuid": "01a28f5c-4f80-798f-894e-852c5b6e5049",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1932
+    },
+    {
+      "uuid": "01a2982d-2821-75ff-b903-5f47f900b55d",
+      "personUuid": "01a28f5c-4f80-740e-8659-5d3ab489ea0d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1933
+    },
+    {
+      "uuid": "01a2982d-2821-7217-b00f-0a5a4d59c9ec",
+      "personUuid": "01a28f5c-4f80-7922-bd98-808a298f7153",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1934
+    },
+    {
+      "uuid": "01a2982d-2821-735c-be8b-a73efa0175d7",
+      "personUuid": "01a28f5c-4f80-7a38-bbaa-61e3e2b50ecf",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1935
+    },
+    {
+      "uuid": "01a2982d-2821-79ec-9bc8-3ec218e7223b",
+      "personUuid": "01a28f5c-4f80-7e72-94d6-aed3332d2018",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "照明アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1936
+    },
+    {
+      "uuid": "01a2982d-2821-7dbf-879a-e9a4323383c1",
+      "personUuid": "01a28f5c-4f80-7d37-8c35-e78a9686bfd0",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "舞台美術",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1937
+    },
+    {
+      "uuid": "01a2982d-2821-73e1-bc89-e78396afa17a",
+      "personUuid": "01a28f5c-4f80-7086-9f25-4aaeaf5bbd97",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "編集・カラリスト",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1938
+    },
+    {
+      "uuid": "01a2982d-2821-7363-a6d1-5ed2c466cea0",
+      "personUuid": "01a28f5c-4f80-7838-8266-07316e42ba79",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "制作アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1939
+    },
+    {
+      "uuid": "01a2982d-2821-7b8a-86ac-b37fba2c855d",
+      "personUuid": "01a28f5c-4f81-7db0-9780-fe52f52e5c7c",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "制作アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1940
+    },
+    {
+      "uuid": "01a2982d-2821-79c8-b811-67eb06f106ac",
+      "personUuid": "01a28f5c-4f81-745c-a60b-e28114fd14c1",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "制作アシスタント",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1941
+    },
+    {
+      "uuid": "01a2982d-2821-797d-a824-d605c4dfa1f3",
+      "personUuid": "01a28f5c-4f81-76b9-a62e-eae4e7acf813",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "プロデューサー",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1942
+    },
+    {
+      "uuid": "01a2982d-2821-724e-baa3-dadf64831ff0",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "スタイリスト",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1943
+    },
+    {
+      "uuid": "01a2982d-2821-775a-9344-66c0a0191ed3",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "ヘアスタイリング",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1944
+    },
+    {
+      "uuid": "01a2982d-2821-73c9-abea-52fe84fa7f00",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7eb9-71da-b240-49b51a276e57",
+      "itemSongUuid": "01a24731-7ebc-71f7-b1db-7ae7476d128c",
+      "role": "メイク",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先 / THE FIRST TAKE（公式映像）",
+          "url": "https://www.youtube.com/watch?v=eEdkQHTn2KI"
+        }
+      ],
+      "order": 1945
+    },
+    {
+      "uuid": "01a29bc8-b603-7003-8b73-db04f6e4cbdd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9f54-7887-9472-340713e38467",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1946
+    },
+    {
+      "uuid": "01a29bc8-b604-7004-8f44-797f7d2d4b2c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9f54-7887-9472-340713e38467",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1947
+    },
+    {
+      "uuid": "01a29bc8-b605-7005-9315-16b7fb57ca77",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 十中八九 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=mYRIuZDupME"
+        }
+      ],
+      "order": 1948
+    },
+    {
+      "uuid": "01a29bc8-b606-7006-96e6-b4ee41904dba",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 十中八九 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=mYRIuZDupME"
+        }
+      ],
+      "order": 1949
+    },
+    {
+      "uuid": "01a29bc8-b607-7007-9ab7-5226cfdacd01",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": "Shuichi Bamba",
+      "detail": "『MADE IN FACTION』東京公演の公開ライヴ映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 十中八九 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=mYRIuZDupME"
+        }
+      ],
+      "order": 1950
+    },
+    {
+      "uuid": "01a29bc8-b608-7008-9e88-f01956034c58",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 煩悩遊戯 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=KK2Bno_GXmk"
+        }
+      ],
+      "order": 1951
+    },
+    {
+      "uuid": "01a29bc8-b609-7009-a259-8e51dc4dcf93",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 煩悩遊戯 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=KK2Bno_GXmk"
+        }
+      ],
+      "order": 1952
+    },
+    {
+      "uuid": "01a29bc8-b60a-700a-a62a-2f885af64eee",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 煩悩遊戯 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=KK2Bno_GXmk"
+        }
+      ],
+      "order": 1953
+    },
+    {
+      "uuid": "01a29bc8-b60b-700b-a9fb-cdc0a130ce25",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "空間映像演出",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 煩悩遊戯 [Live at MADE IN FACTION Tokyo]",
+          "url": "https://www.youtube.com/watch?v=KK2Bno_GXmk"
+        }
+      ],
+      "order": 1954
+    },
+    {
+      "uuid": "01a29bc8-b60c-700c-adcc-6b3b2f794174",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a3bf-78da-920a-67daf07accf9",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1955
+    },
+    {
+      "uuid": "01a29bc8-b60d-700d-b19d-0973b5a3c0cf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a3bf-78da-920a-67daf07accf9",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽『事実上』全曲トラックリスト",
+          "url": "https://lp.p.pia.jp/article/news/17430/index.html"
+        }
+      ],
+      "order": 1956
+    },
+    {
+      "uuid": "01a29b97-49a1-7d2e-a641-11de97e6c8e7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+      "itemSongUuid": null,
+      "role": "MV監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント Reol『第六感』収録映像",
+          "url": "https://www.jvcmusic.co.jp/-/Artist/A025153.html"
+        }
+      ],
+      "order": 1957
+    },
+    {
+      "uuid": "01a29b97-49a2-7dfa-b1a0-bb3e18c03f37",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": "MONJOE（DATS）",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        }
+      ],
+      "order": 1958
+    },
+    {
+      "uuid": "01a29b97-49a3-76ae-b19d-32dbb3c172bb",
+      "personUuid": "01a29b97-499f-7ebc-99e1-2e63adb6096c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        }
+      ],
+      "order": 1959
+    },
+    {
+      "uuid": "01a29b97-49a4-7f4f-b251-a0d128f5f3e9",
+      "personUuid": "01a29b97-49a0-75d3-a73e-941f632969de",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ミュージックビデオにダンサーとして出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        },
+        {
+          "label": "ホリプロデジタルエンターテインメント 七瀬恋彩プロフィール",
+          "url": "https://horipro-digital-entertainment.co.jp/artist/nanase_cocoa/"
+        }
+      ],
+      "order": 1960
     }
   ]
 }
