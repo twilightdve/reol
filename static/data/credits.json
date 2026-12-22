@@ -6965,6 +6965,37 @@
           "url": "https://api.uta-net.com/song/237073/"
         }
       ]
+    },
+    {
+      "uuid": "01a29ca6-8063-718a-bb7b-9ff1128fa5a1",
+      "slug": "toshitaka-shinoda",
+      "name": "篠田利隆",
+      "type": "person",
+      "aliases": [
+        "Toshitaka Shinoda"
+      ],
+      "headline": "映像ディレクター・プランナー",
+      "summary": "実写・アニメ・3Dの映像演出に加え、イベントやライブの演出も手がけるディレクター。REOL「ギミアブレスタッナウ」MVで映像監督を担当。",
+      "links": [
+        {
+          "label": "異次元TOKYO公式プロフィール",
+          "url": "https://ijigen.tokyo/member/member-765/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/dshino"
+        }
+      ],
+      "sources": [
+        {
+          "label": "異次元TOKYO 篠田利隆プロフィール",
+          "url": "https://ijigen.tokyo/member/member-765/"
+        },
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
     }
   ],
   "credits": [
@@ -48327,6 +48358,443 @@
         }
       ],
       "order": 2019
+    },
+    {
+      "uuid": "01a29ca6-8063-78d1-95cb-139b84e986fb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2020
+    },
+    {
+      "uuid": "01a29ca6-8063-76b7-a756-f30572700bf9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2021
+    },
+    {
+      "uuid": "01a29ca6-8063-7728-9675-ceb182b38dc4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2022
+    },
+    {
+      "uuid": "01a29ca6-8063-79ad-92ef-2054ad1e09f6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2023
+    },
+    {
+      "uuid": "01a29ca6-8063-726c-82fb-5b9768a9461b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "映像監督・企画",
+      "scope": "mv",
+      "creditedAs": "お菊",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2024
+    },
+    {
+      "uuid": "01a29ca6-8063-7bff-880a-2f47e0adbe5d",
+      "personUuid": "01a29ca6-8063-718a-bb7b-9ff1128fa5a1",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "映像監督",
+      "scope": "mv",
+      "creditedAs": "篠田利隆",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2025
+    },
+    {
+      "uuid": "01a29ca6-8063-73ca-8a0f-9b28df4a3a0a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-94d9-77c2-87b4-ffc0134219f6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "コノヨLoading...（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=5J1uFCFdKzs"
+        }
+      ],
+      "order": 2026
+    },
+    {
+      "uuid": "01a29ca6-8063-71b3-a015-87ca8ba7113f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-94d9-77c2-87b4-ffc0134219f6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "コノヨLoading...（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=5J1uFCFdKzs"
+        }
+      ],
+      "order": 2027
+    },
+    {
+      "uuid": "01a29ca6-8063-7a10-bf32-ce8c152d181a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-94d9-77c2-87b4-ffc0134219f6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "コノヨLoading...（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=5J1uFCFdKzs"
+        }
+      ],
+      "order": 2028
+    },
+    {
+      "uuid": "01a29ca6-8063-7c74-b3be-47222a0baf04",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-94d9-77c2-87b4-ffc0134219f6",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "コノヨLoading...（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=5J1uFCFdKzs"
+        }
+      ],
+      "order": 2029
+    },
+    {
+      "uuid": "01a29ca6-8063-7638-97b1-d99db5d22f34",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-954c-7262-bc7d-60bfbfdd0a30",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「RE:」公式MV",
+          "url": "https://www.youtube.com/watch?v=m85HJODlIYI"
+        }
+      ],
+      "order": 2030
+    },
+    {
+      "uuid": "01a29ca6-8063-7b9d-84a8-7feedf2d8eff",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-954c-7262-bc7d-60bfbfdd0a30",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「RE:」公式MV",
+          "url": "https://www.youtube.com/watch?v=m85HJODlIYI"
+        }
+      ],
+      "order": 2031
+    },
+    {
+      "uuid": "01a29ca6-8063-713d-ae3b-460605eb6619",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-954c-7262-bc7d-60bfbfdd0a30",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「RE:」公式MV",
+          "url": "https://www.youtube.com/watch?v=m85HJODlIYI"
+        }
+      ],
+      "order": 2032
+    },
+    {
+      "uuid": "01a29ca6-8063-74f5-828c-4c810d0bec8e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-954c-7262-bc7d-60bfbfdd0a30",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「RE:」公式MV",
+          "url": "https://www.youtube.com/watch?v=m85HJODlIYI"
+        }
+      ],
+      "order": 2033
+    },
+    {
+      "uuid": "01a29ca6-8063-7d36-b3fe-d6c86317867a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-954c-7262-bc7d-60bfbfdd0a30",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": "お菊",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「RE:」公式MV",
+          "url": "https://www.youtube.com/watch?v=m85HJODlIYI"
+        }
+      ],
+      "order": 2034
+    },
+    {
+      "uuid": "01a29ca6-8063-7a5c-8c64-08ec4ee55b5e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-95b3-75bc-93fa-724ccbce939f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lunatic（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P0l_eg8pywU"
+        }
+      ],
+      "order": 2035
+    },
+    {
+      "uuid": "01a29ca6-8063-76c2-89d1-be9d555562c2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-95b3-75bc-93fa-724ccbce939f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lunatic（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P0l_eg8pywU"
+        }
+      ],
+      "order": 2036
+    },
+    {
+      "uuid": "01a29ca6-8063-70f8-971b-58b74aeb036a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-95b3-75bc-93fa-724ccbce939f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lunatic（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P0l_eg8pywU"
+        }
+      ],
+      "order": 2037
+    },
+    {
+      "uuid": "01a29ca6-8063-7529-9790-e7f2442a2114",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-95b3-75bc-93fa-724ccbce939f",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lunatic（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=P0l_eg8pywU"
+        }
+      ],
+      "order": 2038
+    },
+    {
+      "uuid": "01a29ca6-8063-776c-9b78-f573db9559da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9618-718f-b19f-8707fc5f04d3",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「神様になった日」楽曲情報",
+          "url": "https://www.uta-net.com/song/216926/"
+        }
+      ],
+      "order": 2039
+    },
+    {
+      "uuid": "01a29ca6-8063-75e6-8116-d8c6acf44300",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9618-718f-b19f-8707fc5f04d3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「神様になった日」楽曲情報",
+          "url": "https://www.uta-net.com/song/216926/"
+        }
+      ],
+      "order": 2040
+    },
+    {
+      "uuid": "01a29ca6-8063-727f-920a-26c6e025e946",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9618-718f-b19f-8707fc5f04d3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「神様になった日」楽曲情報",
+          "url": "https://www.uta-net.com/song/216926/"
+        }
+      ],
+      "order": 2041
+    },
+    {
+      "uuid": "01a29ca6-ec98-765e-9811-8765c3bb57bc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9618-718f-b19f-8707fc5f04d3",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「神様になった日」楽曲情報",
+          "url": "https://www.uta-net.com/song/216926/"
+        }
+      ],
+      "order": 2042
     }
   ]
 }
