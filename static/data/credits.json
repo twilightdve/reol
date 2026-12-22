@@ -6996,6 +6996,54 @@
           "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
         }
       ]
+    },
+    {
+      "uuid": "01a29d14-4100-7f7c-8250-d899d601f695",
+      "slug": "camellia",
+      "name": "かめりあ",
+      "type": "person",
+      "aliases": [
+        "Camellia",
+        "大箭マサヤ"
+      ],
+      "headline": "作曲家・編曲家・作詞家",
+      "summary": "作曲・編曲・作詞を手がける音楽家。Reol「水底游歩道」の作詞・作曲・編曲を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://cametek.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "かめりあ 公式サイト About",
+          "url": "https://cametek.jp/about.html"
+        },
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29d14-4101-75f9-b3e1-4cfe173d57b2",
+      "slug": "mel-house",
+      "name": "mel house",
+      "type": "team",
+      "aliases": [],
+      "headline": "トラックメイク・プロデュースユニット",
+      "summary": "Yohji IgarashiとMassin Compressorによる制作ユニット。電波少女『パラノイア』を全曲トラックプロデュース。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Qetic「Get To Know｜Yohji Igarashi」",
+          "url": "https://qetic.jp/interview/yohji-igarashi/311153/"
+        },
+        {
+          "label": "USEN encore 電波少女『パラノイア』インタビュー",
+          "url": "https://e.usen.com/archive/sub-archive/7317.html"
+        }
+      ]
     }
   ],
   "credits": [
@@ -48795,6 +48843,645 @@
         }
       ],
       "order": 2042
+    },
+    {
+      "uuid": "01a29d14-410c-714f-8912-58af24f14a2f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-88dd-71bc-a94d-9cdd721917e3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2043
+    },
+    {
+      "uuid": "01a29d14-4110-7568-8d52-2e9f2f9b2606",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-89a5-74fb-af3d-eba9f9d552a6",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "L.Petty",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2044
+    },
+    {
+      "uuid": "01a29d14-4111-7607-b7b1-283ca1531504",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a0e-7ef8-9d60-9a12bc681430",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2045
+    },
+    {
+      "uuid": "01a29d14-4112-7202-87a1-a21b8bf67a00",
+      "personUuid": "01a29d14-4100-7f7c-8250-d899d601f695",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a0e-7ef8-9d60-9a12bc681430",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "かめりあ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2046
+    },
+    {
+      "uuid": "01a29d14-4113-71fa-865e-be99536521ce",
+      "personUuid": "01a29d14-4100-7f7c-8250-d899d601f695",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a0e-7ef8-9d60-9a12bc681430",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "かめりあ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2047
+    },
+    {
+      "uuid": "01a29d14-4114-7e16-b74d-9a46e026288a",
+      "personUuid": "01a29d14-4100-7f7c-8250-d899d601f695",
+      "targetKind": "song",
+      "targetUuid": "019e8282-8a0e-7ef8-9d60-9a12bc681430",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "かめりあ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2048
+    },
+    {
+      "uuid": "01a29cda-9360-7001-9eef-79b97f4a7c15",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ちるちる」公式MV",
+          "url": "https://www.youtube.com/watch?v=VVaNq9uSJgY"
+        }
+      ],
+      "order": 2049
+    },
+    {
+      "uuid": "01a29cda-9360-7002-bdde-f372fe94f82a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ちるちる」公式MV",
+          "url": "https://www.youtube.com/watch?v=VVaNq9uSJgY"
+        }
+      ],
+      "order": 2050
+    },
+    {
+      "uuid": "01a29cda-9360-7003-9ccd-6d2c7ddf743f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ちるちる」公式MV",
+          "url": "https://www.youtube.com/watch?v=VVaNq9uSJgY"
+        }
+      ],
+      "order": 2051
+    },
+    {
+      "uuid": "01a29cda-9360-7004-bbbc-e6e5fd29f054",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ちるちる」公式MV",
+          "url": "https://www.youtube.com/watch?v=VVaNq9uSJgY"
+        }
+      ],
+      "order": 2052
+    },
+    {
+      "uuid": "01a29cda-9360-7005-9aab-609f7c746c69",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": "お菊",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ちるちる」公式MV",
+          "url": "https://www.youtube.com/watch?v=VVaNq9uSJgY"
+        }
+      ],
+      "order": 2053
+    },
+    {
+      "uuid": "01a29cda-9360-7006-b99a-da58fbbee87e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-971c-72cf-9f98-fbfe784b5964",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-FINAL SIGMA-（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=2zksEK5RIZI"
+        }
+      ],
+      "order": 2054
+    },
+    {
+      "uuid": "01a29cda-9360-7007-9889-54127b096493",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-971c-72cf-9f98-fbfe784b5964",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "-FINAL SIGMA-（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=2zksEK5RIZI"
+        }
+      ],
+      "order": 2055
+    },
+    {
+      "uuid": "01a29cda-9360-7008-b778-cdcbfa53e0a8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-979d-7961-bd68-1a04724184bb",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DetaramE KiddinG（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=QfAOdrR_6UU"
+        }
+      ],
+      "order": 2056
+    },
+    {
+      "uuid": "01a29cda-9360-7009-9667-4785799e5cbd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-979d-7961-bd68-1a04724184bb",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DetaramE KiddinG（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=QfAOdrR_6UU"
+        }
+      ],
+      "order": 2057
+    },
+    {
+      "uuid": "01a29cda-9360-700a-b556-c13ef8e8d8d2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-979d-7961-bd68-1a04724184bb",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DetaramE KiddinG（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=QfAOdrR_6UU"
+        }
+      ],
+      "order": 2058
+    },
+    {
+      "uuid": "01a29cda-9360-700b-9445-3af8783354e7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-979d-7961-bd68-1a04724184bb",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DetaramE KiddinG（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=QfAOdrR_6UU"
+        }
+      ],
+      "order": 2059
+    },
+    {
+      "uuid": "01a29cda-9360-700c-b334-b4b1f77dd0fc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-980c-7897-af8d-f29a00eea377",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "サマーホラーパーティ（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=HZYLKmsY8W8"
+        }
+      ],
+      "order": 2060
+    },
+    {
+      "uuid": "01a29cda-9360-700d-9223-2e6b76c84d11",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-980c-7897-af8d-f29a00eea377",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "サマーホラーパーティ（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=HZYLKmsY8W8"
+        }
+      ],
+      "order": 2061
+    },
+    {
+      "uuid": "01a29cda-9360-700e-b112-a824f612c926",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-980c-7897-af8d-f29a00eea377",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "サマーホラーパーティ（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=HZYLKmsY8W8"
+        }
+      ],
+      "order": 2062
+    },
+    {
+      "uuid": "01a29cda-9360-700f-9001-21de755d453b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-980c-7897-af8d-f29a00eea377",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "サマーホラーパーティ（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=HZYLKmsY8W8"
+        }
+      ],
+      "order": 2063
+    },
+    {
+      "uuid": "01a29cda-9360-7010-aef0-9b97f4a7c150",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "404 not found（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=Mgd-rPsrdQo"
+        }
+      ],
+      "order": 2064
+    },
+    {
+      "uuid": "01a29cda-9360-7011-8ddf-155173f23d65",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "404 not found（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=Mgd-rPsrdQo"
+        }
+      ],
+      "order": 2065
+    },
+    {
+      "uuid": "01a29cda-9360-7012-acce-8f0af33cb97a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-987d-71ac-b390-33bdbee08323",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "404 not found（TOY'S FACTORY提供YouTube音源）",
+          "url": "https://www.youtube.com/watch?v=Mgd-rPsrdQo"
+        }
+      ],
+      "order": 2066
+    },
+    {
+      "uuid": "01a29d14-4102-7e5e-863d-824690a4843e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-98ec-78d4-a7e5-1429844e87a6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「VIORA」レーベル提供音源",
+          "url": "https://www.youtube.com/watch?v=qFZJFtf0_fY"
+        }
+      ],
+      "order": 2067
+    },
+    {
+      "uuid": "01a29d14-4103-75e7-95cd-eab926f436eb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-98ec-78d4-a7e5-1429844e87a6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「VIORA」レーベル提供音源",
+          "url": "https://www.youtube.com/watch?v=qFZJFtf0_fY"
+        }
+      ],
+      "order": 2068
+    },
+    {
+      "uuid": "01a29d14-4104-7685-92f2-98e1f9d96f4b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-98ec-78d4-a7e5-1429844e87a6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「VIORA」レーベル提供音源",
+          "url": "https://www.youtube.com/watch?v=qFZJFtf0_fY"
+        }
+      ],
+      "order": 2069
+    },
+    {
+      "uuid": "01a29d14-4105-7f65-8da6-35a1d1b253dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-98ec-78d4-a7e5-1429844e87a6",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「VIORA」レーベル提供音源",
+          "url": "https://www.youtube.com/watch?v=qFZJFtf0_fY"
+        }
+      ],
+      "order": 2070
+    },
+    {
+      "uuid": "01a29d14-4106-7909-b3c8-a2b91f37fbb0",
+      "personUuid": "01a29c6b-cc01-7e7e-9f56-228b5066deff",
+      "targetKind": "song",
+      "targetUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "vocal",
+      "creditedAs": "電波少女",
+      "detail": "主アーティスト。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「COMPLEX」歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/207684/"
+        },
+        {
+          "label": "sputniklab 電波少女『パラノイア』公式カタログ",
+          "url": "https://sputniklab.com/catalog/rcsp-006970-rcsp-0071.html"
+        }
+      ],
+      "order": 2071
+    },
+    {
+      "uuid": "01a29d14-4108-7aca-a821-5106cfa548af",
+      "personUuid": "01a29c6b-cc02-7c1a-902d-7a8ee639af2e",
+      "targetKind": "song",
+      "targetUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "ハシシ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「COMPLEX」歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/207684/"
+        }
+      ],
+      "order": 2072
+    },
+    {
+      "uuid": "01a29d14-4109-799c-89ef-2ddbfb954460",
+      "personUuid": "01a29c6b-cc02-7c1a-902d-7a8ee639af2e",
+      "targetKind": "song",
+      "targetUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ハシシ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「COMPLEX」歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/207684/"
+        }
+      ],
+      "order": 2073
+    },
+    {
+      "uuid": "01a29d14-410a-76cf-8256-2a24727f28a2",
+      "personUuid": "01a29d14-4101-75f9-b3e1-4cfe173d57b2",
+      "targetKind": "song",
+      "targetUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "mel house",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「COMPLEX」歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/207684/"
+        },
+        {
+          "label": "USEN encore 電波少女『パラノイア』インタビュー",
+          "url": "https://e.usen.com/archive/sub-archive/7317.html"
+        }
+      ],
+      "order": 2074
+    },
+    {
+      "uuid": "01a29d14-410b-794c-9b81-e9ace62f98b4",
+      "personUuid": "01a29d14-4101-75f9-b3e1-4cfe173d57b2",
+      "targetKind": "song",
+      "targetUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "mel house",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "歌ネット「COMPLEX」歌詞・クレジット",
+          "url": "https://api.uta-net.com/song/207684/"
+        },
+        {
+          "label": "USEN encore 電波少女『パラノイア』インタビュー",
+          "url": "https://e.usen.com/archive/sub-archive/7317.html"
+        }
+      ],
+      "order": 2075
     }
   ]
 }
