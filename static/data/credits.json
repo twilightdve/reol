@@ -6820,6 +6820,39 @@
           "url": "https://barks.jp/news/741049/"
         }
       ]
+    },
+    {
+      "uuid": "01a29c07-3218-738a-91f9-68e94f075782",
+      "slug": "angel-r-molina",
+      "name": "Angel R. Molina",
+      "type": "person",
+      "aliases": [],
+      "headline": "フォトグラファー",
+      "summary": "ライブ、ストリート、ポートレート等を撮影するフォトグラファー。Manga Barcelona 2026のReol公演写真を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://angelrmolina.com/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/byangelmolina"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Angel R. Molina Official Website",
+          "url": "https://angelrmolina.com/"
+        },
+        {
+          "label": "Angel R. Molina (@byangelmolina) Xプロフィール",
+          "url": "https://x.com/byangelmolina"
+        },
+        {
+          "label": "Reol Official X 公演報告（撮影者明記）",
+          "url": "https://x.com/RRReol_official/status/2129974024533131453"
+        }
+      ]
     }
   ],
   "credits": [
@@ -46997,6 +47030,455 @@
         }
       ],
       "order": 1960
+    },
+    {
+      "uuid": "01a29bc8-b60e-700e-b56e-a6aa33ec4002",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1961
+    },
+    {
+      "uuid": "01a29bc8-b60f-700f-b93f-44e2ba16c359",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-20e4-7563-af09-7e16fcb7b032",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "nqrseとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1962
+    },
+    {
+      "uuid": "01a29bc8-b610-7010-bd10-e2d5005f42b0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-20e4-7563-af09-7e16fcb7b032",
+      "role": "共演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "れをるとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1963
+    },
+    {
+      "uuid": "01a29bc8-b611-7011-80e1-800d8e99c5fb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-211c-7a6c-83e2-2db27580f10d",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1964
+    },
+    {
+      "uuid": "01a29bc8-b612-7012-84b2-1e4414c24526",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-28b0-7ca4-8a25-2a99ca21821f",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "96猫との共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1965
+    },
+    {
+      "uuid": "01a29bc8-b613-7013-8883-bfbc930cc46d",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-28b0-7ca4-8a25-2a99ca21821f",
+      "role": "共演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "れをるとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1966
+    },
+    {
+      "uuid": "01a29bc8-b614-7014-8c54-5df719b547dc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-28e7-7b95-adc1-b619d67bd7e5",
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "＋α／あるふぁきゅん。・れるりりとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1967
+    },
+    {
+      "uuid": "01a29bc8-b615-7015-9025-fb2e67ffc707",
+      "personUuid": "01a29bc8-b601-7001-83d1-9f95e271c94b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-28e7-7b95-adc1-b619d67bd7e5",
+      "role": "共演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "れをるとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1968
+    },
+    {
+      "uuid": "01a29bc8-b616-7016-93f6-9966ee38464a",
+      "personUuid": "01a29bc8-b602-7002-87a2-3dcc68ba4896",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9640-7f73-b4b4-2231cb92f105",
+      "itemSongUuid": "019e82a6-28e7-7b95-adc1-b619d67bd7e5",
+      "role": "共演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "れをるとの共演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "BARKS「ウタカツ！スーパーライブ2015」イベントレポート",
+          "url": "https://barks.jp/news/741049/"
+        }
+      ],
+      "order": 1969
+    },
+    {
+      "uuid": "01a29c07-3219-79b8-9986-de8ad687000a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1970
+    },
+    {
+      "uuid": "01a29c07-321a-7ee6-a113-542b5c08a992",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1971
+    },
+    {
+      "uuid": "01a29c07-321b-7315-a9a1-c9cce289531b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1972
+    },
+    {
+      "uuid": "01a29c07-321c-7843-b12e-3f6d6809fca3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - SAIREN / サイレン Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        },
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1973
+    },
+    {
+      "uuid": "01a29c07-321d-7e71-b9bc-b50fef8aa52b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - SAIREN / サイレン Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        },
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1974
+    },
+    {
+      "uuid": "01a29c07-321e-739f-8149-2bb0750a4eb3",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - SAIREN / サイレン Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        },
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1975
+    },
+    {
+      "uuid": "01a29c07-321f-78ce-8ad7-a051fb8bf83c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "MV監督",
+      "scope": "mv",
+      "creditedAs": "Shuichi Bamba",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - SAIREN / サイレン Music Video",
+          "url": "https://www.youtube.com/watch?v=PW6QxMCqpc0"
+        }
+      ],
+      "order": 1976
+    },
+    {
+      "uuid": "01a29c07-3220-7dfc-9264-16f2810ba1c4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a55e-7762-a9ca-0995bc06f57f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1977
+    },
+    {
+      "uuid": "01a29c07-3221-722a-9af2-8c93088c4a4c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a55e-7762-a9ca-0995bc06f57f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1978
+    },
+    {
+      "uuid": "01a29c07-3222-7858-a27f-02348e0cf4d4",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a55e-7762-a9ca-0995bc06f57f",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1979
+    },
+    {
+      "uuid": "01a29c07-3223-7d86-aa0d-78d5148d9d5d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a5c3-7479-a563-f338a6fdab57",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1980
+    },
+    {
+      "uuid": "01a29c07-3224-72b5-b29a-ed779a0e46e5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a5c3-7479-a563-f338a6fdab57",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1981
+    },
+    {
+      "uuid": "01a29c07-3225-77e3-ba28-6318218eef6d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a5c3-7479-a563-f338a6fdab57",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": "Giga",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE『事実上』収録曲クレジット",
+          "url": "https://spice.eplus.jp/articles/221391"
+        }
+      ],
+      "order": 1982
+    },
+    {
+      "uuid": "01a29c07-3226-7d11-82b5-d9b9a70f99f6",
+      "personUuid": "01a29c07-3218-738a-91f9-68e94f075782",
+      "targetKind": "live_item",
+      "targetUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": "Angel R. Molina",
+      "detail": "12月7日終演報告写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Official X 公演報告（撮影者明記）",
+          "url": "https://x.com/RRReol_official/status/2129974024533131453"
+        }
+      ],
+      "order": 1983
     }
   ]
 }
