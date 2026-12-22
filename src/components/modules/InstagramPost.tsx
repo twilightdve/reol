@@ -1,9 +1,10 @@
-import React, { useEffect, useId, useRef, useState } from "react";
+import React, { useContext, useEffect, useCallback, useId, useRef, useState } from "react";
 import { useDict } from "../../i18n/site/SiteLangContext";
 import { instagramEmbeddable, type InstagramRelatedPost } from "../../utils/relatedPost";
 import { loadInstagramEmbedScript } from "../../utils/instagramEmbedScript";
 import UtilityService from "../../services/UtilityService";
 import LazyComponent from "./LazyComponent";
+import { PostHeightContext } from "./PostStrip";
 
 /**
  * 関連ポストの Instagram の 1 件(plan/86)。
@@ -22,7 +23,7 @@ const EMBED_TIMEOUT_MS = 10000;
 
 type EmbedStatus = "loading" | "ready" | "error" | "narrow";
 
-const InstagramEmbed: React.FC<{ id: string; url: string }> = ({ id, url }) => {
+const InstagramEmbed: React.FC<{ id: string; url: string; onSettled?: () => void }> = ({ id, url, onSettled }) => {
   const dict = useDict();
   const t = dict.common.instagram;
   const hostRef = useRef<HTMLDivElement>(null);
@@ -81,6 +82,11 @@ const InstagramEmbed: React.FC<{ id: string; url: string }> = ({ id, url }) => {
     };
   }, [url]);
 
+  // 待ちが終わった(出た・読めなかった・幅が足りない)ことを、枠の側へ伝える
+  useEffect(() => {
+    if (status !== "loading") onSettled?.();
+  }, [status, onSettled]);
+
   return (
     <div id={id} className="mt-2">
       {status === "loading" && (
@@ -118,7 +124,14 @@ const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false, a
   const panelId = `ig-${useId().replace(/:/g, "")}`;
   const embeddable = instagramEmbeddable(post);
 
+  // 横に並べた時は、読み込み中の枠を 1 件目の高さに合わせる
+  const height = useContext(PostHeightContext);
+  const [settled, setSettled] = useState(false);
+  const handleSettled = useCallback(() => setSettled(true), []);
+  const fit = autoOpen && open && !settled && height !== null;
+
   const toggle = () => {
+    setSettled(false);
     setOpen((v) => !v);
     if (!open) {
       UtilityService.gtag({ category: "click", action: "post", label: post.id });
@@ -133,7 +146,12 @@ const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false, a
 
   return (
     // LIVE・作品の一覧では行全体を押すと開閉するので、この中の操作は行に伝えない
-    <div className={bare ? "" : "border-b border-bx-line py-3"} data-post-key={stateKey} onClick={(e) => e.stopPropagation()}>
+    <div
+      className={`${bare ? "" : "border-b border-bx-line py-3"} ${fit ? "flex flex-col" : ""}`}
+      style={fit ? { minHeight: height } : undefined}
+      data-post-key={stateKey}
+      onClick={(e) => e.stopPropagation()}
+    >
       {label && <p className="mb-1 text-[11px] font-bold text-bx-ink3">▸ {label}</p>}
       <p className="text-sm text-bx-ink">
         <span className="mr-2 text-[11px] font-extrabold tracking-[0.12em] text-bx-ink3">{t.label}</span>
@@ -164,9 +182,11 @@ const InstagramPost: React.FC<Props> = ({ post, label, stateKey, bare = false, a
       {embeddable &&
         open &&
         (autoOpen ? (
-          <LazyComponent>
-            <InstagramEmbed id={panelId} url={post.url} />
-          </LazyComponent>
+          <div className={fit ? "mt-2 flex-1 rounded-lg bg-bx-surface/5 py-3" : ""}>
+            <LazyComponent>
+              <InstagramEmbed id={panelId} url={post.url} onSettled={handleSettled} />
+            </LazyComponent>
+          </div>
         ) : (
           <InstagramEmbed id={panelId} url={post.url} />
         ))}

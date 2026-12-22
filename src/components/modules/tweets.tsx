@@ -1,8 +1,9 @@
-import React, { useState, useCallback } from "react";
+import React, { useContext, useState, useCallback } from "react";
 import { Tweet } from "react-twitter-widgets";
 import { Spinner } from "flowbite-react";
 import UtilityService from "../../services/UtilityService";
 import LazyComponent from "./LazyComponent";
+import { PostHeightContext } from "./PostStrip";
 import { useTheme } from "../../hooks/useTheme";
 
 /**
@@ -19,6 +20,9 @@ interface XPostProps {
 export const XPost: React.FC<XPostProps> = ({ parentId, id, label }) => {
   const { theme } = useTheme();
   const [loaded, setLoaded] = useState(false);
+  // 横に並べた時は、読み込み中の枠を 1 件目の高さに合わせる
+  const height = useContext(PostHeightContext);
+  const fit = !loaded && height !== null;
 
   const handleTweetLoad = useCallback(() => setLoaded(true), []);
 
@@ -31,7 +35,7 @@ export const XPost: React.FC<XPostProps> = ({ parentId, id, label }) => {
   }, [id]);
 
   return (
-    <div key={`post-area-${parentId}-${id}`} className="h-full">
+    <div key={`post-area-${parentId}-${id}`} className={fit ? "relative flex flex-col" : "h-full"} style={fit ? { height } : undefined}>
       {label && (
         <p className="mb-1 text-[11px] font-bold text-bx-ink3">▸ {label}</p>
       )}
@@ -40,7 +44,7 @@ export const XPost: React.FC<XPostProps> = ({ parentId, id, label }) => {
         className={
           loaded
             ? "hidden"
-            : "relative border border-bx-line rounded-lg p-5 mb-3 bg-bx-surface/5 overflow-hidden"
+            : `relative border border-bx-line rounded-lg p-5 bg-bx-surface/5 overflow-hidden ${fit ? "flex-1" : "mb-3"}`
         }
       >
         {/* スケルトン */}
@@ -64,7 +68,8 @@ export const XPost: React.FC<XPostProps> = ({ parentId, id, label }) => {
         </div>
       </div>
       <article
-        className=""
+        // 高さを合わせている間は、読み込み中の埋め込みで枠が伸びないよう、枠の下端に重ねて隠す
+        className={fit ? "absolute inset-x-0 bottom-0 h-10 overflow-hidden opacity-0" : ""}
         key={`post-${parentId}-${id}`}
         onClick={handlePostClick}
       >
