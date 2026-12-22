@@ -77,11 +77,10 @@ describe("RelatedPosts", () => {
     expect(within(igs).getAllByText("@demo.artist")).toHaveLength(3);
   });
 
-  it("例B: 日付不明・リンクだけの投稿は、日付も開閉のボタンも出さない", () => {
+  it("例B: 日付不明の投稿は、日付を出さない", () => {
     render(<RelatedPosts parentId="p" posts={[IG_B]} reference={REF} />);
     expect(section(/^Instagram 1/)).toBeInTheDocument();
     expect(screen.getByText("@demo.artist")).toBeInTheDocument();
-    expect(screen.queryByRole("button", { name: /投稿を表示|閉じる/ })).toBeNull();
     expect(screen.queryByText(/▸/)).toBeNull();
     expect(screen.getByRole("link", { name: /Instagramで開く/ })).toHaveAttribute("href", "https://www.instagram.com/p/Demo_Xy-456/");
   });
@@ -148,11 +147,13 @@ describe("Instagram の埋め込み", () => {
     expect(script()).toHaveLength(1);
   });
 
-  it("リンクだけの投稿は自動でも開かない", () => {
+  it("登録が link の投稿も、画面に入ったら自動で開く", () => {
     render(<RelatedPosts parentId="p" posts={[IG_B]} reference={REF} />);
     enterViewport();
-    expect(script()).toHaveLength(0);
-    expect(screen.queryByRole("button", { name: /閉じる|投稿を表示/ })).toBeNull();
+    expect(script()).toHaveLength(1);
+    expect(document.querySelector("blockquote.instagram-media")!.getAttribute("data-instgrm-permalink")).toBe(
+      "https://www.instagram.com/p/Demo_Xy-456/"
+    );
   });
 
   it("読み込めたら公式の処理を呼ぶ。閉じたら埋め込みを消し、ボタンにフォーカスを戻す。押せばまた開く", async () => {

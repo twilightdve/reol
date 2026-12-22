@@ -27,6 +27,11 @@ const props = (pageContext: LiveItemPageContext) => ({ pageContext } as PageProp
 const dict = getDict("ja");
 
 beforeEach(() => {
+  // 埋め込みは画面に入った時に読む(LazyComponent)。ここでは画面に入らないままにする
+  (window as unknown as { IntersectionObserver: unknown }).IntersectionObserver = class {
+    observe() {}
+    disconnect() {}
+  };
   jest.useFakeTimers().setSystemTime(new Date("2030-06-12T03:00:00Z"));
   sessionStorage.clear();
 });
@@ -80,7 +85,6 @@ it("単独公演の LIVE に結んだ Instagram を、公演ページの関連�
   };
   const { unmount } = render(<LiveItemPage {...props(single)} />);
   expect(screen.getByText("@demo.artist")).toBeInTheDocument();
-  expect(screen.queryByRole("button", { name: "投稿を表示" })).toBeNull();
   expect(screen.getAllByRole("link", { name: /Instagramで開く/ })).toHaveLength(1);
   unmount();
 

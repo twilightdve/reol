@@ -133,10 +133,10 @@ it("開催中のツアーの Instagram は、同意するまで投稿者・リ�
   // 隠している行には分類の印も出さない(例B の「その他」だけ)
   expect(screen.getAllByText("その他", { selector: "span" })).toHaveLength(1);
   expect(screen.getByRole("link", { name: "架空ツアー - 大阪" })).toHaveAttribute("href", "/live/demo-osaka/");
-  // 終わった単独公演(例B)は見える。リンクだけ・日付なし
+  // 終わった単独公演(例B)は見える。登録が link でも埋め込みを開ける
   const single = items()[3];
   expect(within(single).getByText("@demo.artist")).toBeInTheDocument();
-  expect(within(single).queryByRole("button", { name: "投稿を表示" })).toBeNull();
+  expect(within(single).getByRole("button", { name: "投稿を表示" })).toBeInTheDocument();
   expect(within(single).getByRole("link", { name: /Instagramで開く/ })).toHaveAttribute("href", "https://www.instagram.com/p/Demo_Xy-456/");
 
   fireEvent.click(within(items()[0]).getByRole("button", { name: "ネタバレを承知で表示する" }));
