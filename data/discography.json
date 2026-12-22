@@ -680,7 +680,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -3392,6 +3392,24 @@
         "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
         "discographyPostId": "ig:DVLDFncAMF1",
         "discographyPostHTML": "{\"handle\":\"yar_wagatsuma\",\"mode\":\"embed\",\"postedAt\":\"2026-02-25\",\"url\":\"https://www.instagram.com/p/DVLDFncAMF1/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a29e25-14c1-7c25-817d-fda15d126774",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DRJIAvhk7SM",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-11-17\",\"url\":\"https://www.instagram.com/p/DRJIAvhk7SM/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a29e25-14c2-738e-8454-228d5e27cde0",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DQ4P1PdD6Bq",
+        "discographyPostHTML": "{\"handle\":\"naoki_itai\",\"mode\":\"embed\",\"postedAt\":\"2025-11-10\",\"url\":\"https://www.instagram.com/p/DQ4P1PdD6Bq/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a29e8c-8928-7c1a-86c7-6d6b8cc164d6",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DT9UGEzkhk8",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-01-26\",\"url\":\"https://www.instagram.com/reel/DT9UGEzkhk8/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -3685,7 +3703,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
   },
   {
     "discographyUuid": "019e8282-7bc5-788e-b1dd-ae8c0d910051",
@@ -4102,7 +4120,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
   },
   {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
@@ -5524,7 +5542,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021aab2b7af03b2f6942e85a08"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021aab2b7af03b2f6942e85a08"
   },
   {
     "discographyUuid": "019e8282-7a8e-76e3-9416-5715945dcf45",
@@ -6216,7 +6234,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a7c26ed17a13b3feb701c2c"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a7c26ed17a13b3feb701c2c"
   },
   {
     "discographyUuid": "019e8282-7956-7e4e-ab1b-48aca3abe472",
@@ -8711,7 +8729,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
   },
   {
     "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
@@ -9034,7 +9052,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -11506,7 +11524,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1"
   },
   {
     "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
@@ -11543,7 +11561,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0"
   },
   {
     "discographyUuid": "019e8282-765c-7fd1-8ac4-ab571e47154c",
@@ -16268,7 +16286,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
   },
   {
     "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
@@ -17027,7 +17045,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
   },
   {
     "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
@@ -18389,6 +18407,12 @@
         "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
         "discographyReportName": "「HYPE MODE」の制作背景を語る『金字塔』インタビュー（Real Sound）",
         "discographyReportUrl": "https://realsound.jp/2020/01/post-489912_2.html"
+      },
+      {
+        "discographyRepoUuid": "01a29ede-bc52-7771-ba70-bf2abe127a89",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyReportName": "Reolの創作姿勢と「HYPE MODE」を論じる署名コラム（rockinon.com）",
+        "discographyReportUrl": "https://rockinon.com/news/detail/190783"
       }
     ],
     "posts": [
@@ -21091,7 +21115,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -22417,7 +22441,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
   },
   {
     "discographyUuid": "019e8282-6394-7946-8d73-5f4c8bba1514",
