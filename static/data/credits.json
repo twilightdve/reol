@@ -1199,7 +1199,12 @@
       "aliases": [],
       "headline": "撮影監督",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "MAZRI スタッフ紹介",
+          "url": "https://www.mazri.com/staff/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'おとめの肖像' Music Video",
@@ -1217,7 +1222,16 @@
       ],
       "headline": "作曲",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "KEMU VOXX 公式サイト",
+          "url": "https://www.kemu-voxx.com/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/kemu8888"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'SHINOBI' Music Video",
@@ -1233,7 +1247,16 @@
       "aliases": [],
       "headline": "振付",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://hidali.jp/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/hidali_2013/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'RE RESCUE' Music Video",
@@ -1320,7 +1343,16 @@
       ],
       "headline": "イラスト",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "pixiv",
+          "url": "https://www.pixiv.net/users/1193008"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/key_999"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'ディア / DEAR' Music Video",
@@ -1336,7 +1368,20 @@
       "aliases": [],
       "headline": "映像制作",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "X（路地子）",
+          "url": "https://twitter.com/rojirojiroji"
+        },
+        {
+          "label": "X（ぶき）",
+          "url": "https://twitter.com/buki_you"
+        },
+        {
+          "label": "X（野良いぬ）",
+          "url": "https://twitter.com/norainu03019"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - '感情御中 -WANT U LUV IT-' Music Video",
@@ -1903,7 +1948,16 @@
       ],
       "headline": "作曲",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://kenmochihidefumi.com/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/h_kenmochi"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - '綺羅綺羅 / Glitter' Music Video",
@@ -2031,7 +2085,20 @@
       "aliases": [],
       "headline": "サウンドプロデュース",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://twitter.com/masayoshi_JP"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com/masayoshiiimori"
+        },
+        {
+          "label": "Spotify",
+          "url": "https://open.spotify.com/artist/0pdvKDKFxwUerd6uaYHqkU"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'SCORPION' Music Video [in Collaboration with Riot Games ONE // VALORANT]",
@@ -2179,7 +2246,12 @@
       "aliases": [],
       "headline": "コンサートマスター",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "ブログ",
+          "url": "https://ameblo.jp/satoshisetsune/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - un, deux, trois [Live at 音沙汰 Tokyo]",
@@ -2291,7 +2363,24 @@
       "aliases": [],
       "headline": "出演（スペシャルゲスト）",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://tokyogegegay.com/"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/tokyogegegay"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tokyogegegayinsta/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/user/TKmikey"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - '第六感 / THE SIXTH SENSE' Music Video",
@@ -2339,7 +2428,12 @@
       "aliases": [],
       "headline": "振付",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mikunana.official/"
+        }
+      ],
       "sources": [
         {
           "label": "[MV] Reol - ウテナ / Utena Music Video",
@@ -2819,7 +2913,12 @@
       "aliases": [],
       "headline": "プロデューサー",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "MAZRI スタッフ紹介",
+          "url": "https://www.mazri.com/staff/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'うつくしじごく' Music Video（映像内クレジット）",
@@ -3267,7 +3366,16 @@
       "aliases": [],
       "headline": "制作",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.mazri.com/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mazri_inc/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'DDD' Music Video（映像内クレジット）",
