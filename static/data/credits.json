@@ -7044,6 +7044,113 @@
           "url": "https://e.usen.com/archive/sub-archive/7317.html"
         }
       ]
+    },
+    {
+      "uuid": "01a29d4d-1c52-7503-9370-b5c1e8786a30",
+      "slug": "monaca-factory",
+      "name": "monaca:factory",
+      "type": "person",
+      "aliases": [
+        "10日P"
+      ],
+      "headline": "作曲家・ボカロP",
+      "summary": "作曲家・ボカロP。楽曲制作と作曲書の執筆を行い、れをる「Syrup」を制作。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://monacafactory.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "monaca:factory公式プロフィール",
+          "url": "https://blog.monacafactory.com/2025/08/05/profile/"
+        },
+        {
+          "label": "monaca:factory公式 WORKS",
+          "url": "https://monacafactory.com/works"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29d85-d13c-7d31-982b-ddc1bb48a399",
+      "slug": "takamatt",
+      "name": "takamatt",
+      "type": "person",
+      "aliases": [],
+      "headline": "ボカロP・作詞家・作曲家",
+      "summary": "VOCALOID楽曲の作詞・作曲を中心に、歌い手や声優への楽曲提供も行う音楽クリエイター。れをる「Behind The Night」の作詞・作曲・編曲を担当。",
+      "links": [
+        {
+          "label": "公式YouTube",
+          "url": "https://www.youtube.com/channel/UCK93VH8Pf23BV3H3sZmEbaA"
+        },
+        {
+          "label": "KARENT",
+          "url": "https://karent.jp/artist/pp000314"
+        }
+      ],
+      "sources": [
+        {
+          "label": "KARENT takamattプロフィール",
+          "url": "https://karent.jp/artist/pp000314"
+        },
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29d85-d13d-736c-a38e-8751c2b3cdba",
+      "slug": "yairi",
+      "name": "やいり",
+      "type": "person",
+      "aliases": [
+        "Yairi"
+      ],
+      "headline": "ボカロP・作曲家",
+      "summary": "VOCALOID楽曲を中心に作詞・作曲・編曲を手がける音楽クリエイター。れをる「約束の蒼」の作詞・作曲・編曲を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Real Sound やいり×ゆよゆっぺ対談",
+          "url": "https://realsound.jp/2014/07/post-986.html"
+        },
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a29d85-d13f-7987-a21b-b229c94ccdae",
+      "slug": "umetora",
+      "name": "梅とら",
+      "type": "person",
+      "aliases": [],
+      "headline": "ボカロP・作詞家・作曲家",
+      "summary": "VOCALOIDを用いた楽曲の作詞・作曲・編曲を手がける音楽クリエイター。れをる「MONSTER」の作詞・作曲・編曲を担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.umetora.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "梅とら公式サイト",
+          "url": "https://www.umetora.com/"
+        },
+        {
+          "label": "梅とら公式サイト 作品一覧",
+          "url": "https://www.umetora.com/%E4%BB%8A%E3%81%BE%E3%81%A7%E3%81%AE%E3%82%84%E3%81%A4%E4%B8%80%E8%A6%A7"
+        },
+        {
+          "label": "ビクターエンタテインメント れをる『極彩色』特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -49482,6 +49589,405 @@
         }
       ],
       "order": 2075
+    },
+    {
+      "uuid": "01a29d4d-1c54-74ac-a8b5-05aee4f3baf8",
+      "personUuid": "01a28f5c-4f79-7de4-a26b-cdf4224b8752",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": "019e82a8-f32f-7ff4-8ec6-d44e3191df31",
+      "role": "ゲスト",
+      "scope": "guest",
+      "creditedAs": "Attack Nishimoto",
+      "detail": "Special Guest",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        }
+      ],
+      "order": 2076
+    },
+    {
+      "uuid": "01a29d4d-1c54-7187-9b36-631586ae8838",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": "019e82a8-f32f-7ff4-8ec6-d44e3191df31",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": "Ryosuke Nikamoto",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        }
+      ],
+      "order": 2077
+    },
+    {
+      "uuid": "01a29d4d-1c54-72fa-beb7-2295d74344a4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": "019e82a8-f32f-7ff4-8ec6-d44e3191df31",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": "Shunsuke Uehara",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        }
+      ],
+      "order": 2078
+    },
+    {
+      "uuid": "01a29d4d-1c54-7704-8032-8d1ce19d8b60",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": "019e82a8-f32f-7ff4-8ec6-d44e3191df31",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "Shimpei Nemoto",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        }
+      ],
+      "order": 2079
+    },
+    {
+      "uuid": "01a29d4d-1c54-74e9-9312-e40f226dcb69",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": "019e82a8-f32f-7ff4-8ec6-d44e3191df31",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        }
+      ],
+      "order": 2080
+    },
+    {
+      "uuid": "01a29d14-4115-7b46-973c-5a0a1a487016",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": "Ryosuke Nikamoto",
+      "detail": "バンドリーダー",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 2081
+    },
+    {
+      "uuid": "01a29d14-4116-7be7-8a5a-d1bdb51c8979",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": "Shunsuke Uehara",
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 2082
+    },
+    {
+      "uuid": "01a29d14-4117-7294-9501-2146bf886a5f",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": "Satoshi Setsune",
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 2083
+    },
+    {
+      "uuid": "01a29d14-4118-71e3-ae21-fe4503afd84a",
+      "personUuid": "01a2996a-efe3-7002-878d-de6e5fd29f05",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": "Asuna",
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 2084
+    },
+    {
+      "uuid": "01a29d14-4119-7400-b6a9-d68acd43c3cf",
+      "personUuid": "01a2996a-efe4-7003-8171-5609f7c746c6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "ヴィオラ",
+      "scope": "band",
+      "creditedAs": "Naoko Kakutani",
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 2085
+    },
+    {
+      "uuid": "01a29d14-411a-74af-97c6-8b4e4b697024",
+      "personUuid": "01a2996a-efe5-7003-8b54-cda58fbbee87",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "チェロ",
+      "scope": "band",
+      "creditedAs": "Masao Watanabe",
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 2086
+    },
+    {
+      "uuid": "01a29d4d-1c55-7fdc-9952-aedd10c96fa1",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai 日本武道館「No title」担当報告",
+          "url": "https://www.instagram.com/p/C_fj6-LSmWF/"
+        }
+      ],
+      "order": 2087
+    },
+    {
+      "uuid": "01a29d4d-1c55-7183-95fa-e3e232133bb1",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "ダンサー",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai 日本武道館「No title」担当報告",
+          "url": "https://www.instagram.com/p/C_fj6-LSmWF/"
+        }
+      ],
+      "order": 2088
+    },
+    {
+      "uuid": "01a29d85-d155-7eb1-876a-6fc29d6e9707",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": "Reol",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2089
+    },
+    {
+      "uuid": "01a29d85-d157-7778-afa2-1942ca1382f5",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": "イガラシ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2090
+    },
+    {
+      "uuid": "01a29d85-d158-7520-8d1c-d46691352f44",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": "上原俊亮",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2091
+    },
+    {
+      "uuid": "01a29d85-d159-7850-a7a5-901200decea9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "中川絢音",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2092
+    },
+    {
+      "uuid": "01a29d85-d15a-752a-ae23-9f62b89cb374",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "conoa",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2093
+    },
+    {
+      "uuid": "01a29d85-d15b-7104-ab0f-b18fa8a0e847",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "Haruka Tanada",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2094
+    },
+    {
+      "uuid": "01a29d85-d15c-78a8-9cb7-201b7a9a9749",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "根本紳平",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2095
+    },
+    {
+      "uuid": "01a29d85-d15d-7b44-8054-5edc51b3837b",
+      "personUuid": "01a28ddc-48e1-7638-b1b4-ce5dccc6b830",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "TAKUYA",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Weibo（Sina公開ページ）上海公演Cast告知",
+          "url": "https://www.sina.cn/media/7330631722"
+        }
+      ],
+      "order": 2096
     }
   ]
 }
