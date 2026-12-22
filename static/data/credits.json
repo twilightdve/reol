@@ -51192,6 +51192,561 @@
         }
       ],
       "order": 2155
+    },
+    {
+      "uuid": "01a29e63-61fe-777c-8ff2-a69f9ae25c91",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "Reolバンド",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram MINGLE終演報告",
+          "url": "https://www.instagram.com/p/DMnJH2pBWbr/"
+        }
+      ],
+      "order": 2156
+    },
+    {
+      "uuid": "01a29e63-61ff-74fa-aeb9-1d746715caed",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram MINGLE終演報告",
+          "url": "https://www.instagram.com/p/DMnJH2pBWbr/"
+        }
+      ],
+      "order": 2157
+    },
+    {
+      "uuid": "01a29e63-61f8-71cb-b6b3-9769965c2415",
+      "personUuid": "01a2999d-749a-738c-8ec8-996ab3614a39",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 上海公演参加者・スタッフ報告",
+          "url": "https://www.instagram.com/p/DNun-qpUk-v/"
+        }
+      ],
+      "order": 2158
+    },
+    {
+      "uuid": "01a29e63-61f9-780d-a78f-a1466213dfbf",
+      "personUuid": "01a2999d-749a-738c-8ec8-996bb308a0b7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 上海公演参加者・スタッフ報告",
+          "url": "https://www.instagram.com/p/DNun-qpUk-v/"
+        }
+      ],
+      "order": 2159
+    },
+    {
+      "uuid": "01a29e63-61fa-733e-908b-1bd2a87dbbda",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "衣装",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 上海公演参加者・スタッフ報告",
+          "url": "https://www.instagram.com/p/DNun-qpUk-v/"
+        }
+      ],
+      "order": 2160
+    },
+    {
+      "uuid": "01a29e63-61fb-770d-a3e9-15f5328df17e",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ワードローブ",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 上海公演参加者・スタッフ報告",
+          "url": "https://www.instagram.com/p/DNun-qpUk-v/"
+        }
+      ],
+      "order": 2161
+    },
+    {
+      "uuid": "01a29e63-61fc-7ee3-b581-9dd31b663515",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "ヘアパーツ制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol、ダンサー",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 上海公演参加者・スタッフ報告",
+          "url": "https://www.instagram.com/p/DNun-qpUk-v/"
+        }
+      ],
+      "order": 2162
+    },
+    {
+      "uuid": "01a29e24-8943-7a67-8452-2b22154ea340",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "Len part",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2163
+    },
+    {
+      "uuid": "01a29e24-8944-73a7-90c5-3366abbb21d9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2164
+    },
+    {
+      "uuid": "01a29e24-8947-756f-b5b4-ca82a5431b93",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2165
+    },
+    {
+      "uuid": "01a29e24-8948-77da-9721-a5de71e81985",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2166
+    },
+    {
+      "uuid": "01a29e24-8949-77c0-b834-2fa5f98c6aa2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": "お菊",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2167
+    },
+    {
+      "uuid": "01a29e24-894b-7ea2-a967-c54f6fdebda1",
+      "personUuid": "01a28f5c-4fbc-7abf-8adf-0a8632ff2ed0",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "ななひら",
+      "detail": "Rin part",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2168
+    },
+    {
+      "uuid": "01a29e24-894c-765f-b81f-bc2c9176d0fe",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "kradness",
+      "detail": "GUMI part",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 2169
+    },
+    {
+      "uuid": "01a29e24-894d-7fa6-87cc-4c4996e528d3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "ギガ",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2170
+    },
+    {
+      "uuid": "01a29e24-894e-7a01-8c93-69f76fa07f48",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "追加作曲",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2171
+    },
+    {
+      "uuid": "01a29e24-894f-7be1-9a19-dd3ce11b1342",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "追加作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2172
+    },
+    {
+      "uuid": "01a29e24-8950-72d0-8f9c-34f03d6969a2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2173
+    },
+    {
+      "uuid": "01a29e24-8951-7d0c-9dc7-16f1dd48f6a3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "追加作曲",
+      "scope": "audio",
+      "creditedAs": "nqrse",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2174
+    },
+    {
+      "uuid": "01a29e24-8952-7b7c-adfb-6695a154d1be",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "追加作詞",
+      "scope": "audio",
+      "creditedAs": "nqrse",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2175
+    },
+    {
+      "uuid": "01a29e24-8953-75a7-99ae-98f51f94b4f5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "ラップ",
+      "scope": "vocal",
+      "creditedAs": "nqrse",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2176
+    },
+    {
+      "uuid": "01a29e24-8955-7a5f-91d4-68bdb526f23f",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": "96猫",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2177
+    },
+    {
+      "uuid": "01a29e24-8956-7d0f-bea1-b13ae9137ed3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": "お菊",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「Masked bitcH -GIGA Birthday Arrange-」",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2178
+    },
+    {
+      "uuid": "01a29ea4-56e0-74ad-8585-7a06cb515d2b",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "プログラミング",
+      "scope": "audio",
+      "creditedAs": "Sheeno Mirin",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Tribute to Khaos」配信開始",
+          "url": "https://reol.jp/news/1/"
+        }
+      ],
+      "order": 2179
+    },
+    {
+      "uuid": "01a29ea4-56e0-7f72-b0d3-2af54152463b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "audio",
+      "creditedAs": "Ryosuke Nikamoto",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Tribute to Khaos」配信開始",
+          "url": "https://reol.jp/news/1/"
+        }
+      ],
+      "order": 2180
+    },
+    {
+      "uuid": "01a29ea4-56e0-7df2-ad74-7e9d7b790eff",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "audio",
+      "creditedAs": "Yuya Komoguchi",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Tribute to Khaos」配信開始",
+          "url": "https://reol.jp/news/1/"
+        }
+      ],
+      "order": 2181
+    },
+    {
+      "uuid": "01a29ea4-56e0-7572-bf7b-15387ac61deb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "audio",
+      "creditedAs": "Shunsuke Uehara",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「Tribute to Khaos」配信開始",
+          "url": "https://reol.jp/news/1/"
+        }
+      ],
+      "order": 2182
+    },
+    {
+      "uuid": "01a29eb9-0dab-78f0-810a-b99c9771195c",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『Tribute to Khaos』収録版のSpotifyクレジットに基づく。シングル版の編曲表記はTK。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「Signal」Tribute to Khaos収録版",
+          "url": "https://open.spotify.com/track/3vfVQhiWaN1kDOGxc9qiNv"
+        }
+      ],
+      "order": 2183
+    },
+    {
+      "uuid": "01a29eb9-0dac-7f12-8e51-52e130783b5b",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「Signal」Tribute to Khaos収録版",
+          "url": "https://open.spotify.com/track/3vfVQhiWaN1kDOGxc9qiNv"
+        },
+        {
+          "label": "Spotify「Signal」シングル版",
+          "url": "https://open.spotify.com/track/5T0yXTbeMUvVgZK4CY3hD9"
+        }
+      ],
+      "order": 2184
     }
   ]
 }

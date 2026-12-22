@@ -10032,6 +10032,25 @@
         "songUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
         "spotifyTrackId": "1GagNq9St5McGNWwnB9wO2"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a29e76-3f8b-71bb-b3eb-3f36809e8e7a",
+      "canonicalTitle": "Signal",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "signal"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a29e76-3f83-76bf-be5b-fa3be1fe2c27",
+        "songUuid": "01a29e76-3f8b-71bb-b3eb-3f36809e8e7a",
+        "spotifyTrackId": null
+      }
     }
   ]
 }
