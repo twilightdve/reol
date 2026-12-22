@@ -1,4 +1,4 @@
-import React, { useCallback, useRef, useState } from "react";
+import React, { createContext, useCallback, useEffect, useRef, useState } from "react";
 import { useDict } from "../../i18n/site/SiteLangContext";
 
 /**
@@ -13,6 +13,9 @@ import { useDict } from "../../i18n/site/SiteLangContext";
 /** 見ている位置から、何件先まで描いておくか */
 const AHEAD = 4;
 
+/** 1 件目の高さ(px)。2 件目以降の、読み込み中の枠の高さに使う。1 件目と、帯の外では null */
+export const PostHeightContext = createContext<number | null>(null);
+
 type Props = { labelledBy?: string; label: string; slides: { key: string; node: React.ReactNode }[] };
 
 const PostStrip: React.FC<Props> = ({ labelledBy, label, slides }) => {
@@ -20,7 +23,17 @@ const PostStrip: React.FC<Props> = ({ labelledBy, label, slides }) => {
   const trackRef = useRef<HTMLUListElement>(null);
   const [index, setIndex] = useState(0);
   const [reached, setReached] = useState(0);
+  const [firstHeight, setFirstHeight] = useState<number | null>(null);
   const total = slides.length;
+
+  // 1 件目の埋め込みは後から伸びるので、高さを見続ける
+  useEffect(() => {
+    const first = trackRef.current?.children[0] as HTMLElement | undefined;
+    if (!first || typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(() => setFirstHeight(first.offsetHeight || null));
+    observer.observe(first);
+    return () => observer.disconnect();
+  }, [total]);
   const rendered = slides.slice(0, reached + 1 + AHEAD);
 
   const lefts = (track: HTMLUListElement) => (Array.from(track.children) as HTMLElement[]).map((s) => s.offsetLeft - track.offsetLeft);
@@ -81,7 +94,7 @@ const PostStrip: React.FC<Props> = ({ labelledBy, label, slides }) => {
             style={{ width: "min(100%, 26rem, max(326px, 90%))" }}
             aria-label={`${i + 1} / ${total}`}
           >
-            {node}
+            <PostHeightContext.Provider value={i === 0 ? null : firstHeight}>{node}</PostHeightContext.Provider>
           </li>
         ))}
       </ul>
