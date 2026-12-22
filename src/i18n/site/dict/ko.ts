@@ -106,6 +106,7 @@ const ko: SiteDict = {
     seeAll: "이날의 모든 기록 보기 →",
   },
   common: {
+    postStrip: { prev: "이전 포스트", next: "다음 포스트" },
     // 관련 포스트의 매체(X・Instagram. plan/86)
     relatedMedia: { aria: "포스트 매체", all: "전체", x: "X", instagram: "Instagram" },
     instagram: {

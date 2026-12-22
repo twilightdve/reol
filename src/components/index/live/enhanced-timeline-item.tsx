@@ -45,11 +45,13 @@ type SetCardProps = {
   liveTitle: string;
   index: number;
   isSetExpanded: boolean;
+  /** この公演の関連ポストを出すか(複数公演の LIVE だけ) */
+  showPosts: boolean;
   songSlugByUuid: { byUuid: Map<string, string>; byName: Map<string, string> };
   onToggleExpand: (e: React.MouseEvent) => void;
 };
 
-const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpanded, songSlugByUuid, onToggleExpand }) => {
+const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpanded, showPosts, songSlugByUuid, onToggleExpand }) => {
   const t = useDict().live;
   const tShow = useDict().show;
   const lang = useSiteLang();
@@ -57,6 +59,10 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
   // 所有/視聴済みとは別の記録(namespace="attended")なので混ざらない。
   const { owned: attended, mounted, toggle } = useCollectionOwned("attended");
   const isAttended = mounted && attended.has(setlist.liveItemUuid);
+  // この公演の関連ポスト。複数公演の LIVE だけ(1 公演だけの LIVE は、投稿を LIVE の側にまとめて出している)
+  const posts = showPosts ? setlist.posts ?? [] : [];
+  const hasSetlist = !!setlist.setList && setlist.setList.length > 0;
+
   // 先の公演は「参戦予定」と出す。今日の日付で変わるので、静的 HTML と揃うようマウント後に決める
   const isPlanned = mounted && isUpcoming(setlist.date);
 
@@ -134,9 +140,9 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
           />
         </div>
         <div className="flex items-center gap-2 flex-shrink-0">
-          {setlist.setList && setlist.setList.length > 0 && (
+          {(hasSetlist || posts.length > 0) && (
             <span className="flex items-center gap-1.5 text-xs font-medium text-bx-ink3 transition-colors group-hover/set:text-bx-ink">
-              {!isSetExpanded && <span>{t.songCount(setlist.setList.length)}</span>}
+              {!isSetExpanded && hasSetlist && <span>{t.songCount(setlist.setList.length)}</span>}
               <ExpandMark open={isSetExpanded} />
             </span>
           )}
@@ -228,7 +234,21 @@ const SetCard: React.FC<SetCardProps> = ({ setlist, liveTitle, index, isSetExpan
                 {t.noSetlist}
               </p>
             )}
-            <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+            {posts.length > 0 && (
+              <div className="mt-5">
+                <h5 className="pb-3 text-sm font-bold text-bx-ink">{t.relatedPosts}</h5>
+                <RelatedPosts
+                  parentId={setlist.liveItemUuid}
+                  reference={{ kind: "live", date: setlist.date }}
+                  posts={posts.map((post) => ({
+                    rowUuid: post.liveItemPostUuid,
+                    id: post.liveItemPostId,
+                    html: post.liveItemPostHTML,
+                  }))}
+                />
+              </div>
+            )}
+            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
               <LangLink
                 to={`/live/${setlist.slug}/`}
                 onClick={(e) => e.stopPropagation()}
@@ -696,6 +716,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                         liveTitle={live.title}
                         index={sortedIndex}
                         isSetExpanded={isSetExpanded}
+                        showPosts={live.items.length >= 2}
                         songSlugByUuid={songSlugByUuid}
                         onToggleExpand={(e) => {
                           e.stopPropagation();

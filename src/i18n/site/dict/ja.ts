@@ -112,6 +112,7 @@ const ja = {
     seeAll: "この日の全記録を見る →",
   },
   common: {
+    postStrip: { prev: "前の投稿", next: "次の投稿" },
     // 関連ポストの媒体(X・Instagram。plan/86)
     relatedMedia: { aria: "投稿の媒体", all: "すべて", x: "X", instagram: "Instagram" },
     instagram: {
