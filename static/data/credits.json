@@ -8515,6 +8515,99 @@
           "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a277-5f02-7b4c-b819-099af5f36238",
+      "slug": "hiroya-takayama",
+      "name": "Hiroya Takayama",
+      "type": "person",
+      "aliases": [],
+      "headline": "レコーディングエンジニア",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol『Signal』Official Audio",
+          "url": "https://www.youtube.com/watch?v=eFE87_UX-OM"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a277-5f03-744b-82ba-2ce4e65227a9",
+      "slug": "yonayona-graphics",
+      "name": "yonayona graphics",
+      "type": "team",
+      "aliases": [],
+      "headline": "映像・グラフィック制作",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/yonayonagraphics/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a277-5f03-785b-8fd5-e74a8cd58321",
+      "slug": "koki-seimiya",
+      "name": "Koki Seimiya",
+      "type": "person",
+      "aliases": [],
+      "headline": "レコーディングエンジニア",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol『Signal』Official Audio",
+          "url": "https://www.youtube.com/watch?v=eFE87_UX-OM"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a2e6-9122-7102-bd64-7edf61c6dba2",
+      "slug": "tomoki-joko",
+      "name": "上甲友規",
+      "type": "person",
+      "aliases": [
+        "Tomoki Joko",
+        "tomokijoko"
+      ],
+      "headline": "フラワーデザイン",
+      "summary": "Reolの横浜アリーナ公演で装花インスタレーションのフラワーデザインを担当。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tomokijoko/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Instagram @tomokijoko プロフィール表示名",
+          "url": "https://www.instagram.com/tomokijoko/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a2e6-9122-74e8-99b2-451c2a60ac4f",
+      "slug": "botanic",
+      "name": "BOTANIC",
+      "type": "team",
+      "aliases": [],
+      "headline": "インスタレーション運営",
+      "summary": "Reolの横浜アリーナ公演で装花インスタレーションの運営を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "@rrreol999「無題」インスタレーション",
+          "url": "https://www.instagram.com/p/DREYHnMk7YJ/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -56779,6 +56872,1280 @@
         }
       ],
       "order": 2377
+    },
+    {
+      "uuid": "01a2a277-5f0f-7e98-9353-44053b96e642",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "ライブサウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ハーメルンの大号令 広島公演の担当",
+          "url": "https://www.instagram.com/p/B8YARNlpkkt/"
+        }
+      ],
+      "order": 2378
+    },
+    {
+      "uuid": "01a2a277-5f0f-7b6b-9744-a1e7bfa7741c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "ライブ映像プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ハーメルンの大号令 広島公演の担当",
+          "url": "https://www.instagram.com/p/B8YARNlpkkt/"
+        }
+      ],
+      "order": 2379
+    },
+    {
+      "uuid": "01a2a277-5f0f-7848-86d4-2d6203f921fb",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ハーメルンの大号令 広島公演の担当",
+          "url": "https://www.instagram.com/p/B8YARNlpkkt/"
+        }
+      ],
+      "order": 2380
+    },
+    {
+      "uuid": "01a2a277-5f0f-7e51-ab29-fcb9f6503ca7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b024-73db-8803-5b71bac578f7",
+      "itemSongUuid": null,
+      "role": "総合プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ハーメルンの大号令 広島公演の担当",
+          "url": "https://www.instagram.com/p/B8YARNlpkkt/"
+        }
+      ],
+      "order": 2381
+    },
+    {
+      "uuid": "01a2a277-5f10-7be5-8bdb-6e726ef78079",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」出演記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        },
+        {
+          "label": "Reol本人 Instagram｜音沙汰 東京公演の報告",
+          "url": "https://www.instagram.com/p/CQmroGsJ8Jb/"
+        }
+      ],
+      "order": 2382
+    },
+    {
+      "uuid": "01a2a277-5f10-7e15-b0e0-e3ccb441cc54",
+      "personUuid": "01a2996a-efe3-7002-878d-de6e5fd29f05",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」出演記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        },
+        {
+          "label": "Reol本人 Instagram｜音沙汰の出演者",
+          "url": "https://www.instagram.com/p/CQf5rLPphhg/"
+        }
+      ],
+      "order": 2383
+    },
+    {
+      "uuid": "01a2a277-5f10-7639-963e-ca62ed268245",
+      "personUuid": "01a2996a-efe4-7003-8171-5609f7c746c6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": null,
+      "role": "ヴィオラ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」出演記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        },
+        {
+          "label": "Reol本人 Instagram｜音沙汰の出演者",
+          "url": "https://www.instagram.com/p/CQf5rLPphhg/"
+        }
+      ],
+      "order": 2384
+    },
+    {
+      "uuid": "01a2a277-5f10-7975-9137-036adc0bc619",
+      "personUuid": "01a2996a-efe5-7003-8b54-cda58fbbee87",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": null,
+      "role": "チェロ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」出演記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        },
+        {
+          "label": "Reol本人 Instagram｜音沙汰の出演者",
+          "url": "https://www.instagram.com/p/CQf5rLPphhg/"
+        }
+      ],
+      "order": 2385
+    },
+    {
+      "uuid": "01a2a277-5f10-7c49-ab74-9c8e260b6a1b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": null,
+      "role": "ライブ・アートディレクション",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Schroeder-Headz公式 Reol「音沙汰」出演記録",
+          "url": "https://www.schroeder-headz-mania.com/live202106/"
+        },
+        {
+          "label": "Reol本人 Instagram｜音沙汰の出演者",
+          "url": "https://www.instagram.com/p/CQf5rLPphhg/"
+        }
+      ],
+      "order": 2386
+    },
+    {
+      "uuid": "01a2a277-5f10-73b7-81b2-897d83cf060e",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜音沙汰 東京公演の報告",
+          "url": "https://www.instagram.com/p/CQmroGsJ8Jb/"
+        }
+      ],
+      "order": 2387
+    },
+    {
+      "uuid": "01a2a277-5f10-775d-a53f-5b260f4b2fc3",
+      "personUuid": "01a2a23f-c13c-78c0-a797-ef8ed7579e55",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be85-772d-b969-a3665639b344",
+      "itemSongUuid": null,
+      "role": "ヘアセット",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜BONDSのヘアセット",
+          "url": "https://www.instagram.com/p/Cj0VoREJAKq/"
+        }
+      ],
+      "order": 2388
+    },
+    {
+      "uuid": "01a2a2ad-8de1-71d2-b431-3ab34170a8db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Tatsuro 本人 Instagram｜UNBOX ver black のツアー参加",
+          "url": "https://www.instagram.com/p/C3iExEqypAo/"
+        }
+      ],
+      "order": 2389
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7e04-b50f-7204f8957fa8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Tatsuro 本人 Instagram｜UNBOX ver black のツアー参加",
+          "url": "https://www.instagram.com/p/C3iExEqypAo/"
+        }
+      ],
+      "order": 2390
+    },
+    {
+      "uuid": "01a2a2ad-8de1-79d8-9f85-f31bec5bd784",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Tatsuro 本人 Instagram｜UNBOX ver black のツアー参加",
+          "url": "https://www.instagram.com/p/C3iExEqypAo/"
+        }
+      ],
+      "order": 2391
+    },
+    {
+      "uuid": "01a2a2ad-8de1-72f9-90d8-b175d6232f2b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "振付",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        }
+      ],
+      "order": 2392
+    },
+    {
+      "uuid": "01a2a2ad-8de1-71de-ac45-6251883765a7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "振付",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        }
+      ],
+      "order": 2393
+    },
+    {
+      "uuid": "01a2a2ad-8de1-75ca-b7b9-78cd0c25aa71",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "LEDビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        }
+      ],
+      "order": 2394
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7726-97cb-ccaeed3a5b41",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "LEDビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        }
+      ],
+      "order": 2395
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7865-9752-0b04a538de75",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "公演用アレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        }
+      ],
+      "order": 2396
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7d6e-96f7-0f4d1570994b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「白夜」",
+          "url": "https://www.instagram.com/p/DDjY0DaBetg/"
+        }
+      ],
+      "order": 2397
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7aa8-9665-4adebbc3e3b4",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「白夜」",
+          "url": "https://www.instagram.com/p/DDjY0DaBetg/"
+        }
+      ],
+      "order": 2398
+    },
+    {
+      "uuid": "01a2a2ad-8de1-784d-81c3-f61588773f7f",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4946-71dd-babf-9b0079514050",
+      "role": "映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        }
+      ],
+      "order": 2399
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7f2c-adc1-5dc12642412e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4946-71dd-babf-9b0079514050",
+      "role": "SE",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        }
+      ],
+      "order": 2400
+    },
+    {
+      "uuid": "01a2a2ad-8de1-70d5-83ff-61d4b679256d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4946-71dd-babf-9b0079514050",
+      "role": "ビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        }
+      ],
+      "order": 2401
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7cbb-825a-2244c62082af",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4946-71dd-babf-9b0079514050",
+      "role": "ビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        }
+      ],
+      "order": 2402
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7406-86ae-f48f065327db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4b41-741e-bc97-83b01ce429bc",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「RE RESCUE」",
+          "url": "https://www.instagram.com/p/DCTjqwrB_lu/"
+        }
+      ],
+      "order": 2403
+    },
+    {
+      "uuid": "01a2a2ad-8de1-7286-98f4-a30dee105e8b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4b41-741e-bc97-83b01ce429bc",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「RE RESCUE」",
+          "url": "https://www.instagram.com/p/DCTjqwrB_lu/"
+        }
+      ],
+      "order": 2404
+    },
+    {
+      "uuid": "01a2a23f-c13e-7680-809a-eb6fce2b08e5",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 横浜アリーナのスタイリング担当",
+          "url": "https://www.instagram.com/p/DQ6C8PqE38H/"
+        }
+      ],
+      "order": 2405
+    },
+    {
+      "uuid": "01a2a23f-c13e-70b8-821f-9622f90770b4",
+      "personUuid": "01a2a1d3-8461-7cbc-84bb-5f000a272ed4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolの衣装。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 横浜アリーナのスタイリング担当",
+          "url": "https://www.instagram.com/p/DQ6C8PqE38H/"
+        }
+      ],
+      "order": 2406
+    },
+    {
+      "uuid": "01a2a23f-c13e-7ca9-8331-df2c0afc2aba",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolの衣装と全出演者分。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 横浜アリーナのスタイリング担当",
+          "url": "https://www.instagram.com/p/DQ6C8PqE38H/"
+        }
+      ],
+      "order": 2407
+    },
+    {
+      "uuid": "01a2a23f-c13e-75fb-a45f-e38bf783b282",
+      "personUuid": "01a299ab-1d92-7c96-8d47-89e881caa3d5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolの衣装と全出演者分。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 横浜アリーナのスタイリング担当",
+          "url": "https://www.instagram.com/p/DQ6C8PqE38H/"
+        }
+      ],
+      "order": 2408
+    },
+    {
+      "uuid": "01a2a23f-c13e-7e8f-a357-5a339464cb43",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "衣装デザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolの衣装。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Yuki Nagase本人 横浜アリーナの衣装",
+          "url": "https://www.instagram.com/p/DTxTDhkjxbN/"
+        }
+      ],
+      "order": 2409
+    },
+    {
+      "uuid": "01a2a23f-c13e-7d25-a89e-b0877c22df23",
+      "personUuid": "01a299ab-1d92-7c96-8d47-89e881caa3d5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "衣装制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolの衣装。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Yuki Nagase本人 横浜アリーナの衣装",
+          "url": "https://www.instagram.com/p/DTxTDhkjxbN/"
+        }
+      ],
+      "order": 2410
+    },
+    {
+      "uuid": "01a2a23f-c13e-70d7-89b9-8635c0694e00",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e742-712a-b02a-6f4969cdb7e6",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 栃木公演の写真・衣装担当",
+          "url": "https://www.instagram.com/p/DV3fh9Jibg6/"
+        }
+      ],
+      "order": 2411
+    },
+    {
+      "uuid": "01a2a23f-c13e-7389-a655-dd03f14f9ea5",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e742-712a-b02a-6f4969cdb7e6",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 栃木公演の写真・衣装担当",
+          "url": "https://www.instagram.com/p/DV3fh9Jibg6/"
+        }
+      ],
+      "order": 2412
+    },
+    {
+      "uuid": "01a2a23f-c13e-7c31-8df2-a105fa6ea642",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e742-712a-b02a-6f4969cdb7e6",
+      "itemSongUuid": null,
+      "role": "衣装",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 栃木公演の写真・衣装担当",
+          "url": "https://www.instagram.com/p/DV3fh9Jibg6/"
+        }
+      ],
+      "order": 2413
+    },
+    {
+      "uuid": "01a2a23f-c13e-76f2-92f8-c5c02c794321",
+      "personUuid": "01a299ab-1d92-7c96-8d47-89e881caa3d5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e742-712a-b02a-6f4969cdb7e6",
+      "itemSongUuid": null,
+      "role": "衣装",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 栃木公演の写真・衣装担当",
+          "url": "https://www.instagram.com/p/DV3fh9Jibg6/"
+        }
+      ],
+      "order": 2414
+    },
+    {
+      "uuid": "01a2a2e6-9121-7771-8955-603d080df883",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2415
+    },
+    {
+      "uuid": "01a2a2e6-9121-7687-8458-0c8dbaf864e7",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "出演（ダンサー）",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2416
+    },
+    {
+      "uuid": "01a2a2e6-9121-775d-a769-0e4f6eb0ac59",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e84f2008bee",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2417
+    },
+    {
+      "uuid": "01a2a2e6-9121-7cf9-b3dd-4cd0028d8900",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2418
+    },
+    {
+      "uuid": "01a2a2e6-9121-7f41-ad1f-766d3eae113e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "本人投稿の楽曲クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」song credit",
+          "url": "https://www.instagram.com/p/CDMRmiSJPjb/"
+        }
+      ],
+      "order": 2419
+    },
+    {
+      "uuid": "01a2a2e6-9121-77bb-beb6-0a9922624bdd",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2420
+    },
+    {
+      "uuid": "01a2a2e6-9121-72ff-bd20-a3e11c973673",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "出演（ダンサー）",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2421
+    },
+    {
+      "uuid": "01a2a2e6-9121-745c-9e2b-8fb16529826f",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e84f2008bee",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2422
+    },
+    {
+      "uuid": "01a2a2e6-9121-70fc-b912-b949e2fed03f",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2423
+    },
+    {
+      "uuid": "01a2a2e6-9121-71be-b204-053673754163",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "本人投稿の楽曲クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」song credit",
+          "url": "https://www.instagram.com/p/CDMRmiSJPjb/"
+        }
+      ],
+      "order": 2424
+    },
+    {
+      "uuid": "01a2a2ad-8de0-7fe5-94ed-aea467946e5c",
+      "personUuid": "01a28f5c-4f74-7862-8ad4-892f88473d9c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「赤裸裸」",
+          "url": "https://open.spotify.com/track/2fws0PJcupSLyCNCarcxGM"
+        }
+      ],
+      "order": 2425
+    },
+    {
+      "uuid": "01a2a2ad-8de0-73fd-b940-f57cd10986eb",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「煽げや尊し」",
+          "url": "https://open.spotify.com/track/2LeHTvjUmiR1A6L9txGDfm"
+        }
+      ],
+      "order": 2426
+    },
+    {
+      "uuid": "01a2a2ad-8de0-70c2-a711-938a04c5feec",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「煽げや尊し」",
+          "url": "https://open.spotify.com/track/2LeHTvjUmiR1A6L9txGDfm"
+        }
+      ],
+      "order": 2427
+    },
+    {
+      "uuid": "01a2a2ad-8de0-76d7-a8ba-7619e8b928f4",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「切っ先」",
+          "url": "https://open.spotify.com/track/4SfiyJGpbCj4CZD27gJooS"
+        }
+      ],
+      "order": 2428
+    },
+    {
+      "uuid": "01a2a2ad-8de0-758d-812a-46dec1ae6863",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「切っ先」",
+          "url": "https://open.spotify.com/track/4SfiyJGpbCj4CZD27gJooS"
+        }
+      ],
+      "order": 2429
+    },
+    {
+      "uuid": "01a2a2ad-8de0-7c69-b603-d311c9933e09",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bcf6-7878-b322-75944fe394c8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「綺羅綺羅 -Instrumental-」",
+          "url": "https://open.spotify.com/track/54ZsGJNKSaPXPQUseTO4zg"
+        }
+      ],
+      "order": 2430
+    },
+    {
+      "uuid": "01a2a2e6-9120-79d3-90a5-9a53c7266eec",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-be52-76e0-897f-1f3f72d5a44c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify楽曲クレジット「SCORPION（BLACK BOX）」",
+          "url": "https://open.spotify.com/track/2JCN5EKVc9pdN2WfimcJ4a"
+        }
+      ],
+      "order": 2431
+    },
+    {
+      "uuid": "01a2a2e6-9120-7af9-8e5f-0b3d8ddc9779",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-be52-76e0-897f-1f3f72d5a44c",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify楽曲クレジット「SCORPION（BLACK BOX）」",
+          "url": "https://open.spotify.com/track/2JCN5EKVc9pdN2WfimcJ4a"
+        }
+      ],
+      "order": 2432
+    },
+    {
+      "uuid": "01a2a2e6-911f-7a70-a1ec-4c9c0a99b782",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c32a-7a15-843d-5a771d0b069d",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 2433
+    },
+    {
+      "uuid": "01a2a2e6-911f-77bd-80f4-0d7a8ee88554",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c32a-7a15-843d-5a771d0b069d",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 2434
+    },
+    {
+      "uuid": "01a2a2e6-911f-7d52-9234-d8d7df7b37dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c32a-7a15-843d-5a771d0b069d",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 2435
+    },
+    {
+      "uuid": "01a2a2e6-911f-7b85-a51c-13fc77e665a6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c32a-7a15-843d-5a771d0b069d",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
+          "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        }
+      ],
+      "order": 2436
+    },
+    {
+      "uuid": "01a2a2e6-9121-7e04-8b51-358bb56c60fb",
+      "personUuid": "01a28f5c-4f74-7862-8ad4-892f88473d9c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c4dd-71c6-a878-5e06267be179",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "曲別クレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify楽曲クレジット「感情御中」",
+          "url": "https://open.spotify.com/track/5f3Dg1YIy5yTlFa7H4MyCO"
+        }
+      ],
+      "order": 2437
+    },
+    {
+      "uuid": "01a2a2e6-9122-7237-8dfa-c047f599193c",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2438
+    },
+    {
+      "uuid": "01a2a2e6-9122-76cf-8d67-e6f790523e26",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "出演（ダンサー）",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2439
+    },
+    {
+      "uuid": "01a2a2e6-9122-74f3-b532-5b57ac0beda1",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e84f2008bee",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2440
+    },
+    {
+      "uuid": "01a2a2e6-9122-7e73-b94a-535effbab7cf",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "本人投稿のミュージックビデオのクレジット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「第六感」music video credit",
+          "url": "https://www.instagram.com/p/CDMRrYaJivl/"
+        }
+      ],
+      "order": 2441
+    },
+    {
+      "uuid": "01a2a277-5f0f-74c9-b7d2-93a0b544ee04",
+      "personUuid": "01a2a277-5f02-7b4c-b819-099af5f36238",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "ボーカルレコーディング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol『Signal』Official Audio",
+          "url": "https://www.youtube.com/watch?v=eFE87_UX-OM"
+        }
+      ],
+      "order": 2442
+    },
+    {
+      "uuid": "01a2a277-5f0f-733c-8d8d-29368b81a14a",
+      "personUuid": "01a2a277-5f03-785b-8fd5-e74a8cd58321",
+      "targetKind": "song",
+      "targetUuid": "01a28d61-fd4b-7600-8024-8d2d9183cc3f",
+      "itemSongUuid": null,
+      "role": "楽器レコーディング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol『Signal』Official Audio",
+          "url": "https://www.youtube.com/watch?v=eFE87_UX-OM"
+        }
+      ],
+      "order": 2443
     }
   ]
 }
