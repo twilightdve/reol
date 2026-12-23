@@ -56646,6 +56646,139 @@
         }
       ],
       "order": 2370
+    },
+    {
+      "uuid": "01a2a20a-56f1-7fa6-912d-c588ec0e3638",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8a590c392b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2371
+    },
+    {
+      "uuid": "01a2a23f-c13f-70e3-aa0b-ea50b9438016",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Namba Culture Terminal 2024の担当",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ],
+      "order": 2372
+    },
+    {
+      "uuid": "01a2a23f-c13f-7f01-8c73-e660db1bde69",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Namba Culture Terminal 2024の担当",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ],
+      "order": 2373
+    },
+    {
+      "uuid": "01a2a23f-c13f-769b-a498-e7992201cea5",
+      "personUuid": "01a2a23f-c13c-7ef1-b5c7-b3dc586c0cbc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Namba Culture Terminal 2024の担当",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ],
+      "order": 2374
+    },
+    {
+      "uuid": "01a2a23f-c13f-7fb4-986a-f2f651e2fa94",
+      "personUuid": "01a2a23f-c13c-78c0-a797-ef8ed7579e55",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Namba Culture Terminal 2024の担当",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ],
+      "order": 2375
+    },
+    {
+      "uuid": "01a2a23f-c13f-7ad4-9442-a0eac2776b91",
+      "personUuid": "01a2a23f-c13c-75c6-836a-a01ee1fc69ae",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催者公式投稿のライヴ写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "NEW HORIZON FEST公式 ライヴ写真",
+          "url": "https://www.instagram.com/p/DM2GTvLSh54/"
+        }
+      ],
+      "order": 2376
+    },
+    {
+      "uuid": "01a2a23f-c13f-7abc-9b1a-d62a8620b97e",
+      "personUuid": "01a2a1d3-8461-729f-a148-b625d9a14a45",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "itemSongUuid": null,
+      "role": "サポート参加",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "本人投稿。担当楽器の明記はない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Shunsuke Matsumoto本人の投稿",
+          "url": "https://www.instagram.com/p/DM4auupxFV7/"
+        }
+      ],
+      "order": 2377
     }
   ]
 }
