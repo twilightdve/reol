@@ -770,7 +770,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -4269,6 +4269,64 @@
     "spotifyArtworkUrl": null
   },
   {
+    "discographyUuid": "01a2a406-cbfc-7562-a704-e2d87cdc236a",
+    "slug": "broken-games-danger-danger-lp",
+    "title": "BROKEN GAMES / Danger Danger",
+    "releaseDate": "2025-03-05",
+    "name": "FZMZ(icy)",
+    "format": "LP",
+    "siteUrl": "https://www.sonymusic.co.jp/artist/FZMZ/info/570064",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2a406-cbf3-7e3f-8a45-d8dcae5d8039",
+        "slug": "danger-danger-5",
+        "discographyUuid": "01a2a406-cbfc-7562-a704-e2d87cdc236a",
+        "discographyTitle": "BROKEN GAMES / Danger Danger",
+        "songNo": 1,
+        "songName": "Danger Danger",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "MAQUMA・JACK・icy",
+        "musicMember": "MAQUMA・JACK・icy",
+        "produceMember": "HONNWAKA88",
+        "etcMember": "Reol（icy）参加曲のみ。B面1曲目。",
+        "feature": null
+      },
+      {
+        "songUuid": "01a2a406-cbf7-79b0-b00c-f8cb9d343776",
+        "slug": "danger-danger-remix-2",
+        "discographyUuid": "01a2a406-cbfc-7562-a704-e2d87cdc236a",
+        "discographyTitle": "BROKEN GAMES / Danger Danger",
+        "songNo": 2,
+        "songName": "Danger Danger (Remix)",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "MAQUMA・JACK・icy",
+        "musicMember": "MAQUMA・JACK・icy",
+        "produceMember": "HONNWAKA88",
+        "etcMember": "Reol（icy）参加曲のみ。B面2曲目。リミックス：TORIENA",
+        "feature": null
+      }
+    ],
+    "spotifyArtworkUrl": null
+  },
+  {
     "discographyUuid": "019e8282-7b58-7b03-b9f3-e76cb487fb5d",
     "slug": "reol-oneman-live-no-title-in-nippon-budokan",
     "title": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
@@ -5647,6 +5705,43 @@
     "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021aab2b7af03b2f6942e85a08"
   },
   {
+    "discographyUuid": "01a2a406-cbee-7673-b2e2-645cde95a883",
+    "slug": "danger-danger-remix",
+    "title": "Danger Danger (Remix)",
+    "releaseDate": "2024-12-25",
+    "name": "FZMZ(icy)",
+    "format": "配信SG",
+    "siteUrl": "https://www.sonymusic.co.jp/artist/FZMZ/info/570064",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+        "slug": "danger-danger-remix",
+        "discographyUuid": "01a2a406-cbee-7673-b2e2-645cde95a883",
+        "discographyTitle": "Danger Danger (Remix)",
+        "songNo": 1,
+        "songName": "Danger Danger (Remix)",
+        "tieupDescription": "",
+        "downloadUrl": "https://kmu.lnk.to/DangerDanger_Remix",
+        "musicVideoUrl": "https://youtu.be/EUP5aVNDJxk",
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": "6RXLMIc3lmODzT38tgBvwG",
+        "lyricMember": "MAQUMA・JACK・icy",
+        "musicMember": "MAQUMA・JACK・icy",
+        "produceMember": "HONNWAKA88",
+        "etcMember": "リミックス：TORIENA"
+      }
+    ],
+    "spotifyArtworkUrl": null
+  },
+  {
     "discographyUuid": "019e8282-7a8e-76e3-9416-5715945dcf45",
     "slug": "hiiro-roku",
     "title": "秘色録",
@@ -6249,7 +6344,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
   },
   {
     "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
@@ -9087,6 +9182,12 @@
         "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
         "discographyPostId": "1743918398999048527",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">FZMZ feat. icy - &quot;Danger Danger&quot;<br><br>沢山聴いてください🔥<br><br>▶︎配信リンクはこちら🎧<a href=\"https://t.co/zCwNZ1JqOS\">https://t.co/zCwNZ1JqOS</a></p>&mdash; FZMZ - ファゾムズ (@FZMZ_Official) <a href=\"https://x.com/FZMZ_Official/status/1743918398999048527?ref_src=twsrc%5Etfw\">January 7, 2024</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a407-821b-7ed1-babe-c22e4e5e1be3",
+        "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
+        "discographyPostId": "1765316411533279614",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">FZMZ feat. icy - &quot;Danger Danger&quot;<br>Anime Music Video<br><br>YouTubeにて公開中！📺🔥☠<br>Now available on YouTube!<br><br>▶ <a href=\"https://t.co/zcvuY3cVAo\">https://t.co/zcvuY3cVAo</a><a href=\"https://x.com/ShanFro_Comic?ref_src=twsrc%5Etfw\">@ShanFro_Comic</a><a href=\"https://x.com/hashtag/FZMZ?src=hash&amp;ref_src=twsrc%5Etfw\">#FZMZ</a> <a href=\"https://x.com/hashtag/FZMZ_DD?src=hash&amp;ref_src=twsrc%5Etfw\">#FZMZ_DD</a> <a href=\"https://x.com/hashtag/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%95%E3%83%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#シャンフロ</a> <a href=\"https://x.com/hashtag/Shanfro?src=hash&amp;ref_src=twsrc%5Etfw\">#Shanfro</a> <a href=\"https://t.co/4MivDM6Ewp\">pic.twitter.com/4MivDM6Ewp</a></p>&mdash; FZMZ - ファゾムズ (@FZMZ_Official) <a href=\"https://x.com/FZMZ_Official/status/1765316411533279614?ref_src=twsrc%5Etfw\">March 6, 2024</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -9166,7 +9267,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -10726,7 +10827,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
   },
   {
     "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
@@ -10914,7 +11015,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -13952,7 +14053,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
   },
   {
     "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
@@ -14537,7 +14638,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -18709,6 +18810,30 @@
         "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
         "discographyPostId": "1583020291642757120",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">／<br>2019.10.20 RELEASE<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> &quot;HYPE MODE&quot;<br>＼<br><br>&quot;HYPE MODE&quot;のリリースから本日で3年が経ちました！<br>ハッシュタグ <a href=\"https://x.com/hashtag/ReolSongs?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolSongs</a> で、想い出を聞かせてください✨✨　<br><br>🎧 <a href=\"https://t.co/t8UWiLOUlT\">https://t.co/t8UWiLOUlT</a><br>Music Video<a href=\"https://t.co/9lKNjvajhe\">https://t.co/9lKNjvajhe</a><br>Special Live from YouTube Space Tokyo<a href=\"https://t.co/flVByEMbQ0\">https://t.co/flVByEMbQ0</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1583020291642757120?ref_src=twsrc%5Etfw\">October 20, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a37c-a918-7242-a824-094fd50e9fa0",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1185571307783622656",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> のアルバム『金字塔』が1/22にリリース決定🎉本日より同作に収録される新曲「HYPE MODE」が配信されました👊<br>さらに、さらに、自身最大規模の全国ツアーも決定🔥初上陸の広島＆初のホール公演を含む全国7都市で開催されます👍<br>チケットの詳細はこちら💁‍♀️<a href=\"https://t.co/4ZiMOzZL9N\">https://t.co/4ZiMOzZL9N</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1185571307783622656?ref_src=twsrc%5Etfw\">October 19, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a37c-a91d-7777-b7a0-56e87e53efcf",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1185571439526604800",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">⚪️重大発表⚪️<br><br>来たる、2020年1月22日<br>2nd Album &quot;金字塔&quot; 発売決定！<br><br>本日24時、収録曲より新曲「HYPE MODE」をサプライズ配信🤙🌟<br>&quot;金字塔&quot;を提げ全国七都市をめぐる「Reol Japan Tour 2020」開催決定！<br><br>チケットの最速先行の受付を開始致しました、詳細はHPにて！<a href=\"https://t.co/8Q1LQ8fmwE\">https://t.co/8Q1LQ8fmwE</a> <a href=\"https://t.co/esQrIsD367\">pic.twitter.com/esQrIsD367</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1185571439526604800?ref_src=twsrc%5Etfw\">October 19, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a37c-a921-77fe-9cac-5d5c7304e61c",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1185578757458812929",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ピピーッ！⚠️<br>2020.01.22 Release<br>Reol 2nd Album &quot;金字塔&quot; 収録曲<br><br>HYPE  MODE配信開始しました🎶<br>きいてね🚓<a href=\"https://t.co/AanpRv8ptr\">https://t.co/AanpRv8ptr</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1185578757458812929?ref_src=twsrc%5Etfw\">October 19, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a3b2-49b3-72c4-811b-b5873ffe3588",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1186959471160909826",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、2ndアルバム『金字塔』リリース　収録曲「HYPE MODE」配信スタート <a href=\"https://t.co/Sw80Auyhuv\">https://t.co/Sw80Auyhuv</a> <a href=\"https://t.co/EKZcgKsVgJ\">pic.twitter.com/EKZcgKsVgJ</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1186959471160909826?ref_src=twsrc%5Etfw\">October 23, 2019</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -19496,7 +19621,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -20055,7 +20180,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
   },
   {
     "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
@@ -20826,7 +20951,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -22078,7 +22203,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
   },
   {
     "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
@@ -23875,7 +24000,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024e284a106820b99e32349bbd"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e284a106820b99e32349bbd"
   },
   {
     "discographyUuid": "019e8282-617d-74b3-99e1-7fd7a7034d8a",

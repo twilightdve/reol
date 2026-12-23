@@ -2372,6 +2372,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2a406-cbee-7673-b2e2-645cde95a883",
+      "discographyTitle": "Danger Danger (Remix)",
+      "discographySlug": "danger-danger-remix",
+      "releaseDate": "2024-12-25",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }

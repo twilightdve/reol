@@ -10051,6 +10051,72 @@
         "songUuid": "01a29e76-3f8b-71bb-b3eb-3f36809e8e7a",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "canonicalTitle": "Danger Danger (Remix)",
+      "aliases": [
+        "Danger Danger"
+      ],
+      "artistNames": [
+        "FZMZ(icy)",
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "dangerdangerremix",
+        "dangerdanger"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a406-cbee-7673-b2e2-645cde95a883",
+        "songUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+        "spotifyTrackId": "6RXLMIc3lmODzT38tgBvwG"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a406-cbf3-7e3f-8a45-d8dcae5d8039",
+      "canonicalTitle": "Danger Danger",
+      "aliases": [],
+      "artistNames": [
+        "FZMZ(icy)",
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "dangerdanger"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a406-cbfc-7562-a704-e2d87cdc236a",
+        "songUuid": "01a2a406-cbf3-7e3f-8a45-d8dcae5d8039",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a406-cbf7-79b0-b00c-f8cb9d343776",
+      "canonicalTitle": "Danger Danger (Remix)",
+      "aliases": [
+        "Danger Danger"
+      ],
+      "artistNames": [
+        "FZMZ(icy)",
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "dangerdangerremix",
+        "dangerdanger"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a406-cbfc-7562-a704-e2d87cdc236a",
+        "songUuid": "01a2a406-cbf7-79b0-b00c-f8cb9d343776",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

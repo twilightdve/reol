@@ -8738,6 +8738,658 @@
           "url": "https://www.instagram.com/p/DKcXT4MhdH6/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a352-06ac-721a-a44d-34e0f25f75fd",
+      "slug": "sasuke-haraguchi",
+      "name": "原口沙輔",
+      "type": "person",
+      "aliases": [
+        "Sasuke Haraguchi"
+      ],
+      "headline": "リミキサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol公式｜秘色録 収録内容",
+          "url": "https://reol.jp/news/detail/391"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a352-06ac-79ea-95bc-d9548e81377a",
+      "slug": "shintaro-sato",
+      "name": "佐藤慎太郎",
+      "type": "person",
+      "aliases": [
+        "Shintaro Sato"
+      ],
+      "headline": "ミキシングエンジニア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/shintarosatoto/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/2cpQtKvfgzNQE8MGhOuM7v"
+        },
+        {
+          "label": "Reol本人 Instagram｜おとめの肖像 配信告知",
+          "url": "https://www.instagram.com/p/DSDBUBvE-_T/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51ac-79c1-8f4d-6f0abf3d504e",
+      "slug": "person-3d504e",
+      "name": "高橋亮",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明監督",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ryotakahashi36/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51ad-7e74-957e-db6ad97b00d2",
+      "slug": "chihiro-sakuraba",
+      "name": "Chihiro Sakuraba",
+      "type": "person",
+      "aliases": [],
+      "headline": "アートディレクター",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51ba-79d3-a264-61c0a63122e9",
+      "slug": "person-3122e9",
+      "name": "松橋秀幸",
+      "type": "person",
+      "aliases": [],
+      "headline": "ミキシングエンジニア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/studio_hide/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜綺羅綺羅 クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51bb-7c16-8499-1b9eabd6a999",
+      "slug": "chaso",
+      "name": "chaso",
+      "type": "person",
+      "aliases": [
+        "ちゃそ"
+      ],
+      "headline": "スタイリング",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mae999chaso/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜綺羅綺羅 クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51bb-7e52-8776-67d70a7cf6fc",
+      "slug": "person-7cf6fc",
+      "name": "三崎了",
+      "type": "person",
+      "aliases": [
+        "Ryo Misaki"
+      ],
+      "headline": "アートディレクション",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ryo_misaki_/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜綺羅綺羅 クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51c1-78fe-9181-950030ce20bc",
+      "slug": "person-ce20bc",
+      "name": "土岐彩香",
+      "type": "person",
+      "aliases": [],
+      "headline": "ミキシングエンジニア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tokiayaka/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51c7-7802-937d-b1a4fa9ba3bf",
+      "slug": "jumpei",
+      "name": "JUMPEI",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（概要欄）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51c7-78b3-b8b6-712a85e0eb9f",
+      "slug": "maiko-nitta",
+      "name": "Maiko Nitta",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアメイク",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜煽げや尊し クレジット",
+          "url": "https://www.instagram.com/p/Cgn8DRTpr9v/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51c8-78a4-bfc2-dbf7093b6637",
+      "slug": "kooda",
+      "name": "KooDa",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（概要欄）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51c9-721a-ae18-8b4dc50b8c09",
+      "slug": "kodai-harada",
+      "name": "Kodai Harada",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（概要欄）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51c9-7a43-85ec-0e52f839152f",
+      "slug": "hachi",
+      "name": "Hachi",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（概要欄）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51ca-7f89-9d3e-8824f2b4c09f",
+      "slug": "person-b4c09f",
+      "name": "かばお",
+      "type": "person",
+      "aliases": [
+        "KABAO"
+      ],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（概要欄）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51cb-71e5-a735-a0441124eb87",
+      "slug": "tantai",
+      "name": "tantai",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51cc-729d-8f8b-2b03762d7732",
+      "slug": "riku",
+      "name": "riku",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51cd-73da-8e66-cd7295e8d420",
+      "slug": "person-e8d420",
+      "name": "熊谷直",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51ce-747d-9e50-db0a56ccb7d6",
+      "slug": "person-ccb7d6",
+      "name": "伊藤園子",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51ce-787c-84cc-2fa479beceb8",
+      "slug": "person-beceb8",
+      "name": "ジージョ星",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51cf-7bfb-a9d9-93656e43a99c",
+      "slug": "person-43a99c",
+      "name": "山口美鈴",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d0-7103-ba47-a4467e9b01c5",
+      "slug": "person-9b01c5",
+      "name": "岩塚諒司",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d0-7ca8-b804-1fd983c4ecca",
+      "slug": "person-c4ecca",
+      "name": "福田雄一",
+      "type": "person",
+      "aliases": [],
+      "headline": "出演",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d1-7aeb-bebe-0f3ce348b12f",
+      "slug": "person-48b12f",
+      "name": "森田祐代",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影チーフ",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d1-7cdb-8c2c-608e3101105e",
+      "slug": "kiyo",
+      "name": "KIYO",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影監督",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d2-7aad-849c-5ea542301544",
+      "slug": "person-301544",
+      "name": "太田英",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影セカンド",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d3-7c70-96f7-aa406febd640",
+      "slug": "person-ebd640",
+      "name": "東憲和",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明技師",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d3-7d95-a059-e6b83e23ed41",
+      "slug": "person-23ed41",
+      "name": "小野寺一輝",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影サード",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d4-7333-a20f-0a1fdd9ed955",
+      "slug": "person-9ed955",
+      "name": "渡嘉敷真吾",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影セカンド",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d5-7689-ae0b-0a6705b22212",
+      "slug": "person-b22212",
+      "name": "有田雄基",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影セカンド",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d6-74d2-b60f-3001ed587623",
+      "slug": "person-587623",
+      "name": "中原萌菜",
+      "type": "person",
+      "aliases": [],
+      "headline": "キャスティング",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d7-72de-9832-9dfc1679e622",
+      "slug": "person-79e622",
+      "name": "齊藤一徳",
+      "type": "person",
+      "aliases": [],
+      "headline": "カラリスト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d8-78db-a0a8-a01727c8ce86",
+      "slug": "person-c8ce86",
+      "name": "赤星淳哉",
+      "type": "person",
+      "aliases": [],
+      "headline": "本編編集",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d9-7b7d-91ec-eb924239be1d",
+      "slug": "person-39be1d",
+      "name": "酒井智子",
+      "type": "person",
+      "aliases": [],
+      "headline": "本編編集アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51d9-7e2d-bb44-02c9524b6d20",
+      "slug": "person-4b6d20",
+      "name": "松岡拓也",
+      "type": "person",
+      "aliases": [],
+      "headline": "MAミキサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51da-73ed-8880-82624e772b5f",
+      "slug": "person-772b5f",
+      "name": "近藤はるか",
+      "type": "person",
+      "aliases": [],
+      "headline": "題字",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51db-7071-aecc-db5e84764511",
+      "slug": "person-764511",
+      "name": "春山奈々",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51db-79ec-bac0-95f7f4ea9d3a",
+      "slug": "person-ea9d3a",
+      "name": "越田康裕",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a38c-51dc-782f-86e4-90715644d217",
+      "slug": "person-44d217",
+      "name": "土橋茉央",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - '煽げや尊し' Music Video（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=sDhU6nWWja8"
+        }
+      ]
     }
   ],
   "credits": [
@@ -59135,6 +59787,850 @@
         }
       ],
       "order": 2488
+    },
+    {
+      "uuid": "01a2a352-06b4-7ede-8f31-6208a5a35c77",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e82b103f158",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7c76-7696-a0b5-ce0f4f776156",
+      "itemSongUuid": null,
+      "role": "アートワーク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜新式浪漫 Neo Nostalgia 全日程告知",
+          "url": "https://www.instagram.com/p/Cj4f8Jmp8qF/"
+        }
+      ],
+      "order": 2489
+    },
+    {
+      "uuid": "01a2a38c-5216-7a13-8e78-81bd65bafd65",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Yuki Nagase本人 Instagram｜ROCK IN JAPAN 2022 Team Reol",
+          "url": "https://www.instagram.com/p/ChxKYzshJ2w/"
+        }
+      ],
+      "order": 2490
+    },
+    {
+      "uuid": "01a2a352-06b4-7086-8cea-e651ad0f000d",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜新式浪漫 東京公演の終演報告",
+          "url": "https://www.instagram.com/p/Cn_31YVpqTe/"
+        }
+      ],
+      "order": 2491
+    },
+    {
+      "uuid": "01a2a38c-5213-7e69-a652-bc95f4e700da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Haruka Tanada本人 Instagram｜UNBOX black 公演報告",
+          "url": "https://www.instagram.com/p/C0X-GGXSNo5/"
+        }
+      ],
+      "order": 2492
+    },
+    {
+      "uuid": "01a2a38c-5214-7c9e-bc43-cc4ceea65f09",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cc53-7145-bf84-d34af9f28af0",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Haruka Tanada本人 Instagram｜UNBOX black 公演報告",
+          "url": "https://www.instagram.com/p/C1PGPGeyjm-/"
+        }
+      ],
+      "order": 2493
+    },
+    {
+      "uuid": "01a2a38c-5215-71f8-a898-318387cc5d34",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Haruka Tanada本人 Instagram｜UNBOX black 公演報告",
+          "url": "https://www.instagram.com/p/C3ZMgS8yc4b/"
+        }
+      ],
+      "order": 2494
+    },
+    {
+      "uuid": "01a2a38c-51c1-7d94-81e0-65beee0ab253",
+      "personUuid": "01a2a38c-51c1-78fe-9181-950030ce20bc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 2495
+    },
+    {
+      "uuid": "01a2a38c-51c2-76e7-8a23-a3d9856dfbe7",
+      "personUuid": "01a2a31c-d746-7c57-a5c4-c802240c4141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 2496
+    },
+    {
+      "uuid": "01a2a38c-51c3-7bd6-b9b1-3090babf761d",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 2497
+    },
+    {
+      "uuid": "01a2a38c-51c3-78cc-a467-dab0d7a4b3b9",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 2498
+    },
+    {
+      "uuid": "01a2a38c-51bc-72ce-95c5-f9e6d69dcb25",
+      "personUuid": "01a2a38c-51ba-79d3-a264-61c0a63122e9",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2499
+    },
+    {
+      "uuid": "01a2a38c-51bd-7b84-86bf-f1ddae3c3024",
+      "personUuid": "01a2a31c-d746-7c57-a5c4-c802240c4141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2500
+    },
+    {
+      "uuid": "01a2a38c-51bd-70e4-8ad1-e710f022f96a",
+      "personUuid": "01a2a38c-51bb-7e52-8776-67d70a7cf6fc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "アートディレクション",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2501
+    },
+    {
+      "uuid": "01a2a38c-51be-79ee-9951-75f043604682",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2502
+    },
+    {
+      "uuid": "01a2a38c-51bf-763d-9d7e-a43491268654",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2503
+    },
+    {
+      "uuid": "01a2a38c-51bf-7409-abc2-e7f40aa7a6c8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2504
+    },
+    {
+      "uuid": "01a2a38c-51c0-7c28-903c-86ca40195cce",
+      "personUuid": "01a2a38c-51bb-7c16-8499-1b9eabd6a999",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2505
+    },
+    {
+      "uuid": "01a2a38c-51a7-7cc8-8e64-9e7b24619bf0",
+      "personUuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜切っ先 リリース告知",
+          "url": "https://www.instagram.com/p/CuZBFNLJjOD/"
+        }
+      ],
+      "order": 2506
+    },
+    {
+      "uuid": "01a2a38c-51a8-7635-b0f1-14ef5dd8338f",
+      "personUuid": "01a2a31c-d746-7c57-a5c4-c802240c4141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜切っ先 リリース告知",
+          "url": "https://www.instagram.com/p/CuZBFNLJjOD/"
+        }
+      ],
+      "order": 2507
+    },
+    {
+      "uuid": "01a2a38c-51a9-715e-b854-31cfffe90be5",
+      "personUuid": "01a28f5c-4fa3-77e5-aa38-647753e93da7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜切っ先 リリース告知",
+          "url": "https://www.instagram.com/p/CuZBFNLJjOD/"
+        }
+      ],
+      "order": 2508
+    },
+    {
+      "uuid": "01a2a38c-51aa-7c17-a847-7e7c6948ffae",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜切っ先 リリース告知",
+          "url": "https://www.instagram.com/p/CuZBFNLJjOD/"
+        }
+      ],
+      "order": 2509
+    },
+    {
+      "uuid": "01a2a38c-51ab-73ed-a0f5-2c6342587e3b",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜切っ先 リリース告知",
+          "url": "https://www.instagram.com/p/CuZBFNLJjOD/"
+        }
+      ],
+      "order": 2510
+    },
+    {
+      "uuid": "01a2a38c-51ae-7b0f-acce-5aa25c807f29",
+      "personUuid": "01a28f61-be61-7dfa-b024-8302275b715d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "撮影監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ],
+      "order": 2511
+    },
+    {
+      "uuid": "01a2a38c-51ae-7918-9fc5-9eddfb499fea",
+      "personUuid": "01a2a38c-51ac-79c1-8f4d-6f0abf3d504e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "照明監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ],
+      "order": 2512
+    },
+    {
+      "uuid": "01a2a38c-51ae-706b-ad1a-523c2eb423c3",
+      "personUuid": "01a2a38c-51ad-7e74-957e-db6ad97b00d2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "アートディレクター",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ],
+      "order": 2513
+    },
+    {
+      "uuid": "01a2a38c-51af-7e83-9fce-ac37111fe6bb",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MAZRI Instagram｜切っ先 MV 制作実績",
+          "url": "https://www.instagram.com/p/CwXXefPPUqA/"
+        }
+      ],
+      "order": 2514
+    },
+    {
+      "uuid": "01a2a38c-51b0-72fb-b88d-49ffb97d56ca",
+      "personUuid": "01a28f61-be5d-71ff-b6cb-e8287afb6127",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "プロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MAZRI Instagram｜切っ先 MV 制作実績",
+          "url": "https://www.instagram.com/p/CwXXefPPUqA/"
+        }
+      ],
+      "order": 2515
+    },
+    {
+      "uuid": "01a2a38c-51b1-7160-a342-c4b3d856d201",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ba7d-7c73-a3f2-34f7120314c8",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ネイル担当 sky Instagram｜切っ先 MV公開",
+          "url": "https://www.instagram.com/p/Cu7ORqNBza6/"
+        }
+      ],
+      "order": 2516
+    },
+    {
+      "uuid": "01a2a38c-51b2-771c-a38c-be7d11b4b6f3",
+      "personUuid": "01a28f61-be61-7dfa-b024-8302275b715d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "撮影監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ],
+      "order": 2517
+    },
+    {
+      "uuid": "01a2a38c-51b2-7c71-809c-927e2e9cc04d",
+      "personUuid": "01a2a38c-51ac-79c1-8f4d-6f0abf3d504e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "照明監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ],
+      "order": 2518
+    },
+    {
+      "uuid": "01a2a38c-51b2-79df-9c6b-555ffe3acc17",
+      "personUuid": "01a2a38c-51ad-7e74-957e-db6ad97b00d2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "アートディレクター",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "撮影監督 本人 Instagram｜切っ先 MV",
+          "url": "https://www.instagram.com/p/CvMR0bdyXLH/"
+        }
+      ],
+      "order": 2519
+    },
+    {
+      "uuid": "01a2a38c-51b3-7085-a043-aa3947d15711",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MAZRI Instagram｜切っ先 MV 制作実績",
+          "url": "https://www.instagram.com/p/CwXXefPPUqA/"
+        }
+      ],
+      "order": 2520
+    },
+    {
+      "uuid": "01a2a38c-51b4-7ad9-b8fd-23fc0ba322ba",
+      "personUuid": "01a28f61-be5d-71ff-b6cb-e8287afb6127",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "プロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MAZRI Instagram｜切っ先 MV 制作実績",
+          "url": "https://www.instagram.com/p/CwXXefPPUqA/"
+        }
+      ],
+      "order": 2521
+    },
+    {
+      "uuid": "01a2a38c-51b5-7adb-9fbe-f6a2db071464",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bafd-7e97-b493-1365412a6f6d",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ネイル担当 sky Instagram｜切っ先 MV公開",
+          "url": "https://www.instagram.com/p/Cu7ORqNBza6/"
+        }
+      ],
+      "order": 2522
+    },
+    {
+      "uuid": "01a2a38c-51c4-79e7-82ca-987c4f65e069",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c1f3-738e-85de-49da988a8dd5",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 2523
+    },
+    {
+      "uuid": "01a2a38c-51c5-76d9-aa40-ea2adda5e19e",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c1f3-738e-85de-49da988a8dd5",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 2524
+    },
+    {
+      "uuid": "01a2a352-06b2-7e17-a7ee-f251629879b7",
+      "personUuid": "01a28f5c-4f74-7862-8ad4-892f88473d9c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d50a-7e2a-8a8c-7e380776f130",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/5f3Dg1YIy5yTlFa7H4MyCO"
+        }
+      ],
+      "order": 2525
+    },
+    {
+      "uuid": "01a2a352-06b2-7713-91ce-86b9fc226379",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d561-714e-854c-dc4ae98f84ed",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/2C6am2buzRLvFKNVr4nl3L"
+        }
+      ],
+      "order": 2526
+    },
+    {
+      "uuid": "01a2a352-06b2-782a-a4ab-8dc83811efdd",
+      "personUuid": "01a2a352-06ac-721a-a44d-34e0f25f75fd",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 秘色録収録内容",
+          "url": "https://reol.jp/news/detail/391"
+        },
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/4mummqPsyHBdjHiS4PuJ57"
+        }
+      ],
+      "order": 2527
+    },
+    {
+      "uuid": "01a2a31c-d775-765d-83ba-41ab825b0223",
+      "personUuid": "01a2a31c-d742-717c-b02d-32e071b09c9f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d776-70df-b9dc-d510f145a2f5",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「SHINOBI」",
+          "url": "https://open.spotify.com/track/24gfv6xKvWBigrbEpOY1DB"
+        }
+      ],
+      "order": 2528
+    },
+    {
+      "uuid": "01a2a352-06b0-7ab7-b104-af6c6d163768",
+      "personUuid": "01a2a352-06ac-79ea-95bc-d9548e81377a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ee94-77a8-b274-270d4d301d22",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/2cpQtKvfgzNQE8MGhOuM7v"
+        },
+        {
+          "label": "Reol本人 Instagram｜おとめの肖像 配信告知",
+          "url": "https://www.instagram.com/p/DSDBUBvE-_T/"
+        }
+      ],
+      "order": 2529
+    },
+    {
+      "uuid": "01a2a352-06b1-73f9-96c2-7b270869c215",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/26mR5pRpqRqgSBZ6ZTR1ix"
+        }
+      ],
+      "order": 2530
+    },
+    {
+      "uuid": "01a2a352-06b1-7406-96ad-d583892c7f58",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/26mR5pRpqRqgSBZ6ZTR1ix"
+        }
+      ],
+      "order": 2531
+    },
+    {
+      "uuid": "01a2a352-06b1-7413-99c1-74076c15c728",
+      "personUuid": "01a2a31c-d742-717c-b02d-32e071b09c9f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f083-7d2a-aea0-683e4252df4e",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット",
+          "url": "https://open.spotify.com/track/24gfv6xKvWBigrbEpOY1DB"
+        }
+      ],
+      "order": 2532
     }
   ]
 }

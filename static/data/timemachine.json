@@ -3774,6 +3774,11 @@
       },
       "releases": [
         {
+          "title": "Danger Danger (Remix)",
+          "slug": "danger-danger-remix",
+          "releaseDate": "2024-12-25"
+        },
+        {
           "title": "SHINOBI",
           "slug": "shinobi",
           "releaseDate": "2024-12-27"
@@ -3879,6 +3884,33 @@
           "liveItemSlug": "fukuoka-5"
         }
       ],
+      "newSongs": []
+    },
+    {
+      "month": "2025-03",
+      "songCount": 110,
+      "liveItemCount": 139,
+      "performanceCount": 1649,
+      "latestRelease": {
+        "title": "BROKEN GAMES / Danger Danger",
+        "slug": "broken-games-danger-danger-lp",
+        "releaseDate": "2025-03-05"
+      },
+      "nextLive": {
+        "title": "『CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2025』VIVAL",
+        "itemName": "横浜",
+        "date": "2025-04-05",
+        "place": "KT Zepp Yokohama",
+        "liveSlug": "central-music-entertainment-festival-2025vival"
+      },
+      "releases": [
+        {
+          "title": "BROKEN GAMES / Danger Danger",
+          "slug": "broken-games-danger-danger-lp",
+          "releaseDate": "2025-03-05"
+        }
+      ],
+      "lives": [],
       "newSongs": []
     },
     {
