@@ -350,6 +350,10 @@
         {
           "label": "X",
           "url": "https://x.com/conoa_mango"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/conoa_mango/"
         }
       ],
       "sources": [
@@ -368,6 +372,10 @@
         {
           "label": "公開投稿 @conoa_mango",
           "url": "https://x.com/conoa_mango/status/2132842284836323664"
+        },
+        {
+          "label": "根本紳平本人 Instagram｜横浜アリーナ公演のダンサー一覧",
+          "url": "https://www.instagram.com/p/DS6--gAk_ba/"
         }
       ]
     },
@@ -7208,6 +7216,800 @@
         {
           "label": "Reol公式 X METROCK終演報告",
           "url": "https://x.com/RRReol/status/1659053907434442752"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e5-7242-9a04-3eba68ca0ace",
+      "slug": "kotaro-sengoku",
+      "name": "Kotaro Sengoku",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e6-79f4-b534-cc99ec14999f",
+      "slug": "madoka-toyoda",
+      "name": "Madoka Toyoda",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアメイク",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e7-700b-9e80-7451b622c70a",
+      "slug": "iwaburi",
+      "name": "iwaburi",
+      "type": "person",
+      "aliases": [],
+      "headline": "助監督・エフェクト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e7-7016-9989-f9905ffc2d76",
+      "slug": "lil-soushi",
+      "name": "Lil SOUSHI",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明アシスタント・エフェクト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e7-75c2-856a-3069272e901b",
+      "slug": "marirui",
+      "name": "Marirui",
+      "type": "person",
+      "aliases": [],
+      "headline": "助監督",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e7-7924-9acd-933c6d40b9a8",
+      "slug": "sho-watanabe",
+      "name": "Sho Watanabe",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明・コンポジット",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e7-7b76-9d59-c7e488a76d50",
+      "slug": "nagafujiriku",
+      "name": "nagafujiriku",
+      "type": "person",
+      "aliases": [],
+      "headline": "CGアーティスト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e8-734f-98e3-682fc936abd0",
+      "slug": "adil-azka",
+      "name": "Adil Azka",
+      "type": "person",
+      "aliases": [],
+      "headline": "VFXアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e8-73a1-a1cb-888ac610ef7e",
+      "slug": "ebi",
+      "name": "Ebi",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07e9-7666-a00c-6157b81a0958",
+      "slug": "issey-muraoka",
+      "name": "Issey Muraoka",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影監督",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ea-7063-9c2b-38a94c3cd0e6",
+      "slug": "yudai-usa",
+      "name": "Yudai Usa",
+      "type": "person",
+      "aliases": [],
+      "headline": "キーグリップ",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ea-7b18-9cb2-73ac1e8e0cab",
+      "slug": "yushi-mine",
+      "name": "Yushi Mine",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影アシスタント（2nd）",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ea-7b1f-9cbd-5b7f882b0125",
+      "slug": "kaoru-hashimoto",
+      "name": "Kaoru Hashimoto",
+      "type": "person",
+      "aliases": [],
+      "headline": "グリップアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ea-7d66-92e5-1ab93d4a9acc",
+      "slug": "ryotaro-ishihara",
+      "name": "Ryotaro Ishihara",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影アシスタント（3rd）",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07eb-70cb-8eb0-99f9fb554f22",
+      "slug": "takayuki-tarumi",
+      "name": "Takayuki Tarumi",
+      "type": "person",
+      "aliases": [],
+      "headline": "グリップアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07eb-730f-a81a-f394b3bb8f4d",
+      "slug": "toru-matsumura",
+      "name": "Toru Matsumura",
+      "type": "person",
+      "aliases": [],
+      "headline": "グリップアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07eb-7b05-bf59-48add077ed0c",
+      "slug": "kazuki-fujiwara",
+      "name": "Kazuki Fujiwara",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアスタイリング",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ec-705f-abfb-2823cb57baeb",
+      "slug": "moka-wada",
+      "name": "Moka Wada",
+      "type": "person",
+      "aliases": [],
+      "headline": "メイクアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ec-737d-b3f2-a324cad81236",
+      "slug": "yousuke-toyoda",
+      "name": "Yousuke Toyoda",
+      "type": "person",
+      "aliases": [],
+      "headline": "メイク",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ec-7536-a6c5-4eb5c9b06650",
+      "slug": "yui-kato",
+      "name": "Yui kato",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアスタイリング（ダンサー担当）",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ec-7d11-ae66-508ebda0b101",
+      "slug": "motoharu-iwaizumi",
+      "name": "Motoharu Iwaizumi",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアスタイリストアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ed-7019-b22b-2a0209fe4c44",
+      "slug": "masakuni-tsujimoto",
+      "name": "Masakuni Tsujimoto",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作進行",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ed-78d9-8069-ff5aa9569cd8",
+      "slug": "miho-hotta",
+      "name": "Miho Hotta",
+      "type": "person",
+      "aliases": [],
+      "headline": "メイクアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ed-7d5f-a46d-138c9613cc9f",
+      "slug": "shota-nemoto",
+      "name": "Shota Nemoto",
+      "type": "person",
+      "aliases": [],
+      "headline": "タイトルデザイン",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ed-7de6-94f8-6ffb7a6900de",
+      "slug": "haruka-okutsu",
+      "name": "Haruka Okutsu",
+      "type": "person",
+      "aliases": [],
+      "headline": "カラリスト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ed-7fbd-b6de-24e72c4bde56",
+      "slug": "mao-suzuki",
+      "name": "Mao Suzuki",
+      "type": "person",
+      "aliases": [],
+      "headline": "プロデューサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ee-7057-88bf-6129283e7388",
+      "slug": "koichi-iwamoto",
+      "name": "Koichi Iwamoto",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ee-77bb-a674-3b0cf30abd7a",
+      "slug": "yuki-adachi",
+      "name": "Yuki Adachi",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ee-7899-a8cd-0c65c85ff612",
+      "slug": "ruka-sakuragi",
+      "name": "Ruka Sakuragi",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ee-7b18-8f75-b5d9852adf8d",
+      "slug": "hina-mimura",
+      "name": "Hina Mimura",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ef-709f-84a2-e86393cc7856",
+      "slug": "hironari-kimura",
+      "name": "Hironari Kimura",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ef-77d2-88af-c4ff7a4734db",
+      "slug": "kei-saito",
+      "name": "Kei Saito",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ef-7bd5-aa27-db14cce46cfc",
+      "slug": "aoi-sasaki",
+      "name": "Aoi Sasaki",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作アシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a0d5-07ef-7c05-8dc4-e8733520d1b4",
+      "slug": "p-i-c-s",
+      "name": "P.I.C.S.",
+      "type": "team",
+      "aliases": [],
+      "headline": "映像制作",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'Boy' Music Video",
+          "url": "https://www.youtube.com/watch?v=O4oixjzvrZk"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e7fdf0cb47c",
+      "slug": "rui-hashimoto",
+      "name": "Rui Hashimoto",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ruihashimoto/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜COUNTDOWN JAPAN 22/23の担当",
+          "url": "https://www.instagram.com/p/CmxuevIJ9dD/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e8012b7d1f9",
+      "slug": "yoshii-masato",
+      "name": "芳井雅人",
+      "type": "person",
+      "aliases": [],
+      "headline": "ベース",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/masa0729bass/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート福岡の担当",
+          "url": "https://www.instagram.com/p/CdFBuLsJHYh/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e8198e16f9a",
+      "slug": "miku-dancer",
+      "name": "MIKU",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mikuokada_2022/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Riot Games ONEの担当",
+          "url": "https://www.instagram.com/p/CmgNHBzpFFW/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e82b103f158",
+      "slug": "cattleyatokyo",
+      "name": "cattleyatokyo™",
+      "type": "person",
+      "aliases": [
+        "Cattleyatokyo"
+      ],
+      "headline": "アートワーク",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/cattleyatokyo_/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day2の担当",
+          "url": "https://www.instagram.com/p/Cdh9LwcpsZj/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "slug": "sky-nail",
+      "name": "sky",
+      "type": "person",
+      "aliases": [],
+      "headline": "ネイル",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/sky_twilight/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day2の担当",
+          "url": "https://www.instagram.com/p/Cdh9LwcpsZj/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e84f2008bee",
+      "slug": "atsushi-takita",
+      "name": "Atsushi Takita",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/atsushitakita/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day2の担当",
+          "url": "https://www.instagram.com/p/Cdh9LwcpsZj/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e851f5bbd3a",
+      "slug": "viola-kam",
+      "name": "VIOLA KAM",
+      "type": "person",
+      "aliases": [
+        "viola",
+        "ビオラ"
+      ],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/vizkage/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day2の担当",
+          "url": "https://www.instagram.com/p/Cdh9LwcpsZj/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e8698909b72",
+      "slug": "miyoshi-tsukasa",
+      "name": "三吉ツカサ",
+      "type": "person",
+      "aliases": [
+        "TSUKASA MIYOSHI",
+        "三吉 ツカサ"
+      ],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tsukasamiyoshi/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day1の担当",
+          "url": "https://www.instagram.com/p/Cdh89AaJIt0/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "slug": "koshi-kun",
+      "name": "koshi-kun",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/koshikun0/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート名古屋の写真",
+          "url": "https://www.instagram.com/p/CdqIUe6pDpb/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e88433c69bb",
+      "slug": "yugenya",
+      "name": "YUGENYA",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪の写真",
+          "url": "https://www.instagram.com/p/CdsxC1KpKzq/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e89ccb9250d",
+      "slug": "neofront",
+      "name": "NeOFRONT",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート仙台の写真",
+          "url": "https://www.instagram.com/p/Cdx__5gJQn3/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a12f-80c4-71d8-896c-5e8a590c392b",
+      "slug": "yokoyama-masato",
+      "name": "横山マサト",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/yokoyamarock/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "根本紳平本人 Instagram｜横浜アリーナ公演のダンサー一覧",
+          "url": "https://www.instagram.com/p/DS6--gAk_ba/"
         }
       ]
     }
@@ -52099,6 +52901,531 @@
         }
       ],
       "order": 2200
+    },
+    {
+      "uuid": "01a2a0ce-8d01-7d54-a155-18976a74c749",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol本人を担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 さよなら中野サンプラザ音楽祭 終演後投稿",
+          "url": "https://www.instagram.com/p/CsM6bOZvHhn/"
+        }
+      ],
+      "order": 2201
+    },
+    {
+      "uuid": "01a2a0d5-07e5-70a4-9a40-ed4befd6a8e5",
+      "personUuid": "01a2a0d5-07e5-7242-9a04-3eba68ca0ace",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2202
+    },
+    {
+      "uuid": "01a2a0d5-07e6-7ece-a75e-7d4990ddb6ed",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "スタイリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2203
+    },
+    {
+      "uuid": "01a2a0d5-07e6-7a2d-b34f-f955abc2dd01",
+      "personUuid": "01a2a0d5-07e6-79f4-b534-cc99ec14999f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2204
+    },
+    {
+      "uuid": "01a2a0d5-07e6-7f14-bbb7-6155c0cf3777",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2205
+    },
+    {
+      "uuid": "01a2a0d5-07e6-7b85-8828-d368c883ec00",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2206
+    },
+    {
+      "uuid": "01a2a0d5-07e7-79dc-8b65-770f99102264",
+      "personUuid": "01a2a0d5-07e7-7924-9acd-933c6d40b9a8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "照明・コンポジット",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2207
+    },
+    {
+      "uuid": "01a2a0d5-07e7-772d-a7c4-f0f63b96a66b",
+      "personUuid": "01a2a0d5-07e7-7016-9989-f9905ffc2d76",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "照明アシスタント・エフェクト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2208
+    },
+    {
+      "uuid": "01a2a0d5-07e7-7d71-ae0b-476f6760da87",
+      "personUuid": "01a2a0d5-07e7-75c2-856a-3069272e901b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "助監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2209
+    },
+    {
+      "uuid": "01a2a0d5-07e7-777a-a422-5ef4a12a9be5",
+      "personUuid": "01a2a0d5-07e7-700b-9e80-7451b622c70a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "助監督・エフェクト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2210
+    },
+    {
+      "uuid": "01a2a0d5-07e7-72ed-9ca2-c9526a946328",
+      "personUuid": "01a2a0d5-07e7-7b76-9d59-c7e488a76d50",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "CGアーティスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2211
+    },
+    {
+      "uuid": "01a2a0d5-07e8-7c9c-9f6c-1b9bdb40de9a",
+      "personUuid": "01a2a0d5-07e8-734f-98e3-682fc936abd0",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "VFXアシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2212
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7b49-b84e-535860b3d9ec",
+      "personUuid": "01a2a0d5-07e5-7242-9a04-3eba68ca0ace",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2213
+    },
+    {
+      "uuid": "01a2a0f9-e08b-717a-ac5e-18e412d808b2",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "スタイリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2214
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7148-8a36-d65dbd6fa159",
+      "personUuid": "01a2a0d5-07e6-79f4-b534-cc99ec14999f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2215
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7477-8471-faa86fbfca94",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2216
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7487-b2b0-b2e13f0ab4d3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2217
+    },
+    {
+      "uuid": "01a2a0f9-e08b-751b-a1ed-21d0efcb52d4",
+      "personUuid": "01a2a0d5-07e7-7924-9acd-933c6d40b9a8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "照明・コンポジット",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2218
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7754-8deb-fc6e84a1678e",
+      "personUuid": "01a2a0d5-07e7-7016-9989-f9905ffc2d76",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "照明アシスタント・エフェクト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2219
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7360-af4c-5485c36e0ce5",
+      "personUuid": "01a2a0d5-07e7-75c2-856a-3069272e901b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "助監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2220
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7f11-ba0b-ad8f29ec93d4",
+      "personUuid": "01a2a0d5-07e7-700b-9e80-7451b622c70a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "助監督・エフェクト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2221
+    },
+    {
+      "uuid": "01a2a0f9-e08b-71f0-8c84-b274c3bd7d9b",
+      "personUuid": "01a2a0d5-07e7-7b76-9d59-c7e488a76d50",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "CGアーティスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2222
+    },
+    {
+      "uuid": "01a2a0f9-e08b-7015-bb71-c6b3149fc2ff",
+      "personUuid": "01a2a0d5-07e8-734f-98e3-682fc936abd0",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "VFXアシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'Q?' Music Video",
+          "url": "https://www.youtube.com/watch?v=oBTxxpYre3g"
+        }
+      ],
+      "order": 2223
+    },
+    {
+      "uuid": "01a29d14-4107-711a-bbf3-951ab90b6d28",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29501-d574-749d-959e-83a248fb2f5b",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "ハシシ本人談。知名度を借りるのを避けるため正式クレジットには載せなかったと明記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "USEN encore 電波少女『HEALTH』インタビュー",
+          "url": "https://e.usen.com/archive/sub-archive/19082.html"
+        }
+      ],
+      "order": 2224
+    },
+    {
+      "uuid": "01a2a0ce-8d03-7c96-b840-87fe36566d86",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29e76-3f8b-71bb-b3eb-3f36809e8e7a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "CD『re:moment』DISC1「Tribute to Khaos」9曲目。配信版と同じトリビュート収録として扱う。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TK from 凛として時雨 15th Anniversary Special site",
+          "url": "https://www.15th.tkofficial.jp/"
+        },
+        {
+          "label": "Reol公式「Tribute to Khaos」配信開始",
+          "url": "https://reol.jp/news/1/"
+        }
+      ],
+      "order": 2225
+    },
+    {
+      "uuid": "01a2a0ce-8d03-7d45-ac1d-f573f02d6660",
+      "personUuid": "01a298c2-d4b8-7a8e-8d08-d5cace5ead4d",
+      "targetKind": "song",
+      "targetUuid": "01a29e76-3f8b-71bb-b3eb-3f36809e8e7a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "TK",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TK from 凛として時雨 15th Anniversary Special site",
+          "url": "https://www.15th.tkofficial.jp/"
+        },
+        {
+          "label": "USEN encore Reol「Signal」参加曲発表",
+          "url": "https://e.usen.com/news/news-release/reoltk-from-15tribute-to-khaossignal.html"
+        }
+      ],
+      "order": 2226
+    },
+    {
+      "uuid": "01a2a0ce-8d03-74b3-be4f-f38af42cd578",
+      "personUuid": "01a298c2-d4b8-7a8e-8d08-d5cace5ead4d",
+      "targetKind": "song",
+      "targetUuid": "01a29e76-3f8b-71bb-b3eb-3f36809e8e7a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": "TK",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TK from 凛として時雨 15th Anniversary Special site",
+          "url": "https://www.15th.tkofficial.jp/"
+        },
+        {
+          "label": "USEN encore Reol「Signal」参加曲発表",
+          "url": "https://e.usen.com/news/news-release/reoltk-from-15tribute-to-khaossignal.html"
+        }
+      ],
+      "order": 2227
     }
   ]
 }
