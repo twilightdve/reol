@@ -36,3 +36,14 @@ export const ongoingItemIds = (
   }
   return ongoing;
 };
+
+/** 一覧の展開前に出す、公演の日付と会場。日付順。同じ日・同じ会場(1st / 2nd など)は 1 行にまとめる */
+export const showDatesAndPlaces = (items?: { date?: string | null; place?: string | null }[] | null) => {
+  const rows = new Map<string, { date: string; place: string }>();
+  for (const item of items ?? []) {
+    const date = item.date?.trim() ?? "";
+    const place = item.place?.trim() ?? "";
+    if (date || place) rows.set(`${date}|${place}`, { date, place });
+  }
+  return Array.from(rows.values()).sort((a, b) => a.date.localeCompare(b.date));
+};

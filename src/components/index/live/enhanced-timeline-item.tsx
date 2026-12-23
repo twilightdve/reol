@@ -26,7 +26,7 @@ import OfficialSiteCard from "./OfficialSiteCard";
 import { splitOfficial } from "../../../utils/officialSite";
 import { useTheme } from "../../../hooks/useTheme";
 import { tourTitleColor, isOngoing, isUpcoming, spoilerStorageKey as toSpoilerKey } from "../../../utils/liveTour";
-import { tourDates } from "../../../utils/tourSetlists";
+import { showDatesAndPlaces, tourDates } from "../../../utils/tourSetlists";
 import { LiveListStateContext } from "../../../utils/liveListState";
 
 type Props = {
@@ -293,6 +293,11 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
   const titleStyle = onemanColor ? { color: onemanColor } : undefined;
   const onemanBadge = isOneman && <span className="sr-only">{t.onemanBadge}</span>;
   const [isExpand, setIsExpand] = useState(false);
+  // 公演が 2 つ以上ある LIVE は、展開前にも各公演の日付と会場を出す(2026-12-23 ユーザー指定)
+  const collapsedShows = React.useMemo(
+    () => ((live.items?.length ?? 0) >= 2 ? showDatesAndPlaces(live.items) : []),
+    [live.items]
+  );
   const [expandedSets, setExpandedSets] = useState<Set<number>>(new Set());
 
   // 1公演だけのライヴは、展開前のカードにも参戦済みのチェックを出す(2026-10-21 ユーザー指定)。
@@ -535,7 +540,7 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     className="w-12 h-12 flex-shrink-0 object-cover rounded bg-bx-surface/5"
                   />
                 ) : null}
-                <div className="flex-1 min-w-0 flex items-center justify-between gap-3">
+                <div className={`flex-1 min-w-0 flex justify-between gap-3 ${collapsedShows.length > 0 ? "items-start" : "items-center"}`}>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-1.5">
                       <span className="text-xs font-medium text-bx-ink2">
@@ -560,6 +565,16 @@ const EnhancedLiveTimelineItem: React.FC<Props> = React.memo(({ live }) => {
                     <h3 className={`text-sm sm:text-base font-bold leading-tight transition-colors ${titleColorClass} ${isOneman ? "group-hover:opacity-80" : "group-hover:text-bx-blueLight"}`} style={titleStyle}>
                       {live.title}
                     </h3>
+                    {collapsedShows.length > 0 && (
+                      <ul className="mt-2 grid gap-x-6 gap-y-1 text-xs leading-snug text-bx-ink2 sm:grid-cols-2">
+                        {collapsedShows.map(({ date, place }) => (
+                          <li key={`${date}|${place}`} className="flex min-w-0 gap-2">
+                            <span className="flex-shrink-0 tabular-nums text-bx-ink3">{date.replaceAll("-", "/")}</span>
+                            <span className="min-w-0 break-words">{place}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                     {/* 参戦済みの記録(1公演だけの時。2026-10-21 ユーザー指定) */}
                     {onlyItemUuid && (
                       <CheckToggle
