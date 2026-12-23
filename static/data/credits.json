@@ -8049,6 +8049,187 @@
           "url": "https://www.instagram.com/p/CFj8OBqp5qn/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-729f-a148-b625d9a14a45",
+      "slug": "shunsuke-matsumoto",
+      "name": "Shunsuke Matsumoto",
+      "type": "person",
+      "aliases": [
+        "Shuns"
+      ],
+      "headline": "ベース",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/coshuns/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Shunsuke Matsumoto Instagramプロフィール",
+          "url": "https://www.instagram.com/coshuns/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-76b0-9e65-1cef921be94e",
+      "slug": "ryunosuke-kanaya",
+      "name": "Ryunosuke Kanaya",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/rynsk_kny/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ryunosuke Kanaya Instagramプロフィール",
+          "url": "https://www.instagram.com/rynsk_kny/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C6lJxI1JSVn/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-76c8-bf72-6854b1f50ee8",
+      "slug": "saki-saida",
+      "name": "サイダサキ",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアカラー",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/saisaki____/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "サイダサキ Instagramプロフィール",
+          "url": "https://www.instagram.com/saisaki____/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-78ce-a74a-586d16d63cc3",
+      "slug": "maco-hayashi",
+      "name": "ハヤシマコ",
+      "type": "person",
+      "aliases": [
+        "Hayashi Maco"
+      ],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/hysmaco/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ハヤシマコ Instagramプロフィール",
+          "url": "https://www.instagram.com/hysmaco/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C7BbmCZpaNt/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-7a78-ba92-84b9fa4e934c",
+      "slug": "yoshitaka-shirane",
+      "name": "白根佳尚",
+      "type": "person",
+      "aliases": [
+        "Yoshitaka Shirane"
+      ],
+      "headline": "ドラム",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/dr.shirane/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "白根佳尚 Instagramプロフィール",
+          "url": "https://www.instagram.com/dr.shirane/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-7c53-bb62-21f61f4a20f9",
+      "slug": "ayumu-hashimoto",
+      "name": "橋本歩",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/hashimoto_ayumu/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "橋本歩 Instagramプロフィール",
+          "url": "https://www.instagram.com/hashimoto_ayumu/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/CxAuo3Wpva-/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a1d3-8461-7cbc-84bb-5f000a272ed4",
+      "slug": "momomi-kanda",
+      "name": "神田百実",
+      "type": "person",
+      "aliases": [],
+      "headline": "衣装",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/momomi_kanda/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "神田百実 Instagramプロフィール",
+          "url": "https://www.instagram.com/momomi_kanda/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -54926,6 +55107,272 @@
         }
       ],
       "order": 2304
+    },
+    {
+      "uuid": "01a2a199-be41-71bd-ac4b-7542a49f21cb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "BALMUNGと共同",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜バズリズム02の担当",
+          "url": "https://www.instagram.com/p/CFj8OBqp5qn/"
+        }
+      ],
+      "order": 2305
+    },
+    {
+      "uuid": "01a2a199-be41-733b-b798-b478685ffed5",
+      "personUuid": "01a2a199-be3c-74d4-82b0-403f44c50227",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolと共同",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜バズリズム02の担当",
+          "url": "https://www.instagram.com/p/CFj8OBqp5qn/"
+        }
+      ],
+      "order": 2306
+    },
+    {
+      "uuid": "01a2a199-be41-7632-a38e-e95d628455e1",
+      "personUuid": "01a2a199-be3d-7441-a736-0573e2cd8d87",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "itemSongUuid": null,
+      "role": "ダンサースタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "ダンサーの衣装",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜バズリズム02の担当",
+          "url": "https://www.instagram.com/p/CFj8OBqp5qn/"
+        }
+      ],
+      "order": 2307
+    },
+    {
+      "uuid": "01a2a199-be41-724e-9718-3d698a9c00bd",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e84f2008bee",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜バズリズム02の担当",
+          "url": "https://www.instagram.com/p/CFj8OBqp5qn/"
+        }
+      ],
+      "order": 2308
+    },
+    {
+      "uuid": "01a2a199-be42-7852-a929-5d22410a6eb9",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e70-7b66-ad80-c23ec7572e37",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜バズリズム02の担当",
+          "url": "https://www.instagram.com/p/CFj8OBqp5qn/"
+        }
+      ],
+      "order": 2309
+    },
+    {
+      "uuid": "01a2a199-be40-7a12-ac5f-6a54025c5c16",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e7c-7d6f-9861-f58f6ff53e0e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜シブヤノオトの担当",
+          "url": "https://www.instagram.com/p/CGLH8vwJzD_/"
+        }
+      ],
+      "order": 2310
+    },
+    {
+      "uuid": "01a2a199-be40-7030-8117-cdb5fca883a0",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e84f2008bee",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e7c-7d6f-9861-f58f6ff53e0e",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜シブヤノオトの担当",
+          "url": "https://www.instagram.com/p/CGLH8vwJzD_/"
+        }
+      ],
+      "order": 2311
+    },
+    {
+      "uuid": "01a2a199-be42-7d7d-b63e-329025a78bd2",
+      "personUuid": "01a2a0d5-07e6-79f4-b534-cc99ec14999f",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e88-79f8-829f-3cf21ccbce24",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜プレミアMelodiX!の担当",
+          "url": "https://www.instagram.com/p/CGhgdrlpIJq/"
+        }
+      ],
+      "order": 2312
+    },
+    {
+      "uuid": "01a2a199-be42-7e81-842f-9138d6d8b577",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e88-79f8-829f-3cf21ccbce24",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "BALMUNGと共同",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜プレミアMelodiX!の担当",
+          "url": "https://www.instagram.com/p/CGhgdrlpIJq/"
+        }
+      ],
+      "order": 2313
+    },
+    {
+      "uuid": "01a2a199-be42-76a1-85d8-f012228f1b70",
+      "personUuid": "01a2a199-be3c-74d4-82b0-403f44c50227",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e88-79f8-829f-3cf21ccbce24",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reolと共同",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜プレミアMelodiX!の担当",
+          "url": "https://www.instagram.com/p/CGhgdrlpIJq/"
+        }
+      ],
+      "order": 2314
+    },
+    {
+      "uuid": "01a2a199-be43-74a4-b8c6-14886a5851c4",
+      "personUuid": "01a2a0d5-07e6-79f4-b534-cc99ec14999f",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜第4回ももいろ紅白歌合戦の担当",
+          "url": "https://www.instagram.com/p/CJf3_0lJ9tl/"
+        }
+      ],
+      "order": 2315
+    },
+    {
+      "uuid": "01a2a199-be43-7d80-8a1b-82dfd27b6f55",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜第4回ももいろ紅白歌合戦の担当",
+          "url": "https://www.instagram.com/p/CJf3_0lJ9tl/"
+        }
+      ],
+      "order": 2316
+    },
+    {
+      "uuid": "01a2a199-be43-7db1-8ae8-e4ccceb41311",
+      "personUuid": "01a2a0d5-07e6-79f4-b534-cc99ec14999f",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ea1-7b0e-a318-9655738c6b6e",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜CDTV年越しスペシャルの担当",
+          "url": "https://www.instagram.com/p/CJf5qR-p-3K/"
+        }
+      ],
+      "order": 2317
+    },
+    {
+      "uuid": "01a2a199-be43-7940-b46d-58a822e252f1",
+      "personUuid": "01a28f5c-4f81-74af-ab08-066074728a41",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7ea1-7b0e-a318-9655738c6b6e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜CDTV年越しスペシャルの担当",
+          "url": "https://www.instagram.com/p/CJf5qR-p-3K/"
+        }
+      ],
+      "order": 2318
     }
   ]
 }
