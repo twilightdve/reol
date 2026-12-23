@@ -8230,6 +8230,214 @@
           "url": "https://www.instagram.com/p/DLc84VeBJnb/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a20a-56e9-7b11-ac49-5d38fd198244",
+      "slug": "motoshi-otsu",
+      "name": "大津資盛",
+      "type": "person",
+      "aliases": [
+        "Motoshi Otsu"
+      ],
+      "headline": "ドラム",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/motoshidrums/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "大津資盛 Instagramプロフィール",
+          "url": "https://www.instagram.com/motoshidrums/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DbgRPU0iRGx/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56e9-7d8b-9401-4798e0407d77",
+      "slug": "haruka-odaki",
+      "name": "小瀧悠",
+      "type": "person",
+      "aliases": [
+        "Haruka Odaki"
+      ],
+      "headline": "映像",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/odakidayon/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "小瀧悠 Instagramプロフィール",
+          "url": "https://www.instagram.com/odakidayon/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "slug": "rei-ka",
+      "name": "玲架",
+      "type": "person",
+      "aliases": [],
+      "headline": "映像",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/rei____k/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "玲架 Instagramプロフィール",
+          "url": "https://www.instagram.com/rei____k/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DQ6GGfPidSE/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56ea-790e-9a5f-53a7b4177648",
+      "slug": "izumi-matsumoto",
+      "name": "松本いづみ",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mini12du/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "松本いづみ Instagramプロフィール",
+          "url": "https://www.instagram.com/mini12du/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DbgRPU0iRGx/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56ea-79b3-b58a-7237f4942c7a",
+      "slug": "kyoka-uemizo",
+      "name": "上溝恭香",
+      "type": "person",
+      "aliases": [
+        "Kyoka Uemizo"
+      ],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/kyon_47__/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "上溝恭香 Instagramプロフィール",
+          "url": "https://www.instagram.com/kyon_47__/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56ea-7b3c-8baf-d348958d61e5",
+      "slug": "yoshihiro-mori",
+      "name": "森好弘",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mori_came/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "森好弘 Instagramプロフィール",
+          "url": "https://www.instagram.com/mori_came/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56eb-7110-8547-8b038ae722b7",
+      "slug": "yuki-ishizawa",
+      "name": "石沢結希",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/yukiishizawa/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "石沢結希 Instagramプロフィール",
+          "url": "https://www.instagram.com/yukiishizawa/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/CSRknuJJo05/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a20a-56eb-754f-b678-76fecdbb022a",
+      "slug": "ohtnyc",
+      "name": "oht",
+      "type": "person",
+      "aliases": [
+        "ohtnyc"
+      ],
+      "headline": "アクセサリー",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ohtnyc/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "oht Instagramプロフィール",
+          "url": "https://www.instagram.com/ohtnyc/"
+        },
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/CSRknuJJo05/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -55373,6 +55581,291 @@
         }
       ],
       "order": 2318
+    },
+    {
+      "uuid": "01a2a20a-56f1-72b1-b55e-2d7dc048fb77",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/Cdh9LwcpsZj/"
+        }
+      ],
+      "order": 2319
+    },
+    {
+      "uuid": "01a2a1d3-8464-7c21-b39b-660582d9fdb9",
+      "personUuid": "01a2a1d3-8461-729f-a148-b625d9a14a45",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ],
+      "order": 2320
+    },
+    {
+      "uuid": "01a2a1d3-8464-70c6-91cd-61f2e54aaaae",
+      "personUuid": "01a2a1d3-8461-7a78-ba92-84b9fa4e934c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ],
+      "order": 2321
+    },
+    {
+      "uuid": "01a2a1d3-8464-725c-a1f9-0435cf2a7c32",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ],
+      "order": 2322
+    },
+    {
+      "uuid": "01a2a1d3-8464-7079-884d-7ce640c3b81c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ],
+      "order": 2323
+    },
+    {
+      "uuid": "01a2a1d3-8466-7a89-80a7-7b9c0b71489f",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c793-7d38-804e-ee0da3207283",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜OSAKA GIGANTIC MUSIC FESの担当",
+          "url": "https://www.instagram.com/p/CvMadZNpUTL/"
+        }
+      ],
+      "order": 2324
+    },
+    {
+      "uuid": "01a2a1d3-8466-78ca-a7d9-9b6285de09de",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c793-7d38-804e-ee0da3207283",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜OSAKA GIGANTIC MUSIC FESの担当",
+          "url": "https://www.instagram.com/p/CvMadZNpUTL/"
+        }
+      ],
+      "order": 2325
+    },
+    {
+      "uuid": "01a2a1d3-8466-735e-92af-3b5a529dc900",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜MIRRORBALL PARADE vol.3の担当",
+          "url": "https://www.instagram.com/p/CxAuo3Wpva-/"
+        }
+      ],
+      "order": 2326
+    },
+    {
+      "uuid": "01a2a1d3-8466-7db8-af7e-efef75e58220",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜MIRRORBALL PARADE vol.3の担当",
+          "url": "https://www.instagram.com/p/CxAuo3Wpva-/"
+        }
+      ],
+      "order": 2327
+    },
+    {
+      "uuid": "01a2a1d3-8466-7c6c-ae63-417d9de32f42",
+      "personUuid": "01a2a1d3-8461-7c53-bb62-21f61f4a20f9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜MIRRORBALL PARADE vol.3の担当",
+          "url": "https://www.instagram.com/p/CxAuo3Wpva-/"
+        }
+      ],
+      "order": 2328
+    },
+    {
+      "uuid": "01a2a1d3-8467-7a97-b4b3-9c4a49a76403",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜DEAD POP FESTiVAL 2025の担当",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ],
+      "order": 2329
+    },
+    {
+      "uuid": "01a2a1d3-8467-7ff6-a54f-02eec810438f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜DEAD POP FESTiVAL 2025の担当",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ],
+      "order": 2330
+    },
+    {
+      "uuid": "01a2a1d3-8467-78c8-974e-f412a0976dda",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜DEAD POP FESTiVAL 2025の担当",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ],
+      "order": 2331
+    },
+    {
+      "uuid": "01a2a1d3-8467-77e9-a66a-639e8af70b7a",
+      "personUuid": "01a2a1d3-8461-76c8-bf72-6854b1f50ee8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "ヘアカラー",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜DEAD POP FESTiVAL 2025の担当",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ],
+      "order": 2332
+    },
+    {
+      "uuid": "01a2a1d3-8467-7959-9474-8ad43fb922fa",
+      "personUuid": "01a2a1d3-8461-7cbc-84bb-5f000a272ed4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "衣装",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜DEAD POP FESTiVAL 2025の担当",
+          "url": "https://www.instagram.com/p/DLc84VeBJnb/"
+        }
+      ],
+      "order": 2333
     }
   ]
 }
