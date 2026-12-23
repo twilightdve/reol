@@ -8608,6 +8608,136 @@
           "url": "https://www.instagram.com/p/DREYHnMk7YJ/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a31c-d742-717c-b02d-32e071b09c9f",
+      "slug": "d-o-i",
+      "name": "D.O.I.",
+      "type": "person",
+      "aliases": [],
+      "headline": "ミキシングエンジニア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/doiidp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a31c-d746-7c57-a5c4-c802240c4141",
+      "slug": "tsubasa-yamazaki",
+      "name": "Tsubasa Yamazaki",
+      "type": "person",
+      "aliases": [],
+      "headline": "マスタリングエンジニア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/tbsymzk/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a31c-d74a-7428-b218-db64d2a04ec5",
+      "slug": "sanrokumaru-studio",
+      "name": "Sanrokumaru Studio 山麓丸スタジオ",
+      "type": "team",
+      "aliases": [
+        "山麓丸スタジオ",
+        "Sanrokumaru Studio"
+      ],
+      "headline": "音楽スタジオ",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/sanrokumarustudio/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a31c-d74d-7e59-a70f-e0f9792dbb75",
+      "slug": "yuki-katsumura",
+      "name": "Yuki Katsumura",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライヴ写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Dios対バンTour 脱構築βwith の担当",
+          "url": "https://www.instagram.com/p/DGN_vtrhPfp/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a31c-d751-7984-b400-94c7581d9dfa",
+      "slug": "marie-mizuki",
+      "name": "水木マリエ",
+      "type": "person",
+      "aliases": [
+        "Marie Mizuki"
+      ],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mariemarumie/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Riot Games ONEの担当",
+          "url": "https://www.instagram.com/p/CmgNHBzpFFW/"
+        },
+        {
+          "label": "水木マリエ Instagramプロフィール",
+          "url": "https://www.instagram.com/mariemarumie/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a31c-d754-7518-a476-013909a003e0",
+      "slug": "sherwin-wsf",
+      "name": "Sherwin_wsf",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/sherwin_wsf/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム 香港の写真",
+          "url": "https://www.instagram.com/p/DKcXT4MhdH6/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -58146,6 +58276,709 @@
         }
       ],
       "order": 2443
+    },
+    {
+      "uuid": "01a2a31c-d79a-76af-828d-e87d83fbe030",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live",
+      "targetUuid": "019e8284-88b1-79fe-846b-112b2ad73457",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "全6公演のツアーメンバー。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム ツアーメンバー",
+          "url": "https://www.instagram.com/p/DLPeM5IB4__/"
+        }
+      ],
+      "order": 2444
+    },
+    {
+      "uuid": "01a2a31c-d791-7a87-9ccb-a426b5df71d9",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート 東京 day1 の担当",
+          "url": "https://www.instagram.com/p/Cdh89AaJIt0/"
+        }
+      ],
+      "order": 2445
+    },
+    {
+      "uuid": "01a2a277-5f11-7f87-b2eb-26f176d3931b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "総合プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2446
+    },
+    {
+      "uuid": "01a2a277-5f11-789f-a230-fb4a5e8f51fa",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2447
+    },
+    {
+      "uuid": "01a2a277-5f11-7176-97cc-b7273a2d78ef",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2448
+    },
+    {
+      "uuid": "01a2a277-5f11-785c-b89f-bc8159ad4914",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2449
+    },
+    {
+      "uuid": "01a2a277-5f11-7024-89b6-7273d7e24a00",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "衣装リメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "アンコール衣装。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2450
+    },
+    {
+      "uuid": "01a2a277-5f11-720b-9aeb-aa8bfaf520b2",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "サウンドアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2451
+    },
+    {
+      "uuid": "01a2a277-5f11-7f72-b181-59a654edd8cd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "サウンドアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2452
+    },
+    {
+      "uuid": "01a2a277-5f11-71ce-a850-1f4b08028c11",
+      "personUuid": "01a2a277-5f03-744b-82ba-2ce4e65227a9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "LED映像ディレクション",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2453
+    },
+    {
+      "uuid": "01a2a277-5f11-785d-ae2b-6d3d119ca2b9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2454
+    },
+    {
+      "uuid": "01a2a277-5f11-7799-949d-eed35dcd5506",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2455
+    },
+    {
+      "uuid": "01a2a277-5f11-7df1-8558-5eef001514bd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2456
+    },
+    {
+      "uuid": "01a2a277-5f11-781d-9a0e-bbe0aeee3eb8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2457
+    },
+    {
+      "uuid": "01a2a277-5f11-75c6-8be1-f4e9d6bf17b0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2458
+    },
+    {
+      "uuid": "01a2a277-5f11-75dd-a83f-368790b9d2e6",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8a590c392b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ccb6-7429-b476-95e38e9918f1",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2459
+    },
+    {
+      "uuid": "01a2a277-5f11-7709-83fe-a3273eb8d19b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "総合プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2460
+    },
+    {
+      "uuid": "01a2a277-5f11-70aa-ab7c-fe0464a8817c",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2461
+    },
+    {
+      "uuid": "01a2a277-5f11-7e46-86e8-a3deaa1e108a",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2462
+    },
+    {
+      "uuid": "01a2a277-5f11-7660-830a-6279d5ac8c82",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2463
+    },
+    {
+      "uuid": "01a2a277-5f11-79b8-ac02-a8e284589013",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "衣装リメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "アンコール衣装。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2464
+    },
+    {
+      "uuid": "01a2a277-5f11-7d2a-9f86-62add37c3e6a",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "サウンドアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2465
+    },
+    {
+      "uuid": "01a2a277-5f11-7736-b86c-2113d1915298",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "サウンドアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2466
+    },
+    {
+      "uuid": "01a2a277-5f11-712a-9c02-b0f02a316683",
+      "personUuid": "01a2a277-5f03-744b-82ba-2ce4e65227a9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "LED映像ディレクション",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜UNBOX black の担当",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        }
+      ],
+      "order": 2467
+    },
+    {
+      "uuid": "01a2a2e6-9122-7b15-aedc-ebc4ff1df43f",
+      "personUuid": "01a2a2e6-9122-7102-bd64-7edf61c6dba2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "フラワーデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "会場の装花インスタレーション。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「無題」インスタレーション",
+          "url": "https://www.instagram.com/p/DREYHnMk7YJ/"
+        }
+      ],
+      "order": 2468
+    },
+    {
+      "uuid": "01a2a2e6-9122-76e8-8937-257827cd05a6",
+      "personUuid": "01a2a2e6-9122-74e8-99b2-451c2a60ac4f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "インスタレーション運営",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "会場の装花インスタレーション。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999「無題」インスタレーション",
+          "url": "https://www.instagram.com/p/DREYHnMk7YJ/"
+        }
+      ],
+      "order": 2469
+    },
+    {
+      "uuid": "01a2a2e6-9122-7e13-9871-c2e076e8da91",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ライヴビジュアルデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公演のライヴキービジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@rrreol999 横浜アリーナ公演のライヴキービジュアル公開",
+          "url": "https://www.instagram.com/p/DM45XRDh9zk/"
+        }
+      ],
+      "order": 2470
+    },
+    {
+      "uuid": "01a2a31c-d757-7507-a2d6-67216c93455c",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「Danger Danger - Anime Size」",
+          "url": "https://open.spotify.com/track/4ig9GFd0fjVLbUgvd1VJTS"
+        }
+      ],
+      "order": 2471
+    },
+    {
+      "uuid": "01a2a31c-d75a-72cf-9362-26a867fb12a0",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c414-7830-927b-9a93101d2fa1",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「Danger Danger - Anime Size」",
+          "url": "https://open.spotify.com/track/4ig9GFd0fjVLbUgvd1VJTS"
+        }
+      ],
+      "order": 2472
+    },
+    {
+      "uuid": "01a2a31c-d75d-7686-88ff-5ce13b5d79ea",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「Danger Danger - Instrumental」",
+          "url": "https://open.spotify.com/track/5opXbwJQeaKtk0yiAyo5Lp"
+        }
+      ],
+      "order": 2473
+    },
+    {
+      "uuid": "01a2a31c-d760-7cc4-934a-dfade0c97371",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c475-749d-8ff7-99acef3a6687",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「Danger Danger - Instrumental」",
+          "url": "https://open.spotify.com/track/5opXbwJQeaKtk0yiAyo5Lp"
+        }
+      ],
+      "order": 2474
+    },
+    {
+      "uuid": "01a2a31c-d763-7b35-8d4f-71c7a13e13b9",
+      "personUuid": "01a28f5c-4f71-7216-8a33-397166761e8c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d3b8-74db-a4f7-36f2b78bbec5",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「ULTRA C」",
+          "url": "https://open.spotify.com/track/16TNNC68tTEIGc8vqvoWg6"
+        }
+      ],
+      "order": 2475
+    },
+    {
+      "uuid": "01a2a31c-d766-7836-96b7-c87a786c3576",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d3b8-74db-a4f7-36f2b78bbec5",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「ULTRA C」",
+          "url": "https://open.spotify.com/track/16TNNC68tTEIGc8vqvoWg6"
+        }
+      ],
+      "order": 2476
+    },
+    {
+      "uuid": "01a2a31c-d769-7eb6-bcb7-7e151b353da3",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ],
+      "order": 2477
+    },
+    {
+      "uuid": "01a2a31c-d76c-74a9-8503-6002b7adce49",
+      "personUuid": "01a2a31c-d742-717c-b02d-32e071b09c9f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ],
+      "order": 2478
+    },
+    {
+      "uuid": "01a2a31c-d76f-7972-8057-6b1391f4cd72",
+      "personUuid": "01a2a31c-d746-7c57-a5c4-c802240c4141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ],
+      "order": 2479
+    },
+    {
+      "uuid": "01a2a31c-d772-7417-b774-5c70f61fedcc",
+      "personUuid": "01a2a31c-d74a-7428-b218-db64d2a04ec5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d426-7101-a7ef-56ed1f7c439b",
+      "itemSongUuid": null,
+      "role": "Dolby Atmosミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "同時配信の空間オーディオ版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜RE RESCUE の担当",
+          "url": "https://www.instagram.com/p/DAv610oB6_I/"
+        }
+      ],
+      "order": 2480
     }
   ]
 }
