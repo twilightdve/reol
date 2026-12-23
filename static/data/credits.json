@@ -8438,6 +8438,83 @@
           "url": "https://www.instagram.com/p/CSRknuJJo05/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a23f-c13c-75c6-836a-a01ee1fc69ae",
+      "slug": "kawado",
+      "name": "かわどう-河童-",
+      "type": "person",
+      "aliases": [
+        "Tabata Daiki"
+      ],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/kawado_photo/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "かわどう-河童- Instagramプロフィール",
+          "url": "https://www.instagram.com/kawado_photo/"
+        },
+        {
+          "label": "担当表記のある公開投稿",
+          "url": "https://www.instagram.com/p/DM2GTvLSh54/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a23f-c13c-78c0-a797-ef8ed7579e55",
+      "slug": "inaba-soyoka",
+      "name": "イナバソヨカ",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘア",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/melt_soyoka/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "イナバソヨカ Instagramプロフィール",
+          "url": "https://www.instagram.com/melt_soyoka/"
+        },
+        {
+          "label": "担当表記のある公開投稿",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a23f-c13c-7ef1-b5c7-b3dc586c0cbc",
+      "slug": "haba-kotaro",
+      "name": "羽場功太郎",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/kotaro20129/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "羽場功太郎 Instagramプロフィール",
+          "url": "https://www.instagram.com/kotaro20129/"
+        },
+        {
+          "label": "担当表記のある公開投稿",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -55866,6 +55943,709 @@
         }
       ],
       "order": 2333
+    },
+    {
+      "uuid": "01a2a20a-56f1-72c5-8df0-504df539f81d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/CSRknuJJo05/"
+        }
+      ],
+      "order": 2334
+    },
+    {
+      "uuid": "01a2a20a-56f1-741a-bce7-41d9ff67b4f6",
+      "personUuid": "01a2a20a-56eb-754f-b678-76fecdbb022a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "アクセサリー",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/CSRknuJJo05/"
+        }
+      ],
+      "order": 2335
+    },
+    {
+      "uuid": "01a2a20a-56f1-7587-baf5-0eb511977e04",
+      "personUuid": "01a2a20a-56eb-7110-8547-8b038ae722b7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/CSRknuJJo05/"
+        }
+      ],
+      "order": 2336
+    },
+    {
+      "uuid": "01a2a20a-56f0-7755-a696-01e0e4d9f262",
+      "personUuid": "01a2a20a-56ea-7b3c-8baf-d348958d61e5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ],
+      "order": 2337
+    },
+    {
+      "uuid": "01a2a20a-56f0-7049-b5ad-590b853c17fb",
+      "personUuid": "01a2a20a-56ea-79b3-b58a-7237f4942c7a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ],
+      "order": 2338
+    },
+    {
+      "uuid": "01a2a20a-56f0-77f4-8b2a-a6543c65a5b3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "ヴィジョンムービー",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ],
+      "order": 2339
+    },
+    {
+      "uuid": "01a2a20a-56f0-7e99-812a-2e9ba7e9c48d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "看板デザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ],
+      "order": 2340
+    },
+    {
+      "uuid": "01a2a20a-56f0-7491-825c-ebcc0c4d4e19",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "ヴィジョンムービー・サポート",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zqSG4hp7Q/"
+        }
+      ],
+      "order": 2341
+    },
+    {
+      "uuid": "01a2a20a-56f0-7f04-9292-b514371b8328",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zsFaZhKWs/"
+        }
+      ],
+      "order": 2342
+    },
+    {
+      "uuid": "01a2a20a-56f0-79ab-901d-bedaa68e9e5c",
+      "personUuid": "01a2a1d3-8461-76c8-bf72-6854b1f50ee8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "ヘアカラー",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zsFaZhKWs/"
+        }
+      ],
+      "order": 2343
+    },
+    {
+      "uuid": "01a2a20a-56f0-7dd5-8e17-8694ae817576",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zsFaZhKWs/"
+        }
+      ],
+      "order": 2344
+    },
+    {
+      "uuid": "01a2a20a-56f0-79a4-996c-0dc01741679e",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zsFaZhKWs/"
+        }
+      ],
+      "order": 2345
+    },
+    {
+      "uuid": "01a2a20a-56f0-7c8b-9bdd-daa07a4112d1",
+      "personUuid": "01a2a1d3-8461-7cbc-84bb-5f000a272ed4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zsFaZhKWs/"
+        }
+      ],
+      "order": 2346
+    },
+    {
+      "uuid": "01a2a20a-56f0-75b4-b139-04a37a6f4202",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/C-zsFaZhKWs/"
+        }
+      ],
+      "order": 2347
+    },
+    {
+      "uuid": "01a2a20a-56ef-736d-9ca1-6ea298c4c548",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DIEMI5Ihv5I/"
+        }
+      ],
+      "order": 2348
+    },
+    {
+      "uuid": "01a2a20a-56ef-71fd-869d-93dd758c2902",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DIEMI5Ihv5I/"
+        }
+      ],
+      "order": 2349
+    },
+    {
+      "uuid": "01a2a20a-56ef-7623-8551-434473f7f1ae",
+      "personUuid": "01a2a1d3-8461-7cbc-84bb-5f000a272ed4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DIEMI5Ihv5I/"
+        }
+      ],
+      "order": 2350
+    },
+    {
+      "uuid": "01a2a20a-56ee-7e74-aedb-21da800dd3b6",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8012b7d1f9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DMnJH2pBWbr/"
+        }
+      ],
+      "order": 2351
+    },
+    {
+      "uuid": "01a2a23f-c13f-7f36-b1e9-2630fa180f6c",
+      "personUuid": "01a2a20a-56e9-7d8b-9401-4798e0407d77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "映像",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "終演後の公式投稿の映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 上海公演の映像担当",
+          "url": "https://www.instagram.com/p/DNdv2_jhs26/"
+        }
+      ],
+      "order": 2352
+    },
+    {
+      "uuid": "01a2a20a-56f0-73d6-bc2e-0b2d36dbd640",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "プロジェクション映像ディレクター",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DQ6GGfPidSE/"
+        }
+      ],
+      "order": 2353
+    },
+    {
+      "uuid": "01a2a20a-56f0-7ac6-bac6-7aa6e04f92b5",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "プロジェクション映像ディレクター",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DQ6GGfPidSE/"
+        }
+      ],
+      "order": 2354
+    },
+    {
+      "uuid": "01a2a20a-56f0-79b0-9a46-a839c44113a3",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "プロジェクション映像ディレクター",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DQ6GGfPidSE/"
+        }
+      ],
+      "order": 2355
+    },
+    {
+      "uuid": "01a2a20a-56ef-7818-963b-dc892d0cf06b",
+      "personUuid": "01a2999d-749a-738c-8ec8-996bb308a0b7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DR_kBrkE7SS/"
+        }
+      ],
+      "order": 2356
+    },
+    {
+      "uuid": "01a2a20a-56ef-77fe-836c-ab7610983946",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DR_kBrkE7SS/"
+        }
+      ],
+      "order": 2357
+    },
+    {
+      "uuid": "01a2a20a-56ef-7364-b97c-28f8e63955a1",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e654-7d1d-9a67-1a419c63a86e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DR_kBrkE7SS/"
+        }
+      ],
+      "order": 2358
+    },
+    {
+      "uuid": "01a2a20a-56ee-7e02-afc5-962d1f1e6749",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8a590c392b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2359
+    },
+    {
+      "uuid": "01a2a20a-56ee-780f-80fa-71fe599beb51",
+      "personUuid": "01a2999d-749a-738c-8ec8-996ab3614a39",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2360
+    },
+    {
+      "uuid": "01a2a20a-56ee-790f-b0f7-c41a8fdd4ffd",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2361
+    },
+    {
+      "uuid": "01a2a20a-56ee-7e97-b3ec-3d2d1ca8ea2e",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2362
+    },
+    {
+      "uuid": "01a2a20a-56ee-74c1-a4ef-a327df220e6d",
+      "personUuid": "01a299ab-1d92-7c96-8d47-89e881caa3d5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2363
+    },
+    {
+      "uuid": "01a2a20a-56ee-7b43-a66e-8481669d04b1",
+      "personUuid": "01a2a20a-56e9-7d8b-9401-4798e0407d77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "投稿の表記は「Movie」。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2364
+    },
+    {
+      "uuid": "01a2a20a-56ee-7a82-ab9f-799849d8a131",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "LEDビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2365
+    },
+    {
+      "uuid": "01a2a20a-56ee-7117-a9d7-2a038bc6603d",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "LEDビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DarxExPCdnj/"
+        }
+      ],
+      "order": 2366
+    },
+    {
+      "uuid": "01a2a20a-56ef-7f9e-837f-93f50932a816",
+      "personUuid": "01a2a20a-56e9-7b11-ac49-5d38fd198244",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f38d-7338-b056-9a34bdf355fe",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DbgRPU0iRGx/"
+        }
+      ],
+      "order": 2367
+    },
+    {
+      "uuid": "01a2a20a-56ef-7889-90c7-b57bb3371302",
+      "personUuid": "01a2a20a-56ea-790e-9a5f-53a7b4177648",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f38d-7338-b056-9a34bdf355fe",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DbgRPU0iRGx/"
+        }
+      ],
+      "order": 2368
+    },
+    {
+      "uuid": "01a2a20a-56ee-7d06-9407-54c5af11ba99",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DgcZa2XmUzE/"
+        }
+      ],
+      "order": 2369
+    },
+    {
+      "uuid": "01a2a20a-56ee-7244-b164-ea18a688d439",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ Instagramの担当表記",
+          "url": "https://www.instagram.com/p/DgcZa2XmUzE/"
+        }
+      ],
+      "order": 2370
     }
   ]
 }
