@@ -58979,6 +58979,162 @@
         }
       ],
       "order": 2480
+    },
+    {
+      "uuid": "01a2a31c-d78e-7827-8b80-e49b831d9482",
+      "personUuid": "01a2a31c-d751-7984-b400-94c7581d9dfa",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-befb-7381-80fa-8799207bbc7d",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Riot Games ONEの担当",
+          "url": "https://www.instagram.com/p/CmgNHBzpFFW/"
+        },
+        {
+          "label": "水木マリエ Instagramプロフィール",
+          "url": "https://www.instagram.com/mariemarumie/"
+        }
+      ],
+      "order": 2481
+    },
+    {
+      "uuid": "01a2a31c-d794-7ea1-9d4c-89433cca3422",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e002-701d-a4b3-25a4a95a582b",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム 香港の写真",
+          "url": "https://www.instagram.com/p/DKcXT4MhdH6/"
+        }
+      ],
+      "order": 2482
+    },
+    {
+      "uuid": "01a2a31c-d797-7ff3-8496-5f621c927f3c",
+      "personUuid": "01a2a31c-d754-7518-a476-013909a003e0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e002-701d-a4b3-25a4a95a582b",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム 香港の写真",
+          "url": "https://www.instagram.com/p/DKcXT4MhdH6/"
+        }
+      ],
+      "order": 2483
+    },
+    {
+      "uuid": "01a2a31c-d77e-7ff4-a018-811f0e004b8c",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Dios対バンTour 脱構築βwith の担当",
+          "url": "https://www.instagram.com/p/DGN_vtrhPfp/"
+        }
+      ],
+      "order": 2484
+    },
+    {
+      "uuid": "01a2a31c-d782-7558-9d25-f3c1513d3b64",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Dios対バンTour 脱構築βwith の担当",
+          "url": "https://www.instagram.com/p/DGN_vtrhPfp/"
+        }
+      ],
+      "order": 2485
+    },
+    {
+      "uuid": "01a2a31c-d785-76b6-b54e-c078457dc701",
+      "personUuid": "01a2a31c-d74d-7e59-a70f-e0f9792dbb75",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Dios対バンTour 脱構築βwith の担当",
+          "url": "https://www.instagram.com/p/DGN_vtrhPfp/"
+        }
+      ],
+      "order": 2486
+    },
+    {
+      "uuid": "01a2a31c-d788-7dba-b12c-1df28f395586",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Dios対バンTour 脱構築βwith の担当",
+          "url": "https://www.instagram.com/p/DGN_vtrhPfp/"
+        }
+      ],
+      "order": 2487
+    },
+    {
+      "uuid": "01a2a31c-d78b-7c53-99a2-f1c17ebe5403",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e14b-719b-909a-5f7132db573e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Dios対バンTour 脱構築βwith の担当",
+          "url": "https://www.instagram.com/p/DGN_vtrhPfp/"
+        }
+      ],
+      "order": 2488
     }
   ]
 }
