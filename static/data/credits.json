@@ -7178,6 +7178,38 @@
           "url": "https://reol.jp/news/detail/495"
         }
       ]
+    },
+    {
+      "uuid": "01a29f9f-31a0-747f-8fe5-cdf8c7284af1",
+      "slug": "issei-watanabe",
+      "name": "渡邉一生",
+      "type": "person",
+      "aliases": [
+        "Issei Watanabe",
+        "@nabespg"
+      ],
+      "headline": "フォトグラファー",
+      "summary": "ライブや音楽イベントを撮影するフォトグラファー。Reolの公演写真を担当。",
+      "links": [
+        {
+          "label": "公式Instagram",
+          "url": "https://www.instagram.com/nabespg/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol公式 Instagram UNBOX制作陣紹介",
+          "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        },
+        {
+          "label": "Reol公式 Instagram UNBOX大阪初日終演報告",
+          "url": "https://www.instagram.com/p/CzyXwaKpGpz/"
+        },
+        {
+          "label": "Reol公式 X METROCK終演報告",
+          "url": "https://x.com/RRReol/status/1659053907434442752"
+        }
+      ]
     }
   ],
   "credits": [
@@ -51747,6 +51779,151 @@
         }
       ],
       "order": 2184
+    },
+    {
+      "uuid": "01a29f04-7840-7a67-9de1-d1b679b61ab7",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d9da-7681-9fb4-337a29b66f3d",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "Reol出演時のサポートバンド。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 福岡終演報告",
+          "url": "https://www.instagram.com/p/C8hZJ09PNEO/"
+        }
+      ],
+      "order": 2185
+    },
+    {
+      "uuid": "01a29f04-7841-7490-81c2-ffee87cd10ba",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d9da-7681-9fb4-337a29b66f3d",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "Reol出演時のサポートバンド。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram 福岡終演報告",
+          "url": "https://www.instagram.com/p/C8hZJ09PNEO/"
+        }
+      ],
+      "order": 2186
+    },
+    {
+      "uuid": "01a29d14-410d-7dcf-9696-3eb1f587fa94",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-89a5-74fb-af3d-eba9f9d552a6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        }
+      ],
+      "order": 2187
+    },
+    {
+      "uuid": "01a29d14-410e-76d9-bc09-1173be73687d",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-89a5-74fb-af3d-eba9f9d552a6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        },
+        {
+          "label": "Spotify Web Player「View credits」生命線",
+          "url": "https://open.spotify.com/track/4YDnmsQW2lnZL4Cju7EPMT"
+        }
+      ],
+      "order": 2188
+    },
+    {
+      "uuid": "01a29d14-410f-7ee7-90e1-e42791e497c2",
+      "personUuid": "01a28f5c-4fb7-7f57-b080-778d9c68e2c8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-89a5-74fb-af3d-eba9f9d552a6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント れをる「極彩色」特設サイト",
+          "url": "https://www.jvcmusic.co.jp/reol/"
+        },
+        {
+          "label": "Spotify Web Player「View credits」生命線",
+          "url": "https://open.spotify.com/track/4YDnmsQW2lnZL4Cju7EPMT"
+        }
+      ],
+      "order": 2189
+    },
+    {
+      "uuid": "01a29f04-7842-79c6-b0f9-fc77f072c419",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": "conoa",
+      "detail": "五人囃子のダンサーとしてミュージックビデオに出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Conoa本人 Instagram「煽げや尊し」MV参加報告",
+          "url": "https://www.instagram.com/p/Cgjv_5NPQhw/"
+        },
+        {
+          "label": "Conoa本人 Instagram「煽げや尊し」MVクレジット",
+          "url": "https://www.instagram.com/p/CgmMcNjPMoZ/"
+        }
+      ],
+      "order": 2190
+    },
+    {
+      "uuid": "01a29fec-1920-79df-bd0b-7f949565d0f1",
+      "personUuid": "01a28f5c-4f84-75ae-9ea8-996bfe5da141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram「綺羅綺羅」クレジット",
+          "url": "https://www.instagram.com/p/Csil0w_JkR_/"
+        }
+      ],
+      "order": 2191
     }
   ]
 }
