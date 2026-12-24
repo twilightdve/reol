@@ -69233,6 +69233,505 @@
         }
       ],
       "order": 2874
+    },
+    {
+      "uuid": "01a2a8e8-488f-757e-b5bd-fd152a672727",
+      "personUuid": "01a2a8e8-488d-760e-8494-110ea73e84b9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 2875
+    },
+    {
+      "uuid": "01a2a8e8-488f-7cef-88a6-ecc2062c0428",
+      "personUuid": "01a2a8e8-488d-760e-8494-110ea73e84b9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "企画・制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 2876
+    },
+    {
+      "uuid": "01a2a8e8-488f-7baa-ba44-05e7cb25eed8",
+      "personUuid": "01a2a8e8-488d-7a3b-b856-71ba680a3b2a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "企画・制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 2877
+    },
+    {
+      "uuid": "01a2a8e8-488f-7de0-a4dd-de84cbb2f448",
+      "personUuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 2878
+    },
+    {
+      "uuid": "01a2a8af-bc30-71ca-adeb-ffb30ed0899f",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 2879
+    },
+    {
+      "uuid": "01a2a8af-bc30-71d0-bce9-77d09f7339a0",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 2880
+    },
+    {
+      "uuid": "01a2a8af-bc30-73f8-bca8-8a69cf70dee8",
+      "personUuid": "01a2a8af-bc2f-7582-bac0-260cf62f71bf",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 2881
+    },
+    {
+      "uuid": "01a2a8af-bc30-7855-84fb-4251762c29ad",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 2882
+    },
+    {
+      "uuid": "01a2a8af-bc30-70da-b59b-560c9439e184",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 2883
+    },
+    {
+      "uuid": "01a2a8af-bc30-7792-96ed-1afd446751c5",
+      "personUuid": "01a2a8af-bc2f-7582-bac0-260cf62f71bf",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "テンカイ ノ コウシキ 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 2884
+    },
+    {
+      "uuid": "01a2a8af-bc31-7289-81ce-5566af9a4a49",
+      "personUuid": "01a2a8af-bc2f-7154-b7ac-076d4422fea4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a138-7d20-914e-b4ddee02d581",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "4/28（金）AIR-G’ 35th Anniversary New Music Lab 2に出演！",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170213/"
+        }
+      ],
+      "order": 2885
+    },
+    {
+      "uuid": "01a2a8af-bc31-775a-b345-89c589348ca8",
+      "personUuid": "01a2a8af-bc2f-7154-b7ac-076d4422fea4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a138-7d20-914e-b4ddee02d581",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "4/28（金）AIR-G’ 35th Anniversary New Music Lab 2に出演！",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170213/"
+        }
+      ],
+      "order": 2886
+    },
+    {
+      "uuid": "01a2a8af-bc31-71ba-aebb-a8a139ce06c6",
+      "personUuid": "01a296a6-0448-7767-bcd7-0d94c3072096",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a138-7d20-914e-b4ddee02d581",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "4/28（金）AIR-G’ 35th Anniversary New Music Lab 2に出演！",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170213/"
+        }
+      ],
+      "order": 2887
+    },
+    {
+      "uuid": "01a2a8af-bc31-7f3a-ae65-6995e0233e48",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a20c-7fa9-8858-b25b14d2993a",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ],
+      "order": 2888
+    },
+    {
+      "uuid": "01a2a8af-bc31-7102-8ba6-8394f7a058dc",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a20c-7fa9-8858-b25b14d2993a",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ],
+      "order": 2889
+    },
+    {
+      "uuid": "01a2a8af-bc31-7bc0-8333-87e05561024a",
+      "personUuid": "01a2a8af-bc2f-7582-bac0-260cf62f71bf",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a20c-7fa9-8858-b25b14d2993a",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ],
+      "order": 2890
+    },
+    {
+      "uuid": "01a2a8af-bc31-7309-ae76-64e73d40d347",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ],
+      "order": 2891
+    },
+    {
+      "uuid": "01a2a8af-bc31-7300-9a0a-7b195fcba5d5",
+      "personUuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ],
+      "order": 2892
+    },
+    {
+      "uuid": "01a2a8af-bc31-7883-8c01-d40afcb4ce8a",
+      "personUuid": "01a2a8af-bc2f-7582-bac0-260cf62f71bf",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ],
+      "order": 2893
+    },
+    {
+      "uuid": "01a2a8e8-4889-789e-bf72-7b56e7d92392",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】鬼KYOKAN」",
+          "url": "https://www.nicovideo.jp/watch/sm25091605"
+        },
+        {
+          "label": "【kradness＆れをる】 鬼KYOKAN 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2894
+    },
+    {
+      "uuid": "01a2a8e8-4889-7448-93d1-64a93a0b2264",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】鬼KYOKAN」",
+          "url": "https://www.nicovideo.jp/watch/sm25091605"
+        },
+        {
+          "label": "【kradness＆れをる】 鬼KYOKAN 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2895
+    },
+    {
+      "uuid": "01a2a8e8-4889-73c2-9b21-9b3197d354f5",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "楽曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原典の表記は「Song」",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】鬼KYOKAN」",
+          "url": "https://www.nicovideo.jp/watch/sm25091605"
+        },
+        {
+          "label": "【kradness＆れをる】 鬼KYOKAN 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2896
+    },
+    {
+      "uuid": "01a2a8e8-4889-77da-8754-a2dacf57d82b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】鬼KYOKAN」",
+          "url": "https://www.nicovideo.jp/watch/sm25091605"
+        },
+        {
+          "label": "【kradness＆れをる】 鬼KYOKAN 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2897
+    },
+    {
+      "uuid": "01a2a8e8-4889-7e99-a8a6-bda3536f0d3e",
+      "personUuid": "01a2a509-6545-7e82-8246-024cfff5c24f",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】鬼KYOKAN」",
+          "url": "https://www.nicovideo.jp/watch/sm25091605"
+        },
+        {
+          "label": "【kradness＆れをる】 鬼KYOKAN 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2898
+    },
+    {
+      "uuid": "01a2a8e8-4889-782c-a666-11e55bce932f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】鬼KYOKAN」",
+          "url": "https://www.nicovideo.jp/watch/sm25091605"
+        },
+        {
+          "label": "【kradness＆れをる】 鬼KYOKAN 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2899
     }
   ]
 }
