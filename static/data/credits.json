@@ -63646,6 +63646,960 @@
         }
       ],
       "order": 2629
+    },
+    {
+      "uuid": "01a2a509-6573-7ad0-b095-e1a16a31a6da",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a81-73f1-8c70-f28d4b4567f3",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作詞。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "リモコン / Reol(れをる)+kradness Cover",
+          "url": "https://www.youtube.com/watch?v=6177L73_DNY"
+        }
+      ],
+      "order": 2630
+    },
+    {
+      "uuid": "01a2a509-6576-7a88-b3c6-b0b2149b85f6",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a81-73f1-8c70-f28d4b4567f3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "リモコン / Reol(れをる)+kradness Cover",
+          "url": "https://www.youtube.com/watch?v=6177L73_DNY"
+        }
+      ],
+      "order": 2631
+    },
+    {
+      "uuid": "01a2a509-658c-7eef-8287-134df4b32aac",
+      "personUuid": "01a2a3f7-66eb-7529-95b8-05c41b79b1a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a83-7122-b552-6f4245f32303",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DECO*27（U/M/A/A公式）｜DECO*27 - 毒占欲 feat.初音ミク",
+          "url": "https://www.youtube.com/watch?v=3bEikMqDd3M"
+        }
+      ],
+      "order": 2632
+    },
+    {
+      "uuid": "01a2a540-cd27-7cb5-8dc2-4ca6b7b1077e",
+      "personUuid": "01a2a540-cd26-7643-9cee-979942f9de33",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a84-740a-9f8e-dad32ad0c322",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DOGS / Reol(れをる)+96猫 Cover",
+          "url": "https://www.youtube.com/watch?v=sg6FzveEYr8"
+        }
+      ],
+      "order": 2633
+    },
+    {
+      "uuid": "01a2a540-cd27-77ae-9071-08b7ee6a2a38",
+      "personUuid": "01a2a540-cd26-7643-9cee-979942f9de33",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a84-740a-9f8e-dad32ad0c322",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DOGS / Reol(れをる)+96猫 Cover",
+          "url": "https://www.youtube.com/watch?v=sg6FzveEYr8"
+        }
+      ],
+      "order": 2634
+    },
+    {
+      "uuid": "01a2a3f7-66fb-7d4a-8221-724aa2f00725",
+      "personUuid": "01a2a3f7-66eb-7529-95b8-05c41b79b1a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「ストリーミングハート」楽曲クレジット",
+          "url": "https://open.spotify.com/track/1k2XihzFQ5D7KXZd3wvdhS"
+        }
+      ],
+      "order": 2635
+    },
+    {
+      "uuid": "01a2a3f7-66fb-778c-9a7c-890594b0959b",
+      "personUuid": "01a2a3f7-66eb-7529-95b8-05c41b79b1a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8e-712f-861d-2de2c54e1fb0",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「ストリーミングハート」楽曲クレジット",
+          "url": "https://open.spotify.com/track/1k2XihzFQ5D7KXZd3wvdhS"
+        }
+      ],
+      "order": 2636
+    },
+    {
+      "uuid": "01a2a509-657c-75bb-9a11-bf5947079b8a",
+      "personUuid": "01a2a509-6579-78f1-8dab-16608e7d05a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a95-78d8-90ff-ffe1a90f86fe",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作詞。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ピノキオピー｜ピノキオピー - 頓珍漢の宴 feat. 初音ミク / Tonchinkan Feast",
+          "url": "https://www.youtube.com/watch?v=D6dwEFGL_KI"
+        }
+      ],
+      "order": 2637
+    },
+    {
+      "uuid": "01a2a509-657f-7d3b-b3ec-4b791d63a038",
+      "personUuid": "01a2a509-6579-78f1-8dab-16608e7d05a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a95-78d8-90ff-ffe1a90f86fe",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ピノキオピー｜ピノキオピー - 頓珍漢の宴 feat. 初音ミク / Tonchinkan Feast",
+          "url": "https://www.youtube.com/watch?v=D6dwEFGL_KI"
+        }
+      ],
+      "order": 2638
+    },
+    {
+      "uuid": "01a2a509-6586-73b7-a15f-8ac10b92cbe5",
+      "personUuid": "01a2a509-6583-7933-a430-683c8872d4de",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a98-7271-be36-0f2ece507c5f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作詞。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "nyanyannya｜クラブ＝マジェスティ／nyanyannya（大天才P） feat.鏡音レン",
+          "url": "https://www.youtube.com/watch?v=jTHP5J61ekY"
+        }
+      ],
+      "order": 2639
+    },
+    {
+      "uuid": "01a2a509-6589-787e-80a5-fbcd71351817",
+      "personUuid": "01a2a509-6583-7933-a430-683c8872d4de",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a98-7271-be36-0f2ece507c5f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "原曲の作曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "nyanyannya｜クラブ＝マジェスティ／nyanyannya（大天才P） feat.鏡音レン",
+          "url": "https://www.youtube.com/watch?v=jTHP5J61ekY"
+        }
+      ],
+      "order": 2640
+    },
+    {
+      "uuid": "01a2a4d2-16c3-7738-9721-8fd9f36ad26b",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Naoki Itai 本人 Instagram｜レディーレ",
+          "url": "https://www.instagram.com/p/DIiytkjpusw/"
+        }
+      ],
+      "order": 2641
+    },
+    {
+      "uuid": "01a2a38c-51fd-7768-8f76-c34d485447db",
+      "personUuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MEG本人 Instagram｜虚像のCarousel 担当",
+          "url": "https://www.instagram.com/p/Cvg5NYFSY8q/"
+        }
+      ],
+      "order": 2642
+    },
+    {
+      "uuid": "01a2a38c-51fe-7601-9c1b-5ad581b9cf57",
+      "personUuid": "01a2a38c-51fe-7b5a-8664-e1f9a1d73e4b",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "MV監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2643
+    },
+    {
+      "uuid": "01a2a38c-51fe-79ef-a48b-ec8694039d38",
+      "personUuid": "01a2a38c-51fe-7b5a-8664-e1f9a1d73e4b",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2644
+    },
+    {
+      "uuid": "01a2a38c-51ff-7dd5-a912-1755d7ea83bc",
+      "personUuid": "01a2a38c-51ff-73cf-bce8-0a23529c6d09",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2645
+    },
+    {
+      "uuid": "01a2a38c-5200-748a-8a94-064c5ea81275",
+      "personUuid": "01a2a38c-5200-74cb-9b1f-7a9e2fa40328",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "撮影アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2646
+    },
+    {
+      "uuid": "01a2a38c-5201-70c0-b8c7-253a9d2f696e",
+      "personUuid": "01a2a38c-5201-7e2f-97df-40fff9e5f018",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "照明",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2647
+    },
+    {
+      "uuid": "01a2a38c-5202-7818-abcf-841561a54993",
+      "personUuid": "01a2a38c-5202-747f-8181-9d854d42091a",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "照明アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2648
+    },
+    {
+      "uuid": "01a2a38c-5203-7ca4-b3c0-f3ba67338893",
+      "personUuid": "01a2a38c-5203-72a1-9e7c-9717229f2d4a",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "照明アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2649
+    },
+    {
+      "uuid": "01a2a38c-5204-7f8f-96e4-e27a38c9558f",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2650
+    },
+    {
+      "uuid": "01a2a38c-5205-7864-82da-ab8b54b47bb7",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "スタイリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2651
+    },
+    {
+      "uuid": "01a2a38c-5206-7c77-8597-86893cea8186",
+      "personUuid": "01a29a4b-209b-77f4-ba88-784e3ca9f34d",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2652
+    },
+    {
+      "uuid": "01a2a38c-5207-72e6-9e57-4f5f59d1807c",
+      "personUuid": "01a2a38c-5207-7433-a27f-0752850cd93b",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2653
+    },
+    {
+      "uuid": "01a2a38c-5208-798e-8bfe-a186ca7eb159",
+      "personUuid": "01a2a38c-5207-7bae-812f-fa3762db7c4f",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "パフォーマンス演出",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2654
+    },
+    {
+      "uuid": "01a2a38c-5209-7686-bd15-b4b72f2e1a7b",
+      "personUuid": "01a2a38c-5208-785d-a1c9-a7572ec9d6df",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "振付アシスタント",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2655
+    },
+    {
+      "uuid": "01a2a38c-520a-7ceb-af1e-4a4e7096c84d",
+      "personUuid": "01a2a38c-5209-7d85-a4bd-e4e9562ec7be",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "CGコーディネーター",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2656
+    },
+    {
+      "uuid": "01a2a38c-520b-728d-b847-ba2879139d24",
+      "personUuid": "01a2a38c-520a-788b-81c7-23a5eaf34170",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "CGスーパーバイザー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2657
+    },
+    {
+      "uuid": "01a2a38c-520b-7549-82ed-24bfc9c3313b",
+      "personUuid": "01a2a38c-520b-77be-b75c-263d7f5e7c08",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "CGデザイナー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2658
+    },
+    {
+      "uuid": "01a2a38c-520c-7d39-9144-7ee7024c960b",
+      "personUuid": "01a2a38c-520c-78cd-ae7f-10f0430c3bac",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "CGプロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2659
+    },
+    {
+      "uuid": "01a2a38c-520d-7401-896b-069c9506d482",
+      "personUuid": "01a2a38c-520d-7f0a-804d-11561f32a6d0",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "モーションキャプチャースタジオ",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2660
+    },
+    {
+      "uuid": "01a2a38c-520e-77d6-855c-48d4d1648a70",
+      "personUuid": "01a2a38c-520e-79e4-8c01-adb90800113c",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "プロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2661
+    },
+    {
+      "uuid": "01a2a38c-520f-7d35-8038-5e3cd3292db6",
+      "personUuid": "01a28f5c-4f8b-70ca-931b-7488b29662f6",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "制作進行",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2662
+    },
+    {
+      "uuid": "01a2a38c-5210-7cd8-8c84-4bd80fe880c5",
+      "personUuid": "01a2a38c-5210-7706-bfe9-06cd87036a67",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "制作アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2663
+    },
+    {
+      "uuid": "01a2a38c-5211-7ed8-a510-db498e1603b8",
+      "personUuid": "01a2a38c-5211-7e37-b6e4-ccdece9e1caf",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "制作アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2664
+    },
+    {
+      "uuid": "01a2a38c-5212-7f4b-aa4c-77be03976b6b",
+      "personUuid": "01a293dd-c592-7a44-bcd1-feb0bc9f7ca5",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 2665
+    },
+    {
+      "uuid": "01a2a49a-0c19-782f-95ec-e082539e8759",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2666
+    },
+    {
+      "uuid": "01a2a49a-0c19-7f6b-9240-12302cb37b28",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2667
+    },
+    {
+      "uuid": "01a2a49a-0c1a-7837-a68b-2d0a04c3b202",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2668
+    },
+    {
+      "uuid": "01a2a49a-0c1a-78b1-971c-1659c8e9aee1",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2669
+    },
+    {
+      "uuid": "01a2a49a-0c1a-72ef-af4b-6d2a3a39bff6",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2670
+    },
+    {
+      "uuid": "01a2a49a-0c1a-713a-a846-f5cb2c8ffcd9",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2671
+    },
+    {
+      "uuid": "01a2a49a-0c1b-7b53-b6bb-9033c13d331d",
+      "personUuid": "01a28f5c-4f78-7d41-9e47-e073c7095049",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2672
+    },
+    {
+      "uuid": "01a2a49a-0c1b-7adf-a745-7fae90bb3e8c",
+      "personUuid": "01a2a49a-0c18-7653-91c9-f36a70a8b44d",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        },
+        {
+          "label": "FZMZ, TORIENA - Danger Danger (Remix) [Official Video]",
+          "url": "https://www.youtube.com/watch?v=EUP5aVNDJxk"
+        }
+      ],
+      "order": 2673
+    },
+    {
+      "uuid": "01a2a49a-0c1b-7961-94ea-72c57534cd00",
+      "personUuid": "01a28f5c-4f77-79b6-9109-a587df0e7536",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2674
+    },
+    {
+      "uuid": "01a2a49a-0c1c-7972-828b-4cbcd9267959",
+      "personUuid": "01a28f5c-4f78-71ed-90a9-b4f7c3129908",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2675
+    },
+    {
+      "uuid": "01a2a49a-0c1c-7409-a569-e261a4176c62",
+      "personUuid": "01a28f5c-4f77-7341-b7f0-bb63afc906e0",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "ラップ",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2676
+    },
+    {
+      "uuid": "01a2a49a-0c1c-7c23-90f2-42aefc5ab953",
+      "personUuid": "01a293dd-c586-7d60-b409-f90c4b37da4d",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "audio",
+      "creditedAs": "GAVI",
+      "detail": "エレキギター",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2677
+    },
+    {
+      "uuid": "01a2a49a-0c1c-7858-a840-37dbd6c0fb40",
+      "personUuid": "01a28f5c-4f78-7d41-9e47-e073c7095049",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2678
+    },
+    {
+      "uuid": "01a2a49a-0c1d-7912-900a-8949b57ceb21",
+      "personUuid": "01a293dd-c586-73b5-bcbb-e2c1c4499af3",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "audio",
+      "creditedAs": "KAMATA",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「楽曲クレジットを表示」 Danger Danger - Remix",
+          "url": "https://open.spotify.com/track/6RXLMIc3lmODzT38tgBvwG"
+        }
+      ],
+      "order": 2679
     }
   ]
 }

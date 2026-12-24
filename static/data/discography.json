@@ -3805,7 +3805,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
   },
   {
     "discographyUuid": "019e8282-7bc5-788e-b1dd-ae8c0d910051",
@@ -5717,7 +5717,14 @@
     "themeColorSecondary": null,
     "spotifyAlbumId": null,
     "reports": [],
-    "posts": [],
+    "posts": [
+      {
+        "discographyPostUuid": "01a2a472-e294-7559-8264-51efd0c0cdbd",
+        "discographyUuid": "01a2a406-cbee-7673-b2e2-645cde95a883",
+        "discographyPostId": "1871571535804387425",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">／<br>　⚠️ 緊急告知 ⚠️<br>＼<br><br>Danger Danger (Remix)<br>サプライズ配信リリース！🎄<br><br>ハードコアテクノ・チップチューンアレンジを<br>大胆に散りばめた攻撃的な楽曲 🔥<br><br>▶ <a href=\"https://t.co/FhEroaIlUd\">https://t.co/FhEroaIlUd</a><br><br>Remixed by TORIENA <a href=\"https://x.com/toriena?ref_src=twsrc%5Etfw\">@toriena</a> <br>Illustration by BAN8KU <a href=\"https://x.com/ban8ku?ref_src=twsrc%5Etfw\">@ban8ku</a> <br><br>是非お聴きください 🎧<a href=\"https://x.com/hashtag/FZMZ?src=hash&amp;ref_src=twsrc%5Etfw\">#FZMZ</a> <a href=\"https://x.com/hashtag/TORIENA?src=hash&amp;ref_src=twsrc%5Etfw\">#TORIENA</a>… <a href=\"https://t.co/BoTHsSf8yr\">pic.twitter.com/BoTHsSf8yr</a></p>&mdash; FZMZ - ファゾムズ (@FZMZ_Official) <a href=\"https://x.com/FZMZ_Official/status/1871571535804387425?ref_src=twsrc%5Etfw\">December 24, 2024</a></blockquote>\n\n"
+      }
+    ],
     "songs": [
       {
         "songUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
@@ -6344,7 +6351,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
   },
   {
     "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
@@ -10342,6 +10349,60 @@
         "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
         "discographyPostId": "ig:Cw7jvyzJPiB",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2023-09-08\",\"url\":\"https://www.instagram.com/p/Cw7jvyzJPiB/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-712d-8f03-000001e10265",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704314437103153495",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、今年開催ツアー「新式浪漫」より「煽げや尊し」ライヴ映像公開！新作「BLACK BOX」先行試聴会も開催決定！<a href=\"https://t.co/895czkKTRS\">https://t.co/895czkKTRS</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E6%96%B0%E5%BC%8F%E6%B5%AA%E6%BC%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#新式浪漫</a> <a href=\"https://x.com/hashtag/%E7%85%BD%E3%81%92%E3%82%84%E5%B0%8A%E3%81%97?src=hash&amp;ref_src=twsrc%5Etfw\">#煽げや尊し</a></p>&mdash; ガルポ！（アイドル・ガールズロック&amp;ポップ情報専門サイト） (@galpo_info) <a href=\"https://x.com/galpo_info/status/1704314437103153495?ref_src=twsrc%5Etfw\">September 20, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-712e-8df2-000001e29b7e",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704827823674798480",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバム『BLACK BOX』収録曲公開<a href=\"https://t.co/bL6Rd2GM8j\">https://t.co/bL6Rd2GM8j</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1704827823674798480?ref_src=twsrc%5Etfw\">September 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-712f-8ce1-000001e43497",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704827824434196898",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>  10.18 Release New Album「BLACK BOX」<br>収録曲解禁！<br><br>最高のクリエイターの皆様を迎えて創り上げた最新型のReol、<br>是非お楽しみに！！<br><br>▼詳細<a href=\"https://t.co/gSBhlAUkdD\">https://t.co/gSBhlAUkdD</a><br>▼CDご予約<a href=\"https://t.co/OiLxYURg9L\">https://t.co/OiLxYURg9L</a><a href=\"https://x.com/hashtag/ReolBB?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolBB</a> <a href=\"https://t.co/eXcJHluwUE\">pic.twitter.com/eXcJHluwUE</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1704827824434196898?ref_src=twsrc%5Etfw\">September 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7130-8bd0-000001e5cdb0",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704827879799087265",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolニューアルバム「BLACK BOX」の収録曲公開、強力クリエイター陣が手がけた新曲も<a href=\"https://t.co/JHVNN9BrXy\">https://t.co/JHVNN9BrXy</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1704827879799087265?ref_src=twsrc%5Etfw\">September 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7131-8abf-000001e766c9",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704829154750042515",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🗃商品画像公開🗃<br><br>「BLACK BOX」Legit盤と初回限定盤A/Bの商品画像が到着！<br>Legit盤は”Legit Special Box”仕様、初回限定盤は素材にこだわり抜いた特殊スリーブ仕様です✨<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/ReolBB?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolBB</a> <a href=\"https://t.co/jOWbM2KVps\">pic.twitter.com/jOWbM2KVps</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1704829154750042515?ref_src=twsrc%5Etfw\">September 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7132-89ae-000001e8ffe2",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704843301575381087",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【お知らせ】<br>Reolさんのニューアルバム<br><br>「BLACK BOX」<br><br>にてインタールードを制作させて頂きました！<br><br>全曲の流れの中で楽しんで頂けたら嬉しいです😎 <a href=\"https://t.co/d3GIn9jrFg\">https://t.co/d3GIn9jrFg</a></p>&mdash; Masayoshi Iimori (@masayoshiiimori) <a href=\"https://x.com/masayoshiiimori/status/1704843301575381087?ref_src=twsrc%5Etfw\">September 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7133-889d-000001ea98fb",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1704994162519556114",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバム『BLACK BOX』強力クリエイター陣が手掛けた収録曲公開！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/ReolBB?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolBB</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <br><br>▼記事はこちら<a href=\"https://t.co/TL8cuZ6PlI\">https://t.co/TL8cuZ6PlI</a> <a href=\"https://t.co/Findqm61Tg\">pic.twitter.com/Findqm61Tg</a></p>&mdash; リスアニ！NEWS (@LisAni_NEWS) <a href=\"https://x.com/LisAni_NEWS/status/1704994162519556114?ref_src=twsrc%5Etfw\">September 21, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7134-878c-000001ec3214",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1705045874697715919",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバム「BLACK BOX」強力クリエイター陣が手掛けた収録曲公開！<a href=\"https://t.co/5YaNoAdLxd\">https://t.co/5YaNoAdLxd</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/7z1bEVYMcd\">pic.twitter.com/7z1bEVYMcd</a></p>&mdash; USENの音楽情報サイト「encore（アンコール）」 (@encore_inf) <a href=\"https://x.com/encore_inf/status/1705045874697715919?ref_src=twsrc%5Etfw\">September 22, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7135-867b-000001edcb2d",
+        "discographyUuid": "019e8282-771e-709a-99ca-947827139b18",
+        "discographyPostId": "1705854833679315017",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolが「マイペースに行こうよ」とメッセージ届ける、最新アルバム収録曲「DDD」を深掘り<br><br>注目アーティストによる、自身の楽曲のセルフ・ライナーノーツ『 <a href=\"https://x.com/hashtag/%E8%AA%B0%E3%81%A0%E3%81%A3%E3%81%A6Need?src=hash&amp;ref_src=twsrc%5Etfw\">#誰だってNeed</a> music 』。9月度は <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が担当。<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><a href=\"https://x.com/hashtag/THEFIRSTTIMES?src=hash&amp;ref_src=twsrc%5Etfw\">#THEFIRSTTIMES</a> <br><br>▼写真・記事の詳細はこちら</p>&mdash; THE FIRST TIMES_NEWS (@The_FirstTimesN) <a href=\"https://x.com/The_FirstTimesN/status/1705854833679315017?ref_src=twsrc%5Etfw\">September 24, 2023</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -11101,7 +11162,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
   },
   {
     "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
@@ -13405,7 +13466,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
   },
   {
     "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
@@ -13774,7 +13835,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
   },
   {
     "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
@@ -13800,6 +13861,12 @@
         "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
         "discographyReportName": "No title - Seaside Remix｜新たなフェーズと原点の再解釈",
         "discographyReportUrl": "https://www.thefirsttimes.jp/interview/0000171728/"
+      },
+      {
+        "discographyRepoUuid": "01a2a550-c82e-735e-a86e-fb3c602dbd95",
+        "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
+        "discographyReportName": "No title - Seaside Remix｜Reolとぬゆりが語る原曲とリミックス",
+        "discographyReportUrl": "https://www.thefirsttimes.jp/news/0000166853/"
       }
     ],
     "posts": [
@@ -14638,7 +14705,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -16603,7 +16670,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
   },
   {
     "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
@@ -17082,7 +17149,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031"
   },
   {
     "discographyUuid": "019e8282-6ed0-727e-b63a-55eb8d543635",
@@ -17869,7 +17936,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
   },
   {
     "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
@@ -18443,6 +18510,72 @@
         "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
         "discographyPostId": "1205080080923234305",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が1/22リリースのアルバム『金字塔』の収録内容を発表🎉<br>今作には、配信中の「ゆーれいずみー」「HYPE MODE」に加え、Giga、ケンモチヒデフミ（水曜日のカンパネラ）、Masayoshi Iimoriなど豪華な面々を迎えて制作された11曲が収録されます👏👏👏<br>詳細はこちら💁‍♀️<a href=\"https://t.co/pyzYtgSSq3\">https://t.co/pyzYtgSSq3</a> <a href=\"https://t.co/8yaJ0tZf0B\">pic.twitter.com/8yaJ0tZf0B</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1205080080923234305?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-7434-74e0-9216-549dd2111f9e",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205081154698633216",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">金字塔、建っちゃったか〜 <a href=\"https://t.co/k9n3hSAx9X\">https://t.co/k9n3hSAx9X</a></p>&mdash; Masayoshi Iimori (@masayoshiiimori) <a href=\"https://x.com/masayoshiiimori/status/1205081154698633216?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-7437-7581-857e-65965fcfc51d",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205081365487554561",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【お知らせ:金字塔建ちました】<br>Reolさんのニューアルバム「金字塔」にて、「Insider」という曲を一緒に作りました！いつもの僕らしいサウンド全開なのでこの最強コラボ是非聴いてもらえたら嬉しいです。<a href=\"https://t.co/Cbq7OQWzAU\">https://t.co/Cbq7OQWzAU</a> <a href=\"https://t.co/8Ii86FqLfN\">pic.twitter.com/8Ii86FqLfN</a></p>&mdash; Masayoshi Iimori (@masayoshiiimori) <a href=\"https://x.com/masayoshiiimori/status/1205081365487554561?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-743a-7080-9c0d-65d2641fcf0a",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205083291486806023",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">2020年1月22日リリース『Reol』NewAlbum「金字塔」の「ハーメルン」を共作しました。ずっとやりたかったコラボ！面白い曲になったので是非聴いてみて下さい！アルバム全曲やばいで～す。<a href=\"https://t.co/gIkmC6Wg2u\">https://t.co/gIkmC6Wg2u</a> <a href=\"https://t.co/MQ3xC3wFfL\">pic.twitter.com/MQ3xC3wFfL</a></p>&mdash; ケンモチヒデフミ@水曜日 (@h_kenmochi) <a href=\"https://x.com/h_kenmochi/status/1205083291486806023?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-743d-7a28-a876-963b76f74931",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205088234625069061",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">金字塔！！！！出ま！！！！！<br><br>2020年1月22日 Release<br>Reol 2nd album「金字塔」<br><br>ご予約はこちら　Buy Now!!<a href=\"https://t.co/1mMRj60NSt\">https://t.co/1mMRj60NSt</a><a href=\"https://t.co/iPEhkRmBUc\">pic.twitter.com/iPEhkRmBUc</a> <a href=\"https://t.co/f8G8GZ6esc\">pic.twitter.com/f8G8GZ6esc</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1205088234625069061?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-7440-7489-b087-3400cfdf08ad",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205093383770783746",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">金字塔ビンビンに立ってる <a href=\"https://t.co/fgNW5jbjD5\">pic.twitter.com/fgNW5jbjD5</a></p>&mdash; Masayoshi Iimori (@masayoshiiimori) <a href=\"https://x.com/masayoshiiimori/status/1205093383770783746?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-744e-7b4f-87a7-b3cd0fc915dc",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205095647331794944",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバム「金字塔」に盟友Giga、水カン・ケンモチヒデフミ、Masayoshi Iimoriが参加<a href=\"https://t.co/3562gr9jPo\">https://t.co/3562gr9jPo</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Giga?src=hash&amp;ref_src=twsrc%5Etfw\">#Giga</a> <a href=\"https://x.com/hashtag/%E6%B0%B4%E6%9B%9C%E6%97%A5%E3%81%AE%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8D%E3%83%A9?src=hash&amp;ref_src=twsrc%5Etfw\">#水曜日のカンパネラ</a> <a href=\"https://x.com/hashtag/%E3%82%B1%E3%83%B3%E3%83%A2%E3%83%81%E3%83%92%E3%83%87%E3%83%95%E3%83%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#ケンモチヒデフミ</a> <a href=\"https://x.com/hashtag/MasayoshiIimori?src=hash&amp;ref_src=twsrc%5Etfw\">#MasayoshiIimori</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1205095647331794944?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-7451-71b0-b2b2-bb46f3fe19f2",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205104176037941248",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、新アルバムにGiga/水カン・ケンモチヒデフミ/Masayoshi Iimoriが参加 <a href=\"https://t.co/Q4bMVbcNVG\">https://t.co/Q4bMVbcNVG</a> <a href=\"https://t.co/erQc8ZyAvx\">pic.twitter.com/erQc8ZyAvx</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1205104176037941248?ref_src=twsrc%5Etfw\">December 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-7455-7abf-a59b-cdfeee49e671",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1205304196318167040",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、新アルバム『金字塔』にGiga、水曜日のカンパネラ ケンモチヒデフミ、Masayoshi Iimoriが参加 <a href=\"https://t.co/F102nGQHVV\">https://t.co/F102nGQHVV</a> <a href=\"https://t.co/J68koZO6NT\">pic.twitter.com/J68koZO6NT</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1205304196318167040?ref_src=twsrc%5Etfw\">December 13, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-7458-7cf5-936a-8e1c0902cab2",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1209428505718448129",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が来年1/29(水)にタワーレコード新宿店でインストアイベントを開催🎉<br>イベントの観覧は無料ですが、アルバム『金字塔』をタワレコ新宿店、渋谷店で購入すると先着でイベント参加券をプレゼント👊<br>詳細はこちら💁‍♂️<a href=\"https://t.co/pyzYtgSSq3\">https://t.co/pyzYtgSSq3</a><br>さらに各店舗の特典も公開👍 <a href=\"https://t.co/6tqwNetw98\">pic.twitter.com/6tqwNetw98</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1209428505718448129?ref_src=twsrc%5Etfw\">December 24, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-745b-7193-98cc-6839e35b5969",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1209428556926767104",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️金字塔新着情報◽️<br><br>1/29(wed)にタワーレコード新宿店でインストアイベントの開催が決定！<br><br>「金字塔」各チェーンオリジナル特典のデザインも解禁されました。先着順となりますので、ご予約はお早めに！<br><br>▼詳細はこちら<a href=\"https://t.co/5DfphTdlUf\">https://t.co/5DfphTdlUf</a> <a href=\"https://t.co/OfwcoLa5ep\">pic.twitter.com/OfwcoLa5ep</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1209428556926767104?ref_src=twsrc%5Etfw\">December 24, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a457-745e-7d88-a36e-4a01d3d0a008",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1209468770080571394",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">限定特典付き <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 2nd ALBUM『<a href=\"https://x.com/hashtag/%E9%87%91%E5%AD%97%E5%A1%94?src=hash&amp;ref_src=twsrc%5Etfw\">#金字塔</a>』ご予約受付中！<a href=\"https://x.com/hashtag/%E3%82%BB%E3%83%96%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88%E9%99%90%E5%AE%9A?src=hash&amp;ref_src=twsrc%5Etfw\">#セブンネット限定</a> 特典：「金字塔」オリジナル アクリルキーホルダーのデザインが決定しました!!<br>特典付き商品は先着順となりますので、ご予約はお早めに！<br><br>⇒ <a href=\"https://t.co/WRQeROiKlQ\">https://t.co/WRQeROiKlQ</a> <a href=\"https://t.co/j9Tt49GeIf\">pic.twitter.com/j9Tt49GeIf</a></p>&mdash; セブンネットショッピング (@7_netshopping) <a href=\"https://x.com/7_netshopping/status/1209468770080571394?ref_src=twsrc%5Etfw\">December 24, 2019</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -18972,6 +19105,24 @@
         "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
         "discographyPostId": "1186959471160909826",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、2ndアルバム『金字塔』リリース　収録曲「HYPE MODE」配信スタート <a href=\"https://t.co/Sw80Auyhuv\">https://t.co/Sw80Auyhuv</a> <a href=\"https://t.co/EKZcgKsVgJ\">pic.twitter.com/EKZcgKsVgJ</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1186959471160909826?ref_src=twsrc%5Etfw\">October 23, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-707c-b25a-a7290799fa4f",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211572632996454401",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が「HYPE MODE」MVのティザームービーを公開🎉<br>オンエア中の「App Store」CMにも起用されているこの楽曲👀ぜひチェックしてください👊</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1211572632996454401?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7664-8ed5-2f22170b1b70",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211572669709082624",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️「金字塔」新着情報◽️<br><br>「HYPE MODE」のTeaser Movieを公開！なんと本日よりオンエア中の&quot;App Store&quot;のCMに起用されております🔫<br><br>磯部昭子さん(<a href=\"https://x.com/isobeakiko88?ref_src=twsrc%5Etfw\">@isobeakiko88</a>)、お菊さん(<a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a>)、そしてReolがタッグを組み監督を立てずに自由に制作した作品。MVの公開もお楽しみに！<a href=\"https://t.co/yNTaPY5Y1U\">https://t.co/yNTaPY5Y1U</a> <a href=\"https://t.co/FPby3e9H3u\">pic.twitter.com/FPby3e9H3u</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1211572669709082624?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7c00-8948-0ede548ee899",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211580882923835392",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">&quot;HYPE MODE&quot;が、本日よりオンエアのApp Store CMで流れます！！！やばたに！！！<a href=\"https://t.co/AanpRv8ptr\">https://t.co/AanpRv8ptr</a> <a href=\"https://t.co/TGK2UrTfNQ\">https://t.co/TGK2UrTfNQ</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1211580882923835392?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -20658,6 +20809,30 @@
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "discographyPostId": "1714200654573629597",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">収録曲MV/LIVE映像💿<br><br>M2.サイサキ <a href=\"https://t.co/OEmhBJk6TB\">https://t.co/OEmhBJk6TB</a><a href=\"https://t.co/T7PX63xn1p\">https://t.co/T7PX63xn1p</a><br><br>M3.激白<a href=\"https://t.co/zHKOmnmaCm\">https://t.co/zHKOmnmaCm</a><a href=\"https://t.co/DGpeZXq1BZ\">https://t.co/DGpeZXq1BZ</a><br><br>M9.SAIREN <a href=\"https://t.co/WrPJbwz7Ii\">https://t.co/WrPJbwz7Ii</a><br><br>M4.十中八九<a href=\"https://t.co/WrPJbwz7Ii\">https://t.co/WrPJbwz7Ii</a><br><br>M5.煩悩遊戯<a href=\"https://t.co/swai7aMwyD\">https://t.co/swai7aMwyD</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1714200654573629597?ref_src=twsrc%5Etfw\">October 17, 2023</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a42d-2e9c-7631-8ba0-f04adb2f8543",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "ig:Bna2e22B5Rg",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-09-07\",\"url\":\"https://www.instagram.com/p/Bna2e22B5Rg/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2a42d-2e9c-7914-b2d3-300877cb16e8",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "ig:Bna2h26hZfC",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-09-07\",\"url\":\"https://www.instagram.com/p/Bna2h26hZfC/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2a42d-2e9c-7a5a-91bf-8d16356bf48e",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "ig:Bna2aO6hR_h",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-09-07\",\"url\":\"https://www.instagram.com/p/Bna2aO6hR_h/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2a42d-2e9c-7e9a-bd18-23cbbccd060a",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "ig:BrkFltcA1el",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-12-19\",\"url\":\"https://www.instagram.com/p/BrkFltcA1el/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -21449,7 +21624,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
   },
   {
     "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
@@ -22341,7 +22516,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
   },
   {
     "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
