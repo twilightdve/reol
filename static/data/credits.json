@@ -10752,6 +10752,246 @@
           "url": "https://x.com/RRReol_official/status/1157696743074488320"
         }
       ]
+    },
+    {
+      "uuid": "01a2a62c-c787-78ad-b667-bf2dc949eef7",
+      "slug": "q-left",
+      "name": "q*Left",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "れをる投稿「Sweet Devil feat.kradness」",
+          "url": "https://www.nicovideo.jp/watch/sm20423774"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a62c-c787-7a66-877f-256b59c52cac",
+      "slug": "hachioji-p",
+      "name": "八王子P",
+      "type": "person",
+      "aliases": [],
+      "headline": "作曲",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "れをる投稿「Sweet Devil feat.kradness」",
+          "url": "https://www.nicovideo.jp/watch/sm20423774"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a62c-c787-7b8d-953e-1e00e7cb5cce",
+      "slug": "moja",
+      "name": "もじゃ",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞・作曲",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "れをる投稿「聖槍爆裂ボーイ 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21738947"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a5b-78b0-aa34-e0b885d57fd4",
+      "slug": "hekicha",
+      "name": "碧茶",
+      "type": "person",
+      "aliases": [],
+      "headline": "イラスト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ぴんこすてぃっくLuv ver れをる",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a60-7c1f-b5f7-60efb8c5cccc",
+      "slug": "miki",
+      "name": "miki",
+      "type": "person",
+      "aliases": [],
+      "headline": "ミックス",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a61-7cc0-99ad-e55ddba6c507",
+      "slug": "person-e55ddba6c507",
+      "name": "梅太郎",
+      "type": "person",
+      "aliases": [],
+      "headline": "イラスト",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a61-7fc9-94d8-70e80e83830f",
+      "slug": "kanseru",
+      "name": "かんせる",
+      "type": "person",
+      "aliases": [],
+      "headline": "コーラス",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a62-72dc-8f25-e751f9a69a6e",
+      "slug": "hanichamu",
+      "name": "はにちゃむ★",
+      "type": "person",
+      "aliases": [],
+      "headline": "コーラス",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a63-7231-bd39-284615671da2",
+      "slug": "shuzu",
+      "name": "しゅーず",
+      "type": "person",
+      "aliases": [],
+      "headline": "コーラス",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a63-7f30-abb3-3bdc35246d88",
+      "slug": "evo-plus",
+      "name": "EVO+",
+      "type": "person",
+      "aliases": [],
+      "headline": "コーラス",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a64-7454-9be7-b4ba80e15342",
+      "slug": "ore-banana",
+      "name": "おればなな",
+      "type": "person",
+      "aliases": [],
+      "headline": "コーラス",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a65-7e5f-a168-0892f366013e",
+      "slug": "stangun",
+      "name": "スタンガン",
+      "type": "person",
+      "aliases": [],
+      "headline": "エンコード",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "〔れをる〕 ゆるふわ樹海ガール 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm18143407"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a65b-2a67-7849-b889-cd7ee39530ac",
+      "slug": "person-cd7ee39530ac",
+      "name": "友達募集P",
+      "type": "person",
+      "aliases": [],
+      "headline": "エンジニア",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "〔PSYCHO-PASS〕 abnormalize -Band Cover- 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm23986776"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a689-900c-7751-abca-34d8c4fd49e0",
+      "slug": "person-34d8c4fd49e0",
+      "name": "六波羅龍",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol「刮目相待」公演レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/285143"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a689-9013-78ea-b5ad-883ae2f3bddd",
+      "slug": "shusei",
+      "name": "Shusei.",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "音楽ナタリー Reol Japan Tour 2018 MADE IN FACTION 最終公演レポート",
+          "url": "https://natalie.mu/music/news/310398"
+        }
+      ]
     }
   ],
   "credits": [
@@ -65171,6 +65411,1359 @@
         }
       ],
       "order": 2698
+    },
+    {
+      "uuid": "01a2a689-9019-7d60-bac9-3356108c3510",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「テンカイ ノ コウシキ」公演レポート（fanplus music）",
+          "url": "https://music.fanplus.co.jp/liveReport/20170309491003dd6"
+        }
+      ],
+      "order": 2699
+    },
+    {
+      "uuid": "01a2a689-901b-7e7f-86f4-e318daa27585",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「テンカイ ノ コウシキ」公演レポート（fanplus music）",
+          "url": "https://music.fanplus.co.jp/liveReport/20170309491003dd6"
+        }
+      ],
+      "order": 2700
+    },
+    {
+      "uuid": "01a2a689-901f-7de2-ab2a-3606a84a92e5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a9ab-73bb-a2f5-5dcab3612283",
+      "itemSongUuid": null,
+      "role": "開演前アナウンス",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ「Reol、秘密のライブ『文明ココロミー』で見せたもの」",
+          "url": "https://lp.p.pia.jp/article/news/64945/index.html"
+        }
+      ],
+      "order": 2701
+    },
+    {
+      "uuid": "01a2a62c-c78c-7cfd-811f-079cf5cc7dfe",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c98c-76af-8d99-c0380da22a1d",
+      "itemSongUuid": null,
+      "role": "公演プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X｜UNBOX black 大阪公演の参加者",
+          "url": "https://x.com/RRReol/status/1725841980092297635"
+        }
+      ],
+      "order": 2702
+    },
+    {
+      "uuid": "01a2a62c-c78b-75c5-a5ea-112e603d8001",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d84b-78d4-a049-b704738b3b83",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X｜ASIA TOUR UNBOX ソウル公演の出演者",
+          "url": "https://x.com/RRReol/status/1771493427076637100"
+        }
+      ],
+      "order": 2703
+    },
+    {
+      "uuid": "01a2a5e6-338d-759b-8f42-71f243848814",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d8b1-724c-b430-ca48389886e9",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞X｜極秘LEGIT vol.1",
+          "url": "https://x.com/suimega8/status/1776627377008947641"
+        }
+      ],
+      "order": 2704
+    },
+    {
+      "uuid": "01a2a5e6-338d-7b69-86b9-af24e407f28b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d8b1-724c-b430-ca48389886e9",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞X｜極秘LEGIT vol.1",
+          "url": "https://x.com/suimega8/status/1776627377008947641"
+        }
+      ],
+      "order": 2705
+    },
+    {
+      "uuid": "01a2a6d4-6dba-7bf8-b83e-bcf0377ad309",
+      "personUuid": "01a2999d-749a-738c-8ec8-996bb308a0b7",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Rena Kobayashi本人 Instagram（台湾公演1日目のヘア）",
+          "url": "https://www.instagram.com/p/DSDAfBekl1G/"
+        }
+      ],
+      "order": 2706
+    },
+    {
+      "uuid": "01a2a6c0-3c0e-7f1a-a8d6-ce732241f71b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram「ウテナ」MV公開の投稿",
+          "url": "https://www.instagram.com/p/BuTSDiUgOv0/"
+        },
+        {
+          "label": "Spotify「ウテナ」楽曲クレジット",
+          "url": "https://open.spotify.com/track/4j8iEmJZidEu5hwM7lBtVM"
+        }
+      ],
+      "order": 2707
+    },
+    {
+      "uuid": "01a2a65b-2a65-7593-8af3-9c17a5ca215d",
+      "personUuid": "01a2a65b-2a65-7e5f-a168-0892f366013e",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6b-7088-b3d2-7509dc91dee7",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ゆるふわ樹海ガール 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm18143407"
+        }
+      ],
+      "order": 2708
+    },
+    {
+      "uuid": "01a2a62c-c789-7086-9219-bbd1b18ed994",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6c-78a5-8d0f-5a815d229800",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「magician's operation 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm18447786"
+        }
+      ],
+      "order": 2709
+    },
+    {
+      "uuid": "01a2a62c-c789-7960-ba0f-b8e414aaa356",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6c-78a5-8d0f-5a815d229800",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「magician's operation 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm18447786"
+        }
+      ],
+      "order": 2710
+    },
+    {
+      "uuid": "01a2a65b-2a5c-703b-9925-e9bf858f76da",
+      "personUuid": "01a28f5c-4fc0-7a1c-84a4-3ddb52b0a68c",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6c-78a5-8d0f-5a815d229800",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「magician's operation 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm18447786"
+        }
+      ],
+      "order": 2711
+    },
+    {
+      "uuid": "01a2a62c-c78b-7192-8eb5-7807ea5bce8c",
+      "personUuid": "01a2a5e6-3381-7f32-a623-d847c5608e29",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6e-7449-8b18-4f85ecb7fb32",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "原曲「ネトゲ廃人シュプレヒコール」",
+          "url": "https://www.nicovideo.jp/watch/sm12441199"
+        }
+      ],
+      "order": 2712
+    },
+    {
+      "uuid": "01a2a62c-c78b-7685-bb2a-925e3519d305",
+      "personUuid": "01a2a5e6-3381-7f32-a623-d847c5608e29",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6e-7449-8b18-4f85ecb7fb32",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "原曲「ネトゲ廃人シュプレヒコール」",
+          "url": "https://www.nicovideo.jp/watch/sm12441199"
+        }
+      ],
+      "order": 2713
+    },
+    {
+      "uuid": "01a2a65b-2a5d-7a66-a46a-83b68bb26ce0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6f-716b-ac34-5ed3d5d91036",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 いーあるふぁんくらぶ 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm18950559"
+        }
+      ],
+      "order": 2714
+    },
+    {
+      "uuid": "01a2a62c-c789-7f43-bb0c-567a4af7a274",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a70-712c-a9d2-dc976f05fa45",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「WAVE 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm18998440"
+        }
+      ],
+      "order": 2715
+    },
+    {
+      "uuid": "01a2a62c-c789-768e-875c-160d1ace0a48",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a70-712c-a9d2-dc976f05fa45",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「WAVE 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm18998440"
+        }
+      ],
+      "order": 2716
+    },
+    {
+      "uuid": "01a2a65b-2a5d-723e-bc65-3f3efc1b7d64",
+      "personUuid": "01a28f5c-4fc0-7a1c-84a4-3ddb52b0a68c",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a70-712c-a9d2-dc976f05fa45",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「WAVE 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm18998440"
+        }
+      ],
+      "order": 2717
+    },
+    {
+      "uuid": "01a2a65b-2a5e-7522-83cc-cb6b15582178",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a71-7bab-9972-28f2b10476da",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 lllトゥルティンアンテナlll 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm19102855"
+        }
+      ],
+      "order": 2718
+    },
+    {
+      "uuid": "01a2a689-8ff4-7832-8e82-6fa031ead0c6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a74-7ce9-aea7-c8436f056dbb",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 深海シティアンダーグラウンド 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm19902915"
+        }
+      ],
+      "order": 2719
+    },
+    {
+      "uuid": "01a2a65b-2a5e-7ad0-9811-4c1cb42db6f8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a75-72e8-a48f-45f53ceaa67c",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 エンヴィキャットウォーク 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm20154443"
+        }
+      ],
+      "order": 2720
+    },
+    {
+      "uuid": "01a2a62c-c78b-71a8-af8b-f066841ec510",
+      "personUuid": "01a2a62c-c787-78ad-b667-bf2dc949eef7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「Sweet Devil feat.kradness」",
+          "url": "https://www.nicovideo.jp/watch/sm20423774"
+        }
+      ],
+      "order": 2721
+    },
+    {
+      "uuid": "01a2a62c-c78b-78b8-a8bd-bb3db020e0be",
+      "personUuid": "01a2a62c-c787-7a66-877f-256b59c52cac",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「Sweet Devil feat.kradness」",
+          "url": "https://www.nicovideo.jp/watch/sm20423774"
+        }
+      ],
+      "order": 2722
+    },
+    {
+      "uuid": "01a2a689-8ff8-7834-a7a0-beec6e60335f",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「Sweet Devil feat.kradness」",
+          "url": "https://www.nicovideo.jp/watch/sm20423774"
+        }
+      ],
+      "order": 2723
+    },
+    {
+      "uuid": "01a2a689-8ffb-7cd0-8ad7-33c1f38b009a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a76-762e-9e23-ebf1a897f73c",
+      "itemSongUuid": null,
+      "role": "ラップ",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「Sweet Devil feat.kradness」",
+          "url": "https://www.nicovideo.jp/watch/sm20423774"
+        }
+      ],
+      "order": 2724
+    },
+    {
+      "uuid": "01a2a65b-2a5b-7d9d-b2d4-d2640bda8215",
+      "personUuid": "01a2a65b-2a5b-78b0-aa34-e0b885d57fd4",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a77-7ec9-8f47-cdd426da625a",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴんこすてぃっくLuv ver れをる",
+          "url": "https://www.nicovideo.jp/watch/sm20644295"
+        }
+      ],
+      "order": 2725
+    },
+    {
+      "uuid": "01a2a65b-2a68-7cf2-b105-43cd7434720c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ラズベリー＊モンスター 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21170340"
+        }
+      ],
+      "order": 2726
+    },
+    {
+      "uuid": "01a2a65b-2a57-75fa-b0ed-d958ee17cfea",
+      "personUuid": "01a2a509-656a-7dd1-9b38-8b3269a16cd2",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7b-76be-9a30-3f861ef8f3fa",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 パレットには君がいっぱい 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21655956"
+        }
+      ],
+      "order": 2727
+    },
+    {
+      "uuid": "01a2a65b-2a57-7f42-89fa-16d3ff88f25e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7b-76be-9a30-3f861ef8f3fa",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 パレットには君がいっぱい 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21655956"
+        }
+      ],
+      "order": 2728
+    },
+    {
+      "uuid": "01a2a62c-c78a-7ec4-97e7-bebba060cff1",
+      "personUuid": "01a29bc8-b602-7002-87a2-3dcc68ba4896",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「聖槍爆裂ボーイ 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21738947"
+        }
+      ],
+      "order": 2729
+    },
+    {
+      "uuid": "01a2a62c-c78a-7a4f-9aa2-8e755caa53ad",
+      "personUuid": "01a29bc8-b602-7002-87a2-3dcc68ba4896",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「聖槍爆裂ボーイ 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21738947"
+        }
+      ],
+      "order": 2730
+    },
+    {
+      "uuid": "01a2a62c-c78a-74c0-a322-b7aaf8e01660",
+      "personUuid": "01a2a62c-c787-7b8d-953e-1e00e7cb5cce",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「聖槍爆裂ボーイ 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21738947"
+        }
+      ],
+      "order": 2731
+    },
+    {
+      "uuid": "01a2a62c-c78a-784d-87e3-c1f3ad6bc72e",
+      "personUuid": "01a2a62c-c787-7b8d-953e-1e00e7cb5cce",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「聖槍爆裂ボーイ 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21738947"
+        }
+      ],
+      "order": 2732
+    },
+    {
+      "uuid": "01a2a65b-2a67-70a8-977e-474b896973c8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7c-76af-ade3-a3fa453bbeb7",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「聖槍爆裂ボーイ 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21738947"
+        }
+      ],
+      "order": 2733
+    },
+    {
+      "uuid": "01a2a65b-2a68-7882-a43c-04801428dd52",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7d-7c08-add3-a38b56d63222",
+      "itemSongUuid": null,
+      "role": "エンコード",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「8HIT 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21908763"
+        }
+      ],
+      "order": 2734
+    },
+    {
+      "uuid": "01a2a62c-c789-784e-be37-691e2cedba8b",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7d-7c08-add3-a38b56d63222",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「8HIT 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21908763"
+        }
+      ],
+      "order": 2735
+    },
+    {
+      "uuid": "01a2a62c-c789-7611-8f06-f4889e43ba4d",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7d-7c08-add3-a38b56d63222",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「8HIT 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm21908763"
+        }
+      ],
+      "order": 2736
+    },
+    {
+      "uuid": "01a2a65b-2a59-76ee-90c3-f23b13f4af7c",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ジッタードール 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm22084318"
+        }
+      ],
+      "order": 2737
+    },
+    {
+      "uuid": "01a2a5e6-338a-772e-bb99-405d205eb2f4",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジッタードール / niki feat.Lily（niki公式）",
+          "url": "https://www.youtube.com/watch?v=tHYDGMt15dE"
+        }
+      ],
+      "order": 2738
+    },
+    {
+      "uuid": "01a2a5e6-338a-774f-910e-6c831080df40",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7e-78c8-b703-d3bacc43aa06",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジッタードール / niki feat.Lily（niki公式）",
+          "url": "https://www.youtube.com/watch?v=tHYDGMt15dE"
+        }
+      ],
+      "order": 2739
+    },
+    {
+      "uuid": "01a2a65b-2a60-782b-b7b8-ca644d3e0139",
+      "personUuid": "01a2a62c-c787-78ad-b667-bf2dc949eef7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2740
+    },
+    {
+      "uuid": "01a2a65b-2a60-78a2-973b-a91b08da3fa2",
+      "personUuid": "01a2a65b-2a60-7c1f-b5f7-60efb8c5cccc",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2741
+    },
+    {
+      "uuid": "01a2a65b-2a61-73dd-83fd-5487fdd02170",
+      "personUuid": "01a2a65b-2a61-7cc0-99ad-e55ddba6c507",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2742
+    },
+    {
+      "uuid": "01a2a65b-2a61-7d94-9c6d-dd73718e9d28",
+      "personUuid": "01a2a65b-2a61-7fc9-94d8-70e80e83830f",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2743
+    },
+    {
+      "uuid": "01a2a65b-2a62-708d-b679-4b19e5f29d8d",
+      "personUuid": "01a2a65b-2a62-72dc-8f25-e751f9a69a6e",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2744
+    },
+    {
+      "uuid": "01a2a65b-2a63-7b12-81e4-88dee23259fa",
+      "personUuid": "01a2a65b-2a63-7f30-abb3-3bdc35246d88",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2745
+    },
+    {
+      "uuid": "01a2a65b-2a63-7407-b68b-b1a594063e7f",
+      "personUuid": "01a2a65b-2a63-7231-bd39-284615671da2",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2746
+    },
+    {
+      "uuid": "01a2a65b-2a64-7440-8071-e624271471cc",
+      "personUuid": "01a2a65b-2a64-7454-9be7-b4ba80e15342",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7f-7452-9b9f-e6edcbc7b96a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masked bitcH -GIGA Birthday Arrange-",
+          "url": "https://www.nicovideo.jp/watch/sm22455242"
+        }
+      ],
+      "order": 2747
+    },
+    {
+      "uuid": "01a2a689-8fff-7d84-ab9d-6ee27fafeae4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": "追加詞",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕",
+          "url": "https://www.nicovideo.jp/watch/sm22501222"
+        }
+      ],
+      "order": 2748
+    },
+    {
+      "uuid": "01a2a689-9002-7062-bb6e-d4c91db0369c",
+      "personUuid": "01a28f5c-4fac-76c8-88c9-43b3638a1be1",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "追加詞",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕",
+          "url": "https://www.nicovideo.jp/watch/sm22501222"
+        }
+      ],
+      "order": 2749
+    },
+    {
+      "uuid": "01a2a689-9005-7935-be87-c1b00e3f4286",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "追加詞",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕",
+          "url": "https://www.nicovideo.jp/watch/sm22501222"
+        }
+      ],
+      "order": 2750
+    },
+    {
+      "uuid": "01a2a65b-2a58-73dc-9fc3-91bbabb9b340",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a80-7bad-bc7b-7a6708b707f8",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕",
+          "url": "https://www.nicovideo.jp/watch/sm22501222"
+        }
+      ],
+      "order": 2751
+    },
+    {
+      "uuid": "01a2a62c-c78a-7a4c-beea-b6b385a5c5e9",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a82-7d5b-910f-ceb88d9f2f36",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「サイバーサンダーサイダー 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm22853068"
+        }
+      ],
+      "order": 2752
+    },
+    {
+      "uuid": "01a2a62c-c78a-761b-8178-d728a3d52690",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a82-7d5b-910f-ceb88d9f2f36",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿「サイバーサンダーサイダー 歌ってみた」",
+          "url": "https://www.nicovideo.jp/watch/sm22853068"
+        }
+      ],
+      "order": 2753
+    },
+    {
+      "uuid": "01a2a689-9008-78aa-8d58-04e3fba1b07c",
+      "personUuid": "01a2a3f7-66eb-7529-95b8-05c41b79b1a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a83-7122-b552-6f4245f32303",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 毒占欲 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm22937266"
+        }
+      ],
+      "order": 2754
+    },
+    {
+      "uuid": "01a2a65b-2a67-7753-91ae-c3d65b784168",
+      "personUuid": "01a2a65b-2a67-7849-b889-cd7ee39530ac",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a88-752f-a6bf-941d094a8153",
+      "itemSongUuid": null,
+      "role": "エンジニア",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔PSYCHO-PASS〕 abnormalize -Band Cover- 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm23986776"
+        }
+      ],
+      "order": 2755
+    },
+    {
+      "uuid": "01a2a5e6-3389-7174-9a12-f78eb81a3c8b",
+      "personUuid": "01a2a509-656a-7dd1-9b38-8b3269a16cd2",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8f-7bda-8da0-64d7b7e75545",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕アストロノーツ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm25640893"
+        }
+      ],
+      "order": 2756
+    },
+    {
+      "uuid": "01a2a5e6-3389-7631-81d6-a87bf2178b69",
+      "personUuid": "01a2a509-656a-7dd1-9b38-8b3269a16cd2",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8f-7bda-8da0-64d7b7e75545",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕アストロノーツ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm25640893"
+        }
+      ],
+      "order": 2757
+    },
+    {
+      "uuid": "01a2a5e6-3388-759f-a7dd-bb5fcf7caed5",
+      "personUuid": "01a2a3f7-66eb-7529-95b8-05c41b79b1a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a90-7970-95dc-21d1042f25c3",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕妄想税〔nqrse〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm25833043"
+        }
+      ],
+      "order": 2758
+    },
+    {
+      "uuid": "01a2a5e6-3388-714f-92fb-a3d50b90b37e",
+      "personUuid": "01a2a3f7-66eb-7529-95b8-05c41b79b1a7",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a90-7970-95dc-21d1042f25c3",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕妄想税〔nqrse〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm25833043"
+        }
+      ],
+      "order": 2759
+    },
+    {
+      "uuid": "01a2a5e6-3384-7aa5-9b24-d3ba757c135e",
+      "personUuid": "01a2a5e6-3381-7f32-a623-d847c5608e29",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a92-73c5-8395-89c4cae50814",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕システマティック・ラヴ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm26180345"
+        }
+      ],
+      "order": 2760
+    },
+    {
+      "uuid": "01a2a5e6-3384-79ea-9152-ce665964351a",
+      "personUuid": "01a29d14-4100-7f7c-8250-d899d601f695",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a92-73c5-8395-89c4cae50814",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕システマティック・ラヴ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm26180345"
+        }
+      ],
+      "order": 2761
+    },
+    {
+      "uuid": "01a2a5e6-3386-7def-acd3-709de67d3a26",
+      "personUuid": "01a2a5e6-3381-7ff7-9013-5827c33014cb",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a94-7996-b5f0-f5467bf00c6d",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕メリュー〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm26464664"
+        }
+      ],
+      "order": 2762
+    },
+    {
+      "uuid": "01a2a5e6-3386-7cb2-a361-79291960ca57",
+      "personUuid": "01a2a5e6-3381-7ff7-9013-5827c33014cb",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a94-7996-b5f0-f5467bf00c6d",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕メリュー〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm26464664"
+        }
+      ],
+      "order": 2763
+    },
+    {
+      "uuid": "01a2a5e6-3389-7f95-b15b-bfbea1d3193e",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a96-7481-a1c0-265ed1830936",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕WAVE〔niki × EZFG〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm27408763"
+        }
+      ],
+      "order": 2764
+    },
+    {
+      "uuid": "01a2a5e6-3389-74a6-9ecd-85eeb6767673",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a96-7481-a1c0-265ed1830936",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕WAVE〔niki × EZFG〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm27408763"
+        }
+      ],
+      "order": 2765
+    },
+    {
+      "uuid": "01a2a5e6-3387-782e-874d-27daa90ef058",
+      "personUuid": "01a2a5e6-3381-72dc-a2d5-d99ff6b19bb9",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a97-7343-b743-8d97637fa068",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕脳内革命ガール〔ill.bell〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm27643036"
+        }
+      ],
+      "order": 2766
+    },
+    {
+      "uuid": "01a2a5e6-3387-785c-a497-ff75a3655ee4",
+      "personUuid": "01a2a5e6-3381-72dc-a2d5-d99ff6b19bb9",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a97-7343-b743-8d97637fa068",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕脳内革命ガール〔ill.bell〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm27643036"
+        }
+      ],
+      "order": 2767
+    },
+    {
+      "uuid": "01a2a5e6-3387-7a7a-9346-23ed3d38c834",
+      "personUuid": "01a2a5e6-3381-78f2-9a8f-c4c4a864f97a",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a99-76a0-a33c-09aadb0d79ec",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕ECHO〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm28836144"
+        }
+      ],
+      "order": 2768
+    },
+    {
+      "uuid": "01a2a5e6-3387-7d3e-ba5b-b70ebb021287",
+      "personUuid": "01a2a5e6-3381-78f2-9a8f-c4c4a864f97a",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a99-76a0-a33c-09aadb0d79ec",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕ECHO〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm28836144"
+        }
+      ],
+      "order": 2769
     }
   ]
 }
