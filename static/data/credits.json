@@ -65110,6 +65110,67 @@
         }
       ],
       "order": 2695
+    },
+    {
+      "uuid": "01a2a5e6-338c-7ef9-a695-97f939ef6e26",
+      "personUuid": "01a2a5e6-338a-7cc1-b91e-930d69efb721",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X｜ROCK IN JAPAN FESTIVAL 2019",
+          "url": "https://x.com/RRReol_official/status/1157696743074488320"
+        },
+        {
+          "label": "二村学X｜ROCK IN JAPAN FESTIVAL 2019",
+          "url": "https://x.com/MullahNin/status/1157816638936244225"
+        }
+      ],
+      "order": 2696
+    },
+    {
+      "uuid": "01a2a5e6-338c-72fb-a9b6-d0c7da2cb342",
+      "personUuid": "01a2a5e6-338a-7cc1-b91e-930d69efb721",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "二村学X｜ROCK IN JAPAN FESTIVAL 2019",
+          "url": "https://x.com/MullahNin/status/1157816638936244225"
+        }
+      ],
+      "order": 2697
+    },
+    {
+      "uuid": "01a2a5e6-338c-7d66-92b9-b686d1297658",
+      "personUuid": "01a2a5e6-338a-7326-8872-9ad4efd7b3f3",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X｜ROCK IN JAPAN FESTIVAL 2019",
+          "url": "https://x.com/RRReol_official/status/1157696743074488320"
+        }
+      ],
+      "order": 2698
     }
   ]
 }
