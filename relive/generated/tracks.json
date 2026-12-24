@@ -10117,6 +10117,86 @@
         "songUuid": "01a2a406-cbf7-79b0-b00c-f8cb9d343776",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "canonicalTitle": "おこちゃま戦争",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "おこちゃま戦争"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a889-4f83-72b7-977d-99d54d533068",
+        "songUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a889-4f8e-7328-aa8f-55647cf5320e",
+      "canonicalTitle": "しんでしまうとはなさけない！",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "しんでしまうとはなさけない"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a889-4f8d-76d0-a3de-fffa0a8aa545",
+        "songUuid": "01a2a889-4f8e-7328-aa8f-55647cf5320e",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "canonicalTitle": "再教育",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "再教育"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a889-4f97-7dcc-a683-3750ef741344",
+        "songUuid": "01a2a889-4f98-7001-9cee-163885e8a9fe",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2a889-4fa2-7c49-815b-a142c622af66",
+      "canonicalTitle": "鬼KYOKAN",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "鬼kyokan"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "songUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

@@ -6,9 +6,9 @@
       "liveItemCount": 1,
       "performanceCount": 10,
       "latestRelease": {
-        "title": "WAVE",
-        "slug": "wave",
-        "releaseDate": "2012-9-29"
+        "title": "【kradness＆れをる】 再教育",
+        "slug": "kradness-saikyouiku",
+        "releaseDate": "2013-08-03"
       },
       "nextLive": {
         "title": "amphead nico nico singer music live vol.03",
@@ -57,6 +57,33 @@
           "title": "ジッタードール",
           "slug": "jittadoru",
           "releaseDate": "2013-10-20"
+        }
+      ],
+      "lives": [],
+      "newSongs": []
+    },
+    {
+      "month": "2013-11",
+      "songCount": 1,
+      "liveItemCount": 1,
+      "performanceCount": 10,
+      "latestRelease": {
+        "title": "【kradness＆れをる】 おこちゃま戦争",
+        "slug": "kradness-okochama-sensou",
+        "releaseDate": "2013-11-29"
+      },
+      "nextLive": {
+        "title": "amphead nico nico singer music live vol.03",
+        "itemName": null,
+        "date": "2014-02-01",
+        "place": "原宿 ASTRO HALL",
+        "liveSlug": "amphead-nico-nico-singer-music-live-vol03"
+      },
+      "releases": [
+        {
+          "title": "【kradness＆れをる】 おこちゃま戦争",
+          "slug": "kradness-okochama-sensou",
+          "releaseDate": "2013-11-29"
         }
       ],
       "lives": [],
@@ -220,6 +247,33 @@
           "title": "ストリーミングハート",
           "slug": "sutoriminguhato",
           "releaseDate": "2014-11-24"
+        }
+      ],
+      "lives": [],
+      "newSongs": []
+    },
+    {
+      "month": "2014-12",
+      "songCount": 2,
+      "liveItemCount": 2,
+      "performanceCount": 16,
+      "latestRelease": {
+        "title": "【kradness＆れをる】 鬼KYOKAN",
+        "slug": "kradness-oni-kyokan",
+        "releaseDate": "2014-12-10"
+      },
+      "nextLive": {
+        "title": "nico nico Spirit.",
+        "itemName": null,
+        "date": "2015-02-01",
+        "place": "新宿ReNY",
+        "liveSlug": "nico-nico-spirit"
+      },
+      "releases": [
+        {
+          "title": "【kradness＆れをる】 鬼KYOKAN",
+          "slug": "kradness-oni-kyokan",
+          "releaseDate": "2014-12-10"
         }
       ],
       "lives": [],
