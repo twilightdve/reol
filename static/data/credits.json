@@ -66764,6 +66764,63 @@
         }
       ],
       "order": 2769
+    },
+    {
+      "uuid": "01a2a689-900f-7e05-8c85-190577dee7ac",
+      "personUuid": "01a2a689-900c-7751-abca-34d8c4fd49e0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a3e5-708f-a9b3-30be6dc3e62f",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「刮目相待」公演レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/285143"
+        }
+      ],
+      "order": 2770
+    },
+    {
+      "uuid": "01a2a689-9016-7bb7-8c6e-917a86c02531",
+      "personUuid": "01a2a689-9013-78ea-b5ad-883ae2f3bddd",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー Reol Japan Tour 2018 MADE IN FACTION 最終公演レポート",
+          "url": "https://natalie.mu/music/news/310398"
+        }
+      ],
+      "order": 2771
+    },
+    {
+      "uuid": "01a2a69d-9431-7dc6-a39c-449428b90a55",
+      "personUuid": "01a2a689-900c-7751-abca-34d8c4fd49e0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー Reol Japan Tour 2018 MADE IN FACTION 最終公演レポート",
+          "url": "https://natalie.mu/music/news/310398"
+        }
+      ],
+      "order": 2772
     }
   ]
 }
