@@ -69996,6 +69996,537 @@
         }
       ],
       "order": 2903
+    },
+    {
+      "uuid": "01a2a921-35d3-7406-a600-3468ddf1fe6e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": "昼の部に歌い手として出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2904
+    },
+    {
+      "uuid": "01a2a921-35d3-737e-a425-bf7a2816c811",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": "019e82a6-2c7c-7f82-b468-cb439c46f307",
+      "role": "デュエット",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "れをると「ジェミニ」を2人で歌唱。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2905
+    },
+    {
+      "uuid": "01a2a921-35d3-7e4a-8a9b-a303f0877f66",
+      "personUuid": "01a2a921-35b6-7f05-a3b3-952b058a9271",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        }
+      ],
+      "order": 2906
+    },
+    {
+      "uuid": "01a2a921-35d3-7d72-8bfc-c8b2fb36d3b2",
+      "personUuid": "01a2a921-35b6-7f05-a3b3-952b058a9271",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "ピアノ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2907
+    },
+    {
+      "uuid": "01a2a921-35d3-71b4-a7c7-986df2690cfc",
+      "personUuid": "01a2a921-35b6-7770-9555-f545fb785bd8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2908
+    },
+    {
+      "uuid": "01a2a921-35d3-7a8a-bca3-d5c8d809f3ec",
+      "personUuid": "01a2a5e6-338a-7cc1-b91e-930d69efb721",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2909
+    },
+    {
+      "uuid": "01a2a921-35d3-76c9-a6c1-eca6680f9afa",
+      "personUuid": "01a2a921-35b6-76f7-a7de-989286c3c28d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2910
+    },
+    {
+      "uuid": "01a2a921-35d3-7d40-88d0-0a12828f180d",
+      "personUuid": "01a2a921-35b6-7463-99db-b7f1be60966f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2911
+    },
+    {
+      "uuid": "01a2a921-35d3-7477-a941-eeb7160e224b",
+      "personUuid": "01a2a921-35b6-7e78-b448-02cfe09c5dd6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "パーカッション",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2912
+    },
+    {
+      "uuid": "01a2a921-35d3-7c99-886a-fb8756b0bbc0",
+      "personUuid": "01a2a509-6535-78a5-b7cd-f4b4d890a664",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9819-73ae-8333-0afd8dcf0783",
+      "itemSongUuid": null,
+      "role": "コンセプトソング制作",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "昼の部のコンセプトソング。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        },
+        {
+          "label": "X @mikito_p_ の表示名",
+          "url": "https://x.com/mikito_p_"
+        }
+      ],
+      "order": 2913
+    },
+    {
+      "uuid": "01a2a921-35d3-739b-831b-7975a1978c19",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": "れをる",
+      "detail": "夜の部に歌い手として出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2914
+    },
+    {
+      "uuid": "01a2a921-35d3-715f-bbdf-392753a23ef3",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": "019e82a6-34f0-7d47-9d80-5568708ea24c",
+      "role": "デュエット",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "れをると「ジェミニ」を2人で歌唱。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2915
+    },
+    {
+      "uuid": "01a2a921-35d3-7e09-9224-02b7026c5255",
+      "personUuid": "01a2a921-35b6-7f05-a3b3-952b058a9271",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        }
+      ],
+      "order": 2916
+    },
+    {
+      "uuid": "01a2a921-35d3-7eeb-97ed-0e06b6075cb5",
+      "personUuid": "01a2a921-35b6-7f05-a3b3-952b058a9271",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "ピアノ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2917
+    },
+    {
+      "uuid": "01a2a921-35d3-7de4-869d-9b5f8205a121",
+      "personUuid": "01a2a921-35b6-7770-9555-f545fb785bd8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2918
+    },
+    {
+      "uuid": "01a2a921-35d3-730b-8c23-e1432ed036f4",
+      "personUuid": "01a2a5e6-338a-7cc1-b91e-930d69efb721",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2919
+    },
+    {
+      "uuid": "01a2a921-35d3-7b87-868f-0f1b7d276558",
+      "personUuid": "01a2a921-35b6-76f7-a7de-989286c3c28d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2920
+    },
+    {
+      "uuid": "01a2a921-35d3-7b9b-9db5-e65a20c33452",
+      "personUuid": "01a2a921-35b6-7463-99db-b7f1be60966f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2921
+    },
+    {
+      "uuid": "01a2a921-35d3-7458-bfeb-a70109d9f579",
+      "personUuid": "01a2a921-35b6-7e78-b448-02cfe09c5dd6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "パーカッション",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "3都市公演の奏者として告知され、終演後の主催者まとめにも掲載。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        }
+      ],
+      "order": 2922
+    },
+    {
+      "uuid": "01a2a923-40fe-7184-a570-a52d0c0c4b55",
+      "personUuid": "01a2a923-40fa-73b5-8df6-f36d62618c0c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9896-7155-836a-98d540826296",
+      "itemSongUuid": null,
+      "role": "コンセプトソング制作",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "夜の部のコンセプトソング。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "事務員G「Stars on Planet 2015を終えて ～あとがき～」",
+          "url": "https://ch.nicovideo.jp/zimuing/blomaga/ar843719"
+        },
+        {
+          "label": "X @buzz_g の表示名",
+          "url": "https://x.com/buzz_g"
+        }
+      ],
+      "order": 2923
+    },
+    {
+      "uuid": "01a2a956-431f-7f26-8f7e-d3232211f94c",
+      "personUuid": "01a2a956-430c-787b-915f-6e15bd3c36d5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a19f-7cae-95a8-9799ae0e0c6e",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "DNP to Exhibit at HYPER JAPAN Festival 2017",
+          "url": "https://www.global.dnp/news/detail/20167085_4126.html"
+        }
+      ],
+      "order": 2924
+    },
+    {
+      "uuid": "01a2a956-431a-70d6-b28a-4db631af72f3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ad1d-7ff6-b55c-0ece6825592d",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "第16回TIMM ショーケースライブ出演アーティスト発表（JMCE）",
+          "url": "https://www.jmce.or.jp/news/1914"
+        }
+      ],
+      "order": 2925
+    },
+    {
+      "uuid": "01a2a956-431c-7426-b0b7-9ecfe4be81e7",
+      "personUuid": "01a2a956-4309-77f2-a51b-e9a517b0845e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ad1d-7ff6-b55c-0ece6825592d",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "第16回TIMM ショーケースライブ出演アーティスト発表（JMCE）",
+          "url": "https://www.jmce.or.jp/news/1914"
+        }
+      ],
+      "order": 2926
+    },
+    {
+      "uuid": "01a2a956-4323-769b-9627-6d6b983569a7",
+      "personUuid": "01a2a956-430f-763d-896c-8bf64ed5ce7b",
+      "targetKind": "live_item",
+      "targetUuid": "019f1dd4-df1f-7d01-af69-2ddd697f8f57",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Manga Barcelona 32 公式サイト（General information）",
+          "url": "https://www.manga-barcelona.com/en/info.cfm"
+        }
+      ],
+      "order": 2927
+    },
+    {
+      "uuid": "01a2a956-4326-757e-a930-5887606b9c1b",
+      "personUuid": "01a2a956-430f-763d-896c-8bf64ed5ce7b",
+      "targetKind": "live_item",
+      "targetUuid": "019f1dd4-df98-7bfe-9de5-73e2a258e670",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Manga Barcelona 32 公式サイト（General information）",
+          "url": "https://www.manga-barcelona.com/en/info.cfm"
+        }
+      ],
+      "order": 2928
     }
   ]
 }
