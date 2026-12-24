@@ -5702,7 +5702,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021aab2b7af03b2f6942e85a08"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021aab2b7af03b2f6942e85a08"
   },
   {
     "discographyUuid": "01a2a406-cbee-7673-b2e2-645cde95a883",
@@ -9274,7 +9274,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -13835,7 +13835,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
   },
   {
     "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
@@ -14705,7 +14705,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -17441,7 +17441,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
   },
   {
     "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
@@ -17485,6 +17485,12 @@
         "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
         "discographyReportName": "第六感｜歌唱とトラックの躍動を論じるレビュー",
         "discographyReportUrl": "https://rockinon.com/disc/detail/200973"
+      },
+      {
+        "discographyRepoUuid": "01a2a586-d5ba-7061-b94b-4c955469658e",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyReportName": "第六感｜海外批評サイトの合評レビュー（曲展開とサビを論じる）",
+        "discographyReportUrl": "https://thesinglesjukebox.com/reol-the-sixth-sense/"
       }
     ],
     "posts": [
@@ -18576,6 +18582,36 @@
         "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
         "discographyPostId": "1209468770080571394",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">限定特典付き <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 2nd ALBUM『<a href=\"https://x.com/hashtag/%E9%87%91%E5%AD%97%E5%A1%94?src=hash&amp;ref_src=twsrc%5Etfw\">#金字塔</a>』ご予約受付中！<a href=\"https://x.com/hashtag/%E3%82%BB%E3%83%96%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88%E9%99%90%E5%AE%9A?src=hash&amp;ref_src=twsrc%5Etfw\">#セブンネット限定</a> 特典：「金字塔」オリジナル アクリルキーホルダーのデザインが決定しました!!<br>特典付き商品は先着順となりますので、ご予約はお早めに！<br><br>⇒ <a href=\"https://t.co/WRQeROiKlQ\">https://t.co/WRQeROiKlQ</a> <a href=\"https://t.co/j9Tt49GeIf\">pic.twitter.com/j9Tt49GeIf</a></p>&mdash; セブンネットショッピング (@7_netshopping) <a href=\"https://x.com/7_netshopping/status/1209468770080571394?ref_src=twsrc%5Etfw\">December 24, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7121-aeef-d8701c31a0de",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1213840048744853504",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolさんのアルバムにコメントを寄せさせて頂きました！特設サイトみんな見てみてね、あとInsider聴いてね<a href=\"https://t.co/5vx7J9Kne1\">https://t.co/5vx7J9Kne1</a></p>&mdash; Masayoshi Iimori (@masayoshiiimori) <a href=\"https://x.com/masayoshiiimori/status/1213840048744853504?ref_src=twsrc%5Etfw\">January 5, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-71e6-b995-6c61f29f965e",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1210885634371420160",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️金字塔新着情報◽️<br><br>2020/1/22 Releaseのニューアルバム「金字塔」の特設サイトが完成しました！<br><br>随時更新していきますので、是非ブックマークしてくださいね🔖<br><br>「金字塔」特設サイト<a href=\"https://t.co/9rIyBcLqjM\">https://t.co/9rIyBcLqjM</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1210885634371420160?ref_src=twsrc%5Etfw\">December 28, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-754d-ac02-d51ed8b9e82d",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1213833571523166209",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">愛すべきトーキョーただいま  帰るべき場所があることにも感謝  明日から二〇二〇のれをる屋、始業する！<br><br>そんで０１２２&quot;金字塔&quot;、特設ページ建てたからみて🎗<a href=\"https://t.co/0AmbEW5rhF\">https://t.co/0AmbEW5rhF</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1213833571523166209?ref_src=twsrc%5Etfw\">January 5, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7db5-9446-2dc0b61d655e",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1210488489021562880",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【B-PASS 2月号／本日発売！】Reol（<a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a>）。マルチクリエイター・Reolが、2ndフルアルバム『金字塔』を1月22日にリリース。彼女は何を想い、この塔に辿り着いたのか。撮り下ろフォト＋インタビューで今作に深く迫ります。<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/BPASS?src=hash&amp;ref_src=twsrc%5Etfw\">#BPASS</a> <a href=\"https://t.co/yxw1IR24UA\">https://t.co/yxw1IR24UA</a> <a href=\"https://t.co/8lH4DLHFqe\">pic.twitter.com/8lH4DLHFqe</a></p>&mdash; B-PASS（ビーパス）編集部 (@BP_40th) <a href=\"https://x.com/BP_40th/status/1210488489021562880?ref_src=twsrc%5Etfw\">December 27, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7e06-9336-b691795813cd",
+        "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
+        "discographyPostId": "1210158746178949120",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日発売の BACKSTAGE PASS 2020年二月号 掲載されております<br><br>撮り下ろしていただいた写真めっちゃお気に入りなのでぜひ紙面で見てほしい、金字塔についてもたくさん話している💭<a href=\"https://t.co/FicDsS5W8w\">https://t.co/FicDsS5W8w</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1210158746178949120?ref_src=twsrc%5Etfw\">December 26, 2019</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -19113,16 +19149,58 @@
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が「HYPE MODE」MVのティザームービーを公開🎉<br>オンエア中の「App Store」CMにも起用されているこの楽曲👀ぜひチェックしてください👊</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1211572632996454401?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
       },
       {
+        "discographyPostUuid": "01a2a48e-4a32-7643-a793-107ecfa2ded8",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211572687471988736",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバムより「HYPE MODE」のティザームービーを公開　<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ｜ <a href=\"https://t.co/JMmfdYOx2Y\">https://t.co/JMmfdYOx2Y</a> <a href=\"https://t.co/E0hGX8VFGq\">pic.twitter.com/E0hGX8VFGq</a></p>&mdash; SPICE[音楽情報メディア]／e＋ (@spice_mu) <a href=\"https://x.com/spice_mu/status/1211572687471988736?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
         "discographyPostUuid": "01a2a48e-4a32-7664-8ed5-2f22170b1b70",
         "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
         "discographyPostId": "1211572669709082624",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️「金字塔」新着情報◽️<br><br>「HYPE MODE」のTeaser Movieを公開！なんと本日よりオンエア中の&quot;App Store&quot;のCMに起用されております🔫<br><br>磯部昭子さん(<a href=\"https://x.com/isobeakiko88?ref_src=twsrc%5Etfw\">@isobeakiko88</a>)、お菊さん(<a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a>)、そしてReolがタッグを組み監督を立てずに自由に制作した作品。MVの公開もお楽しみに！<a href=\"https://t.co/yNTaPY5Y1U\">https://t.co/yNTaPY5Y1U</a> <a href=\"https://t.co/FPby3e9H3u\">pic.twitter.com/FPby3e9H3u</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1211572669709082624?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
       },
       {
+        "discographyPostUuid": "01a2a48e-4a32-7682-8661-85a146926969",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211586279663517696",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ニューアルバムより「HYPE MODE」のティザームービーを公開 <a href=\"https://t.co/zuiIP3CaLF\">https://t.co/zuiIP3CaLF</a></p>&mdash; Musicman（ミュージックマン） (@musicman_net) <a href=\"https://x.com/musicman_net/status/1211586279663517696?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7998-a4c4-a9028e915e73",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211581516939059200",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、新AL『金字塔』から「HYPE MODE」ティザームービーを公開<a href=\"https://t.co/varD8FVlPx\">https://t.co/varD8FVlPx</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1211581516939059200?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7bb1-b54d-1a95084c4f8f",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211572774868643840",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、磯部昭子＆お菊とコラボした新曲「HYPE MODE」ティザー公開（動画あり）<a href=\"https://t.co/e5U3a2lY6g\">https://t.co/e5U3a2lY6g</a><br><br> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/xKAIWGrzGU\">pic.twitter.com/xKAIWGrzGU</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1211572774868643840?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
         "discographyPostUuid": "01a2a48e-4a32-7c00-8948-0ede548ee899",
         "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
         "discographyPostId": "1211580882923835392",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">&quot;HYPE MODE&quot;が、本日よりオンエアのApp Store CMで流れます！！！やばたに！！！<a href=\"https://t.co/AanpRv8ptr\">https://t.co/AanpRv8ptr</a> <a href=\"https://t.co/TGK2UrTfNQ\">https://t.co/TGK2UrTfNQ</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1211580882923835392?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a48e-4a32-7c5c-8ef2-1cf6846209b8",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1211671575511986176",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、アルバム『金字塔』よりApp Store CM曲「HYPE MODE」ティザームービー公開 <a href=\"https://t.co/JhQMppVoS1\">https://t.co/JhQMppVoS1</a> <a href=\"https://t.co/KhBgKaSz8M\">pic.twitter.com/KhBgKaSz8M</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1211671575511986176?ref_src=twsrc%5Etfw\">December 30, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7065-844b-000000a166dd",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1219634522322620416",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「HYPE MODE」MVプレミア公開まであと5分！Reolもチャットに参加中です、是非一緒に試聴しましょう🔫<a href=\"https://t.co/9lKNjv9LrG\">https://t.co/9lKNjv9LrG</a> <a href=\"https://t.co/zrSwAqasOJ\">https://t.co/zrSwAqasOJ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1219634522322620416?ref_src=twsrc%5Etfw\">January 21, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a534-cf0f-7066-833a-000000a2fff6",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "1219885283862179840",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">動画編集しました*<br>初めて実写MV作ったかもしれない　ｷｬｰ！<br><br>[MV] Reol - HYPE MODE Music Video <a href=\"https://t.co/U8XnIDP5gY\">https://t.co/U8XnIDP5gY</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/1219885283862179840?ref_src=twsrc%5Etfw\">January 22, 2020</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -19910,7 +19988,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -21264,7 +21342,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -21624,7 +21702,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
   },
   {
     "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",

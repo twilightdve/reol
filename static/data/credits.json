@@ -10562,6 +10562,196 @@
           "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
         }
       ]
+    },
+    {
+      "uuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "slug": "luschka",
+      "name": "ルシュカ",
+      "type": "person",
+      "aliases": [
+        "Luschka"
+      ],
+      "headline": "キーボード・コーラス",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/luschka_nico"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 X｜刮目相待メンバー",
+          "url": "https://x.com/RRReol/status/989804284895088642"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5af-60d6-7525-8728-1fffdb5d08f3",
+      "slug": "masko",
+      "name": "masko",
+      "type": "person",
+      "aliases": [],
+      "headline": "ベース",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/gasmasko"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 X｜刮目相待メンバー",
+          "url": "https://x.com/RRReol/status/989804284895088642"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "slug": "shin",
+      "name": "SHiN",
+      "type": "person",
+      "aliases": [],
+      "headline": "ドラム",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/SHiN_Dr_KUMA"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 X｜刮目相待メンバー",
+          "url": "https://x.com/RRReol/status/989804284895088642"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5e6-3381-72dc-a2d5-d99ff6b19bb9",
+      "slug": "maretu",
+      "name": "MARETU",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞・作曲",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/maretu01"
+        }
+      ],
+      "sources": [
+        {
+          "label": "〔れをる〕脳内革命ガール〔ill.bell〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm27643036"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5e6-3381-78f2-9a8f-c4c4a864f97a",
+      "slug": "crusher-p",
+      "name": "Crusher-P",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞・作曲",
+      "summary": null,
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://ccrusherr.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "〔れをる〕ECHO〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm28836144"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5e6-3381-7f32-a623-d847c5608e29",
+      "slug": "tenkomori",
+      "name": "さつき が てんこもり",
+      "type": "person",
+      "aliases": [
+        "TENKOMORI"
+      ],
+      "headline": "作詞家",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/TENKOMORI"
+        }
+      ],
+      "sources": [
+        {
+          "label": "〔れをる〕システマティック・ラヴ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm26180345"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5e6-3381-7ff7-9013-5827c33014cb",
+      "slug": "n-buna",
+      "name": "n-buna",
+      "type": "person",
+      "aliases": [
+        "ナブナ"
+      ],
+      "headline": "作詞・作曲",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/nabuna2"
+        }
+      ],
+      "sources": [
+        {
+          "label": "〔れをる〕メリュー〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm26464664"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5e6-338a-7326-8872-9ad4efd7b3f3",
+      "slug": "person-9ad4efd7b3f3",
+      "name": "金川卓矢",
+      "type": "person",
+      "aliases": [],
+      "headline": "ドラム",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol公式X｜ROCK IN JAPAN FESTIVAL 2019",
+          "url": "https://x.com/RRReol_official/status/1157696743074488320"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a5e6-338a-7cc1-b91e-930d69efb721",
+      "slug": "person-930d69efb721",
+      "name": "二村学",
+      "type": "person",
+      "aliases": [],
+      "headline": "ベース",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/MullahNin"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol公式X｜ROCK IN JAPAN FESTIVAL 2019",
+          "url": "https://x.com/RRReol_official/status/1157696743074488320"
+        }
+      ]
     }
   ],
   "credits": [
@@ -64600,6 +64790,326 @@
         }
       ],
       "order": 2679
+    },
+    {
+      "uuid": "01a2a42c-f544-7200-93c4-c488cf5b88f5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜侵攻アップグレード 公式グッズ",
+          "url": "https://www.instagram.com/p/B3MihTTpKyn/"
+        }
+      ],
+      "order": 2680
+    },
+    {
+      "uuid": "01a2a42c-f544-7200-93c4-c489325f7963",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜侵攻アップグレード 公式グッズ",
+          "url": "https://www.instagram.com/p/B3MihTTpKyn/"
+        }
+      ],
+      "order": 2681
+    },
+    {
+      "uuid": "01a2a42c-f544-7200-93c4-c48af79d7788",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "キャラクターデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "グッズ「あにょといっしょ（いりゅーじょん）」。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Official Instagram｜UNBOXグッズ あにょといっしょ",
+          "url": "https://www.instagram.com/p/CxfOg2iJQRr/"
+        }
+      ],
+      "order": 2682
+    },
+    {
+      "uuid": "01a2a42c-f544-7200-93c4-c48bf411bb50",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7b1c7a960a",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "グッズ「トリックマグ」ほか一部の品目。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Official Instagram｜UNBOXグッズ トリックマグ",
+          "url": "https://www.instagram.com/p/CxfQndmpxVT/"
+        }
+      ],
+      "order": 2683
+    },
+    {
+      "uuid": "01a2a42c-f544-7200-93c4-c48cc23d2f56",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7c3e2d165d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "グッズ「アンボックスアクリルキーチェーン」ほか一部の品目。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Official Instagram｜UNBOXグッズ アクリルキーチェーン",
+          "url": "https://www.instagram.com/p/CxfQ_4yJm-V/"
+        }
+      ],
+      "order": 2684
+    },
+    {
+      "uuid": "01a2a5e6-338d-7501-9c26-0052f3d06468",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音X｜激情アラート仙台公演",
+          "url": "https://x.com/aoooooooooo6/status/1523464717909446656"
+        }
+      ],
+      "order": 2685
+    },
+    {
+      "uuid": "01a2a5e6-338a-7f52-a450-c58e2b14f211",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bfd4-72b5-adf2-d41e0cf0b883",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮X｜名古屋公演",
+          "url": "https://x.com/shunsukedrums/status/1618588151248998401"
+        },
+        {
+          "label": "Reol本人X｜新式浪漫 cast",
+          "url": "https://x.com/RRReol/status/1618584992451547138"
+        }
+      ],
+      "order": 2686
+    },
+    {
+      "uuid": "01a2a5e6-338b-73eb-b5b9-ed50c3313ea6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bfd4-72b5-adf2-d41e0cf0b883",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音X｜名古屋公演",
+          "url": "https://x.com/aoooooooooo6/status/1618587839691907072"
+        },
+        {
+          "label": "Reol本人X｜新式浪漫 cast",
+          "url": "https://x.com/RRReol/status/1618584992451547138"
+        }
+      ],
+      "order": 2687
+    },
+    {
+      "uuid": "01a2a5e6-338b-78b1-8170-615a91f9ca5f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bfd4-72b5-adf2-d41e0cf0b883",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平X｜名古屋公演",
+          "url": "https://x.com/shimp_mn/status/1618593412877529088"
+        },
+        {
+          "label": "Reol本人X｜新式浪漫 cast",
+          "url": "https://x.com/RRReol/status/1618584992451547138"
+        }
+      ],
+      "order": 2688
+    },
+    {
+      "uuid": "01a2a5e6-338b-746b-a57c-bf2176d42cac",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c1e0-770a-a065-f7898b03c036",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮X｜仙台公演",
+          "url": "https://x.com/shunsukedrums/status/1622204170060316672"
+        },
+        {
+          "label": "Reol本人X｜新式浪漫 cast",
+          "url": "https://x.com/RRReol/status/1618584992451547138"
+        }
+      ],
+      "order": 2689
+    },
+    {
+      "uuid": "01a2a5e6-338c-70a3-a0f3-21eb9d53de78",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮X｜UNBOX black 2公演目",
+          "url": "https://x.com/shunsukedrums/status/1730585417899204640"
+        }
+      ],
+      "order": 2690
+    },
+    {
+      "uuid": "01a2a578-f742-7879-a1df-e4c2ee79cb4c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9957-71ac-96bc-bba797083999",
+      "itemSongUuid": null,
+      "role": "衣装デザイン",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "出演者の衣装",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜新的東京MV公開",
+          "url": "https://www.instagram.com/p/BhNfVTUjOGS/"
+        }
+      ],
+      "order": 2691
+    },
+    {
+      "uuid": "01a2a540-cd28-7a29-8038-13e0a1567f61",
+      "personUuid": "01a2a540-cd26-7b34-a06f-f992b1aac5ef",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a87-75d3-b6e8-a9af966bcd9a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "女子高生チェーンソウデイズ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=nCMFMvSmp_I"
+        }
+      ],
+      "order": 2692
+    },
+    {
+      "uuid": "01a2a540-cd28-71a6-bc1c-ecfaa83e3ebe",
+      "personUuid": "01a2a540-cd26-7b34-a06f-f992b1aac5ef",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a87-75d3-b6e8-a9af966bcd9a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "女子高生チェーンソウデイズ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=nCMFMvSmp_I"
+        }
+      ],
+      "order": 2693
+    },
+    {
+      "uuid": "01a2a540-cd28-7faf-b26a-a560b287acd5",
+      "personUuid": "01a2a540-cd26-72f9-b39c-093c4f3ae227",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "レッド・パージ！！！ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=ckXMvrFlmKY"
+        }
+      ],
+      "order": 2694
+    },
+    {
+      "uuid": "01a2a540-cd28-70cb-9281-fc665e4582e9",
+      "personUuid": "01a2a540-cd26-72f9-b39c-093c4f3ae227",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8c-782b-94e6-dc3f61696f00",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "レッド・パージ！！！ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=ckXMvrFlmKY"
+        }
+      ],
+      "order": 2695
     }
   ]
 }
