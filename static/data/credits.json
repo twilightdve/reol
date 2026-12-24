@@ -11406,6 +11406,194 @@
           "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a921-35b6-7463-99db-b7f1be60966f",
+      "slug": "shobon",
+      "name": "ショボン",
+      "type": "person",
+      "aliases": [],
+      "headline": "ドラム",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Shobon_mint"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a921-35b6-76f7-a7de-989286c3c28d",
+      "slug": "timo-nakamae",
+      "name": "中前智彦",
+      "type": "person",
+      "aliases": [
+        "中前”timo”智彦",
+        "timo"
+      ],
+      "headline": "キーボード",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/TimoNakamae"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a921-35b6-7770-9555-f545fb785bd8",
+      "slug": "hiroki-test",
+      "name": "[TEST]",
+      "type": "person",
+      "aliases": [
+        "松村弘基"
+      ],
+      "headline": "ギター",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/hiroki_test"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        },
+        {
+          "label": "X @hiroki_test の表示名",
+          "url": "https://x.com/hiroki_test"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a921-35b6-7e78-b448-02cfe09c5dd6",
+      "slug": "atsushi-perc",
+      "name": "あつし",
+      "type": "person",
+      "aliases": [],
+      "headline": "パーカッション",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/atsushidrper"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a921-35b6-7f05-a3b3-952b058a9271",
+      "slug": "jimuin-g",
+      "name": "事務員G",
+      "type": "person",
+      "aliases": [],
+      "headline": "ピアノ演奏者",
+      "summary": "ピアノ演奏者。星や宇宙を題材にしたコンセプトライブ「Stars on Planet」を主催し、ピアノを担当した。",
+      "links": [
+        {
+          "label": "ニコニコチャンネル",
+          "url": "https://ch.nicovideo.jp/zimuing"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Astage「96猫、そらる出演「Stars on Planet 2015」開催決定！」",
+          "url": "https://www.astage-ent.com/music/stars-on-planet.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a923-40fa-73b5-8df6-f36d62618c0c",
+      "slug": "buzzg",
+      "name": "buzzG",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞・作曲",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/buzz_g"
+        }
+      ],
+      "sources": [
+        {
+          "label": "X @buzz_g の表示名",
+          "url": "https://x.com/buzz_g"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a956-4309-77f2-a51b-e9a517b0845e",
+      "slug": "jmce",
+      "name": "日本音楽産業・文化振興財団",
+      "type": "team",
+      "aliases": [
+        "JMCE",
+        "一般財団法人日本音楽産業・文化振興財団"
+      ],
+      "headline": "催事主催",
+      "summary": "東京国際ミュージック・マーケットを主催した一般財団法人。",
+      "links": [],
+      "sources": [
+        {
+          "label": "第16回TIMM ショーケースライブ出演アーティスト発表（JMCE）",
+          "url": "https://www.jmce.or.jp/news/1914"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a956-430c-787b-915f-6e15bd3c36d5",
+      "slug": "cross-media",
+      "name": "CROSS MEDIA Ltd.",
+      "type": "team",
+      "aliases": [
+        "Cross Media"
+      ],
+      "headline": "催事主催",
+      "summary": "日本文化の催事 HYPER JAPAN を主催した会社。",
+      "links": [],
+      "sources": [
+        {
+          "label": "DNP to Exhibit at HYPER JAPAN Festival 2017",
+          "url": "https://www.global.dnp/news/detail/20167085_4126.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a956-430f-763d-896c-8bf64ed5ce7b",
+      "slug": "ficomic",
+      "name": "FICOMIC",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "スペインの催事 Manga Barcelona を主催する団体。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Manga Barcelona 32 公式サイト（General information）",
+          "url": "https://www.manga-barcelona.com/en/info.cfm"
+        }
+      ]
     }
   ],
   "credits": [
@@ -69732,6 +69920,82 @@
         }
       ],
       "order": 2899
+    },
+    {
+      "uuid": "01a2a921-35d4-7a19-9eea-1b385758aba2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "公演ムービー制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "ステージ左右で上映したムービー。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー「れをる、大盛況の1stワンマンライブで「極彩色」再現」",
+          "url": "https://natalie.mu/music/news/163952"
+        }
+      ],
+      "order": 2900
+    },
+    {
+      "uuid": "01a2a921-35d5-7c6c-b03d-9966894328d0",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【kradness＆れをる】鬼KYOKAN（映像内の表記）",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2901
+    },
+    {
+      "uuid": "01a2a921-35d5-7f8d-aed5-5213a5d4e2c5",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【kradness＆れをる】鬼KYOKAN（映像内の表記）",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2902
+    },
+    {
+      "uuid": "01a2a921-35d5-70b9-87bf-3e422c00dddc",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【kradness＆れをる】鬼KYOKAN（映像内の表記）",
+          "url": "https://www.youtube.com/watch?v=1hD0OdPDgAE"
+        }
+      ],
+      "order": 2903
     }
   ]
 }
