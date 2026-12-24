@@ -11209,6 +11209,121 @@
           "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
         }
       ]
+    },
+    {
+      "uuid": "01a2a7a1-11f4-7522-aa3d-ce8e4683fb96",
+      "slug": "hara-movie",
+      "name": "原",
+      "type": "person",
+      "aliases": [],
+      "headline": "映像制作",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "れをる投稿｜クラブ＝マジェスティ 歌ってみた（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm28169465"
+        },
+        {
+          "label": "クラブ＝マジェスティ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=qQxnStmGcTM"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a7a1-11f4-766b-a1cb-8762d1408d8c",
+      "slug": "yuki-nogami",
+      "name": "Yuki Nogami",
+      "type": "person",
+      "aliases": [],
+      "headline": "デザイナー",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/gari555/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜Reol Oneman Live 2026 美辞学 ツアー告知",
+          "url": "https://www.instagram.com/p/DREb0KukyZC/"
+        },
+        {
+          "label": "@gari555 Instagramプロフィール",
+          "url": "https://www.instagram.com/gari555/embed/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a7a1-11f4-76bb-a8ce-b56db714b3b6",
+      "slug": "funmatsu",
+      "name": "粉末",
+      "type": "person",
+      "aliases": [],
+      "headline": "映像制作",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/funmatsu57"
+        }
+      ],
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        },
+        {
+          "label": "[MV] LUVORATORRRRRY! ver Reol(れをる) feat.nqrse",
+          "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a7a1-11f4-789e-aeef-91122c8861a1",
+      "slug": "yokanko",
+      "name": "予感子",
+      "type": "person",
+      "aliases": [],
+      "headline": "イラストレーター",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "れをる投稿｜クラブ＝マジェスティ 歌ってみた（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm28169465"
+        },
+        {
+          "label": "クラブ＝マジェスティ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=qQxnStmGcTM"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a840-9841-72b8-b80f-9f297e77580a",
+      "slug": "rimu",
+      "name": "りむ",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/rimmmu._.26/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "りむ Instagram｜日本武道館『No title』出演報告",
+          "url": "https://www.instagram.com/p/C_KgumDSLh2/"
+        },
+        {
+          "label": "@rimmmu._.26 Instagramプロフィール",
+          "url": "https://www.instagram.com/rimmmu._.26/embed/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -67570,6 +67685,353 @@
         }
       ],
       "order": 2800
+    },
+    {
+      "uuid": "01a2a840-984a-76ad-aafb-e3ce3563dd98",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aeaf-712a-9927-2e2feb5ec614",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": "「ゴールド・クリエイター・アワード」授賞の登壇",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜YouTube FanFest 2019",
+          "url": "https://www.instagram.com/p/B5uCcfLJePa/"
+        }
+      ],
+      "order": 2801
+    },
+    {
+      "uuid": "01a2a80d-4a68-7976-888a-a7a30e7d239c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b08f-70ee-a81c-e8b48b81a298",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ ハーメルンの大号令 出演告知",
+          "url": "https://x.com/suimega8/status/1226464795915771905"
+        }
+      ],
+      "order": 2802
+    },
+    {
+      "uuid": "01a2a80d-4a68-73dc-95ff-f7a19b893994",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b08f-70ee-a81c-e8b48b81a298",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ ハーメルンの大号令 出演告知",
+          "url": "https://x.com/suimega8/status/1226464795915771905"
+        }
+      ],
+      "order": 2803
+    },
+    {
+      "uuid": "01a2a80d-4a68-7581-948d-02c536539b83",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b08f-70ee-a81c-e8b48b81a298",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ ハーメルンの大号令 出演告知",
+          "url": "https://x.com/suimega8/status/1226464795915771905"
+        }
+      ],
+      "order": 2804
+    },
+    {
+      "uuid": "01a2a80d-4a68-735a-87c9-a60fc6598a35",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b08f-70ee-a81c-e8b48b81a298",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ ハーメルンの大号令 出演告知",
+          "url": "https://x.com/suimega8/status/1226464795915771905"
+        }
+      ],
+      "order": 2805
+    },
+    {
+      "uuid": "01a2a840-9844-7b33-b618-6386939ff7ac",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d643-71d2-aceb-15d61dba4622",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮 Instagram｜Reol ASIA TOUR \"UNBOX\" 終了報告",
+          "url": "https://www.instagram.com/p/C5GTfW9RaMp/"
+        }
+      ],
+      "order": 2806
+    },
+    {
+      "uuid": "01a2a840-9845-7dd8-b05a-227b7ce4ecba",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d6bc-7539-be29-89a0cfb4c64f",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮 Instagram｜Reol ASIA TOUR \"UNBOX\" 終了報告",
+          "url": "https://www.instagram.com/p/C5GTfW9RaMp/"
+        }
+      ],
+      "order": 2807
+    },
+    {
+      "uuid": "01a2a840-9846-70da-87a8-d4fe50ba4530",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d723-76c0-9e37-051edda5a343",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮 Instagram｜Reol ASIA TOUR \"UNBOX\" 終了報告",
+          "url": "https://www.instagram.com/p/C5GTfW9RaMp/"
+        }
+      ],
+      "order": 2808
+    },
+    {
+      "uuid": "01a2a840-9847-7f41-ae82-2cbb6dbdeed0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d782-7066-80d0-30752536a677",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮 Instagram｜Reol ASIA TOUR \"UNBOX\" 終了報告",
+          "url": "https://www.instagram.com/p/C5GTfW9RaMp/"
+        }
+      ],
+      "order": 2809
+    },
+    {
+      "uuid": "01a2a7d9-1595-7614-8e4b-b8466fc75ba8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "公演プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Instagram「Reol Oneman Live '無題' 改め '美辞学' in YOKOHAMA ARENA」",
+          "url": "https://www.instagram.com/p/DQ6CZPIk6hj/"
+        }
+      ],
+      "order": 2810
+    },
+    {
+      "uuid": "01a2a7a1-11f6-7989-9d89-6e97cf434e16",
+      "personUuid": "01a2a7a1-11f4-73f8-adf9-d71a2c2a55e9",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        },
+        {
+          "label": "[MV] LUVORATORRRRRY! ver Reol(れをる) feat.nqrse",
+          "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
+        }
+      ],
+      "order": 2811
+    },
+    {
+      "uuid": "01a2a7a1-11f6-7c4c-b929-7730ef2d233d",
+      "personUuid": "01a2a7a1-11f4-76bb-a8ce-b56db714b3b6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        },
+        {
+          "label": "[MV] LUVORATORRRRRY! ver Reol(れをる) feat.nqrse",
+          "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
+        }
+      ],
+      "order": 2812
+    },
+    {
+      "uuid": "01a2a7a1-11f5-7182-8362-1f0e35d4d17a",
+      "personUuid": "01a2a7a1-11f4-73f8-adf9-d71a2c2a55e9",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        },
+        {
+          "label": "[MV] LUVORATORRRRRY! ver Reol(れをる) feat.nqrse",
+          "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
+        }
+      ],
+      "order": 2813
+    },
+    {
+      "uuid": "01a2a7a1-11f5-7b96-ab9f-869150af0c51",
+      "personUuid": "01a2a7a1-11f4-76bb-a8ce-b56db714b3b6",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        },
+        {
+          "label": "[MV] LUVORATORRRRRY! ver Reol(れをる) feat.nqrse",
+          "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
+        }
+      ],
+      "order": 2814
+    },
+    {
+      "uuid": "01a2a7a1-11f5-78e5-af06-c6a903756c16",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72abbf5f8aa",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+      "itemSongUuid": null,
+      "role": "追加作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        }
+      ],
+      "order": 2815
+    },
+    {
+      "uuid": "01a2a7a1-11f7-784f-9e89-9309ccd6eb31",
+      "personUuid": "01a2a7a1-11f4-789e-aeef-91122c8861a1",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a98-7271-be36-0f2ece507c5f",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "クラブ＝マジェスティ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=qQxnStmGcTM"
+        },
+        {
+          "label": "れをる投稿｜クラブ＝マジェスティ 歌ってみた（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm28169465"
+        }
+      ],
+      "order": 2816
+    },
+    {
+      "uuid": "01a2a7a1-11f7-7774-88ae-ce9816ce36b3",
+      "personUuid": "01a2a7a1-11f4-7522-aa3d-ce8e4683fb96",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a98-7271-be36-0f2ece507c5f",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "クラブ＝マジェスティ / Reol(れをる) Cover",
+          "url": "https://www.youtube.com/watch?v=qQxnStmGcTM"
+        },
+        {
+          "label": "れをる投稿｜クラブ＝マジェスティ 歌ってみた（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm28169465"
+        }
+      ],
+      "order": 2817
     }
   ]
 }
