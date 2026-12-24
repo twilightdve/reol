@@ -13213,7 +13213,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 15,
-      "score": 0.556,
+      "score": 0.536,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13240,7 +13240,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 15,
-      "score": 0.556,
+      "score": 0.536,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13334,7 +13334,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 14,
-      "score": 0.538,
+      "score": 0.519,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13360,7 +13360,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 14,
-      "score": 0.538,
+      "score": 0.519,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13423,7 +13423,7 @@
       "liveItemName": "TOKYO",
       "date": "2017-10-22",
       "place": "豊洲PIT",
-      "sharedCount": 23,
+      "sharedCount": 24,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -13448,7 +13448,8 @@
         "019e8282-98ec-78d4-a7e5-1429844e87a6",
         "019e8282-8796-7721-9b9c-f10f99f1463b",
         "019e8282-99bf-77c9-99cd-be2effc99c23",
-        "019e8282-94d9-77c2-87b4-ffc0134219f6"
+        "019e8282-94d9-77c2-87b4-ffc0134219f6",
+        "01a2a889-4f84-79fa-bfa1-26afc4449979"
       ]
     },
     {
@@ -13459,7 +13460,7 @@
       "date": "2017-02-26",
       "place": "Zepp Tokyo",
       "sharedCount": 15,
-      "score": 0.556,
+      "score": 0.536,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13486,7 +13487,7 @@
       "date": "2017-03-05",
       "place": "なんばHatch",
       "sharedCount": 14,
-      "score": 0.538,
+      "score": 0.519,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13512,7 +13513,7 @@
       "date": "2018-06-01",
       "place": "EX THEATER ROPPONGI",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13533,7 +13534,7 @@
       "date": "2018-06-08",
       "place": "なんばHatch",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13555,7 +13556,7 @@
       "liveItemName": "OSAKA",
       "date": "2017-10-20",
       "place": "Zepp Namba",
-      "sharedCount": 23,
+      "sharedCount": 24,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
@@ -13580,7 +13581,8 @@
         "019e8282-98ec-78d4-a7e5-1429844e87a6",
         "019e8282-8796-7721-9b9c-f10f99f1463b",
         "019e8282-99bf-77c9-99cd-be2effc99c23",
-        "019e8282-94d9-77c2-87b4-ffc0134219f6"
+        "019e8282-94d9-77c2-87b4-ffc0134219f6",
+        "01a2a889-4f84-79fa-bfa1-26afc4449979"
       ]
     },
     {
@@ -13591,7 +13593,7 @@
       "date": "2017-02-26",
       "place": "Zepp Tokyo",
       "sharedCount": 15,
-      "score": 0.556,
+      "score": 0.536,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13618,7 +13620,7 @@
       "date": "2017-03-05",
       "place": "なんばHatch",
       "sharedCount": 14,
-      "score": 0.538,
+      "score": 0.519,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
@@ -13644,7 +13646,7 @@
       "date": "2018-06-01",
       "place": "EX THEATER ROPPONGI",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13665,7 +13667,7 @@
       "date": "2018-06-08",
       "place": "なんばHatch",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13744,7 +13746,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13765,7 +13767,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13863,7 +13865,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -13884,7 +13886,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 9,
-      "score": 0.257,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-8424-7cc7-a286-7bf3738631d1",
         "019e8282-8933-7d04-8788-b26cdc9183a6",
@@ -16096,7 +16098,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 5,
-      "score": 0.125,
+      "score": 0.122,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-908f-7915-a305-74f7c9d6efcc",
@@ -16151,7 +16153,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 5,
-      "score": 0.179,
+      "score": 0.172,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -16168,7 +16170,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 5,
-      "score": 0.179,
+      "score": 0.172,
       "sharedSongUuids": [
         "019e8282-8933-7d04-8788-b26cdc9183a6",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -16237,7 +16239,7 @@
       "date": "2017-10-20",
       "place": "Zepp Namba",
       "sharedCount": 5,
-      "score": 0.208,
+      "score": 0.2,
       "sharedSongUuids": [
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",
@@ -16254,7 +16256,7 @@
       "date": "2017-10-22",
       "place": "豊洲PIT",
       "sharedCount": 5,
-      "score": 0.208,
+      "score": 0.2,
       "sharedSongUuids": [
         "019e8282-91d8-7397-a5fd-4aa163c238ca",
         "019e8282-9ac3-7c85-9d5e-9d8e3dd6ee9e",

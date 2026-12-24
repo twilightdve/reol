@@ -84,11 +84,14 @@
       "displayTitle": "再教育",
       "normalizedTitle": "再教育",
       "policy": "cover",
+      "trackId": "song_01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "aliases": [],
       "afterglowTailSec": 12,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {

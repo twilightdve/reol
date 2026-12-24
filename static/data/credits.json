@@ -11324,6 +11324,88 @@
           "url": "https://www.instagram.com/rimmmu._.26/embed/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a8af-bc2f-7154-b7ac-076d4422fea4",
+      "slug": "air-g",
+      "name": "AIR-G' FM北海道",
+      "type": "team",
+      "aliases": [],
+      "headline": "イベント主催・企画制作",
+      "summary": "REOLが出演したイベントの主催と企画・制作を担当したFM局。",
+      "links": [],
+      "sources": [
+        {
+          "label": "4/28（金）AIR-G’ 35th Anniversary New Music Lab 2に出演！",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/news/20170213/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a8af-bc2f-7397-8641-5dd0c1ba432b",
+      "slug": "toys-factory",
+      "name": "トイズファクトリー",
+      "type": "team",
+      "aliases": [
+        "TOY'S FACTORY"
+      ],
+      "headline": "公演主催・企画制作",
+      "summary": "REOLのワンマン公演の主催と企画・制作を担当した。",
+      "links": [],
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a8af-bc2f-7582-bac0-260cf62f71bf",
+      "slug": "hands-on-entertainment",
+      "name": "ハンズオン・エンタテインメント",
+      "type": "team",
+      "aliases": [],
+      "headline": "公演の制作協力",
+      "summary": "REOLのワンマン公演に制作協力として参加した。",
+      "links": [],
+      "sources": [
+        {
+          "label": "終楽章 特設サイト",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/syuurakusyou/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a8e8-488d-760e-8494-110ea73e84b9",
+      "slug": "nihon-kogakuin-music-college",
+      "name": "日本工学院ミュージックカレッジ",
+      "type": "group",
+      "aliases": [],
+      "headline": "専門学校",
+      "summary": "音楽の専門学校。学校名を冠した公演の主催と企画・制作を担う。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a8e8-488d-7a3b-b856-71ba680a3b2a",
+      "slug": "nihon-kogakuin-hachioji-concert-event-20",
+      "name": "日本工学院ミュージックカレッジ 八王子キャンパス コンサート・イベント科20期",
+      "type": "team",
+      "aliases": [],
+      "headline": "公演の企画・制作",
+      "summary": "日本工学院ミュージックカレッジ八王子キャンパスのコンサート・イベント科の学年。公演の企画・制作を担う。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -68777,6 +68859,380 @@
         }
       ],
       "order": 2856
+    },
+    {
+      "uuid": "01a2a8e8-4889-7b89-9e8d-ea035c475ae1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2857
+    },
+    {
+      "uuid": "01a2a8e8-4889-7c8d-8043-21db90ddbc93",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2858
+    },
+    {
+      "uuid": "01a2a8e8-4889-7a4e-a82e-49947d91dbc6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2859
+    },
+    {
+      "uuid": "01a2a8e8-4889-7c1b-94b5-6144afd412b9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2860
+    },
+    {
+      "uuid": "01a2a8e8-4889-7d46-a9dd-beaef3e22d34",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2861
+    },
+    {
+      "uuid": "01a2a8e8-4889-752a-90c2-f513b18bf268",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2862
+    },
+    {
+      "uuid": "01a2a8e8-4889-7f57-8eed-fbcd31b8a234",
+      "personUuid": "01a2a509-6545-7e82-8246-024cfff5c24f",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2863
+    },
+    {
+      "uuid": "01a2a8e8-4889-7697-8635-d1affa04cdc4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】おこちゃま戦争」",
+          "url": "https://www.nicovideo.jp/watch/sm22349109"
+        },
+        {
+          "label": "【kradness＆れをる】 おこちゃま戦争 【歌ってみた】",
+          "url": "https://www.youtube.com/watch?v=xrEZOpHZYGc"
+        }
+      ],
+      "order": 2864
+    },
+    {
+      "uuid": "01a2a8e8-4889-71a9-8a4d-648afd41d756",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f8e-7328-aa8f-55647cf5320e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "リンのパート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】しんでしまうとはなさけない！」",
+          "url": "https://www.nicovideo.jp/watch/sm20827581"
+        }
+      ],
+      "order": 2865
+    },
+    {
+      "uuid": "01a2a8e8-4889-7fe6-a157-fe844afeea5f",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f8e-7328-aa8f-55647cf5320e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "レンのパート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】しんでしまうとはなさけない！」",
+          "url": "https://www.nicovideo.jp/watch/sm20827581"
+        }
+      ],
+      "order": 2866
+    },
+    {
+      "uuid": "01a2a8e8-4889-76f3-a99e-cf3077661c1e",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f8e-7328-aa8f-55647cf5320e",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】しんでしまうとはなさけない！」",
+          "url": "https://www.nicovideo.jp/watch/sm20827581"
+        }
+      ],
+      "order": 2867
+    },
+    {
+      "uuid": "01a2a8e8-4889-742f-8735-64af3867bd1c",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f8e-7328-aa8f-55647cf5320e",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ワンオポ投稿「【鏡音リンレン】しんでしまうとはなさけない！」（原曲）",
+          "url": "https://www.nicovideo.jp/watch/sm20331479"
+        }
+      ],
+      "order": 2868
+    },
+    {
+      "uuid": "01a2a8e8-4889-7ade-87ec-58ed2f5e6906",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f8e-7328-aa8f-55647cf5320e",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ワンオポ投稿「【鏡音リンレン】しんでしまうとはなさけない！」（原曲）",
+          "url": "https://www.nicovideo.jp/watch/sm20331479"
+        }
+      ],
+      "order": 2869
+    },
+    {
+      "uuid": "01a2a8e8-4889-7a4f-8a5e-22d4e46b9ba6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": "リンのパート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】再教育」",
+          "url": "https://www.nicovideo.jp/watch/sm21506861"
+        }
+      ],
+      "order": 2870
+    },
+    {
+      "uuid": "01a2a8e8-4889-7be8-a615-68596b9d94ba",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "レンのパート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】再教育」",
+          "url": "https://www.nicovideo.jp/watch/sm21506861"
+        }
+      ],
+      "order": 2871
+    },
+    {
+      "uuid": "01a2a8e8-4889-797a-89a1-ded43ae7efaa",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】再教育」",
+          "url": "https://www.nicovideo.jp/watch/sm21506861"
+        }
+      ],
+      "order": 2872
+    },
+    {
+      "uuid": "01a2a8e8-4889-703b-a2c9-be03fba1f3b5",
+      "personUuid": "01a2a509-6555-7cbc-a4ce-665c2898ea5b",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】再教育」",
+          "url": "https://www.nicovideo.jp/watch/sm21506861"
+        }
+      ],
+      "order": 2873
+    },
+    {
+      "uuid": "01a2a8e8-4889-79b7-8937-0fa791c40d43",
+      "personUuid": "01a2a509-6555-7cbc-a4ce-665c2898ea5b",
+      "targetKind": "song",
+      "targetUuid": "01a2a889-4f98-7001-9cee-163885e8a9fe",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "kradness投稿「【kradness＆れをる】再教育」",
+          "url": "https://www.nicovideo.jp/watch/sm21506861"
+        }
+      ],
+      "order": 2874
     }
   ]
 }

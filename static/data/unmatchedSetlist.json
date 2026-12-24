@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2197,
-    "unmatchedInstances": 278,
-    "uniqueSongsPlayed": 121,
-    "uniqueUnmatched": 137
+    "matchedInstances": 2200,
+    "unmatchedInstances": 275,
+    "uniqueSongsPlayed": 123,
+    "uniqueUnmatched": 135
   },
   "unmatched": [
     {
@@ -302,23 +302,6 @@
     },
     {
       "name": "オオエドランヴ - TENKA TORITAl remix -",
-      "count": 2,
-      "type": "song",
-      "samples": [
-        {
-          "date": "2017-10-20",
-          "liveTitle": "REOL LAST LIVE「終楽章」",
-          "liveItemName": "OSAKA"
-        },
-        {
-          "date": "2017-10-22",
-          "liveTitle": "REOL LAST LIVE「終楽章」",
-          "liveItemName": "TOKYO"
-        }
-      ]
-    },
-    {
-      "name": "おこちゃま戦争",
       "count": 2,
       "type": "song",
       "samples": [
@@ -1739,18 +1722,6 @@
     },
     {
       "name": "nakano kill you",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2014-02-01",
-          "liveTitle": "amphead nico nico singer music live vol.03",
-          "liveItemName": null
-        }
-      ]
-    },
-    {
-      "name": "再教育",
       "count": 1,
       "type": "cover",
       "samples": [

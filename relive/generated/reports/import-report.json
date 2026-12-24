@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:01:58.425Z",
+  "generatedAt": "2026-12-24T19:02:20.250Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
@@ -12,10 +12,10 @@
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2186,
+    "matchedEntries": 2189,
     "candidateEntries": 23,
     "specialEntries": 120,
-    "unmatchedEntries": 155
+    "unmatchedEntries": 152
   },
   "unmatchedRawTitles": [
     {
@@ -92,16 +92,6 @@
       "exampleSetlistIds": [
         "live_item_019e8284-9819-73ae-8333-0afd8dcf0783",
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "おこちゃま戦争",
-      "normalizedTitle": "おこちゃま戦争",
-      "count": 2,
-      "exampleSetlistIds": [
-        "live_item_019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
-        "live_item_019e8284-a20c-7fa9-8858-b25b14d2993a"
       ],
       "reason": "no_discography_match"
     },
@@ -753,15 +743,6 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "再教育",
-      "normalizedTitle": "再教育",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-956a-746d-91c5-2175bc3671c4"
       ],
       "reason": "no_discography_match"
     },

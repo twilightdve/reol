@@ -123,7 +123,7 @@
     },
     {
       "month": "2014-02",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 2,
       "performanceCount": 16,
       "latestRelease": {
@@ -153,12 +153,16 @@
         {
           "songName": "ジッタードール",
           "slug": "jitter-doll"
+        },
+        {
+          "songName": "再教育",
+          "slug": "saikyouiku"
         }
       ]
     },
     {
       "month": "2014-08",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 2,
       "performanceCount": 16,
       "latestRelease": {
@@ -190,7 +194,7 @@
     },
     {
       "month": "2014-10",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 2,
       "performanceCount": 16,
       "latestRelease": {
@@ -222,7 +226,7 @@
     },
     {
       "month": "2014-11",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 2,
       "performanceCount": 16,
       "latestRelease": {
@@ -254,7 +258,7 @@
     },
     {
       "month": "2014-12",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 2,
       "performanceCount": 16,
       "latestRelease": {
@@ -281,7 +285,7 @@
     },
     {
       "month": "2015-02",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 3,
       "performanceCount": 16,
       "latestRelease": {
@@ -311,7 +315,7 @@
     },
     {
       "month": "2015-03",
-      "songCount": 2,
+      "songCount": 3,
       "liveItemCount": 4,
       "performanceCount": 61,
       "latestRelease": {
@@ -341,7 +345,7 @@
     },
     {
       "month": "2015-07",
-      "songCount": 3,
+      "songCount": 4,
       "liveItemCount": 6,
       "performanceCount": 93,
       "latestRelease": {
@@ -390,7 +394,7 @@
     },
     {
       "month": "2015-10",
-      "songCount": 3,
+      "songCount": 4,
       "liveItemCount": 7,
       "performanceCount": 93,
       "latestRelease": {
@@ -431,7 +435,7 @@
     },
     {
       "month": "2015-11",
-      "songCount": 22,
+      "songCount": 23,
       "liveItemCount": 8,
       "performanceCount": 120,
       "latestRelease": {
@@ -544,7 +548,7 @@
     },
     {
       "month": "2016-01",
-      "songCount": 24,
+      "songCount": 25,
       "liveItemCount": 9,
       "performanceCount": 135,
       "latestRelease": {
@@ -583,7 +587,7 @@
     },
     {
       "month": "2016-05",
-      "songCount": 24,
+      "songCount": 25,
       "liveItemCount": 9,
       "performanceCount": 135,
       "latestRelease": {
@@ -610,7 +614,7 @@
     },
     {
       "month": "2016-07",
-      "songCount": 24,
+      "songCount": 25,
       "liveItemCount": 10,
       "performanceCount": 135,
       "latestRelease": {
@@ -640,7 +644,7 @@
     },
     {
       "month": "2016-08",
-      "songCount": 24,
+      "songCount": 25,
       "liveItemCount": 11,
       "performanceCount": 135,
       "latestRelease": {
@@ -670,7 +674,7 @@
     },
     {
       "month": "2016-10",
-      "songCount": 24,
+      "songCount": 25,
       "liveItemCount": 11,
       "performanceCount": 135,
       "latestRelease": {
@@ -697,7 +701,7 @@
     },
     {
       "month": "2017-02",
-      "songCount": 40,
+      "songCount": 41,
       "liveItemCount": 12,
       "performanceCount": 154,
       "latestRelease": {
@@ -792,7 +796,7 @@
     },
     {
       "month": "2017-03",
-      "songCount": 40,
+      "songCount": 41,
       "liveItemCount": 15,
       "performanceCount": 172,
       "latestRelease": {
@@ -838,7 +842,7 @@
     },
     {
       "month": "2017-04",
-      "songCount": 40,
+      "songCount": 41,
       "liveItemCount": 16,
       "performanceCount": 172,
       "latestRelease": {
@@ -868,7 +872,7 @@
     },
     {
       "month": "2017-07",
-      "songCount": 40,
+      "songCount": 41,
       "liveItemCount": 17,
       "performanceCount": 179,
       "latestRelease": {
@@ -898,7 +902,7 @@
     },
     {
       "month": "2017-09",
-      "songCount": 40,
+      "songCount": 41,
       "liveItemCount": 17,
       "performanceCount": 179,
       "latestRelease": {
@@ -925,7 +929,7 @@
     },
     {
       "month": "2017-10",
-      "songCount": 43,
+      "songCount": 45,
       "liveItemCount": 19,
       "performanceCount": 229,
       "latestRelease": {
@@ -977,12 +981,16 @@
         {
           "songName": "B12",
           "slug": "b12"
+        },
+        {
+          "songName": "おこちゃま戦争",
+          "slug": "okochama-sensou"
         }
       ]
     },
     {
       "month": "2018-01",
-      "songCount": 43,
+      "songCount": 45,
       "liveItemCount": 19,
       "performanceCount": 229,
       "latestRelease": {
@@ -1009,7 +1017,7 @@
     },
     {
       "month": "2018-03",
-      "songCount": 46,
+      "songCount": 48,
       "liveItemCount": 20,
       "performanceCount": 232,
       "latestRelease": {
@@ -1058,7 +1066,7 @@
     },
     {
       "month": "2018-05",
-      "songCount": 46,
+      "songCount": 48,
       "liveItemCount": 20,
       "performanceCount": 232,
       "latestRelease": {
@@ -1085,7 +1093,7 @@
     },
     {
       "month": "2018-06",
-      "songCount": 50,
+      "songCount": 52,
       "liveItemCount": 22,
       "performanceCount": 274,
       "latestRelease": {
@@ -1140,7 +1148,7 @@
     },
     {
       "month": "2018-07",
-      "songCount": 50,
+      "songCount": 52,
       "liveItemCount": 22,
       "performanceCount": 274,
       "latestRelease": {
@@ -1167,7 +1175,7 @@
     },
     {
       "month": "2018-10",
-      "songCount": 50,
+      "songCount": 52,
       "liveItemCount": 23,
       "performanceCount": 274,
       "latestRelease": {
@@ -1203,7 +1211,7 @@
     },
     {
       "month": "2018-11",
-      "songCount": 62,
+      "songCount": 64,
       "liveItemCount": 27,
       "performanceCount": 300,
       "latestRelease": {
@@ -1312,7 +1320,7 @@
     },
     {
       "month": "2018-12",
-      "songCount": 62,
+      "songCount": 64,
       "liveItemCount": 28,
       "performanceCount": 300,
       "latestRelease": {
@@ -1342,7 +1350,7 @@
     },
     {
       "month": "2019-01",
-      "songCount": 62,
+      "songCount": 64,
       "liveItemCount": 31,
       "performanceCount": 300,
       "latestRelease": {
@@ -1388,7 +1396,7 @@
     },
     {
       "month": "2019-03",
-      "songCount": 62,
+      "songCount": 64,
       "liveItemCount": 31,
       "performanceCount": 300,
       "latestRelease": {
@@ -1415,7 +1423,7 @@
     },
     {
       "month": "2019-06",
-      "songCount": 62,
+      "songCount": 64,
       "liveItemCount": 31,
       "performanceCount": 300,
       "latestRelease": {
@@ -1442,7 +1450,7 @@
     },
     {
       "month": "2019-07",
-      "songCount": 68,
+      "songCount": 70,
       "liveItemCount": 34,
       "performanceCount": 336,
       "latestRelease": {
@@ -1519,7 +1527,7 @@
     },
     {
       "month": "2019-08",
-      "songCount": 68,
+      "songCount": 70,
       "liveItemCount": 35,
       "performanceCount": 343,
       "latestRelease": {
@@ -1549,7 +1557,7 @@
     },
     {
       "month": "2019-09",
-      "songCount": 68,
+      "songCount": 70,
       "liveItemCount": 36,
       "performanceCount": 344,
       "latestRelease": {
@@ -1579,7 +1587,7 @@
     },
     {
       "month": "2019-10",
-      "songCount": 69,
+      "songCount": 71,
       "liveItemCount": 40,
       "performanceCount": 419,
       "latestRelease": {
@@ -1644,7 +1652,7 @@
     },
     {
       "month": "2019-12",
-      "songCount": 70,
+      "songCount": 72,
       "liveItemCount": 42,
       "performanceCount": 426,
       "latestRelease": {
@@ -1687,7 +1695,7 @@
     },
     {
       "month": "2020-01",
-      "songCount": 71,
+      "songCount": 73,
       "liveItemCount": 44,
       "performanceCount": 438,
       "latestRelease": {
@@ -1736,7 +1744,7 @@
     },
     {
       "month": "2020-02",
-      "songCount": 71,
+      "songCount": 73,
       "liveItemCount": 49,
       "performanceCount": 438,
       "latestRelease": {
@@ -1798,7 +1806,7 @@
     },
     {
       "month": "2020-03",
-      "songCount": 71,
+      "songCount": 73,
       "liveItemCount": 51,
       "performanceCount": 438,
       "latestRelease": {
@@ -1836,7 +1844,7 @@
     },
     {
       "month": "2020-04",
-      "songCount": 71,
+      "songCount": 73,
       "liveItemCount": 52,
       "performanceCount": 438,
       "latestRelease": {
@@ -1866,7 +1874,7 @@
     },
     {
       "month": "2020-07",
-      "songCount": 71,
+      "songCount": 73,
       "liveItemCount": 52,
       "performanceCount": 438,
       "latestRelease": {
@@ -1893,7 +1901,7 @@
     },
     {
       "month": "2020-08",
-      "songCount": 79,
+      "songCount": 81,
       "liveItemCount": 53,
       "performanceCount": 463,
       "latestRelease": {
@@ -1956,7 +1964,7 @@
     },
     {
       "month": "2020-09",
-      "songCount": 79,
+      "songCount": 81,
       "liveItemCount": 54,
       "performanceCount": 464,
       "latestRelease": {
@@ -1986,7 +1994,7 @@
     },
     {
       "month": "2020-10",
-      "songCount": 79,
+      "songCount": 81,
       "liveItemCount": 57,
       "performanceCount": 467,
       "latestRelease": {
@@ -2032,7 +2040,7 @@
     },
     {
       "month": "2020-11",
-      "songCount": 80,
+      "songCount": 82,
       "liveItemCount": 58,
       "performanceCount": 475,
       "latestRelease": {
@@ -2073,7 +2081,7 @@
     },
     {
       "month": "2020-12",
-      "songCount": 80,
+      "songCount": 82,
       "liveItemCount": 61,
       "performanceCount": 484,
       "latestRelease": {
@@ -2125,7 +2133,7 @@
     },
     {
       "month": "2021-01",
-      "songCount": 80,
+      "songCount": 82,
       "liveItemCount": 62,
       "performanceCount": 485,
       "latestRelease": {
@@ -2155,7 +2163,7 @@
     },
     {
       "month": "2021-02",
-      "songCount": 80,
+      "songCount": 82,
       "liveItemCount": 63,
       "performanceCount": 494,
       "latestRelease": {
@@ -2185,7 +2193,7 @@
     },
     {
       "month": "2021-03",
-      "songCount": 80,
+      "songCount": 82,
       "liveItemCount": 64,
       "performanceCount": 499,
       "latestRelease": {
@@ -2215,7 +2223,7 @@
     },
     {
       "month": "2021-06",
-      "songCount": 81,
+      "songCount": 83,
       "liveItemCount": 66,
       "performanceCount": 545,
       "latestRelease": {
@@ -2258,7 +2266,7 @@
     },
     {
       "month": "2021-07",
-      "songCount": 81,
+      "songCount": 83,
       "liveItemCount": 66,
       "performanceCount": 545,
       "latestRelease": {
@@ -2285,7 +2293,7 @@
     },
     {
       "month": "2021-08",
-      "songCount": 81,
+      "songCount": 83,
       "liveItemCount": 67,
       "performanceCount": 547,
       "latestRelease": {
@@ -2315,7 +2323,7 @@
     },
     {
       "month": "2021-10",
-      "songCount": 81,
+      "songCount": 83,
       "liveItemCount": 67,
       "performanceCount": 547,
       "latestRelease": {
@@ -2347,7 +2355,7 @@
     },
     {
       "month": "2021-12",
-      "songCount": 81,
+      "songCount": 83,
       "liveItemCount": 67,
       "performanceCount": 547,
       "latestRelease": {
@@ -2374,7 +2382,7 @@
     },
     {
       "month": "2022-04",
-      "songCount": 87,
+      "songCount": 89,
       "liveItemCount": 69,
       "performanceCount": 589,
       "latestRelease": {
@@ -2437,7 +2445,7 @@
     },
     {
       "month": "2022-05",
-      "songCount": 88,
+      "songCount": 90,
       "liveItemCount": 73,
       "performanceCount": 678,
       "latestRelease": {
@@ -2502,7 +2510,7 @@
     },
     {
       "month": "2022-07",
-      "songCount": 88,
+      "songCount": 90,
       "liveItemCount": 74,
       "performanceCount": 679,
       "latestRelease": {
@@ -2538,7 +2546,7 @@
     },
     {
       "month": "2022-08",
-      "songCount": 89,
+      "songCount": 91,
       "liveItemCount": 75,
       "performanceCount": 687,
       "latestRelease": {
@@ -2579,7 +2587,7 @@
     },
     {
       "month": "2022-10",
-      "songCount": 89,
+      "songCount": 91,
       "liveItemCount": 76,
       "performanceCount": 696,
       "latestRelease": {
@@ -2615,7 +2623,7 @@
     },
     {
       "month": "2022-11",
-      "songCount": 89,
+      "songCount": 91,
       "liveItemCount": 76,
       "performanceCount": 696,
       "latestRelease": {
@@ -2642,7 +2650,7 @@
     },
     {
       "month": "2022-12",
-      "songCount": 91,
+      "songCount": 93,
       "liveItemCount": 78,
       "performanceCount": 707,
       "latestRelease": {
@@ -2695,7 +2703,7 @@
     },
     {
       "month": "2023-01",
-      "songCount": 93,
+      "songCount": 95,
       "liveItemCount": 80,
       "performanceCount": 759,
       "latestRelease": {
@@ -2742,7 +2750,7 @@
     },
     {
       "month": "2023-02",
-      "songCount": 93,
+      "songCount": 95,
       "liveItemCount": 86,
       "performanceCount": 915,
       "latestRelease": {
@@ -2812,7 +2820,7 @@
     },
     {
       "month": "2023-03",
-      "songCount": 93,
+      "songCount": 95,
       "liveItemCount": 87,
       "performanceCount": 943,
       "latestRelease": {
@@ -2842,7 +2850,7 @@
     },
     {
       "month": "2023-04",
-      "songCount": 94,
+      "songCount": 96,
       "liveItemCount": 88,
       "performanceCount": 951,
       "latestRelease": {
@@ -2877,7 +2885,7 @@
     },
     {
       "month": "2023-05",
-      "songCount": 94,
+      "songCount": 96,
       "liveItemCount": 90,
       "performanceCount": 970,
       "latestRelease": {
@@ -2921,7 +2929,7 @@
     },
     {
       "month": "2023-06",
-      "songCount": 94,
+      "songCount": 96,
       "liveItemCount": 90,
       "performanceCount": 970,
       "latestRelease": {
@@ -2948,7 +2956,7 @@
     },
     {
       "month": "2023-07",
-      "songCount": 95,
+      "songCount": 97,
       "liveItemCount": 93,
       "performanceCount": 998,
       "latestRelease": {
@@ -3005,7 +3013,7 @@
     },
     {
       "month": "2023-08",
-      "songCount": 95,
+      "songCount": 97,
       "liveItemCount": 96,
       "performanceCount": 1007,
       "latestRelease": {
@@ -3062,7 +3070,7 @@
     },
     {
       "month": "2023-09",
-      "songCount": 95,
+      "songCount": 97,
       "liveItemCount": 97,
       "performanceCount": 1017,
       "latestRelease": {
@@ -3103,7 +3111,7 @@
     },
     {
       "month": "2023-10",
-      "songCount": 95,
+      "songCount": 97,
       "liveItemCount": 98,
       "performanceCount": 1026,
       "latestRelease": {
@@ -3139,7 +3147,7 @@
     },
     {
       "month": "2023-11",
-      "songCount": 100,
+      "songCount": 102,
       "liveItemCount": 99,
       "performanceCount": 1050,
       "latestRelease": {
@@ -3190,7 +3198,7 @@
     },
     {
       "month": "2023-12",
-      "songCount": 100,
+      "songCount": 102,
       "liveItemCount": 108,
       "performanceCount": 1230,
       "latestRelease": {
@@ -3284,7 +3292,7 @@
     },
     {
       "month": "2024-01",
-      "songCount": 100,
+      "songCount": 102,
       "liveItemCount": 111,
       "performanceCount": 1274,
       "latestRelease": {
@@ -3336,7 +3344,7 @@
     },
     {
       "month": "2024-02",
-      "songCount": 101,
+      "songCount": 103,
       "liveItemCount": 116,
       "performanceCount": 1363,
       "latestRelease": {
@@ -3414,7 +3422,7 @@
     },
     {
       "month": "2024-03",
-      "songCount": 102,
+      "songCount": 104,
       "liveItemCount": 124,
       "performanceCount": 1429,
       "latestRelease": {
@@ -3511,7 +3519,7 @@
     },
     {
       "month": "2024-04",
-      "songCount": 102,
+      "songCount": 104,
       "liveItemCount": 127,
       "performanceCount": 1473,
       "latestRelease": {
@@ -3557,7 +3565,7 @@
     },
     {
       "month": "2024-06",
-      "songCount": 102,
+      "songCount": 104,
       "liveItemCount": 128,
       "performanceCount": 1483,
       "latestRelease": {
@@ -3593,7 +3601,7 @@
     },
     {
       "month": "2024-07",
-      "songCount": 103,
+      "songCount": 105,
       "liveItemCount": 130,
       "performanceCount": 1487,
       "latestRelease": {
@@ -3636,7 +3644,7 @@
     },
     {
       "month": "2024-08",
-      "songCount": 106,
+      "songCount": 108,
       "liveItemCount": 131,
       "performanceCount": 1516,
       "latestRelease": {
@@ -3695,7 +3703,7 @@
     },
     {
       "month": "2024-09",
-      "songCount": 106,
+      "songCount": 108,
       "liveItemCount": 132,
       "performanceCount": 1529,
       "latestRelease": {
@@ -3731,7 +3739,7 @@
     },
     {
       "month": "2024-10",
-      "songCount": 106,
+      "songCount": 108,
       "liveItemCount": 133,
       "performanceCount": 1544,
       "latestRelease": {
@@ -3767,7 +3775,7 @@
     },
     {
       "month": "2024-11",
-      "songCount": 106,
+      "songCount": 108,
       "liveItemCount": 135,
       "performanceCount": 1566,
       "latestRelease": {
@@ -3811,7 +3819,7 @@
     },
     {
       "month": "2024-12",
-      "songCount": 106,
+      "songCount": 108,
       "liveItemCount": 135,
       "performanceCount": 1566,
       "latestRelease": {
@@ -3843,7 +3851,7 @@
     },
     {
       "month": "2025-01",
-      "songCount": 110,
+      "songCount": 112,
       "liveItemCount": 137,
       "performanceCount": 1614,
       "latestRelease": {
@@ -3904,7 +3912,7 @@
     },
     {
       "month": "2025-02",
-      "songCount": 110,
+      "songCount": 112,
       "liveItemCount": 139,
       "performanceCount": 1649,
       "latestRelease": {
@@ -3942,7 +3950,7 @@
     },
     {
       "month": "2025-03",
-      "songCount": 110,
+      "songCount": 112,
       "liveItemCount": 139,
       "performanceCount": 1649,
       "latestRelease": {
@@ -3969,7 +3977,7 @@
     },
     {
       "month": "2025-04",
-      "songCount": 110,
+      "songCount": 112,
       "liveItemCount": 141,
       "performanceCount": 1669,
       "latestRelease": {
@@ -4013,7 +4021,7 @@
     },
     {
       "month": "2025-05",
-      "songCount": 110,
+      "songCount": 112,
       "liveItemCount": 142,
       "performanceCount": 1682,
       "latestRelease": {
@@ -4043,7 +4051,7 @@
     },
     {
       "month": "2025-06",
-      "songCount": 110,
+      "songCount": 112,
       "liveItemCount": 146,
       "performanceCount": 1690,
       "latestRelease": {
@@ -4097,7 +4105,7 @@
     },
     {
       "month": "2025-07",
-      "songCount": 111,
+      "songCount": 113,
       "liveItemCount": 147,
       "performanceCount": 1699,
       "latestRelease": {
@@ -4132,7 +4140,7 @@
     },
     {
       "month": "2025-08",
-      "songCount": 112,
+      "songCount": 114,
       "liveItemCount": 149,
       "performanceCount": 1737,
       "latestRelease": {
@@ -4181,7 +4189,7 @@
     },
     {
       "month": "2025-09",
-      "songCount": 112,
+      "songCount": 114,
       "liveItemCount": 150,
       "performanceCount": 1749,
       "latestRelease": {
@@ -4211,7 +4219,7 @@
     },
     {
       "month": "2025-11",
-      "songCount": 117,
+      "songCount": 119,
       "liveItemCount": 151,
       "performanceCount": 1775,
       "latestRelease": {
@@ -4273,7 +4281,7 @@
     },
     {
       "month": "2025-12",
-      "songCount": 117,
+      "songCount": 119,
       "liveItemCount": 154,
       "performanceCount": 1794,
       "latestRelease": {
@@ -4319,7 +4327,7 @@
     },
     {
       "month": "2026-01",
-      "songCount": 117,
+      "songCount": 119,
       "liveItemCount": 154,
       "performanceCount": 1794,
       "latestRelease": {
@@ -4346,7 +4354,7 @@
     },
     {
       "month": "2026-03",
-      "songCount": 119,
+      "songCount": 121,
       "liveItemCount": 158,
       "performanceCount": 1886,
       "latestRelease": {
@@ -4409,7 +4417,7 @@
     },
     {
       "month": "2026-04",
-      "songCount": 119,
+      "songCount": 121,
       "liveItemCount": 163,
       "performanceCount": 2004,
       "latestRelease": {
@@ -4477,7 +4485,7 @@
     },
     {
       "month": "2026-05",
-      "songCount": 119,
+      "songCount": 121,
       "liveItemCount": 170,
       "performanceCount": 2169,
       "latestRelease": {
@@ -4555,7 +4563,7 @@
     },
     {
       "month": "2026-06",
-      "songCount": 120,
+      "songCount": 122,
       "liveItemCount": 173,
       "performanceCount": 2241,
       "latestRelease": {
@@ -4612,7 +4620,7 @@
     },
     {
       "month": "2026-07",
-      "songCount": 120,
+      "songCount": 122,
       "liveItemCount": 178,
       "performanceCount": 2367,
       "latestRelease": {
@@ -4680,7 +4688,7 @@
     },
     {
       "month": "2026-08",
-      "songCount": 120,
+      "songCount": 122,
       "liveItemCount": 179,
       "performanceCount": 2377,
       "latestRelease": {
@@ -4716,7 +4724,7 @@
     },
     {
       "month": "2026-11",
-      "songCount": 121,
+      "songCount": 123,
       "liveItemCount": 181,
       "performanceCount": 2400,
       "latestRelease": {
@@ -4759,7 +4767,7 @@
     },
     {
       "month": "2026-12",
-      "songCount": 121,
+      "songCount": 123,
       "liveItemCount": 184,
       "performanceCount": 2446,
       "latestRelease": {

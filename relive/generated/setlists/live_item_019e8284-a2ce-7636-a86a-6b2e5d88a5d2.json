@@ -173,10 +173,13 @@
       "displayTitle": "おこちゃま戦争",
       "normalizedTitle": "おこちゃま戦争",
       "policy": "required",
+      "trackId": "song_01a2a889-4f84-79fa-bfa1-26afc4449979",
+      "aliases": [],
       "afterglowTailSec": 8,
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:sheet"
       }
     },
     {

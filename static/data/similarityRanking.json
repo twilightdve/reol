@@ -261,46 +261,6 @@
   },
   {
     "a": {
-      "liveItemUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
-      "liveItemSlug": "tokyo",
-      "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
-      "liveItemName": "TOKYO",
-      "date": "2017-02-26",
-      "place": "Zepp Tokyo"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-a20c-7fa9-8858-b25b14d2993a",
-      "liveItemSlug": "osaka-2",
-      "liveTitle": "REOL LAST LIVE「終楽章」",
-      "liveItemName": "OSAKA",
-      "date": "2017-10-20",
-      "place": "Zepp Namba"
-    },
-    "sharedCount": 15,
-    "score": 0.556
-  },
-  {
-    "a": {
-      "liveItemUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
-      "liveItemSlug": "tokyo",
-      "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
-      "liveItemName": "TOKYO",
-      "date": "2017-02-26",
-      "place": "Zepp Tokyo"
-    },
-    "b": {
-      "liveItemUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
-      "liveItemSlug": "tokyo-2",
-      "liveTitle": "REOL LAST LIVE「終楽章」",
-      "liveItemName": "TOKYO",
-      "date": "2017-10-22",
-      "place": "豊洲PIT"
-    },
-    "sharedCount": 15,
-    "score": 0.556
-  },
-  {
-    "a": {
       "liveItemUuid": "019e8284-be0d-7313-9126-280dce017540",
       "liveItemSlug": "rock-japan-2",
       "liveTitle": "ROCK IN JAPAN FESTIVAL 2022 HILLSIDE STAGE",
@@ -321,6 +281,46 @@
   },
   {
     "a": {
+      "liveItemUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "liveItemSlug": "tokyo",
+      "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
+      "liveItemName": "TOKYO",
+      "date": "2017-02-26",
+      "place": "Zepp Tokyo"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-a20c-7fa9-8858-b25b14d2993a",
+      "liveItemSlug": "osaka-2",
+      "liveTitle": "REOL LAST LIVE「終楽章」",
+      "liveItemName": "OSAKA",
+      "date": "2017-10-20",
+      "place": "Zepp Namba"
+    },
+    "sharedCount": 15,
+    "score": 0.536
+  },
+  {
+    "a": {
+      "liveItemUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "liveItemSlug": "tokyo",
+      "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
+      "liveItemName": "TOKYO",
+      "date": "2017-02-26",
+      "place": "Zepp Tokyo"
+    },
+    "b": {
+      "liveItemUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "liveItemSlug": "tokyo-2",
+      "liveTitle": "REOL LAST LIVE「終楽章」",
+      "liveItemName": "TOKYO",
+      "date": "2017-10-22",
+      "place": "豊洲PIT"
+    },
+    "sharedCount": 15,
+    "score": 0.536
+  },
+  {
+    "a": {
       "liveItemUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
       "liveItemSlug": "osaka",
       "liveTitle": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
@@ -337,7 +337,7 @@
       "place": "Zepp Namba"
     },
     "sharedCount": 14,
-    "score": 0.538
+    "score": 0.519
   },
   {
     "a": {
@@ -357,7 +357,7 @@
       "place": "豊洲PIT"
     },
     "sharedCount": 14,
-    "score": 0.538
+    "score": 0.519
   },
   {
     "a": {

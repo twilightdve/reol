@@ -2134,6 +2134,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "01a2a889-4f83-72b7-977d-99d54d533068",
+      "discographyTitle": "【kradness＆れをる】 おこちゃま戦争",
+      "discographySlug": "kradness-okochama-sensou",
+      "releaseDate": "2013-11-29",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 2,
+      "firstPlayedDate": "2017-10-20",
+      "lastPlayedDate": "2017-10-22",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
       "discographyTitle": "BBBang",
       "discographySlug": "bbbang",
@@ -2203,6 +2215,18 @@
       "totalPlays": 1,
       "firstPlayedDate": "2025-07-26",
       "lastPlayedDate": "2025-07-26",
+      "coverageRate": 1
+    },
+    {
+      "discographyUuid": "01a2a889-4f97-7dcc-a683-3750ef741344",
+      "discographyTitle": "【kradness＆れをる】 再教育",
+      "discographySlug": "kradness-saikyouiku",
+      "releaseDate": "2013-08-03",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 1,
+      "firstPlayedDate": "2014-02-01",
+      "lastPlayedDate": "2014-02-01",
       "coverageRate": 1
     },
     {
