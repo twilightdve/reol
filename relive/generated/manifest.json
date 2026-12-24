@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:02:25.149Z",
+  "generatedAt": "2026-12-24T11:02:39.072Z",
   "source": {
     "liveJsonPath": "static/data/live.json",
     "discographyJsonPath": "static/data/discography.json",
     "venueEnrichmentPath": "static/data/relive-venue-enrichment.json",
     "venueLayoutOverridesPath": "src/data/relive/venue-layout-overrides.json",
     "liveJsonHash": "4775285ae53082e9b928f31922cc95129f1d4f1fa3c5b2262c0799307a1bd3f5",
-    "discographyJsonHash": "e43faeaf939863bc8caed6fb19681c63cf7d5c1094faf927edef88aeaa532da9",
+    "discographyJsonHash": "6386e43e86beec1e3c25cc7561a6fa76f250f3e4d97eacb09a3ebcd626c0c758",
     "venueEnrichmentHash": "a521d6485a1898eb30b3681e62fe9e87146caa06d66979a76fc15bd2e9105c9d",
     "venueLayoutOverridesHash": "f0ecd8853c39c173bcacab76e0b5b172db41164a14f44b9d8e16d1515ec3bc68"
   },

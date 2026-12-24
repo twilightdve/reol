@@ -10992,6 +10992,198 @@
           "url": "https://natalie.mu/music/news/310398"
         }
       ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7027-bd8c-0aa75c33bad8",
+      "slug": "takashi-aoki",
+      "name": "Takashi Aoki",
+      "type": "person",
+      "aliases": [],
+      "headline": "映像プロデューサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7266-85cb-383f99cc412a",
+      "slug": "masaya-yoshida",
+      "name": "Masaya Yoshida",
+      "type": "person",
+      "aliases": [],
+      "headline": "編集",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-73e4-84c9-a7f843a3c586",
+      "slug": "manami-oshiro",
+      "name": "Manami Oshiro",
+      "type": "person",
+      "aliases": [],
+      "headline": "クリエイティブプロデューサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-73f0-b3ed-bc29b345faf4",
+      "slug": "yasunori-sugiyama",
+      "name": "Yasunori Sugiyama",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-76d9-bcc6-830aa36d0f4f",
+      "slug": "sho-suehiro",
+      "name": "Sho Suehiro",
+      "type": "person",
+      "aliases": [],
+      "headline": "振付",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7b07-b01f-70cecea9b514",
+      "slug": "keiko-miyake",
+      "name": "Keiko Miyake",
+      "type": "person",
+      "aliases": [],
+      "headline": "美術",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7b15-bf55-8db68a5849e4",
+      "slug": "asuka-takizawa",
+      "name": "Asuka Takizawa",
+      "type": "person",
+      "aliases": [],
+      "headline": "クリエイティブプロデューサー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7bfd-bc42-2e54188fb980",
+      "slug": "shun-sasaki",
+      "name": "Shun Sasaki",
+      "type": "person",
+      "aliases": [],
+      "headline": "タイポグラフィデザイン",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7c97-9639-4a9fefc30d29",
+      "slug": "ayako-mitsui",
+      "name": "Ayako Mitsui",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作進行",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7d71-b70a-1016ab5f8d55",
+      "slug": "hideo-ihara",
+      "name": "Hideo Ihara",
+      "type": "person",
+      "aliases": [],
+      "headline": "モーションディレクター",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7dac-ad15-261ecc5a0ee2",
+      "slug": "naoki-ito",
+      "name": "Naoki Ito",
+      "type": "person",
+      "aliases": [],
+      "headline": "モーションカメラ",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a732-d2f3-7e7b-9760-cc19de5bb45d",
+      "slug": "akiyoshi-fukudome",
+      "name": "Akiyoshi Fukudome",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影監督",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ]
     }
   ],
   "credits": [
@@ -66821,6 +67013,348 @@
         }
       ],
       "order": 2772
+    },
+    {
+      "uuid": "01a2a6f8-759d-7ae7-80d1-664b077a5931",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": "019e82a6-f1fd-755f-87ce-e4e9c98cb8a0",
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「LUVORATORRRRRY!」[Live at 'ハーメルンの大号令' Tokyo]",
+          "url": "https://www.youtube.com/watch?v=fx9wIXvzf08"
+        }
+      ],
+      "order": 2773
+    },
+    {
+      "uuid": "01a2a6f8-759d-748d-945f-4cad5335d29c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": "019e82a6-f1fd-755f-87ce-e4e9c98cb8a0",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「LUVORATORRRRRY!」[Live at 'ハーメルンの大号令' Tokyo]",
+          "url": "https://www.youtube.com/watch?v=fx9wIXvzf08"
+        }
+      ],
+      "order": 2774
+    },
+    {
+      "uuid": "01a2a6f8-759d-7cae-8914-c37378ae578a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": "019e82a6-f1fd-755f-87ce-e4e9c98cb8a0",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「LUVORATORRRRRY!」[Live at 'ハーメルンの大号令' Tokyo]",
+          "url": "https://www.youtube.com/watch?v=fx9wIXvzf08"
+        }
+      ],
+      "order": 2775
+    },
+    {
+      "uuid": "01a2a732-d2f3-713f-9db8-cb423e4ee91a",
+      "personUuid": "01a2a732-d2f3-7e7b-9760-cc19de5bb45d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "撮影監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2776
+    },
+    {
+      "uuid": "01a2a732-d2f3-7639-814d-78a9115a18ed",
+      "personUuid": "01a2a732-d2f3-73f0-b3ed-bc29b345faf4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "照明",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2777
+    },
+    {
+      "uuid": "01a2a732-d2f3-777c-bff9-5cab4efc5fea",
+      "personUuid": "01a2a732-d2f3-7dac-ad15-261ecc5a0ee2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "モーションカメラ",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2778
+    },
+    {
+      "uuid": "01a2a732-d2f3-7659-8346-fa19877714f3",
+      "personUuid": "01a2a732-d2f3-7b07-b01f-70cecea9b514",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "美術",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2779
+    },
+    {
+      "uuid": "01a2a732-d2f3-7db5-b42c-2bc72b862dd6",
+      "personUuid": "01a2a732-d2f3-7266-85cb-383f99cc412a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2780
+    },
+    {
+      "uuid": "01a2a732-d2f3-711a-ab01-843e96313018",
+      "personUuid": "01a2a732-d2f3-7d71-b70a-1016ab5f8d55",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "モーションディレクター",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2781
+    },
+    {
+      "uuid": "01a2a732-d2f3-7e49-a6a9-028061f17ce5",
+      "personUuid": "01a2a732-d2f3-7bfd-bc42-2e54188fb980",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "タイポグラフィデザイン",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2782
+    },
+    {
+      "uuid": "01a2a732-d2f3-7d32-beb9-74e23ccbda25",
+      "personUuid": "01a2a732-d2f3-76d9-bcc6-830aa36d0f4f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2783
+    },
+    {
+      "uuid": "01a2a732-d2f3-742e-acb6-b8f5253efa4c",
+      "personUuid": "01a2a732-d2f3-7b15-bf55-8db68a5849e4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "クリエイティブプロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2784
+    },
+    {
+      "uuid": "01a2a732-d2f3-71c9-9c87-1445ab2746a4",
+      "personUuid": "01a2a732-d2f3-73e4-84c9-a7f843a3c586",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "クリエイティブプロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2785
+    },
+    {
+      "uuid": "01a2a732-d2f3-7b1e-87ca-e2998ab6c0e3",
+      "personUuid": "01a2a732-d2f3-7027-bd8c-0aa75c33bad8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "映像プロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2786
+    },
+    {
+      "uuid": "01a2a732-d2f3-7945-a74f-9fb3cf1948de",
+      "personUuid": "01a2a732-d2f3-7c97-9639-4a9fefc30d29",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "制作進行",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2787
+    },
+    {
+      "uuid": "01a2a732-d2f3-7f16-bc5f-0ff79b0ac91d",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2788
+    },
+    {
+      "uuid": "01a2a732-d2f3-7af8-a76b-4b7994aa0189",
+      "personUuid": "01a2a0d5-07eb-7b05-bf59-48add077ed0c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ギミアブレスタッナウ」公式MV（映像末尾のクレジット）",
+          "url": "https://www.youtube.com/watch?v=n5CwXuyNfoc"
+        }
+      ],
+      "order": 2789
+    },
+    {
+      "uuid": "01a2a6d4-6dbc-71db-88d9-843a6e9381be",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b9f9-7865-84a7-e9853fda1749",
+      "itemSongUuid": null,
+      "role": "ヘッドピース",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram（「綺羅綺羅」ジャケット写真）",
+          "url": "https://www.instagram.com/p/CsqbwXkptqx/"
+        }
+      ],
+      "order": 2790
     }
   ]
 }
