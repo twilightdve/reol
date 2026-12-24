@@ -965,7 +965,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -4222,7 +4222,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
   },
   {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
@@ -6030,7 +6030,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a178703d5decc1be71f61bba"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a178703d5decc1be71f61bba"
   },
   {
     "discographyUuid": "019e8282-7a2b-7261-a873-761451702a1c",
@@ -6586,7 +6586,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
   },
   {
     "discographyUuid": "019e8282-78f1-73fc-a385-038b060a52dc",
@@ -7594,7 +7594,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": null
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
     "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
@@ -9274,7 +9274,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -11076,7 +11076,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -12685,7 +12685,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
   },
   {
     "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
@@ -13466,7 +13466,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
   },
   {
     "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
@@ -13835,7 +13835,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
   },
   {
     "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
@@ -14120,7 +14120,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
   },
   {
     "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
@@ -16670,7 +16670,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
   },
   {
     "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
@@ -18075,6 +18075,42 @@
         "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
         "discographyPostId": "1292770975742754817",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、「第六感」リリックビデオ公開＆生配信ライヴの詳細決定<a href=\"https://t.co/RtikXn7uoy\">https://t.co/RtikXn7uoy</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1292770975742754817?ref_src=twsrc%5Etfw\">August 10, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a757-ca05-797a-b72b-6437c3962231",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1297398210982555649",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol 新曲💿「第六感」が今日からカラオケ🎤配信開始📡<br><br>JOYSOUNDで歌って楽しんで😘<a href=\"https://t.co/fvzodRV3kc\">https://t.co/fvzodRV3kc</a><a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a> <a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a></p>&mdash; JOYSOUND(ジョイサウンド)公式 (@JOYSOUND_PR) <a href=\"https://x.com/JOYSOUND_PR/status/1297398210982555649?ref_src=twsrc%5Etfw\">August 23, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a757-ca07-7188-a49e-62cb768d5d43",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1298923209555947521",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が「<a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a>」のライブ映像を公開🎉<br>先日行われた無観客ライブの模様を収めた今作🧐<br>巨大ビジョンやとんでもない数のレーザーなど、通常の公演以上にこだわり抜かれた演出をお手元で体験してください📺<a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1298923209555947521?ref_src=twsrc%5Etfw\">August 27, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a757-ca08-7064-9ea5-886c7abfdf9b",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1298923254824878081",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、BOAT RACEのCMソング「第六感」のライブ映像を公開　<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> | <a href=\"https://t.co/LYCMTWhKRP\">https://t.co/LYCMTWhKRP</a> <a href=\"https://t.co/SRmWQecUy9\">pic.twitter.com/SRmWQecUy9</a></p>&mdash; SPICE[音楽情報メディア]／e＋ (@spice_mu) <a href=\"https://x.com/spice_mu/status/1298923254824878081?ref_src=twsrc%5Etfw\">August 27, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a757-ca09-7ad7-b336-771b597024ed",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1298923367471316999",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️ライヴ映像公開◽️<br><br>8/16(sun)にLINE CUBE SHIBUYA(渋谷公会堂)にて開催された <a href=\"https://x.com/hashtag/Reol%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%B4?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol生配信ライヴ</a> より、「第六感」を公開しました！<br>通常の公演以上にこだわり抜かれた演出は必見です。<br><br>Reol - 第六感 / THE SIXTH SENSE [Live at ハーメルンの大号令 -接続編-]<a href=\"https://t.co/HYm2PKFHWb\">https://t.co/HYm2PKFHWb</a> <a href=\"https://t.co/8QF74ojy3V\">pic.twitter.com/8QF74ojy3V</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1298923367471316999?ref_src=twsrc%5Etfw\">August 27, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a757-ca0a-7144-acf7-03aa32e3abd7",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1298923497851215872",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、新曲「第六感」ライブ映像公開 <a href=\"https://t.co/S6YzJNXVNv\">https://t.co/S6YzJNXVNv</a> <a href=\"https://t.co/UfjbXKwPsy\">pic.twitter.com/UfjbXKwPsy</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1298923497851215872?ref_src=twsrc%5Etfw\">August 27, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2a757-ca0b-7cbc-ba23-0d2938cc931b",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1298923840827879425",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">第六感の初歌唱ライヴ映像を公開しました　ラストサビは映像化をお楽しみに！<a href=\"https://t.co/r2M2CWYJ0K\">https://t.co/r2M2CWYJ0K</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1298923840827879425?ref_src=twsrc%5Etfw\">August 27, 2020</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -19902,7 +19938,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b20063d3a6d09bde8c383358"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b20063d3a6d09bde8c383358"
   },
   {
     "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
@@ -20199,7 +20235,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
   },
   {
     "discographyUuid": "019e8282-6a4d-7a37-ab02-a4b40f372a33",
@@ -21213,7 +21249,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
   },
   {
     "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
@@ -22368,7 +22404,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
   },
   {
     "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
@@ -23260,7 +23296,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
   },
   {
     "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
@@ -26233,7 +26269,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": null
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
     "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",

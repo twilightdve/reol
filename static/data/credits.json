@@ -67355,6 +67355,196 @@
         }
       ],
       "order": 2790
+    },
+    {
+      "uuid": "01a2a766-7f86-7445-b6dc-be339731af82",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9b0b-7f45-899a-ac47ee172c60",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜BIG FOREST LIVE 終演後",
+          "url": "https://www.instagram.com/p/BJoh_LghPiW/"
+        }
+      ],
+      "order": 2791
+    },
+    {
+      "uuid": "01a2a766-7f87-7872-ae6d-43203e97f3e6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aa1a-7693-9934-f043910ff12e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜文明ココロミー 西の塔",
+          "url": "https://www.instagram.com/p/B0OT2l2phEt/"
+        }
+      ],
+      "order": 2792
+    },
+    {
+      "uuid": "01a2a766-7f87-79ac-b38a-f3ff190f8d64",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aa7a-7493-9934-11e7e79d9956",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜文明ココロミー 名古屋",
+          "url": "https://www.instagram.com/p/B0OT5NWJZy1/"
+        }
+      ],
+      "order": 2793
+    },
+    {
+      "uuid": "01a2a766-7f85-796d-a0c5-3109e273d869",
+      "personUuid": "01a28f5c-4fa3-77e5-aa38-647753e93da7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜赤裸裸 アーティスト写真",
+          "url": "https://www.instagram.com/p/Cdimyw2psJD/"
+        }
+      ],
+      "order": 2794
+    },
+    {
+      "uuid": "01a2a766-7f85-74c1-a88d-2ae7219084cd",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜赤裸裸 アーティスト写真",
+          "url": "https://www.instagram.com/p/Cdimyw2psJD/"
+        }
+      ],
+      "order": 2795
+    },
+    {
+      "uuid": "01a2a766-7f85-7c62-a399-5f4fcf75987e",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜赤裸裸 アーティスト写真",
+          "url": "https://www.instagram.com/p/Cdimyw2psJD/"
+        }
+      ],
+      "order": 2796
+    },
+    {
+      "uuid": "01a2a766-7f84-777b-83ad-ce0e808a520d",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜煽げや尊し アーティスト写真",
+          "url": "https://www.instagram.com/p/CgbrpWfJ55Z/"
+        }
+      ],
+      "order": 2797
+    },
+    {
+      "uuid": "01a2a766-7f84-7289-8837-23b09ff54f97",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜煽げや尊し アーティスト写真",
+          "url": "https://www.instagram.com/p/CgbrpWfJ55Z/"
+        }
+      ],
+      "order": 2798
+    },
+    {
+      "uuid": "01a2a766-7f84-798d-9f9e-44ca5be3ebbe",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b788-7d1d-a5f7-c81d27df50ac",
+      "itemSongUuid": null,
+      "role": "ヘア＆メイク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 Instagram｜煽げや尊し アーティスト写真",
+          "url": "https://www.instagram.com/p/CgbrpWfJ55Z/"
+        }
+      ],
+      "order": 2799
+    },
+    {
+      "uuid": "01a2a766-7f86-7d89-9169-17bd46b6e021",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8a590c392b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "配信告知の写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜DEAD CENTER feat. LiSA 告知",
+          "url": "https://www.instagram.com/p/DTPnkjuk7Wo/"
+        }
+      ],
+      "order": 2800
     }
   ]
 }
