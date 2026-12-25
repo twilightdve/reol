@@ -73825,6 +73825,254 @@
         }
       ],
       "order": 3063
+    },
+    {
+      "uuid": "01a2abea-e68d-70d8-b52e-072a9f810b35",
+      "personUuid": "01a2abea-e688-73d4-94d7-5ae8a194bb9f",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "フーディーとロングTシャツ",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Ricono 本人の投稿",
+          "url": "https://x.com/ricono226/status/1215639130434162689"
+        }
+      ],
+      "order": 3064
+    },
+    {
+      "uuid": "01a2abea-e68d-7b8d-83c1-ac60a3fa0e00",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "live",
+      "targetUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "itemSongUuid": null,
+      "role": "BGM制作",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "イントロBGMと場面転換BGM",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masayoshi Iimori 本人の投稿",
+          "url": "https://x.com/masayoshiiimori/status/1525326996284198913"
+        }
+      ],
+      "order": 3065
+    },
+    {
+      "uuid": "01a2abea-e68d-7d8d-a5fa-c86457a5f59b",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "itemSongUuid": null,
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "イントロと3D基調の背景映像",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "筆者 本人の投稿",
+          "url": "https://x.com/hissya/status/1526533564103176192"
+        }
+      ],
+      "order": 3066
+    },
+    {
+      "uuid": "01a2ac1c-5ea9-78c7-94fb-b21b3a1a98fb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿（激情アラートのツアーメンバー紹介）",
+          "url": "https://x.com/RRReol/status/1519677646711697408"
+        },
+        {
+          "label": "Reol本人の投稿（激情アラートの終了後のメンバー紹介）",
+          "url": "https://x.com/RRReol/status/1526526301309648896"
+        }
+      ],
+      "order": 3067
+    },
+    {
+      "uuid": "01a2ac1c-5ea9-7fb6-ae54-b37d40999cd0",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "live",
+      "targetUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "「金字塔」のライブ用リミックス",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masayoshi Iimori 本人の投稿",
+          "url": "https://x.com/masayoshiiimori/status/1525326996284198913"
+        },
+        {
+          "label": "Reol本人の投稿（激情アラートの終了後のメンバー紹介）",
+          "url": "https://x.com/RRReol/status/1526526301309648896"
+        }
+      ],
+      "order": 3068
+    },
+    {
+      "uuid": "01a2ac1c-5ea8-78a9-943e-7e276d4e1d8c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音 本人の投稿",
+          "url": "https://x.com/aoooooooooo6/status/1519320774095491072"
+        },
+        {
+          "label": "Reol本人の投稿（激情アラートのツアーメンバー紹介）",
+          "url": "https://x.com/RRReol/status/1519677646711697408"
+        }
+      ],
+      "order": 3069
+    },
+    {
+      "uuid": "01a2abea-e688-72f6-b187-685135b1579f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人の投稿",
+          "url": "https://x.com/shimp_mn/status/1524932845055410176"
+        }
+      ],
+      "order": 3070
+    },
+    {
+      "uuid": "01a2abea-e689-7712-b93a-8b8117981ac8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人の投稿",
+          "url": "https://x.com/shimp_mn/status/1524932845055410176"
+        }
+      ],
+      "order": 3071
+    },
+    {
+      "uuid": "01a2ac1c-5ea8-7b0d-b547-a0597eb94c18",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音 本人の投稿",
+          "url": "https://x.com/aoooooooooo6/status/1519703224487321600"
+        },
+        {
+          "label": "Reol本人の投稿（激情アラートのツアーメンバー紹介）",
+          "url": "https://x.com/RRReol/status/1519677646711697408"
+        }
+      ],
+      "order": 3072
+    },
+    {
+      "uuid": "01a2ac1c-5ea8-7309-9586-89b010a7c1da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮 本人の投稿",
+          "url": "https://x.com/shunsukedrums/status/1519679610279333889"
+        },
+        {
+          "label": "Reol本人の投稿（激情アラートのツアーメンバー紹介）",
+          "url": "https://x.com/RRReol/status/1519677646711697408"
+        }
+      ],
+      "order": 3073
+    },
+    {
+      "uuid": "01a2abea-e68c-7f6d-bfe4-db154f6c7dad",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人の投稿",
+          "url": "https://x.com/shimp_mn/status/1164863907757821952"
+        }
+      ],
+      "order": 3074
+    },
+    {
+      "uuid": "01a2abea-e68c-79ff-b2e6-66561228c6e5",
+      "personUuid": "01a2ab7c-422e-722e-b04a-f2548c8f4371",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "衣装デザイン",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ダンサーの衣装",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "佐藤リナ 本人の投稿",
+          "url": "https://x.com/rina_o21/status/1164343322082545664"
+        }
+      ],
+      "order": 3075
     }
   ]
 }
