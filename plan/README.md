@@ -93,6 +93,7 @@ Reol非公式ファンサイト「!Legit」(https://reol.twilightea.com/) の UI
 | [84-credits.md](./84-credits.md) | クレジット(参加アーティスト・スタッフ)の欄と人物ページ `/people/<slug>/`。正本の person・credit タブ(未作成の間は空で、見た目は変わらない)を読み、曲・ツアー・公演ページに出す。人物の参加作は担当から逆引き。ネタバレはセットリストと同じく隠し、人物ページと公開用 JSON には終わるまで入れない。掲載は編集リポジトリの承認を通った行だけ |
 | [85-list-grid-view.md](./85-list-grid-view.md) | DISCOGRAPHY・LIVE・PLACE の一覧に「リスト／グリッド」の切り替えを足した。画像のグリッド(DISCOGRAPHY は正方形、LIVE・PLACE は 16:9)。押すと LIVE はページへ、DISCOGRAPHY・PLACE は段の下に開く。表示は端末に覚え、行へのリンクで来た時はリスト。CLS の懸念 |
 | [86-instagram-related-posts.md](./86-instagram-related-posts.md) | 関連ポストに Instagram を足した(サイト側)。正本の投稿 3 タブの `ig:` 行を共通の決まりで検査し、X と同じ並びに出す。両方ある時だけ媒体の絞り込み。Instagram は押した時だけ公式の埋め込みを読む。開催中のツアーは同意まで隠す。配布先の GAS の更新が先に要る |
+| [87-release-notes.md](./87-release-notes.md) | リリースノート(/updates/)。本番に出した版どうしの比較と、手書きのサイトの変更 |
 | [40-end-article-design.md](./40-end-article-design.md) | 楽曲記事「エンド」の記事別デザイン: 曇った海の水平線に沈む終止符、エンド●レス、黒枠の葬式、届かない電話、光に包まれた終止符 |
 | [legit-improvement-plan.md](./legit-improvement-plan.md) | 外部観察ベースの改善プラン・実装引き継ぎ資料(2026-07-26)。見送り項目リスト(§6)を含む — 大半実装済み(状況は27で更新) |
 | [issues/](./issues/) | GitHub Issue化できる粒度の個別Issue案(13件) |
