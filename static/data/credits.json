@@ -11906,6 +11906,253 @@
           "url": "https://www.instagram.com/_majiko_/"
         }
       ]
+    },
+    {
+      "uuid": "01a2ab7b-0115-7736-8d36-dba31735f43a",
+      "slug": "reina-sumi",
+      "name": "住玲衣奈",
+      "type": "person",
+      "aliases": [
+        "Reina Sumi"
+      ],
+      "headline": "ダンサー",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオにダンサーとして出演。",
+      "links": [],
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7b-0118-7f16-9e80-7950e4f98752",
+      "slug": "yono",
+      "name": "羊野",
+      "type": "person",
+      "aliases": [],
+      "headline": "イラストレーター",
+      "summary": "Reolのツアーグッズのイラストを担当。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/youn_o"
+        }
+      ],
+      "sources": [
+        {
+          "label": "羊野 公式X｜美辞学グッズのイラスト",
+          "url": "https://x.com/youn_o/status/2029942455530050017"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422d-7023-9cdd-bc84583eb4af",
+      "slug": "hisanori-watariguchi",
+      "name": "Hisanori Watariguchi",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影アシスタント",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで撮影アシスタントを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422d-7501-9e85-33036899c4a8",
+      "slug": "motoki-tanaka",
+      "name": "Motoki Tanaka",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明監督",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで照明監督を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422d-7c36-8e17-5c73bb0a3e5a",
+      "slug": "shinnosuke-mizuno",
+      "name": "Shinnosuke Mizuno",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影アシスタント",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで撮影アシスタントを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422d-7ff7-a9e8-fef7111c158f",
+      "slug": "takayuki-mitsuizumi",
+      "name": "Takayuki Mitsuizumi",
+      "type": "person",
+      "aliases": [],
+      "headline": "美術デザイン",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで美術デザインを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-714f-bb88-a230b8a821fa",
+      "slug": "imagica-lab",
+      "name": "IMAGICA Lab",
+      "type": "team",
+      "aliases": [],
+      "headline": "ポストプロダクション",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオでポストプロダクションを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-722e-b04a-f2548c8f4371",
+      "slug": "rina-sato",
+      "name": "Rina Sato",
+      "type": "person",
+      "aliases": [],
+      "headline": "スタイリスト",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオでスタイリストを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-73c3-9d9d-14bd30fa11ea",
+      "slug": "kaoru-sakata",
+      "name": "Kaoru Sakata",
+      "type": "person",
+      "aliases": [],
+      "headline": "MA",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオでMAを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-741e-887f-c468bc5b82ca",
+      "slug": "takahiro-uchida",
+      "name": "Takahiro Uchida",
+      "type": "person",
+      "aliases": [],
+      "headline": "編集",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで編集を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-7453-a986-8be1ff48ea77",
+      "slug": "taisei-naito",
+      "name": "Taisei Naito",
+      "type": "person",
+      "aliases": [],
+      "headline": "靴制作",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで靴制作を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-752d-9449-cdec2bb2d0f5",
+      "slug": "shogo-honda",
+      "name": "Shogo Honda",
+      "type": "person",
+      "aliases": [],
+      "headline": "制作進行",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで制作進行を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-7592-8289-ceb38d5495cf",
+      "slug": "kaoru-namikawa",
+      "name": "Kaoru Namikawa",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明アシスタント",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで照明アシスタントを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-7676-b5c0-ced0fefc8950",
+      "slug": "yumeto-kitayama",
+      "name": "Yumeto Kitayama",
+      "type": "person",
+      "aliases": [],
+      "headline": "カラリスト",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオでカラリストを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-783f-a70a-548d378d10bb",
+      "slug": "shiori-ikemoto",
+      "name": "Shiori Ikemoto",
+      "type": "person",
+      "aliases": [],
+      "headline": "照明アシスタント",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで照明アシスタントを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
     }
   ],
   "credits": [
@@ -71745,6 +71992,296 @@
         }
       ],
       "order": 2974
+    },
+    {
+      "uuid": "01a2ab41-1a01-705c-9482-de0337699af5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e742-712a-b02a-6f4969cdb7e6",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2032784415982858701"
+        }
+      ],
+      "order": 2975
+    },
+    {
+      "uuid": "01a2ab41-1a02-7228-ad86-69e5b3ba8a89",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ea47-7700-b47f-ce07cf0cf38d",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2034949563380097443"
+        },
+        {
+          "label": "公式投稿 @RRReol_official（終演後）",
+          "url": "https://x.com/RRReol_official/status/2034944919522222237"
+        }
+      ],
+      "order": 2976
+    },
+    {
+      "uuid": "01a2ab41-1a02-7228-ad86-69e66cd43a01",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-eaa8-7608-bcf7-a21340afa42d",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2035663694621966699"
+        },
+        {
+          "label": "公式投稿 @RRReol_official（終演後）",
+          "url": "https://x.com/RRReol_official/status/2035669366667403670"
+        }
+      ],
+      "order": 2977
+    },
+    {
+      "uuid": "01a2ab41-1a03-747a-b0e4-82baa79fd16a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-eb96-7f88-882d-79cf86a6d621",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2037851583539827101"
+        }
+      ],
+      "order": 2978
+    },
+    {
+      "uuid": "01a2ab41-1a03-747a-b0e4-82bba24f11f1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ec07-7b6b-a7d7-b2f7d742e3db",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2040376488034443325"
+        }
+      ],
+      "order": 2979
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-413c5cc99da5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ec68-7ef7-a62b-7b46f4ddcd9b",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2042912947115299311"
+        },
+        {
+          "label": "公式投稿 @RRReol_official（終演後）",
+          "url": "https://x.com/RRReol_official/status/2042921883906248822"
+        }
+      ],
+      "order": 2980
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-413d536bca4d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ecc7-72d8-892d-6b5849778f8e",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2045447603249377294"
+        },
+        {
+          "label": "公式投稿 @RRReol_official（終演後）",
+          "url": "https://x.com/RRReol_official/status/2045449964038635614"
+        }
+      ],
+      "order": 2981
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-413ef03b22e0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ed23-7141-92cc-06d8f958f7c5",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2045817751802171723"
+        },
+        {
+          "label": "公式投稿 @RRReol_official（終演後）",
+          "url": "https://x.com/RRReol_official/status/2045817935927886134"
+        }
+      ],
+      "order": 2982
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-413f821edfea",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ed83-7511-bbd9-a1ebbe3d7f09",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2049441248562311577"
+        }
+      ],
+      "order": 2983
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-4140308ec01d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ede7-798a-83f6-183a50e8776a",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2053063298812350830"
+        },
+        {
+          "label": "公式投稿 @RRReol_official（終演後）",
+          "url": "https://x.com/RRReol_official/status/2053061403226083365"
+        }
+      ],
+      "order": 2984
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-414116087655",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ee54-7b7c-a2aa-205a32069d45",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2053433723492905247"
+        }
+      ],
+      "order": 2985
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-41423ac78670",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-eebd-7c61-baa5-d69014b33336",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2055603842507809211"
+        }
+      ],
+      "order": 2986
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-414367271893",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ef25-7237-a199-1ebc13374624",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2058144163762417791"
+        }
+      ],
+      "order": 2987
+    },
+    {
+      "uuid": "01a2ab41-1a04-7132-b75b-414442240bd5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ef89-7f89-b54f-bbde3ec71efa",
+      "itemSongUuid": null,
+      "role": "出演アーティスト",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "公開投稿 @RRReol（終演後）",
+          "url": "https://x.com/RRReol/status/2058492665910698142"
+        }
+      ],
+      "order": 2988
     }
   ]
 }
