@@ -1648,6 +1648,12 @@
             "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
             "liveItemPostId": "ig:Dg-E-vhk4Vn",
             "liveItemPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"link\",\"postedAt\":\"2026-12-15\",\"url\":\"https://www.instagram.com/p/Dg-E-vhk4Vn/\",\"v\":1}"
+          },
+          {
+            "liveItemPostUuid": "01a2aa23-05d3-735f-8efe-9e196a87c718",
+            "liveItemUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+            "liveItemPostId": "2130226023308628074",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「Reol Secret Live 極秘 LEGIT #2」<br>12/15 東の宴・Zepp Shinjuku公演<br>トークコーナー生配信決定📹<br><br>&quot;Legit&quot;会員であれば、どなたでもご覧いただけます。<br>専用アプリFanStreamのDL、ログインをお忘れなく🕊️<br><br>詳細は下記をご覧ください。<br>▼ <a href=\"https://t.co/LY6siaQ118\">https://t.co/LY6siaQ118</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2130226023308628074?ref_src=twsrc%5Etfw\">December 8, 2026</a></blockquote>\n\n"
           }
         ]
       }
@@ -14589,7 +14595,18 @@
         "posts": []
       }
     ],
-    "reports": []
+    "reports": [
+      {
+        "liveReportUuid": "01a2aaad-3491-7cbb-b0f0-d34e8d53e2c2",
+        "liveUuid": "019e8284-8a60-7ab0-b760-4ee7014359a6",
+        "liveReportName": "CENTRAL 2日目レポート｜ReolのVIVAL出演（THE FIRST TIMES）",
+        "liveReportUrl": "https://www.thefirsttimes.jp/report/0000596201/",
+        "ogImage": "https://www.thefirsttimes.jp/admin/wp-content/uploads/5025/04/20250406-suna-143001-1200x630.jpg",
+        "ogImageWidth": null,
+        "ogImageHeight": null,
+        "ogSiteName": "THE FIRST TIMES"
+      }
+    ]
   },
   {
     "liveUuid": "019e8284-89f1-7259-9f8c-d861048a59e6",
@@ -36728,6 +36745,30 @@
         "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
         "livePostId": "1405467410111504384",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️チケット プレゼント◽️<br><br> 白夜極光 公式Twitter(<a href=\"https://x.com/AlchemyStarsJP?ref_src=twsrc%5Etfw\">@AlchemyStarsJP</a>)をフォロー&amp;リツイートで、「Reol Installation Concert 2021 音沙汰」各会場(6/26東京・6/27大阪) 1組2名様にペアチケットがプレゼントされます！<br>詳細は白夜極光のアカウントにて。 <a href=\"https://t.co/0V0wPBfoRH\">https://t.co/0V0wPBfoRH</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1405467410111504384?ref_src=twsrc%5Etfw\">June 17, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa5a-2dd0-73cc-89ab-bdb01cb85e44",
+        "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
+        "livePostId": "1385926501221249026",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️有観客ライヴ開催決定◽️<br><br>Reol Installation Concert 2021 音沙汰<a href=\"https://t.co/xuNFROxndo\">https://t.co/xuNFROxndo</a><br><br>♟2021/6/26(sat) 東京<br>LINE CUBE SHIBUYA(渋谷公会堂)<br><br>♟2021/6/27(sun) 大阪<br>フェニーチェ堺<br><br>FCチケット先行今夜21時より開始🌙<br>その他公演詳細はこちらから <a href=\"https://t.co/0Y42zwwzjZ\">https://t.co/0Y42zwwzjZ</a> <a href=\"https://t.co/9EmljmpBJW\">pic.twitter.com/9EmljmpBJW</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1385926501221249026?ref_src=twsrc%5Etfw\">April 24, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa5a-2dd0-7b64-af78-56acfffc9c98",
+        "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
+        "livePostId": "1388471320346722310",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️ライヴ情報◽️<br><br>「Reol Installation Concert 2021 音沙汰」SNS先行を開始致しました。どなたでも抽選にご参加頂けます、ご希望の方は是非ご応募下さい。<br><br>♟2021/6/26(sat) 東京<br>LINE CUBE SHIBUYA(渋谷公会堂)<br><br>♟2021/6/27(sun) 大阪<br>フェニーチェ堺<br><br>[受付URL] <a href=\"https://t.co/D5mgyAFfxK\">https://t.co/D5mgyAFfxK</a> <a href=\"https://t.co/9knXyB22FB\">pic.twitter.com/9knXyB22FB</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1388471320346722310?ref_src=twsrc%5Etfw\">May 1, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa5a-2dd0-7b78-8aaa-aba262c8249c",
+        "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
+        "livePostId": "1388105564303986691",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️ライヴ情報◽️<br><br>明日18:00より、「Reol Installation Concert 2021 音沙汰」チケットSNS先行を開始いたします<br><br>●SNS先行受付期間<br>5/1(sat) 18:00 〜 5/9(sun) 23:59<br><br>詳細はこちらから  <a href=\"https://t.co/Adt7JpJVHV\">https://t.co/Adt7JpJVHV</a> <a href=\"https://t.co/CyQr2rADck\">pic.twitter.com/CyQr2rADck</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1388105564303986691?ref_src=twsrc%5Etfw\">April 30, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa5a-2dd0-7c66-8933-9ce747f645e9",
+        "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
+        "livePostId": "1387016340750290946",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">⚠️〆切間近<br><br>「Reol Installation Concert 2021 音沙汰」<br>FC <a href=\"https://x.com/hashtag/%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BEL?src=hash&amp;ref_src=twsrc%5Etfw\">#秘密結社L</a> チケット最速先行は、明日4/28(wed)23:59までとなります。<br>お申込みご希望の方は、どうぞお見逃しなく。<a href=\"https://t.co/b8qBeJgoGj\">https://t.co/b8qBeJgoGj</a> <a href=\"https://t.co/Npz62VCosm\">https://t.co/Npz62VCosm</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1387016340750290946?ref_src=twsrc%5Etfw\">April 27, 2021</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -37108,6 +37149,18 @@
             "liveItemUuid": "019e8284-b648-7830-b110-8a8f621d156c",
             "liveItemPostId": "1402087259583574016",
             "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【今日の1曲】<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>「たい」[Live at ハーメルンの大号令 Tokyo]<br><br>🎶Reol Installation Concert 2021 音沙汰<br>6/26(土)LINE CUBE SHIBUYA[渋谷公会堂]<br><br>詳細はオフィシャルサイトをご確認ください。<br>➡️<a href=\"https://t.co/V9ouBUtgVQ\">https://t.co/V9ouBUtgVQ</a><a href=\"https://t.co/SRzamKz10o\">https://t.co/SRzamKz10o</a></p>&mdash; ディスクガレージ (@diskgarage_web) <a href=\"https://x.com/diskgarage_web/status/1402087259583574016?ref_src=twsrc%5Etfw\">June 8, 2021</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a2aa23-05c9-77c7-907a-fafdc52e6b99",
+            "liveItemUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+            "liveItemPostId": "1448951869288550406",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolが新作ミニアルバムリリース、限定盤には渋公ワンマンライブ映像収録<a href=\"https://t.co/kT8uj35kP5\">https://t.co/kT8uj35kP5</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/0vkuu6YQL7\">pic.twitter.com/0vkuu6YQL7</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1448951869288550406?ref_src=twsrc%5Etfw\">October 15, 2021</a></blockquote>\n\n"
+          },
+          {
+            "liveItemPostUuid": "01a2aa23-05cd-7c41-844d-7e88884ce8a5",
+            "liveItemUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+            "liveItemPostId": "1448952005880209408",
+            "liveItemPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">💠限定盤 特典情報💠<br><br>そして今年6月に開催した「音沙汰」東京公演の模様を映像化！<br><br>miniAL「第六感」初回限定盤/FC盤/VOS盤に全17演目を収録予定です💿<br><br>🔗 <a href=\"https://t.co/LeQozHquLt\">https://t.co/LeQozHquLt</a><br>🔗 <a href=\"https://t.co/VsYAr9lcCp\">https://t.co/VsYAr9lcCp</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1448952005880209408?ref_src=twsrc%5Etfw\">October 15, 2021</a></blockquote>\n\n"
           }
         ]
       },
@@ -37416,6 +37469,168 @@
         "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
         "livePostId": "1405793987051413505",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">￼◽️メディア出演情報◽️<br><br>LIVE YEAH!!! vol.3の裏側の模様が今晩スペシャにて放送されます！<br><br>●スペースシャワーTV特番「LIVE YEAH!!! vol.3 ～みんなで作るサイコーPARTY!!!～裏側SP」<br>初回放送　6/18(fri) 22:00～23:00<br>リピート　6/25(fri)22:00～<a href=\"https://t.co/ctndeSjAz3\">https://t.co/ctndeSjAz3</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1405793987051413505?ref_src=twsrc%5Etfw\">June 18, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9b4-6524-7fd9-b566-601ad96787ad",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1359102270332227586",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「LIVE YEAH!!! vol.3」にTHE RAMPAGEとReol出演、チュートリアルは陣＆RIKUとネタ披露<a href=\"https://t.co/aomoB3Ehng\">https://t.co/aomoB3Ehng</a><br><br> <a href=\"https://x.com/hashtag/THERAMPAGE?src=hash&amp;ref_src=twsrc%5Etfw\">#THERAMPAGE</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#チュートリアル</a> <a href=\"https://x.com/hashtag/LIVEYEAH?src=hash&amp;ref_src=twsrc%5Etfw\">#LIVEYEAH</a> <a href=\"https://t.co/HEPOUsKIZe\">pic.twitter.com/HEPOUsKIZe</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1359102270332227586?ref_src=twsrc%5Etfw\">February 9, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9b4-6529-7062-a4bb-13db867e958f",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1359103339858862080",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️イベント出演情報◽️<br><br>3/4に開催されるオンラインイベント&quot;LIVE YEAH!!!vol.3&quot;にReolの出演が決定しました！<br><br>●「LIVE YEAH!!!vol.3~みんなで作るサイコーPARTY!!!~」<br>3/4(Thu) 18:30 START予定<br>LIVE ACT:THE RAMPAGE from EXILE TRIBE / チュートリアル / Reol and more! <a href=\"https://t.co/MakbwrhKWk\">https://t.co/MakbwrhKWk</a> <a href=\"https://t.co/Mk2wCw0zOG\">pic.twitter.com/Mk2wCw0zOG</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1359103339858862080?ref_src=twsrc%5Etfw\">February 9, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9b4-652e-7438-9fae-ff104bb94a9e",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1359108725944897540",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【LIVE YEAH!!! vol.3】<br>／<br>第1弾LIVE ACT発表！<br>＼<br><br>🎤THE RAMPAGE from EXILE TRIBE<br>🎤Reol<br>🎤チュートリアル(ネタ) <br>and more！<br><br>🗓：2021.3.4(木)<br>MC：チュートリアル、陣&amp;RIKU<br>HC：野津山幸宏、菅沼ゆり<br><br> <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> <br><br>✅視聴チケット販売中<a href=\"https://t.co/B4pxwzwwuc\">https://t.co/B4pxwzwwuc</a> <a href=\"https://t.co/KgB39QUKzZ\">pic.twitter.com/KgB39QUKzZ</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1359108725944897540?ref_src=twsrc%5Etfw\">February 9, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9b4-6532-70d8-a9aa-ce2e378040f2",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1359413190245765125",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◻️<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>◻️<br>3/4に開催されるオンラインイベント「LIVE YEAH!!!vol.3」に出演🎊<br><br>詳細はこちら💁‍♀️<a href=\"https://t.co/XX2yDgz0Qi\">https://t.co/XX2yDgz0Qi</a> <a href=\"https://t.co/orEMXaEYpn\">pic.twitter.com/orEMXaEYpn</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1359413190245765125?ref_src=twsrc%5Etfw\">February 10, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9b4-6537-77c5-8745-43a3144e3d30",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1362326747010637824",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br><br>／<br>LIVE ACTに清水翔太が決定✨<br>＼<br><br>ここでしか観ることができないことが起こるかも👀⁉️<br><br>🎤THE RAMPAGE from EXILE TRIBE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル(ネタ) <br><br>🗓：3月4日(木)<br>MC：チュートリアル、陣&amp;RIKU<br><br>✅視聴チケット販売中<a href=\"https://t.co/B4pxwzwwuc\">https://t.co/B4pxwzwwuc</a> <a href=\"https://t.co/dIVkrPO93k\">pic.twitter.com/dIVkrPO93k</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1362326747010637824?ref_src=twsrc%5Etfw\">February 18, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9b4-653b-711e-b185-3ca8b5437834",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1363055908863926279",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br><br>ここでしか観ることができない内容満載‼️<br><br>🗓：3/4(木)<br>🎤THE RAMPAGE from EXILE TRIBE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル(ネタ) <br><br>MC：チュートリアル、陣&amp;RIKU<br>HC：野津山幸宏、菅沼ゆり<br><br>✅視聴チケット販売中<a href=\"https://t.co/B4pxwzwwuc\">https://t.co/B4pxwzwwuc</a><br><br> <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> <a href=\"https://t.co/IryGo29A80\">pic.twitter.com/IryGo29A80</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1363055908863926279?ref_src=twsrc%5Etfw\">February 20, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f31d-7743-b1dd-324a9293de41",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1364864665541509122",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br><br>／<br>NEW COMER LIVE ACTに話題沸騰中のSO-SO/SARUKANIが決定‼️<br>＼<br><br>徳井イチオシのとんでもない才能を目撃して下さい👀⚡️<br><br>🎤THE RAMPAGE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル(ネタ) <br><br>🗓：3/4(木)<br>MC：チュートリアル、陣&amp;RIKU<br><br>✅詳細<a href=\"https://t.co/B4pxwzwwuc\">https://t.co/B4pxwzwwuc</a> <a href=\"https://t.co/mPwTvKQiBN\">pic.twitter.com/mPwTvKQiBN</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1364864665541509122?ref_src=twsrc%5Etfw\">February 25, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f31e-7f08-990e-419ec302a9a0",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1365502629841833985",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br><br>＼視聴チケット発売中 ／<br><br>🗓：3/4(木)<br>MC：チュートリアル、陣&amp;RIKU<br>HC：野津山幸宏、菅沼ゆり<br><br>🎤THE RAMPAGE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル(ネタ) <br>🎤SO-SO/SARUKANI<br><br>ここでしか観ることができないことが起こる予感💛💚💛<br><br>✅詳細<a href=\"https://t.co/B4pxwzwwuc\">https://t.co/B4pxwzwwuc</a> <a href=\"https://t.co/pVDesPKDGB\">pic.twitter.com/pVDesPKDGB</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1365502629841833985?ref_src=twsrc%5Etfw\">February 27, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f31f-770a-b1fb-bd94bd7ce724",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1366279205994987520",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">そして、今週は <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> ！<br>ここでしか観ることができないことが起こる予感🤍視聴チケット発売中です<a href=\"https://t.co/zPOCzdUz0t\">https://t.co/zPOCzdUz0t</a> <a href=\"https://t.co/t0RywvElS4\">https://t.co/t0RywvElS4</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1366279205994987520?ref_src=twsrc%5Etfw\">March 1, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f320-7ab5-b2e0-a2985bfd49a4",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1366380240361062405",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br>＼生配信ライブイエー あと3日🎉️／<br><br>お得な前売視聴券は3/3迄‼️<br>盛り上がる準備は🆗⁉️<br><br>🗓：3/4(木)<br>MC：チュートリアル、陣&amp;RIKU<br>HC：野津山幸宏、菅沼ゆり<br>🎤THE RAMPAGE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル(ネタ) <br>🎤SO-SO/SARUKANI<br>🎫 <a href=\"https://t.co/7c4ZNXWX5v\">https://t.co/7c4ZNXWX5v</a> <a href=\"https://t.co/CVUPfqtF9w\">pic.twitter.com/CVUPfqtF9w</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1366380240361062405?ref_src=twsrc%5Etfw\">March 1, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f321-7878-8e37-e52d3800b2aa",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1366675273089835009",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br><br>本番まであと2日🎉<br><br>＼Reolからコメント到着／<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> でしか観ることができないコラボが実現⁉️<br><br>🗓：3/4(木)<br>MC：チュートリアル、陣&amp;RIKU<br>🎤THE RAMPAGE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル<br>🎤SO-SO/SARUKANI<br><br>✅視聴詳細<a href=\"https://t.co/7c4ZNXWX5v\">https://t.co/7c4ZNXWX5v</a> <a href=\"https://t.co/8mM00Gj6sz\">pic.twitter.com/8mM00Gj6sz</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1366675273089835009?ref_src=twsrc%5Etfw\">March 2, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0550-7e04-a70e-a9c105842a67",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367018977373745152",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日はオンラインイベント「LIVE YEAH!!! vol.3 <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> 開催✨<br><br>本番直前トークは17:30、ライヴスタートは18:00からオンエアです🔴<br>先程内密のリハーサルも終わり準備万端。実に四ヶ月ぶりの生ライヴ、明日だけの特別なステージをお楽しみに！<br><br>詳細はこちら：<a href=\"https://t.co/WUdEWGEdQY\">https://t.co/WUdEWGEdQY</a> <a href=\"https://t.co/E2uKwFuDCm\">pic.twitter.com/E2uKwFuDCm</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1367018977373745152?ref_src=twsrc%5Etfw\">March 3, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0556-7122-915b-4515d87fdf88",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367233674484142080",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【イベント LIVE YEAH!!! vol.3】<br>＼🎉本日開催🎉️／<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> でしか観ることができない企画がいっぱい‼️<br><br>MC：チュートリアル、陣&amp;RIKU<br>HC：野津山幸宏、菅沼ゆり<br><br>🎤THE RAMPAGE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル(ネタ) <br>🎤SO-SO/SARUKANI<br><br>視聴🎫発売中‼️<a href=\"https://t.co/7c4ZNXWX5v\">https://t.co/7c4ZNXWX5v</a> <a href=\"https://t.co/aifr881PPr\">pic.twitter.com/aifr881PPr</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1367233674484142080?ref_src=twsrc%5Etfw\">March 3, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-055a-773c-a396-243023ad129f",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367380408397041664",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【LIVE YEAH!!!】‼️本日開催‼️<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> でしか観ることができないコラボ満載✨出演者と皆様で同じ時間を過ごしましょ💓<br><br>🌟視聴🎫🌟<a href=\"https://t.co/7c4ZNXWX5v\">https://t.co/7c4ZNXWX5v</a><br><br>MC：チュートリアル、陣&amp;RIKU<br>HC：野津山幸宏、菅沼ゆり<br>🎤THE RAMPAGE<br>🎤清水翔太<br>🎤Reol<br>🎤チュートリアル<br>🎤SO-SO/SARUKANI <a href=\"https://t.co/9Qf2GrsUm5\">pic.twitter.com/9Qf2GrsUm5</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1367380408397041664?ref_src=twsrc%5Etfw\">March 4, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-055f-7e48-9a66-46561013815e",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367397663809761284",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日3月4日はLIVE YEAH!!! vol.3<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> この後18:30いよいよ開演します🌙<br><br>今年初のステージ、オンラインを通じて楽しい夜にしましょう🙌<br><br>視聴はこちらから：<a href=\"https://t.co/2GbBYXQKWr\">https://t.co/2GbBYXQKWr</a> <a href=\"https://t.co/XUjrb23wqM\">pic.twitter.com/XUjrb23wqM</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1367397663809761284?ref_src=twsrc%5Etfw\">March 4, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0563-7164-833b-37b96abaff0d",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367412887942139906",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">LIVE YEAH!!! vol.3〜みんなで作るサイコーPARTY!!!〜<br><br>本編スタートしております‼️<br>Reolさんのパフォーマンス、圧巻です✨<br><br>今からでも間に合う‼️<br>パーティを一緒に楽しもう‼️<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a><br><br>視聴チケット購入はこちらから‼️<a href=\"https://t.co/7c4ZNXWX5v\">https://t.co/7c4ZNXWX5v</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1367412887942139906?ref_src=twsrc%5Etfw\">March 4, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0568-744b-b869-98bcfa3d44ac",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367441371867455488",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ライブ終わりのReolさんをパシャリ♫ <a href=\"https://t.co/UE4cX6gJZw\">pic.twitter.com/UE4cX6gJZw</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1367441371867455488?ref_src=twsrc%5Etfw\">March 4, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-056c-731a-a850-172819ca75f6",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367459014372593667",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> ご覧いただいた全ての皆さま、ありがとうございました🌟<br>初めてReolのライヴを見てくださった皆様に沢山のお褒めの言葉をいただいて感激しております。<br>これを機に是非Reolのライヴ映像をお楽しみください！<a href=\"https://t.co/9aBL3aAeqq\">https://t.co/9aBL3aAeqq</a> <a href=\"https://t.co/L4K7LhuenX\">pic.twitter.com/L4K7LhuenX</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1367459014372593667?ref_src=twsrc%5Etfw\">March 4, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0571-7dec-9206-2a32f892004b",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367470614777192449",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a>　Reol氏のお歌で踊らせていただきました🕺<br>ありがとうございました😊<br><br>地味に改変してる振付に気付いてくれる人がいたりして本当に驚いています‼️<br>毎回、新鮮に、丁寧に、観てくれる人のために、毎回、新鮮に、丁寧に、踊らねばと改めて思えたステージでした✨<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/LGeB4CRByG\">https://t.co/LGeB4CRByG</a></p>&mdash; 中川絢音(水中めがね∞) (@aoooooooooo6) <a href=\"https://x.com/aoooooooooo6/status/1367470614777192449?ref_src=twsrc%5Etfw\">March 4, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0575-7f1f-b999-08c991a6182b",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367724810394947585",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">＜ライブレポート＞<br>清水翔太、THE RAMPAGE、Reolら出演【LIVE YEAH!!!vol.3】開催　LIVE YEAH!!!ならではのエンタメ精神に溢れたオンラインライブ<a href=\"https://x.com/hashtag/LIVEYEAH?src=hash&amp;ref_src=twsrc%5Etfw\">#LIVEYEAH</a> <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/SARUKANI?src=hash&amp;ref_src=twsrc%5Etfw\">#SARUKANI</a> <a href=\"https://x.com/hashtag/THERAMPAGE?src=hash&amp;ref_src=twsrc%5Etfw\">#THERAMPAGE</a> <a href=\"https://x.com/hashtag/%E6%B8%85%E6%B0%B4%E7%BF%94%E5%A4%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#清水翔太</a><a href=\"https://t.co/F9MfDdkCwM\">https://t.co/F9MfDdkCwM</a> <a href=\"https://t.co/t0ftzAXGOf\">pic.twitter.com/t0ftzAXGOf</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1367724810394947585?ref_src=twsrc%5Etfw\">March 5, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-057a-79f6-a211-009bf2687887",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367732900272111621",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【ライブレポート】THE RAMPAGEのRIKUが「LIVE YEAH!!!」で清水翔太と熱唱、Reolは陣＆与那嶺瑠唯とコラボ（写真24枚）<a href=\"https://t.co/xdtd5N3zOa\">https://t.co/xdtd5N3zOa</a><a href=\"https://x.com/hashtag/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#チュートリアル</a> <a href=\"https://x.com/hashtag/THERAMPAGE?src=hash&amp;ref_src=twsrc%5Etfw\">#THERAMPAGE</a> <a href=\"https://x.com/hashtag/%E6%B8%85%E6%B0%B4%E7%BF%94%E5%A4%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#清水翔太</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A7%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイェー</a> <a href=\"https://x.com/hashtag/LIVEYEAH?src=hash&amp;ref_src=twsrc%5Etfw\">#LIVEYEAH</a> <a href=\"https://t.co/uTbVfFyL5v\">pic.twitter.com/uTbVfFyL5v</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1367732900272111621?ref_src=twsrc%5Etfw\">March 5, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-057e-7748-9904-ab8133814507",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367761413280690176",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">昨日のLIVE YEAH!!! vol.3✌️<br><br>視聴チケットをお持ちの皆様はこのあと18時〜3/7 18時まで、番組アーカイブをご覧いただけます。昨日のステージは勿論トークも！もう一度是非✨✨ <a href=\"https://t.co/Pod2jFwkl9\">https://t.co/Pod2jFwkl9</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1367761413280690176?ref_src=twsrc%5Etfw\">March 5, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0583-759d-8f92-4f1371e475ed",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1367836624181075968",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【LIVE YEAH!!! vol.3】<br><br>＼All performers 2021.3.4／<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイエー</a> をご覧いただいた皆様、ありがとうございました‼️<br><br>MC：<br>チュートリアル🏕🍖<br>陣&amp;RIKU🤖🎤<br><br>HC：<br>野津山幸宏👡<br>菅沼ゆり👖<br><br>LIVE ACT：<br>THE RAMPAGE<br>清水翔太<br>Reol<br>チュートリアル(ネタ) <br>SO-SO/SARUKANI<br><br>📸AZUSA_TAKADA <a href=\"https://t.co/dcvpjlFMJ4\">pic.twitter.com/dcvpjlFMJ4</a></p>&mdash; ライブを100倍楽しむLIVE YEAH!!! (@LIVEYEAH_sstv) <a href=\"https://x.com/LIVEYEAH_sstv/status/1367836624181075968?ref_src=twsrc%5Etfw\">March 5, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0587-75e8-9a15-d30ac20d9859",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1368003560445644801",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">清水翔太とTHE RAMPAGE RIKUによるコラボも　Reol、SO-SO/SARUKANI出演『LIVE YEAH !!!』オンラインイベントレポ<a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A7%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイェー</a> <a href=\"https://x.com/hashtag/LIVEYEAH?src=hash&amp;ref_src=twsrc%5Etfw\">#LIVEYEAH</a> <a href=\"https://x.com/hashtag/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#チュートリアル</a> <a href=\"https://x.com/hashtag/THERAMPAGE?src=hash&amp;ref_src=twsrc%5Etfw\">#THERAMPAGE</a> <a href=\"https://x.com/hashtag/%E6%B8%85%E6%B0%B4%E7%BF%94%E5%A4%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#清水翔太</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/SARUKANI?src=hash&amp;ref_src=twsrc%5Etfw\">#SARUKANI</a><br><br> <a href=\"https://t.co/LeDc1OwXjP\">https://t.co/LeDc1OwXjP</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1368003560445644801?ref_src=twsrc%5Etfw\">March 6, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-058c-7a8a-82de-402c096679f9",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1368154487634944003",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【コラム】清水翔太とTHE RAMPAGE RIKUによるコラボも　Reol、SO-SO/SARUKANI出演『LIVE YEAH !!!』オンラインイベントレポ<a href=\"https://t.co/Pm2bkruCdR\">https://t.co/Pm2bkruCdR</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1368154487634944003?ref_src=twsrc%5Etfw\">March 6, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0591-7664-ada8-bae1cbda10f7",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1373832325054656512",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️ライヴ映像配信◽️<br><br>Reolが出演した「LIVE YEAH!!! vol.3 ～みんなで作るサイコーPARTY!!!～」の模様がGYAO!にて無料配信！<br>「HYPE MODE」ライヴ映像とコメント映像がご覧いただけます🔫<br><br>配信期間：4/21(wed)23:59まで<a href=\"https://t.co/KRKCiL6d7T\">https://t.co/KRKCiL6d7T</a><br><br>※配信内容は予告なく変更になる場合がございます。</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1373832325054656512?ref_src=twsrc%5Etfw\">March 22, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2aa23-0595-78ec-b571-be4a653d5700",
+        "liveUuid": "019e8284-789b-7daa-949b-e502ca399bc8",
+        "livePostId": "1373926947823190021",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">THE RAMPAGE、清水翔太、Reolら出演「LIVE YEAH!!!」映像をGYAO!で無料公開<a href=\"https://t.co/e7OHANAW7r\">https://t.co/e7OHANAW7r</a><a href=\"https://x.com/hashtag/LIVEYEAH?src=hash&amp;ref_src=twsrc%5Etfw\">#LIVEYEAH</a> <a href=\"https://x.com/hashtag/%E7%94%9F%E9%85%8D%E4%BF%A1%E3%83%A9%E3%82%A4%E3%83%96%E3%82%A4%E3%82%A7%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#生配信ライブイェー</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1373926947823190021?ref_src=twsrc%5Etfw\">March 22, 2021</a></blockquote>\n\n"
       }
     ],
     "items": [
@@ -37509,7 +37724,92 @@
     "siteOgImage": null,
     "siteOgImageWidth": null,
     "siteOgImageHeight": null,
-    "posts": [],
+    "posts": [
+      {
+        "livePostUuid": "01a2a9ed-f323-70e1-8c7d-4b3cbb5f92a7",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1363438443720822784",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">2021.02.28 「???」<br>OPEN 21:00 CLOSE 22:00(JST)<br><br>??? <a href=\"https://t.co/3IeEcfJddW\">https://t.co/3IeEcfJddW</a> <a href=\"https://x.com/YouTube?ref_src=twsrc%5Etfw\">@YouTube</a>より<a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> <a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1363438443720822784?ref_src=twsrc%5Etfw\">February 21, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f324-7548-a81e-b70dad611381",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365647338929225733",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明日の仕込みしました、 <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> <a href=\"https://t.co/Db4zFSCZus\">pic.twitter.com/Db4zFSCZus</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1365647338929225733?ref_src=twsrc%5Etfw\">February 27, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f325-7067-983e-9c70874eb841",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365934764729851908",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️本日開催◽️<a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a><br>2/28(Sun)21:00 Start<br><br>Reolの歌声を生配信にてお届けします！<br>二月最後の夜のおともに、どうぞお楽しみください🌙<a href=\"https://t.co/1d7Ej2Ytau\">https://t.co/1d7Ej2Ytau</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1365934764729851908?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f326-7cc8-bee2-ef31151bcd9a",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365972083163897859",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a><br><br>この後21:00から生配信📹<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の歌声をお楽しみください🎤<a href=\"https://t.co/pDXgVH17gV\">https://t.co/pDXgVH17gV</a> <a href=\"https://t.co/YEYiGkoO21\">pic.twitter.com/YEYiGkoO21</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1365972083163897859?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f327-7b19-87e0-635933a29e97",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365991427604275201",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">まもなくスタート！<a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a><br>で、ぜひ盛り上げてください🤲<a href=\"https://t.co/1d7Ej2Ytau\">https://t.co/1d7Ej2Ytau</a> <a href=\"https://t.co/uY4p58xq6b\">https://t.co/uY4p58xq6b</a> <a href=\"https://t.co/t290HdPQBN\">pic.twitter.com/t290HdPQBN</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1365991427604275201?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f328-7fed-ae23-5e50a9cae27b",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365996605925597184",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a> <br><br>バグが発生したため、21:15から配信します。<br>追ってURLをご案内しますので、今しばらくお待ちください。</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1365996605925597184?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f329-75ce-bfe8-d2ffe9f06aeb",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365997067080900609",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">このあと21時15分より <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> はじめます、！<a href=\"https://t.co/jzGaxnTWPm\">https://t.co/jzGaxnTWPm</a><br><br>⚠️バグ枠によりURLが変わりました</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1365997067080900609?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f32a-77aa-8881-eb1c8461e76d",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365997075536613379",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a><br><br>このあと、21:15より開始いたします。<br>恐れ入りますが、下記URLよりご入場くださいませ。<a href=\"https://t.co/fEPwsMPvzn\">https://t.co/fEPwsMPvzn</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1365997075536613379?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f32b-7122-a075-9c989e118ded",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365997086550880258",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">URLが変更になりました。<br>視聴はこちらから💁‍♂️<a href=\"https://t.co/HnMFGWzmRM\">https://t.co/HnMFGWzmRM</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> <a href=\"https://t.co/gwKTEgr8VE\">https://t.co/gwKTEgr8VE</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1365997086550880258?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f32c-75b9-88ee-186825551b4c",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1365997242952290306",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">URLが変更になりました。<br>視聴はこちらから💁‍♂️<a href=\"https://t.co/HnMFGWzmRM\">https://t.co/HnMFGWzmRM</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> <a href=\"https://t.co/wrR8isjy6i\">https://t.co/wrR8isjy6i</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1365997242952290306?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f32d-78ee-9963-19c0eb2237ed",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1366017692948340747",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a><br>ありがとうございました🤍<br><br>M1 第六感<br>M2 飛行艇(King Gnuさんcover)<br>M3 情熱(UAさんcover)<br>M4 激白<br>M5 名前のない怪物(EGOISTさんcover)<br>M6 un,deux,trois<br>M7 サイサキ<br>(おまけ  No title / 染)<br><br>電波越しか、同じ空間か、またお目にかかれる日を願って。 <a href=\"https://t.co/nkUfBSVpAX\">pic.twitter.com/nkUfBSVpAX</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1366017692948340747?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f32e-7f34-8732-a0b99ec4a3bd",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1366017864877019137",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a><a href=\"https://x.com/hashtag/REOLWODENPATOU?src=hash&amp;ref_src=twsrc%5Etfw\">#REOLWODENPATOU</a><br><br>期間限定でアーカイブ中✌️<br>配信でも披露された「<a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a>」のMVはこちら💁‍♂️<a href=\"https://t.co/Ldl2Mft1dI\">https://t.co/Ldl2Mft1dI</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/wrR8isjy6i\">https://t.co/wrR8isjy6i</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1366017864877019137?ref_src=twsrc%5Etfw\">February 28, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f32f-77c7-b5b8-d920b9f23294",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1366278918425047040",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">昨夜の <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> をYouTubeにてアーカイブ配信中！<br>3/6までの期間限定を予定しております、見逃した方は期間内にどうぞ🌟<a href=\"https://t.co/fEPwsMPvzn\">https://t.co/fEPwsMPvzn</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1366278918425047040?ref_src=twsrc%5Etfw\">March 1, 2021</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a9ed-f330-7c3d-8448-a92eda304504",
+        "liveUuid": "01a2429a-9674-758c-92d4-a5426aae04c0",
+        "livePostId": "1366661205641687042",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B%E3%82%92%E3%81%A7%E3%82%93%E3%81%B1%E3%81%A8%E3%81%86?src=hash&amp;ref_src=twsrc%5Etfw\">#れをるをでんぱとう</a> on YouTube 急上昇ランク入りもありがとうございました✨✨ <a href=\"https://t.co/V92wNZtgnK\">pic.twitter.com/V92wNZtgnK</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1366661205641687042?ref_src=twsrc%5Etfw\">March 2, 2021</a></blockquote>\n\n"
+      }
+    ],
     "items": [
       {
         "liveItemUuid": "01a2429a-9675-7063-9c56-2bb93862f81b",
@@ -37746,6 +38046,18 @@
         "liveUuid": "019e8284-7836-736b-be31-ed5a2dda7959",
         "livePostId": "1341031265558880259",
         "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">なんかもう大変なことばっかだけど、わたしはいくらでも歌うから、絶対、また逢おーね</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1341031265558880259?ref_src=twsrc%5Etfw\">December 21, 2020</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a97c-dcfb-7622-93b5-198e13c8bcac",
+        "liveUuid": "019e8284-7836-736b-be31-ed5a2dda7959",
+        "livePostId": "1344278642495348738",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日出演を予定しておりました「COUNTDOWN JAPAN 20/21」で披露を予定しておりましたセットリストを公開します！<br><br>今年もあと2日。来年は皆様と会場でお会い出来る事を心から願っております。<br>このあとの <a href=\"https://x.com/hashtag/%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#メロディックス</a> 、是非ご覧くださいね！<a href=\"https://x.com/hashtag/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E5%A0%B4%E6%89%80%E3%81%8B%E3%82%89CDJ?src=hash&amp;ref_src=twsrc%5Etfw\">#みんなの場所からCDJ</a> <a href=\"https://t.co/jPhauuh81E\">pic.twitter.com/jPhauuh81E</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1344278642495348738?ref_src=twsrc%5Etfw\">December 30, 2020</a></blockquote>\n\n"
+      },
+      {
+        "livePostUuid": "01a2a97c-dcfb-7622-93b5-198f1edbd728",
+        "liveUuid": "019e8284-7836-736b-be31-ed5a2dda7959",
+        "livePostId": "1344278962046787591",
+        "livePostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">また来年きっと、約束🤲 <a href=\"https://t.co/p7gM8heliO\">https://t.co/p7gM8heliO</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1344278962046787591?ref_src=twsrc%5Etfw\">December 30, 2020</a></blockquote>\n\n"
       }
     ],
     "items": [

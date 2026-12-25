@@ -11263,12 +11263,7 @@
       "aliases": [],
       "headline": "映像制作",
       "summary": null,
-      "links": [
-        {
-          "label": "X",
-          "url": "https://x.com/funmatsu57"
-        }
-      ],
+      "links": [],
       "sources": [
         {
           "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
@@ -11382,7 +11377,7 @@
       "type": "group",
       "aliases": [],
       "headline": "専門学校",
-      "summary": "音楽の専門学校。学校名を冠した公演の主催と企画・制作を担う。",
+      "summary": "音楽の専門学校。学校名を冠した公演の主催を担う。",
       "links": [],
       "sources": [
         {
@@ -11592,6 +11587,323 @@
         {
           "label": "Manga Barcelona 32 公式サイト（General information）",
           "url": "https://www.manga-barcelona.com/en/info.cfm"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bb6-72ce-ad91-7734631d34e0",
+      "slug": "tokyo-fm",
+      "name": "TOKYO FM",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "音楽フェスの主催を担う放送局。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ROCK IN JAPAN FESTIVAL 2019 公式サイト",
+          "url": "https://rijfes.jp/2019/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bb9-7d26-92d8-3daeabcffea9",
+      "slug": "j-wave",
+      "name": "J-WAVE",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "音楽フェスの主催を担う放送局。",
+      "links": [],
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 19/20 公式サイト",
+          "url": "https://countdownjapan.jp/1920/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bbc-7180-b321-7e169b3c1f8f",
+      "slug": "victor-entertainment",
+      "name": "ビクターエンタテインメント",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催・企画制作",
+      "summary": "ビクターロック祭りの主催と企画制作を担うレコード会社。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bbf-7668-bbba-cafb12689a35",
+      "slug": "tv-asahi",
+      "name": "テレビ朝日",
+      "type": "team",
+      "aliases": [
+        "株式会社テレビ朝日"
+      ],
+      "headline": "催事主催",
+      "summary": "音楽フェスの主催に名を連ねる放送局。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bc2-77d5-99dc-141052d71153",
+      "slug": "livemasters",
+      "name": "ライブマスターズ",
+      "type": "team",
+      "aliases": [
+        "ライブマスターズ株式会社"
+      ],
+      "headline": "催事主催",
+      "summary": "音楽フェスの主催に名を連ねる会社。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bc5-76d0-893a-604c71677662",
+      "slug": "dog-run",
+      "name": "Dog Run",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事企画制作",
+      "summary": "音楽フェスの企画制作を担う団体。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bc8-7e2d-bd5b-88b4f1af5ff9",
+      "slug": "tbc-tohoku-broadcasting",
+      "name": "TBC東北放送",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "ARABAKI ROCK FEST.の主催に名を連ねる放送局。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ARABAKI ROCK FEST.23 公式サイト",
+          "url": "https://2023.arabaki.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bcb-7a05-ace2-12cf3c1a57e7",
+      "slug": "sendai-television",
+      "name": "仙台放送",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "ARABAKI ROCK FEST.の主催に名を連ねる放送局。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.ox-tv.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ARABAKI ROCK FEST.23 公式サイト",
+          "url": "https://2023.arabaki.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bd1-7c86-84c4-0864cdaa0d4f",
+      "slug": "khb-higashinippon-broadcasting",
+      "name": "東日本放送",
+      "type": "team",
+      "aliases": [
+        "khb東日本放送"
+      ],
+      "headline": "催事主催",
+      "summary": "ARABAKI ROCK FEST.の主催に名を連ねる放送局。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.khb-tv.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ARABAKI ROCK FEST.23 公式サイト",
+          "url": "https://2023.arabaki.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bd4-754e-a5e9-ffd1463cee1a",
+      "slug": "date-fm",
+      "name": "Date fm",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "ARABAKI ROCK FEST.の主催に名を連ねる放送局。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ARABAKI ROCK FEST.23 公式サイト",
+          "url": "https://2023.arabaki.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a989-1bd7-7668-8334-91ce0c83d5f4",
+      "slug": "sayonara-nakano-sunplaza-committee",
+      "name": "「さよなら中野サンプラザ音楽祭」実行委員会",
+      "type": "team",
+      "aliases": [],
+      "headline": "催事主催",
+      "summary": "「さよなら中野サンプラザ音楽祭」の主催団体。",
+      "links": [],
+      "sources": [
+        {
+          "label": "中野区 報道資料「さよなら中野サンプラザ音楽祭」",
+          "url": "https://www.city.tokyo-nakano.lg.jp/kusei/public/houdou/2023/yosanan.files/20230202sanplazarilease.pdf"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a9c2-d617-73fd-aec9-039640e0cdd9",
+      "slug": "sammy",
+      "name": "サミー",
+      "type": "team",
+      "aliases": [
+        "Sammy",
+        "サミー株式会社"
+      ],
+      "headline": "催事主催",
+      "summary": "「NEW HORIZON FEST」の主催企業。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.sammy.co.jp/japanese/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NEW HORIZON FEST 2025 公式サイト",
+          "url": "https://newhorizon.sammy.co.jp/2025/nhf/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a9c2-d61b-796b-b86e-ef4917acf620",
+      "slug": "rollinghall",
+      "name": "주식회사 롤링홀",
+      "type": "team",
+      "aliases": [
+        "롤링홀"
+      ],
+      "headline": "催事主催",
+      "summary": "韓国の「SOUND PLANET FESTIVAL」の主催・主管団体。",
+      "links": [],
+      "sources": [
+        {
+          "label": "YES24 SOUND PLANET FESTIVAL 2025 チケット告知",
+          "url": "https://m.ticket.yes24.com/Notice/Detail.aspx?bid=16362"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a9c2-d620-780d-8882-5fc9217eab1e",
+      "slug": "ibaraki-broadcasting",
+      "name": "茨城放送",
+      "type": "team",
+      "aliases": [
+        "株式会社茨城放送",
+        "LuckyFM"
+      ],
+      "headline": "放送局・催事主催",
+      "summary": "「LuckyFes」を開催する茨城県の放送局。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://lucky-ibaraki.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "株式会社茨城放送 プレスリリース（LuckyFes'23）",
+          "url": "https://resemom.jp/release/prtimes/20230510/97962.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a9f7-c561-715f-ad2a-10e7de3595b9",
+      "slug": "youtube",
+      "name": "YouTube",
+      "type": "team",
+      "aliases": [],
+      "headline": "イベントの主催",
+      "summary": "YouTube FanFest Japan 2019を主催した。",
+      "links": [],
+      "sources": [
+        {
+          "label": "YouTube公式ブログ｜YouTube FanFest Japan 2019 追加出演クリエイターと第二回抽選申込受付を発表",
+          "url": "https://blog.youtube/intl/ja-jp/news-and-events/2019_11_youtube-fanfest-japan-2019_15/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2a9f7-c561-72a9-b663-1aa6695b51b7",
+      "slug": "nouvelle-medias",
+      "name": "Nouvelle Medias",
+      "type": "team",
+      "aliases": [],
+      "headline": "イベントの企画協力・制作",
+      "summary": "YouTube FanFest Japan 2019で企画協力と制作を担った。",
+      "links": [],
+      "sources": [
+        {
+          "label": "YouTube公式ブログ｜YouTube FanFest Japan 2019 追加出演クリエイターと第二回抽選申込受付を発表",
+          "url": "https://blog.youtube/intl/ja-jp/news-and-events/2019_11_youtube-fanfest-japan-2019_15/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2aa68-0db3-7d8b-a684-eea146fa1e91",
+      "slug": "majiko",
+      "name": "まじ娘",
+      "type": "person",
+      "aliases": [
+        "majiko"
+      ],
+      "headline": "歌手",
+      "summary": "歌手。「日本工学院ミュージックカレッジ presents Summer Rise 2016」でREOLとの2組の公演に出演。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/_majiko_/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本工学院主催ライブにまじ娘、REOL、三戸なつめ、カリスマ、モノブライト - 音楽ナタリー",
+          "url": "https://natalie.mu/music/news/189544"
+        },
+        {
+          "label": "まじ娘（majiko）Instagram",
+          "url": "https://www.instagram.com/_majiko_/"
         }
       ]
     }
@@ -68266,7 +68578,7 @@
       "role": "イラスト",
       "scope": "artwork",
       "creditedAs": null,
-      "detail": null,
+      "detail": "原曲（nyanyannya）のイラストのクレジット",
       "spoiler": false,
       "sources": [
         {
@@ -68276,6 +68588,10 @@
         {
           "label": "れをる投稿｜クラブ＝マジェスティ 歌ってみた（ニコニコ動画）",
           "url": "https://www.nicovideo.jp/watch/sm28169465"
+        },
+        {
+          "label": "nyanyannya投稿「クラブ＝マジェスティ」（原曲・ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm25034487"
         }
       ],
       "order": 2816
@@ -68289,7 +68605,7 @@
       "role": "映像制作",
       "scope": "mv",
       "creditedAs": null,
-      "detail": null,
+      "detail": "原曲（nyanyannya）の映像のクレジット",
       "spoiler": false,
       "sources": [
         {
@@ -68299,6 +68615,10 @@
         {
           "label": "れをる投稿｜クラブ＝マジェスティ 歌ってみた（ニコニコ動画）",
           "url": "https://www.nicovideo.jp/watch/sm28169465"
+        },
+        {
+          "label": "nyanyannya投稿「クラブ＝マジェスティ」（原曲・ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm25034487"
         }
       ],
       "order": 2817
@@ -70527,6 +70847,904 @@
         }
       ],
       "order": 2928
+    },
+    {
+      "uuid": "01a2aa9c-c732-71e8-a19f-de68d30bcaf5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-956a-746d-91c5-2175bc3671c4",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "amphead nico nico singer music live 公演結果（主催側ページの保存版）",
+          "url": "https://web.archive.org/web/20201026121825/https://www.keicorporation.com/amphead/index.html"
+        }
+      ],
+      "order": 2929
+    },
+    {
+      "uuid": "01a2aa9c-c72f-7659-8446-a350d4ce5108",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a5a7-7ea4-8fe6-5e952d216409",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X 終演後の投稿",
+          "url": "https://x.com/RRReol/status/1055823677839728640"
+        }
+      ],
+      "order": 2930
+    },
+    {
+      "uuid": "01a2aa68-0dc4-7b51-88d7-33e18f7adf72",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a664-7242-93a4-8f27649c332a",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X MADE IN FACTION 札幌公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1058683874719350784"
+        }
+      ],
+      "order": 2931
+    },
+    {
+      "uuid": "01a2aa68-0dc4-70ca-a49e-63acffff6d2a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a6c7-795c-8c06-e825d8986a10",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X MADE IN FACTION 福岡公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1061579974841225216"
+        }
+      ],
+      "order": 2932
+    },
+    {
+      "uuid": "01a2aa9c-c731-7f53-ba2c-c61addfc3664",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a735-740d-8851-826e4a1bc770",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X 終演後の投稿",
+          "url": "https://x.com/RRReol/status/1063763996723924993"
+        }
+      ],
+      "order": 2933
+    },
+    {
+      "uuid": "01a2aa9c-c732-70af-8ef4-aae1da7d7380",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X 終演後の投稿",
+          "url": "https://x.com/RRReol/status/1068537781146681344"
+        }
+      ],
+      "order": 2934
+    },
+    {
+      "uuid": "01a2aa68-0dc5-76e2-a426-aab33b201fbb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a800-7d6c-94ec-e88dd02b3f74",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X MADE IN FACTION 韓国公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1074589853780590592"
+        }
+      ],
+      "order": 2935
+    },
+    {
+      "uuid": "01a2aa68-0dc5-74ca-b732-642c389e3a3f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a862-7b80-986e-1434d04549db",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X MADE IN FACTION 広州公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1083966717338869760"
+        }
+      ],
+      "order": 2936
+    },
+    {
+      "uuid": "01a2aa68-0dc6-7fff-8bfb-7c5efc70dd49",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a8c0-77d1-be32-c1ab1b630350",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X MADE IN FACTION 上海公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1084303074590507008"
+        }
+      ],
+      "order": 2937
+    },
+    {
+      "uuid": "01a2aa68-0dc6-7d03-887d-bb1d6b3e5f8d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a943-774f-8ea1-89d72f2bd5c1",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X MADE IN FACTION 北京公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1084974685903704067"
+        }
+      ],
+      "order": 2938
+    },
+    {
+      "uuid": "01a2aa68-0dc3-78ba-a4d3-fae74c5ce179",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-abf6-7eed-be01-8b053a8f7927",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X 侵攻アップグレード 大阪公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1180874133862637568"
+        }
+      ],
+      "order": 2939
+    },
+    {
+      "uuid": "01a2aa68-0dc3-761f-b371-6aaf53222059",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ac60-7813-98eb-70bbaa71b61a",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式X 侵攻アップグレード 名古屋公演の終演後の投稿",
+          "url": "https://x.com/RRReol/status/1182654577230761984"
+        }
+      ],
+      "order": 2940
+    },
+    {
+      "uuid": "01a2aa2d-c97f-7860-bc42-cb8e9163921b",
+      "personUuid": "01a29901-163a-7b5a-9d2a-0cb0ac16e3c2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bda7-7685-a591-5a5345dd93bc",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジャイガ2022 公式サイト ABOUT",
+          "url": "https://www.giga-osaka.com/22/about/"
+        },
+        {
+          "label": "キョードー大阪公式 OSAKA GIGANTIC MUSIC FESTIVAL 2023の公演詳細",
+          "url": "https://kyodo-osaka.co.jp/search/detail/6206"
+        }
+      ],
+      "order": 2941
+    },
+    {
+      "uuid": "01a2aa2d-c97f-7664-b779-7ca210e711f1",
+      "personUuid": "01a29901-163a-7b5a-9d2a-0cb0ac16e3c2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bda7-7685-a591-5a5345dd93bc",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジャイガ2022 公式サイト ABOUT",
+          "url": "https://www.giga-osaka.com/22/about/"
+        },
+        {
+          "label": "キョードー大阪公式 OSAKA GIGANTIC MUSIC FESTIVAL 2023の公演詳細",
+          "url": "https://kyodo-osaka.co.jp/search/detail/6206"
+        }
+      ],
+      "order": 2942
+    },
+    {
+      "uuid": "01a2aa2d-c97f-779b-a4b7-58a53fd0251e",
+      "personUuid": "01a29901-163a-7b5a-9d2a-0cb0ac16e3c2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c793-7d38-804e-ee0da3207283",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジャイガ2023 公式サイト ABOUT",
+          "url": "https://www.giga-osaka.com/23/about/"
+        },
+        {
+          "label": "キョードー大阪公式 OSAKA GIGANTIC MUSIC FESTIVAL 2023の公演詳細",
+          "url": "https://kyodo-osaka.co.jp/search/detail/6206"
+        }
+      ],
+      "order": 2943
+    },
+    {
+      "uuid": "01a2aa2d-c97f-7a3e-9d73-8a0010010f17",
+      "personUuid": "01a29901-163a-7b5a-9d2a-0cb0ac16e3c2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c793-7d38-804e-ee0da3207283",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジャイガ2023 公式サイト ABOUT",
+          "url": "https://www.giga-osaka.com/23/about/"
+        },
+        {
+          "label": "キョードー大阪公式 OSAKA GIGANTIC MUSIC FESTIVAL 2023の公演詳細",
+          "url": "https://kyodo-osaka.co.jp/search/detail/6206"
+        }
+      ],
+      "order": 2944
+    },
+    {
+      "uuid": "01a2aa2d-c97e-764b-aad8-90f580108c9a",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 25/26 公式 ABOUT",
+          "url": "https://countdownjapan.jp/2526/about/"
+        }
+      ],
+      "order": 2945
+    },
+    {
+      "uuid": "01a2aa2d-c97e-7cae-8c29-1146f99946fb",
+      "personUuid": "01a297b1-af04-72f9-afd6-dbbbff025322",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 25/26 公式 ABOUT",
+          "url": "https://countdownjapan.jp/2526/about/"
+        }
+      ],
+      "order": 2946
+    },
+    {
+      "uuid": "01a2aa2d-c97e-7920-b0de-db98bb81ddd1",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 25/26 公式 ABOUT",
+          "url": "https://countdownjapan.jp/2526/about/"
+        }
+      ],
+      "order": 2947
+    },
+    {
+      "uuid": "01a2aa2d-c97e-7b9b-87a7-002d5bec1590",
+      "personUuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 25/26 公式 ABOUT",
+          "url": "https://countdownjapan.jp/2526/about/"
+        }
+      ],
+      "order": 2948
+    },
+    {
+      "uuid": "01a2a9f7-c565-7866-9770-64340109f3e6",
+      "personUuid": "01a2a8af-bc2f-7582-bac0-260cf62f71bf",
+      "targetKind": "live_item",
+      "targetUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニマックス プレスリリース｜ANIMAX MUSIX 2026 横浜アリーナ開催決定",
+          "url": "https://prtimes.jp/main/html/rd/p/000000580.000003633.html"
+        }
+      ],
+      "order": 2949
+    },
+    {
+      "uuid": "01a2a99e-fb50-70b3-9728-9282464c29ac",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c12d-7b1c-ad00-b0329fafa802",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 作品ページ",
+          "url": "https://reol.jp/feature/al_blackbox"
+        }
+      ],
+      "order": 2950
+    },
+    {
+      "uuid": "01a2a9f7-c566-7981-b82e-872b9b6b67c2",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ライヴアルバム「Reol 'No title' in NIPPON BUDOKAN」クレジット",
+          "url": "https://www.instagram.com/p/DN2ldmg0muK/"
+        }
+      ],
+      "order": 2951
+    },
+    {
+      "uuid": "01a2a9f7-c566-7923-841d-540cadc1c322",
+      "personUuid": "01a2996a-efe3-7002-878d-de6e5fd29f05",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ライヴアルバム「Reol 'No title' in NIPPON BUDOKAN」クレジット",
+          "url": "https://www.instagram.com/p/DN2ldmg0muK/"
+        }
+      ],
+      "order": 2952
+    },
+    {
+      "uuid": "01a2a9f7-c566-731e-9d4c-391ed853cbe7",
+      "personUuid": "01a2996a-efe4-7003-8171-5609f7c746c6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "ヴィオラ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ライヴアルバム「Reol 'No title' in NIPPON BUDOKAN」クレジット",
+          "url": "https://www.instagram.com/p/DN2ldmg0muK/"
+        }
+      ],
+      "order": 2953
+    },
+    {
+      "uuid": "01a2a9f7-c566-7e0b-87fb-8e125eca808f",
+      "personUuid": "01a2996a-efe5-7003-8b54-cda58fbbee87",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "チェロ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ライヴアルバム「Reol 'No title' in NIPPON BUDOKAN」クレジット",
+          "url": "https://www.instagram.com/p/DN2ldmg0muK/"
+        }
+      ],
+      "order": 2954
+    },
+    {
+      "uuid": "01a2aa68-0dc2-73e6-9039-fc9beb7de123",
+      "personUuid": "01a2aa68-0db3-7d8b-a684-eea146fa1e91",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "対バン出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Summer Rise 2016 公式イベントページ（出演者欄）",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        },
+        {
+          "label": "Reol公式Instagram LIVE Information",
+          "url": "https://www.instagram.com/p/BGO9yYIiYdn/"
+        },
+        {
+          "label": "REOL INFO公式X 終演後の投稿",
+          "url": "https://x.com/REOL_INFO/status/749227978987483137"
+        }
+      ],
+      "order": 2955
+    },
+    {
+      "uuid": "01a2a989-1bea-7e70-96bc-9acbc7f283ef",
+      "personUuid": "01a2a989-1bbc-7180-b321-7e169b3c1f8f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ],
+      "order": 2956
+    },
+    {
+      "uuid": "01a2a989-1bed-7b69-a2eb-155049cd4783",
+      "personUuid": "01a2a989-1bbf-7668-bbba-cafb12689a35",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ],
+      "order": 2957
+    },
+    {
+      "uuid": "01a2a989-1bf0-7fb5-9dc6-2e44701e008c",
+      "personUuid": "01a2a989-1bc2-77d5-99dc-141052d71153",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ],
+      "order": 2958
+    },
+    {
+      "uuid": "01a2a989-1bf3-7a28-b3ee-c86e97e1e134",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ],
+      "order": 2959
+    },
+    {
+      "uuid": "01a2a989-1bf6-7ff3-8d3a-65f6fe786ab3",
+      "personUuid": "01a2a989-1bbc-7180-b321-7e169b3c1f8f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ],
+      "order": 2960
+    },
+    {
+      "uuid": "01a2a989-1bf9-7e8a-8a89-22a0a324461d",
+      "personUuid": "01a2a989-1bc5-76d0-893a-604c71677662",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 オフィシャルサイト",
+          "url": "https://www.rockmatsuri.com/2018/"
+        }
+      ],
+      "order": 2961
+    },
+    {
+      "uuid": "01a2a989-1bda-72ce-9d17-26bd3acd7b1d",
+      "personUuid": "01a2a989-1bb6-72ce-ad91-7734631d34e0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ROCK IN JAPAN FESTIVAL 2019 公式サイト",
+          "url": "https://rijfes.jp/2019/"
+        }
+      ],
+      "order": 2962
+    },
+    {
+      "uuid": "01a2a989-1bdd-779e-8d04-756f62081b3b",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ROCK IN JAPAN FESTIVAL 2019 公式サイト",
+          "url": "https://rijfes.jp/2019/"
+        }
+      ],
+      "order": 2963
+    },
+    {
+      "uuid": "01a2a9f7-c565-7000-9acb-1e27f9fe8438",
+      "personUuid": "01a2a9f7-c561-715f-ad2a-10e7de3595b9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aeaf-712a-9927-2e2feb5ec614",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube公式ブログ｜YouTube FanFest Japan 2019 追加出演クリエイターと第二回抽選申込受付を発表",
+          "url": "https://blog.youtube/intl/ja-jp/news-and-events/2019_11_youtube-fanfest-japan-2019_15/"
+        }
+      ],
+      "order": 2964
+    },
+    {
+      "uuid": "01a2a9f7-c565-78e4-8549-1d48594792cb",
+      "personUuid": "01a2a9f7-c561-72a9-b663-1aa6695b51b7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aeaf-712a-9927-2e2feb5ec614",
+      "itemSongUuid": null,
+      "role": "企画協力・制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube公式ブログ｜YouTube FanFest Japan 2019 追加出演クリエイターと第二回抽選申込受付を発表",
+          "url": "https://blog.youtube/intl/ja-jp/news-and-events/2019_11_youtube-fanfest-japan-2019_15/"
+        }
+      ],
+      "order": 2965
+    },
+    {
+      "uuid": "01a2a989-1be1-7f5c-8c8a-ba8bec771cfd",
+      "personUuid": "01a297b1-af04-72f9-afd6-dbbbff025322",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 19/20 公式サイト",
+          "url": "https://countdownjapan.jp/1920/"
+        }
+      ],
+      "order": 2966
+    },
+    {
+      "uuid": "01a2a989-1be4-7837-8f91-db4eaac2ecb4",
+      "personUuid": "01a2a989-1bb9-7d26-92d8-3daeabcffea9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 19/20 公式サイト",
+          "url": "https://countdownjapan.jp/1920/"
+        }
+      ],
+      "order": 2967
+    },
+    {
+      "uuid": "01a2a989-1be7-7292-9644-ab8674878f8d",
+      "personUuid": "01a297b1-af04-7a30-879c-efdc5a7735d1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 19/20 公式サイト",
+          "url": "https://countdownjapan.jp/1920/"
+        }
+      ],
+      "order": 2968
+    },
+    {
+      "uuid": "01a2a989-1c0f-7272-ad64-79fd2d185085",
+      "personUuid": "01a2a989-1bd7-7668-8334-91ce0c83d5f4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c643-7436-9215-0964d65d0908",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中野区 報道資料「さよなら中野サンプラザ音楽祭」",
+          "url": "https://www.city.tokyo-nakano.lg.jp/kusei/public/houdou/2023/yosanan.files/20230202sanplazarilease.pdf"
+        }
+      ],
+      "order": 2969
+    },
+    {
+      "uuid": "01a2a9c2-d639-7004-8705-2040197e60fe",
+      "personUuid": "01a2a9c2-d620-780d-8882-5fc9217eab1e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社茨城放送 プレスリリース（LuckyFes'23）",
+          "url": "https://resemom.jp/release/prtimes/20230510/97962.html"
+        }
+      ],
+      "order": 2970
+    },
+    {
+      "uuid": "01a2a9c2-d626-7c1b-9494-7643658f3745",
+      "personUuid": "01a2a9c2-d617-73fd-aec9-039640e0cdd9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "NEW HORIZON FEST 2025 公式サイト",
+          "url": "https://newhorizon.sammy.co.jp/2025/nhf/"
+        }
+      ],
+      "order": 2971
+    },
+    {
+      "uuid": "01a2a9c2-d62b-7b7d-a4e0-dd831c6e62e7",
+      "personUuid": "01a2936c-7b90-71fc-ad6a-8db7e5de466f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "itemSongUuid": null,
+      "role": "制作・協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "NEW HORIZON FEST 2025 公式サイト",
+          "url": "https://newhorizon.sammy.co.jp/2025/nhf/"
+        }
+      ],
+      "order": 2972
+    },
+    {
+      "uuid": "01a2a9c2-d62f-7deb-ab14-253bccf6ef46",
+      "personUuid": "01a290a1-26ac-78c1-8cbe-beae8c95e237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e3f3-7743-9070-2ea12d1841a8",
+      "itemSongUuid": null,
+      "role": "制作・協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "NEW HORIZON FEST 2025 公式サイト",
+          "url": "https://newhorizon.sammy.co.jp/2025/nhf/"
+        }
+      ],
+      "order": 2973
+    },
+    {
+      "uuid": "01a2a9c2-d634-7424-9362-d95ef1b2c94c",
+      "personUuid": "01a2a9c2-d61b-796b-b86e-ef4917acf620",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2257-7a29-b214-84766590475b",
+      "itemSongUuid": null,
+      "role": "主催・主管",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YES24 SOUND PLANET FESTIVAL 2025 チケット告知",
+          "url": "https://m.ticket.yes24.com/Notice/Detail.aspx?bid=16362"
+        }
+      ],
+      "order": 2974
     }
   ]
 }
