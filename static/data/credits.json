@@ -74774,6 +74774,44 @@
         }
       ],
       "order": 3109
+    },
+    {
+      "uuid": "01a2acf9-ed83-76e2-9183-5ce942828e54",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人のInstagram投稿｜刮目相待の公式グッズ",
+          "url": "https://www.instagram.com/p/BjHOst6j7cI/"
+        }
+      ],
+      "order": 3110
+    },
+    {
+      "uuid": "01a2acc0-b3c7-77b1-a16c-2aea2c65d615",
+      "personUuid": "01a2acc0-b3b4-7f35-aa49-25e1c1c2ebee",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ed83-7511-bbd9-a1ebbe3d7f09",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3111
     }
   ]
 }
