@@ -13,7 +13,7 @@ const DIR = ".updates-local";
 const STATE_FILE = `${DIR}/state.json`;
 const OUT_FILE = `${DIR}/updates.json`;
 /** この日から載せる。前の日の最後の版を出発点にする */
-const START = "2026-12-01";
+const START = "2026-10-01";
 const REF = "origin/gh-pages";
 
 type State = { start: string; through: string; seen: Record<string, string[]>; days: Record<string, DayCounts> };
