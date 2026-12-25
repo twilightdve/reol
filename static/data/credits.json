@@ -12153,6 +12153,116 @@
           "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
         }
       ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-78c4-90fb-0a95bff79468",
+      "slug": "atsushi",
+      "name": "ATSUSHI",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘア",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオでヘアを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-790c-abc6-9f452d73d00b",
+      "slug": "akito-kaneko",
+      "name": "Akito Kaneko",
+      "type": "person",
+      "aliases": [],
+      "headline": "衣装制作",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオで衣装制作を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ab7c-422e-7928-ad0b-36228477b507",
+      "slug": "chika-ueno",
+      "name": "Chika Ueno",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘア小道具",
+      "summary": "Reol「ゆーれいずみー」のミュージックビデオでヘア小道具を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2abba-6e93-7730-b928-5e962d81a87c",
+      "slug": "nal",
+      "name": "NAL",
+      "type": "person",
+      "aliases": [],
+      "headline": "スタイリストアシスタント",
+      "summary": "スタイリストアシスタントとして映像作品の制作に参加。代表作は「DEAD CENTER feat. LiSA」MVなど。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/7.6me.3/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "misaishibashi_ 「DEAD CENTER」MVの投稿",
+          "url": "https://www.instagram.com/p/DUIWS7pEYsm/"
+        },
+        {
+          "label": "7.6me.3 プロフィール",
+          "url": "https://www.instagram.com/7.6me.3/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2abba-6e97-77d7-a4d1-b8fe0260238f",
+      "slug": "person-b8fe0260238f",
+      "name": "とら",
+      "type": "person",
+      "aliases": [],
+      "headline": "ダンサー",
+      "summary": "ダンサーとしてライヴに参加。",
+      "links": [],
+      "sources": [
+        {
+          "label": "えふとん本人の投稿（ダンサー紹介）",
+          "url": "https://x.com/fton25/status/382016489701638144"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2abea-e688-73d4-94d7-5ae8a194bb9f",
+      "slug": "ricono",
+      "name": "Ricono",
+      "type": "person",
+      "aliases": [],
+      "headline": "デザイン",
+      "summary": "ツアーグッズのデザインに参加。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ricono226"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ricono 本人の投稿",
+          "url": "https://x.com/ricono226/status/1215639130434162689"
+        }
+      ]
     }
   ],
   "credits": [
@@ -72282,6 +72392,1439 @@
         }
       ],
       "order": 2988
+    },
+    {
+      "uuid": "01a2ab7b-0119-73db-899e-4dddbdab2487",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "音響班長",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜文明ココロミー最強れをるチーム",
+          "url": "https://x.com/RRReol/status/1152207225043079168"
+        }
+      ],
+      "order": 2989
+    },
+    {
+      "uuid": "01a2ab7b-0119-7f44-9d8d-8ab1114ab0c3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "映像班長",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜文明ココロミー最強れをるチーム",
+          "url": "https://x.com/RRReol/status/1152207225043079168"
+        }
+      ],
+      "order": 2990
+    },
+    {
+      "uuid": "01a2ab7b-0119-7ae6-982d-a729c9a4c290",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "映像副班長",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜文明ココロミー最強れをるチーム",
+          "url": "https://x.com/RRReol/status/1152207225043079168"
+        }
+      ],
+      "order": 2991
+    },
+    {
+      "uuid": "01a2ab7b-0119-77dd-9c1c-ce77e1999463",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "ライブOPと「シンカロン」の映像のイラスト素材。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "秋赤音 公式X｜文明ココロミーの映像素材",
+          "url": "https://x.com/_akiakane/status/1152867869044068357"
+        }
+      ],
+      "order": 2992
+    },
+    {
+      "uuid": "01a2ab7b-0119-72e5-b27b-771c2fce3c52",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜文明ココロミー公式グッズ",
+          "url": "https://x.com/RRReol/status/1146344105242267648"
+        }
+      ],
+      "order": 2993
+    },
+    {
+      "uuid": "01a2ab7b-0119-7bcf-ad94-770e9bdb7076",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜文明ココロミー公式グッズ",
+          "url": "https://x.com/RRReol/status/1146344105242267648"
+        }
+      ],
+      "order": 2994
+    },
+    {
+      "uuid": "01a2ab7b-0118-7a48-b9cd-80613d435a9a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "お菊 公式X｜侵攻アップグレードの映像",
+          "url": "https://x.com/__Lizel/status/1186261758601617410"
+        }
+      ],
+      "order": 2995
+    },
+    {
+      "uuid": "01a2ab7b-0118-749f-bef7-9b32f11b5f81",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "開演前映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "koshi-kun 公式X｜UNBOX black & pure 開演前映像",
+          "url": "https://x.com/koshi_kun/status/1771898121150161193"
+        }
+      ],
+      "order": 2996
+    },
+    {
+      "uuid": "01a2ab7b-0119-72c8-a5fe-035d46b59feb",
+      "personUuid": "01a28f61-be7c-7c13-bf62-f185ae9656a9",
+      "targetKind": "live",
+      "targetUuid": "019e8284-88b1-79fe-846b-112b2ad73457",
+      "itemSongUuid": null,
+      "role": "衣装制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜カルチュア・カリキュラム衣装展示",
+          "url": "https://x.com/RRReol/status/2012091851235594523"
+        }
+      ],
+      "order": 2997
+    },
+    {
+      "uuid": "01a2ab7b-0119-7400-bd00-6fd56212183e",
+      "personUuid": "01a2a20a-56e9-7b11-ac49-5d38fd198244",
+      "targetKind": "live",
+      "targetUuid": "019e8284-88b1-79fe-846b-112b2ad73457",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "海外篇。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム ツアーメンバー",
+          "url": "https://www.instagram.com/p/DLPeM5IB4__/"
+        },
+        {
+          "label": "大津資盛 公式X｜カルチュア・カリキュラム海外篇",
+          "url": "https://x.com/motoshi__drums/status/2088573099633787181"
+        }
+      ],
+      "order": 2998
+    },
+    {
+      "uuid": "01a2ab7b-0119-7623-929d-ecd063dae724",
+      "personUuid": "01a2ab7b-0118-7f16-9e80-7950e4f98752",
+      "targetKind": "live",
+      "targetUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "グッズ「ご当地あにょ」。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "羊野 公式X｜美辞学グッズのイラスト",
+          "url": "https://x.com/youn_o/status/2029942455530050017"
+        }
+      ],
+      "order": 2999
+    },
+    {
+      "uuid": "01a2abea-e68a-797f-b4f0-1505b99a1177",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞の投稿（JAPAN ONLINE FES. 2020）",
+          "url": "https://x.com/suimega8/status/1325059765425250311"
+        }
+      ],
+      "order": 3000
+    },
+    {
+      "uuid": "01a2abea-e68a-77a8-9b66-277d9a083e1e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞の投稿（JAPAN ONLINE FES. 2020）",
+          "url": "https://x.com/suimega8/status/1325059765425250311"
+        }
+      ],
+      "order": 3001
+    },
+    {
+      "uuid": "01a2abea-e689-7263-ac0a-090fddfd0196",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人の投稿",
+          "url": "https://x.com/shimp_mn/status/1524932845055410176"
+        }
+      ],
+      "order": 3002
+    },
+    {
+      "uuid": "01a2ab7b-0118-756c-b531-234602a06720",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
+      "itemSongUuid": null,
+      "role": "サポートメンバー",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "イガラシ 公式X｜IMPACTNATION JAPAN FESTIVAL 2023",
+          "url": "https://x.com/ygarshy/status/1686030156958203905"
+        }
+      ],
+      "order": 3003
+    },
+    {
+      "uuid": "01a2abba-6ead-72c7-9586-ca3516fcbe15",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-47f6-76b7-b094-c4a4b247126b",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 「極彩色」日本武道館 ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        }
+      ],
+      "order": 3004
+    },
+    {
+      "uuid": "01a2abba-6eb1-7c22-ba03-24123ef9bb17",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-47f6-76b7-b094-c4a4b247126b",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 「極彩色」日本武道館 ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        }
+      ],
+      "order": 3005
+    },
+    {
+      "uuid": "01a2abba-6eb6-73e4-aee5-19b9e0a0d34f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-47f6-76b7-b094-c4a4b247126b",
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 「極彩色」日本武道館 ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        }
+      ],
+      "order": 3006
+    },
+    {
+      "uuid": "01a2abba-6ebb-75b4-aabf-bf8ab12b23e5",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公演のライヴ写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "shimp_mn 横浜アリーナ公演の投稿",
+          "url": "https://www.instagram.com/p/DS6_DX8kxK3/"
+        }
+      ],
+      "order": 3007
+    },
+    {
+      "uuid": "01a2ab7b-0117-7596-9fa8-8ffd4847291c",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "バンド演奏",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "菰口雄矢 公式X｜COUNTDOWN JAPAN 25/26",
+          "url": "https://x.com/Yuya_Komoguchi/status/2005207314903793720"
+        }
+      ],
+      "order": 3008
+    },
+    {
+      "uuid": "01a2ab7b-0117-776f-97d5-5d3032ea3600",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "バンド演奏",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "二家本亮介 公式X｜COUNTDOWN JAPAN 25/26",
+          "url": "https://x.com/chan_nika116/status/2005175917476544569"
+        }
+      ],
+      "order": 3009
+    },
+    {
+      "uuid": "01a2ab7b-0117-7547-8247-4719b9e70bc5",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "バンド演奏",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "岸田勇気 公式X｜COUNTDOWN JAPAN 25/26",
+          "url": "https://x.com/yukikishida/status/2005174080635625687"
+        }
+      ],
+      "order": 3010
+    },
+    {
+      "uuid": "01a2ab7b-0117-7fb0-818b-7254e5875d2c",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+      "itemSongUuid": null,
+      "role": "バンド演奏",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "岸田勇気 公式X｜ANIMAX MUSIX 2026",
+          "url": "https://x.com/yukikishida/status/2123761272894468178"
+        }
+      ],
+      "order": 3011
+    },
+    {
+      "uuid": "01a2abea-e68b-7168-a04c-47d183122b94",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人の投稿",
+          "url": "https://x.com/shimp_mn/status/1164863907757821952"
+        }
+      ],
+      "order": 3012
+    },
+    {
+      "uuid": "01a2abea-e68b-75aa-9058-c63caab54e55",
+      "personUuid": "01a2ab7c-422e-722e-b04a-f2548c8f4371",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "衣装デザイン",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ダンサーの衣装",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "佐藤リナ 本人の投稿",
+          "url": "https://x.com/rina_o21/status/1164343322082545664"
+        }
+      ],
+      "order": 3013
+    },
+    {
+      "uuid": "01a2ab7b-0116-7b83-b5e2-5755b297d4b4",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3014
+    },
+    {
+      "uuid": "01a2ab7b-0116-7b28-8e9a-031f89485828",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3015
+    },
+    {
+      "uuid": "01a2ab7b-0116-78e3-84bb-bcfe5e47d059",
+      "personUuid": "01a29a4b-209f-7cbc-bd57-c51b78c257d6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3016
+    },
+    {
+      "uuid": "01a2ab7b-0116-75a0-b9f5-5aa8e91ea031",
+      "personUuid": "01a2ab7b-0115-7736-8d36-dba31735f43a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3017
+    },
+    {
+      "uuid": "01a2ab7c-422d-74b2-93cd-94d2c4ec59e3",
+      "personUuid": "01a28f61-bea0-71a1-bea5-fced5a3a3bf2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "撮影監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3018
+    },
+    {
+      "uuid": "01a2ab7c-422d-74a8-80b3-1275eb93a56d",
+      "personUuid": "01a2ab7c-422d-7501-9e85-33036899c4a8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "照明監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3019
+    },
+    {
+      "uuid": "01a2ab7c-422d-74ba-a860-8c58ecfbc611",
+      "personUuid": "01a2ab7c-422d-7ff7-a9e8-fef7111c158f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "美術デザイン",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3020
+    },
+    {
+      "uuid": "01a2ab7c-422d-76cf-8224-41c6fcb7452b",
+      "personUuid": "01a2ab7c-422d-7023-9cdd-bc84583eb4af",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "撮影アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3021
+    },
+    {
+      "uuid": "01a2ab7c-422d-7beb-9656-4e1824199e4c",
+      "personUuid": "01a2ab7c-422d-7c36-8e17-5c73bb0a3e5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "撮影アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3022
+    },
+    {
+      "uuid": "01a2ab7c-422e-731e-abc6-3b2c30f9ddff",
+      "personUuid": "01a2ab7c-422e-7592-8289-ceb38d5495cf",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "照明アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3023
+    },
+    {
+      "uuid": "01a2ab7c-422e-7720-aac8-a7687a8862b5",
+      "personUuid": "01a2ab7c-422e-783f-a70a-548d378d10bb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "照明アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3024
+    },
+    {
+      "uuid": "01a2ab7c-422e-7125-a41a-cc9d35de5662",
+      "personUuid": "01a2ab7c-422e-722e-b04a-f2548c8f4371",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "スタイリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3025
+    },
+    {
+      "uuid": "01a2ab7c-422e-740f-90df-9f1de0719f37",
+      "personUuid": "01a2ab7c-422e-78c4-90fb-0a95bff79468",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3026
+    },
+    {
+      "uuid": "01a2ab7c-422e-7f17-8147-6ead4994196d",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3027
+    },
+    {
+      "uuid": "01a2ab7c-422e-7202-8b02-80ca756c52ca",
+      "personUuid": "01a2ab7c-422e-7928-ad0b-36228477b507",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ヘア小道具",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3028
+    },
+    {
+      "uuid": "01a2ab7c-422e-7632-9dae-7d772b9bb916",
+      "personUuid": "01a2ab7c-422e-790c-abc6-9f452d73d00b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "衣装制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3029
+    },
+    {
+      "uuid": "01a2ab7c-422e-79f3-bd7f-d1535b687709",
+      "personUuid": "01a2ab7c-422e-7453-a986-8be1ff48ea77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "靴制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3030
+    },
+    {
+      "uuid": "01a2ab7c-422e-7cfe-94ad-fcea8d25acf9",
+      "personUuid": "01a2ab7c-422e-741e-887f-c468bc5b82ca",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3031
+    },
+    {
+      "uuid": "01a2ab7c-422e-78ef-bc8d-1fefcedd9f17",
+      "personUuid": "01a2ab7c-422e-7676-b5c0-ced0fefc8950",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "カラリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3032
+    },
+    {
+      "uuid": "01a2ab7c-422e-7915-a20f-3bcb8725fb1e",
+      "personUuid": "01a2ab7c-422e-73c3-9d9d-14bd30fa11ea",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "MA",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3033
+    },
+    {
+      "uuid": "01a2ab7c-422e-72c8-957d-78ec44a985de",
+      "personUuid": "01a2ab7c-422e-714f-bb88-a230b8a821fa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ポストプロダクション",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3034
+    },
+    {
+      "uuid": "01a2ab7c-422e-736c-b4bf-673124f4083b",
+      "personUuid": "01a2a0d5-07ef-7c05-8dc4-e8733520d1b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3035
+    },
+    {
+      "uuid": "01a2ab7c-422e-73c4-b3b8-b9ab561b6c4b",
+      "personUuid": "01a2a0d5-07ed-7fbd-b6de-24e72c4bde56",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "プロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3036
+    },
+    {
+      "uuid": "01a2ab7c-422e-7ae3-9989-ddcd32848057",
+      "personUuid": "01a2ab7c-422e-752d-9449-cdec2bb2d0f5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "制作進行",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3037
+    },
+    {
+      "uuid": "01a2ab7b-0116-7ac8-b30f-7d7d818bad43",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3038
+    },
+    {
+      "uuid": "01a2ab7b-0116-7096-ac5d-d808792e117c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3039
+    },
+    {
+      "uuid": "01a2ab7b-0116-70ec-8efb-a71a5867494e",
+      "personUuid": "01a29a4b-209f-7cbc-bd57-c51b78c257d6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3040
+    },
+    {
+      "uuid": "01a2ab7b-0116-7fc1-b856-72867b0d96b9",
+      "personUuid": "01a2ab7b-0115-7736-8d36-dba31735f43a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ 公式X｜ゆーれいずみーMV",
+          "url": "https://x.com/suimega8/status/1164853426779410432"
+        }
+      ],
+      "order": 3041
+    },
+    {
+      "uuid": "01a2ab7c-422d-7ed3-91ba-3def26d1d90a",
+      "personUuid": "01a28f61-bea0-71a1-bea5-fced5a3a3bf2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "撮影監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3042
+    },
+    {
+      "uuid": "01a2ab7c-422d-7b3e-a676-f8d68f0945c0",
+      "personUuid": "01a2ab7c-422d-7501-9e85-33036899c4a8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "照明監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3043
+    },
+    {
+      "uuid": "01a2ab7c-422d-7406-88f1-173560329018",
+      "personUuid": "01a2ab7c-422d-7ff7-a9e8-fef7111c158f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "美術デザイン",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3044
+    },
+    {
+      "uuid": "01a2ab7c-422d-78f5-bbd7-2fe96f5d592b",
+      "personUuid": "01a2ab7c-422d-7023-9cdd-bc84583eb4af",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "撮影アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3045
+    },
+    {
+      "uuid": "01a2ab7c-422d-769f-9b11-e3884aa18820",
+      "personUuid": "01a2ab7c-422d-7c36-8e17-5c73bb0a3e5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "撮影アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3046
+    },
+    {
+      "uuid": "01a2ab7c-422e-7a21-80b2-cd67eb82abda",
+      "personUuid": "01a2ab7c-422e-7592-8289-ceb38d5495cf",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "照明アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3047
+    },
+    {
+      "uuid": "01a2ab7c-422e-7ee1-ab4a-c180c7bd2ce9",
+      "personUuid": "01a2ab7c-422e-783f-a70a-548d378d10bb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "照明アシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3048
+    },
+    {
+      "uuid": "01a2ab7c-422e-77dd-918e-c52b1473b74e",
+      "personUuid": "01a2ab7c-422e-722e-b04a-f2548c8f4371",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "スタイリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3049
+    },
+    {
+      "uuid": "01a2ab7c-422e-7c48-8ab3-dd6b88726d24",
+      "personUuid": "01a2ab7c-422e-78c4-90fb-0a95bff79468",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3050
+    },
+    {
+      "uuid": "01a2ab7c-422e-7cd8-ac8a-069b2e44d8da",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3051
+    },
+    {
+      "uuid": "01a2ab7c-422e-770e-aa53-ce220848c758",
+      "personUuid": "01a2ab7c-422e-7928-ad0b-36228477b507",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ヘア小道具",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3052
+    },
+    {
+      "uuid": "01a2ab7c-422e-7dc9-a227-3ad5b3c13b8c",
+      "personUuid": "01a2ab7c-422e-790c-abc6-9f452d73d00b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "衣装制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3053
+    },
+    {
+      "uuid": "01a2ab7c-422e-719b-bb62-78095a2e202c",
+      "personUuid": "01a2ab7c-422e-7453-a986-8be1ff48ea77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "靴制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3054
+    },
+    {
+      "uuid": "01a2ab7c-422e-7540-9d55-6a0d27282f56",
+      "personUuid": "01a2ab7c-422e-741e-887f-c468bc5b82ca",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3055
+    },
+    {
+      "uuid": "01a2ab7c-422e-7368-883c-625a1b4e2e0e",
+      "personUuid": "01a2ab7c-422e-7676-b5c0-ced0fefc8950",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "カラリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3056
+    },
+    {
+      "uuid": "01a2ab7c-422e-73b7-941b-486f7dd32919",
+      "personUuid": "01a2ab7c-422e-73c3-9d9d-14bd30fa11ea",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "MA",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3057
+    },
+    {
+      "uuid": "01a2ab7c-422e-77b7-9b82-e5aff6c97744",
+      "personUuid": "01a2ab7c-422e-714f-bb88-a230b8a821fa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ポストプロダクション",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3058
+    },
+    {
+      "uuid": "01a2ab7c-422e-7ab3-9b5d-85a436f56541",
+      "personUuid": "01a2a0d5-07ef-7c05-8dc4-e8733520d1b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3059
+    },
+    {
+      "uuid": "01a2ab7c-422e-716e-b0d8-dee4da876de5",
+      "personUuid": "01a2a0d5-07ed-7fbd-b6de-24e72c4bde56",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "プロデューサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3060
+    },
+    {
+      "uuid": "01a2ab7c-422e-7913-94ef-d06d47a044a9",
+      "personUuid": "01a2ab7c-422e-752d-9449-cdec2bb2d0f5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "制作進行",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 'ゆーれいずみー' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=3mUXwYx1CQs"
+        }
+      ],
+      "order": 3061
+    },
+    {
+      "uuid": "01a2ab90-752d-7e25-86de-f0dd9fe1e755",
+      "personUuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c063-7b88-b3d4-4fbe2cc379f0",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MEG(MEGMETAL) 公式X｜BLACK BOXのミックス",
+          "url": "https://x.com/MEG1605/status/1714582150933291251"
+        },
+        {
+          "label": "MEG公式サイト About",
+          "url": "https://www.megthemusic.com/about"
+        }
+      ],
+      "order": 3062
+    },
+    {
+      "uuid": "01a2abba-6ec1-7844-9d2c-9340b340c422",
+      "personUuid": "01a2abba-6e93-7730-b928-5e962d81a87c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "スタイリストアシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "misaishibashi_ 「DEAD CENTER」MVの投稿",
+          "url": "https://www.instagram.com/p/DUIWS7pEYsm/"
+        }
+      ],
+      "order": 3063
     }
   ]
 }

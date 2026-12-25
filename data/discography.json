@@ -2008,7 +2008,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
   },
   {
     "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
@@ -3785,7 +3785,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a559fefe69f445e167fd9a30"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a559fefe69f445e167fd9a30"
   },
   {
     "discographyUuid": "01a29493-7f77-705d-a549-317a1ea974ef",
@@ -4246,7 +4246,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
   },
   {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
@@ -6375,7 +6375,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
   },
   {
     "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
@@ -7078,7 +7078,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
   },
   {
     "discographyUuid": "019e8282-7884-7467-8aa1-92dd754093a9",
@@ -8969,7 +8969,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
   },
   {
     "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
@@ -14198,7 +14198,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
   },
   {
     "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
@@ -14807,7 +14807,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -15500,7 +15500,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
   },
   {
     "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
@@ -20559,7 +20559,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7"
   },
   {
     "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
@@ -21542,7 +21542,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -22944,7 +22944,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -23092,6 +23092,102 @@
         "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
         "discographyPostId": "1006370554729754624",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol　新曲「SAIREN」が『メジャーセカンド』新エンディングテーマに「どんな風に物語と共鳴していくのかとても楽しみです」 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a> <a href=\"https://t.co/gKrJxrCE8b\">https://t.co/gKrJxrCE8b</a> <a href=\"https://t.co/qfqCiIwMAd\">pic.twitter.com/qfqCiIwMAd</a></p>&mdash; SPICE[音楽情報メディア]／e＋ (@spice_mu) <a href=\"https://x.com/spice_mu/status/1006370554729754624?ref_src=twsrc%5Etfw\">June 12, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-71bd-8fbd-8b0cf89bde45",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1015522277272645632",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">女子達にスポットの当てられた映像かっこよかった、！次回もどのタイミングでかけて頂けるのかたのしみ、才能錬成🙏🙏🙏 <a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1015522277272645632?ref_src=twsrc%5Etfw\">July 7, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-7ed3-af25-424843ea8187",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1015505791002951680",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【第14話放送まであと30分！】<br>NHK Eテレにて午後5時35分～<br>「キャッチャーの経験値」<br>遂に新OP/EDお披露目! <a href=\"https://x.com/hashtag/%E3%83%99%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%83%E3%83%89%E3%83%9E%E3%83%B3?src=hash&amp;ref_src=twsrc%5Etfw\">#ベリーグッドマン</a> の皆さんによる「ドリームキャッチャー」<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんの「SAIREN」お楽しみに♪<br>エンディングは <a href=\"https://x.com/hashtag/%E5%BA%83%E5%B3%B6%E6%9D%B1%E6%B4%8B%E3%82%AB%E3%83%BC%E3%83%97?src=hash&amp;ref_src=twsrc%5Etfw\">#広島東洋カープ</a> <a href=\"https://x.com/hashtag/%E5%B2%A1%E7%94%B0%E6%98%8E%E4%B8%88?src=hash&amp;ref_src=twsrc%5Etfw\">#岡田明丈</a> 選手登場です⚾<a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a> <a href=\"https://x.com/hashtag/%E8%A5%BF%E5%B1%B1%E5%AE%8F%E5%A4%AA%E6%9C%97?src=hash&amp;ref_src=twsrc%5Etfw\">#西山宏太朗</a> <a href=\"https://t.co/kgkEanqUOx\">pic.twitter.com/kgkEanqUOx</a></p>&mdash; アニメ「メジャーセカンド」SP公式 (@major2nd_tv) <a href=\"https://x.com/major2nd_tv/status/1015505791002951680?ref_src=twsrc%5Etfw\">July 7, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-7215-ac5f-bf84d4fbf7b5",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1015801684306505729",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a> 第14話「キャッチャーの経験値」ご視聴ありがとうございました! <a href=\"https://x.com/hashtag/%E3%83%99%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%83%E3%83%89%E3%83%9E%E3%83%B3?src=hash&amp;ref_src=twsrc%5Etfw\">#ベリーグッドマン</a> の皆さんによる <a href=\"https://x.com/hashtag/%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%A3%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#ドリームキャッチャー</a>、<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんによる <a href=\"https://x.com/hashtag/SAIREN?src=hash&amp;ref_src=twsrc%5Etfw\">#SAIREN</a> いかがでしたか!? 本格的にこの二人、小森監督(<a href=\"https://x.com/hashtag/%E5%AE%AE%E7%94%B0%E5%B9%B8%E5%AD%A3?src=hash&amp;ref_src=twsrc%5Etfw\">#宮田幸季</a> さん)、虹ヶ丘ビートルズ玉城(<a href=\"https://x.com/hashtag/%E6%B2%B3%E8%A5%BF%E5%81%A5%E5%90%BE?src=hash&amp;ref_src=twsrc%5Etfw\">#河西健吾</a> さん)も登場!来週もお楽しみに! <a href=\"https://t.co/yQCQja1bha\">pic.twitter.com/yQCQja1bha</a></p>&mdash; アニメ「メジャーセカンド」SP公式 (@major2nd_tv) <a href=\"https://x.com/major2nd_tv/status/1015801684306505729?ref_src=twsrc%5Etfw\">July 8, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-72a4-aff9-8a1fe6ce7436",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019213785196687360",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆リリース情報◆<br>NHK Eテレ「メジャーセカンド」のEDソングとしてReolが書き下ろした新曲「SAIREN」が、7/18（水）に配信シングルリリース決定！<br>iTunes Storeほか主要配信サイト、LINE MUSIC、Apple Music、dヒッツほか定額制聴き放題サービスで配信予定です。<br><br>©満田拓也・小学館／NHK・NEP・ShoPro <a href=\"https://t.co/uoXRb8mPTT\">pic.twitter.com/uoXRb8mPTT</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1019213785196687360?ref_src=twsrc%5Etfw\">July 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-732b-a66f-f5f5cfbce029",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019235273794883584",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の新曲『SAIREN』が配信スタート🎉🎉<br>Eテレで放送中のアニメ「<a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a>」のエンディングテーマを務める今作、ぜひチェックしてみてください🔥<br>配信はこちらから→<a href=\"https://t.co/oQzW57hKnl\">https://t.co/oQzW57hKnl</a> <a href=\"https://t.co/1GnzZogbwd\">pic.twitter.com/1GnzZogbwd</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1019235273794883584?ref_src=twsrc%5Etfw\">July 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-7445-a70a-a533d7347295",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1022750215416107009",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の最新曲「SAIREN」×Spotify楽曲シェアキャンペーン開催中🎉<br>「SAIREN」をSpotifyから楽曲シェアする際、ハッシュタグ「<a href=\"https://x.com/hashtag/reol_sairen?src=hash&amp;ref_src=twsrc%5Etfw\">#reol_sairen</a>」を付けてTwitterに投稿すると、抽選で3名様に“サイン入りオフィシャル・グッズ”をプレゼント🎁<br>詳細はこちらをチェック👀<a href=\"https://t.co/gYhFykeREY\">https://t.co/gYhFykeREY</a> … <a href=\"https://t.co/75sIVUc9E4\">pic.twitter.com/75sIVUc9E4</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1022750215416107009?ref_src=twsrc%5Etfw\">July 27, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-75ce-bca6-5b231f60aaf6",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019215068888641537",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">前作「サイサキ」に引き続き、「SAIREN」のジャケット写真も、Reolが作手がけています。&quot;ない才能を作れ&quot;という歌詞にシンクロしたアートワークも見どころ。Reolの思惑が、たくさんの皆様に届きますように！<br>（スタッフ） <a href=\"https://t.co/T5Nm9gHoNj\">pic.twitter.com/T5Nm9gHoNj</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1019215068888641537?ref_src=twsrc%5Etfw\">July 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-75f7-a9fa-1d173c55d70e",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1018782377248636933",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、「メジャーセカンド」EDテーマを配信リリース <a href=\"https://t.co/wiY22DggdD\">https://t.co/wiY22DggdD</a> <a href=\"https://t.co/V2tGHbCRfn\">pic.twitter.com/V2tGHbCRfn</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1018782377248636933?ref_src=twsrc%5Etfw\">July 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-762b-a698-30c18cfb4c66",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019843223831760899",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆楽曲シェアキャンペーン開催◆<br><br>新曲「SAIREN」をSpotifyから楽曲シェアする際ハッシュタグ「 <a href=\"https://x.com/hashtag/reol_sairen?src=hash&amp;ref_src=twsrc%5Etfw\">#reol_sairen</a> 」を付けてTwitterに投稿すると、抽選で3名様に“サイン入りオフィシャル・グッズ”をプレゼントします！詳しい参加方法、詳細はHPニュース欄をご覧ください。<br><br>応募〆切🔹7月31日(火) 23:59</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1019843223831760899?ref_src=twsrc%5Etfw\">July 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-76c9-9520-a85333a7c443",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019241848236208128",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆リリース情報◆<br><br>NHK Eテレアニメ <a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a> EDとして書き下ろされたReolの新曲「<a href=\"https://x.com/hashtag/SAIREN?src=hash&amp;ref_src=twsrc%5Etfw\">#SAIREN</a>」がいよいよ本日配信スタートです！<br><br>各配信サイトへのリンクはこちら <a href=\"https://t.co/sfqz0AgURY\">https://t.co/sfqz0AgURY</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1019241848236208128?ref_src=twsrc%5Etfw\">July 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-7847-b39d-fb492d095007",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1018044512973680640",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【第15話放送まであと30分！】<br>NHK Eテレにて午後5時35分～<br>「攻略の手がかり」<a href=\"https://x.com/hashtag/%E3%83%99%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%83%E3%83%89%E3%83%9E%E3%83%B3?src=hash&amp;ref_src=twsrc%5Etfw\">#ベリーグッドマン</a> さんによる新OP <a href=\"https://x.com/hashtag/%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%83%A3%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#ドリームキャッチャー</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんによる新ED <a href=\"https://x.com/hashtag/SAIREN?src=hash&amp;ref_src=twsrc%5Etfw\">#SAIREN</a> 要チェック!<br>エンディングは <a href=\"https://x.com/hashtag/%E7%A6%8F%E5%B2%A1%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF%E3%83%9B%E3%83%BC%E3%82%AF%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#福岡ソフトバンクホークス</a> <a href=\"https://x.com/hashtag/%E4%B8%8A%E6%9E%97%E8%AA%A0%E7%9F%A5?src=hash&amp;ref_src=twsrc%5Etfw\">#上林誠知</a> 選手 <a href=\"https://x.com/hashtag/%E7%94%B0%E4%B8%AD%E6%AD%A3%E7%BE%A9?src=hash&amp;ref_src=twsrc%5Etfw\">#田中正義</a> 選手登場です⚾<a href=\"https://x.com/hashtag/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#メジャーセカンド</a> <a href=\"https://x.com/hashtag/%E8%97%A4%E5%8E%9F%E5%A4%8F%E6%B5%B7?src=hash&amp;ref_src=twsrc%5Etfw\">#藤原夏海</a> <a href=\"https://t.co/zniBMoPazX\">pic.twitter.com/zniBMoPazX</a></p>&mdash; アニメ「メジャーセカンド」SP公式 (@major2nd_tv) <a href=\"https://x.com/major2nd_tv/status/1018044512973680640?ref_src=twsrc%5Etfw\">July 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-78ed-a735-e5e277880f95",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019415981859303424",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> ( <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> )「SAIREN」配信スタート！<br>放送中のアニメ「メジャーセカンド」新EDテーマのために書き下ろされた新曲。作詞作曲アートワークは本人担当！<br><br>ハイレゾ <a href=\"https://t.co/d4DvPKl6BD\">https://t.co/d4DvPKl6BD</a><br>AAC <a href=\"https://t.co/v9Ec5NSkQt\">https://t.co/v9Ec5NSkQt</a> <a href=\"https://t.co/pSFdOF5wGq\">pic.twitter.com/pSFdOF5wGq</a></p>&mdash; 音楽配信サイト【mora】🎧 (@mora_info) <a href=\"https://x.com/mora_info/status/1019415981859303424?ref_src=twsrc%5Etfw\">July 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-79ce-936b-82494e8d1294",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1019628633621590016",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">iTunesトレンドにReolが…！<br><br>新曲SAIREN、もう聴いていただけましたか？アニメでの放送verとは違うサウンドのイントロにも注目です。感想やレビューも是非ぜひ、お寄せくださいね！(スタッフ) <a href=\"https://t.co/5zwYqOLoRe\">pic.twitter.com/5zwYqOLoRe</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1019628633621590016?ref_src=twsrc%5Etfw\">July 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-7afc-9a79-5d9b114d9b18",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1023831652114427904",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の“サイン入りオフィシャル・グッズ”が当たる「SAIREN」×Spotify楽曲シェアキャンペーンは7月31日(火) 23:59まで🔥<br>もうすぐ終了ですので、お聴き逃し＆シェアをお忘れなく👊🏼<a href=\"https://x.com/hashtag/reol_sairen?src=hash&amp;ref_src=twsrc%5Etfw\">#reol_sairen</a> <a href=\"https://t.co/KW0khA3M93\">https://t.co/KW0khA3M93</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1023831652114427904?ref_src=twsrc%5Etfw\">July 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-7c91-86d8-4fc507294d10",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1020178563406835712",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の最新曲「SAIREN」×Spotify楽曲シェアキャンペーン開催中🎉<br>「SAIREN」をSpotifyから楽曲シェアする際、ハッシュタグ「<a href=\"https://x.com/hashtag/reol_sairen?src=hash&amp;ref_src=twsrc%5Etfw\">#reol_sairen</a>」を付けてTwitterに投稿すると、抽選で3名様に“サイン入りオフィシャル・グッズ”をプレゼント🎁<br>詳細はこちらをチェック👀<a href=\"https://t.co/gYhFykeREY\">https://t.co/gYhFykeREY</a> <a href=\"https://t.co/9d5Fc9Ysab\">pic.twitter.com/9d5Fc9Ysab</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1020178563406835712?ref_src=twsrc%5Etfw\">July 20, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2abd8-d5bb-7ee2-af57-fdffa1169a60",
+        "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
+        "discographyPostId": "1022356875529019392",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の楽曲シェアキャンペーンも締め切り間近🔥ぜひチェックしてください👀 <a href=\"https://t.co/KW0khA3M93\">https://t.co/KW0khA3M93</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1022356875529019392?ref_src=twsrc%5Etfw\">July 26, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -23323,6 +23419,42 @@
         "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
         "discographyPostId": "1369987798455906308",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「<a href=\"https://x.com/hashtag/%E5%8D%83%E9%B3%A5?src=hash&amp;ref_src=twsrc%5Etfw\">#千鳥</a> の <a href=\"https://x.com/hashtag/%E3%82%AF%E3%82%BB%E3%81%8C%E3%82%B9%E3%82%B4%E3%81%84%E3%83%8D%E3%82%BFGP?src=hash&amp;ref_src=twsrc%5Etfw\">#クセがスゴいネタGP</a>」<a href=\"https://x.com/hashtag/%E7%B2%97%E5%93%81?src=hash&amp;ref_src=twsrc%5Etfw\">#粗品</a> さんのネタOPで <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>「<a href=\"https://x.com/hashtag/%E3%82%B5%E3%82%A4%E3%82%B5%E3%82%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#サイサキ</a>」が😲😲😲<a href=\"https://t.co/S82nQKfZpC\">https://t.co/S82nQKfZpC</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1369987798455906308?ref_src=twsrc%5Etfw\">March 11, 2021</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-70f8-8770-71fd82b97646",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1014867227835805696",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOLさんのMV「サイサキ」のフルムービーがアップされました。<br>こちらのムービーで縛り担当したのですが、きのこさんの代打で現場に行くという、ここ5年で一番緊張したやつでした。<br>もし良かったら観ていただければと思います。<a href=\"https://t.co/Y1YdvdcxQg\">https://t.co/Y1YdvdcxQg</a></p>&mdash; ZIMA@縛師 (@zima_1020_) <a href=\"https://x.com/zima_1020_/status/1014867227835805696?ref_src=twsrc%5Etfw\">July 5, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-7114-8c2c-eb5dfa254a05",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1012665131262566400",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Good News<br><br>YouTube Channel can now be viewed in all areas!  To those of you in regions where viewing had been previously blocked, thank you so much for waiting. And, She new song &quot;Saisaki&quot; full Music Video is coming soon, Look forward to it!<a href=\"https://t.co/F4ZWy1M4Fv\">https://t.co/F4ZWy1M4Fv</a><br><br>Reol Team <a href=\"https://t.co/lLsAIF1RvU\">pic.twitter.com/lLsAIF1RvU</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1012665131262566400?ref_src=twsrc%5Etfw\">June 29, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-7480-b6f4-a2ffcb27a65d",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1014071393233719296",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆MV解禁◆<br>新曲「サイサキ」のミュージックビデオを公開しました！2018年度専門学校HAL東京・大阪・名古屋校のCMソングとして書き下ろされ、Reolキャリア初のタイアップ楽曲となっています。それぞれの&quot;幸先&quot;を祈った、彩りある映像に仕上がりました、是非御覧ください！<a href=\"https://t.co/3lAiCzrBTS\">https://t.co/3lAiCzrBTS</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1014071393233719296?ref_src=twsrc%5Etfw\">July 3, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-7a13-84dc-d69c72054af3",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1014121098588246016",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolが拡声器で「サイサキ」を歌い、ベッドで戯れる（動画あり） <a href=\"https://t.co/2tRPCPDNMU\">https://t.co/2tRPCPDNMU</a> <a href=\"https://t.co/2hx4a2DtUV\">pic.twitter.com/2hx4a2DtUV</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1014121098588246016?ref_src=twsrc%5Etfw\">July 3, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-7c15-bb6e-79a410d5cfa1",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1014076890389213185",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">[MV]Reol - サイサキ / Saisaki　Music Video <a href=\"https://t.co/rqhGRM4yBW\">https://t.co/rqhGRM4yBW</a> <br>フルバージョンアップされたよ👏👏かっこいいね✨<br>ギガはトラックを作りました🍀</p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1014076890389213185?ref_src=twsrc%5Etfw\">July 3, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aba5-5c90-7d28-9931-acb60bcac24f",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1014436159777198080",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">アーティストとの共作って、こういうことなんだなという経験をさせてもらいました。<br>僕としてもやり切れた作品です。<br>是非、見て聞いてください！✨🙇‍♂️ <a href=\"https://t.co/LFbrlThvkg\">https://t.co/LFbrlThvkg</a></p>&mdash; 田村 啓介 / たむぅ (@tamoo0510) <a href=\"https://x.com/tamoo0510/status/1014436159777198080?ref_src=twsrc%5Etfw\">July 4, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -25234,7 +25366,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
   },
   {
     "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
@@ -26757,7 +26889,7 @@
     "reports": [],
     "posts": [],
     "songs": [],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
   },
   {
     "discographyUuid": "019e8282-63f7-788b-9423-89cba3226638",
