@@ -27,7 +27,7 @@ workbox.core.clientsClaim();
  */
 self.__precacheManifest = [
   {
-    "url": "webpack-runtime-74a1abd9db0018270592.js"
+    "url": "webpack-runtime-bc1b430c9e852120f833.js"
   },
   {
     "url": "styles.7a127a7c9345f79ec860.css"
@@ -58,7 +58,7 @@ self.__precacheManifest = [
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "fba7b01f6765b26eb86cf92f2c3b12d6"
+    "revision": "68901781f1683bea6ed344c2582001cb"
   },
   {
     "url": "static/webfonts/s/cormorant/v24/H4c2BXOCl9bbnla_nHIA47NMUjsNbCVrFhFTc7Nq7Q.woff2"
