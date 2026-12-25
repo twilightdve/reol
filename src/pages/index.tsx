@@ -41,6 +41,11 @@ export const query = graphql`
           date
           place
         }
+        latestShow {
+          title
+          itemName
+          slug
+        }
       }
     }
   }

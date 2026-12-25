@@ -698,6 +698,12 @@ const createSongStatsNodes = async (
     .sort((a, b) => (a.date ?? "").localeCompare(b.date ?? ""));
   const nextItem = upcomingItems[0] ?? null;
   const nextLiveParent = nextItem ? liveByUuid.get(nextItem.liveUuid) : null;
+  // HOME の PERFORMANCES の飛び先。日本時間の昨日までで、いちばん新しい公演(2026-12-25 ユーザー指定)
+  const todayJst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const latestItem =
+    liveItems
+      .filter((it) => !!it.slug && !!it.date && it.date < todayJst)
+      .sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""))[0] ?? null;
   const siteStats = {
     songCount: songStats.length,
     liveItemCount: liveItems.length,
@@ -712,6 +718,13 @@ const createSongStatsNodes = async (
           date: nextItem.date ?? null,
           place: nextItem.place ?? null,
           liveSlug: nextLiveParent?.slug ?? null,
+        }
+      : null,
+    latestShow: latestItem
+      ? {
+          title: liveByUuid.get(latestItem.liveUuid)?.title ?? null,
+          itemName: latestItem.liveItemName ?? null,
+          slug: latestItem.slug,
         }
       : null,
   };
@@ -1577,6 +1590,12 @@ export const createSchemaCustomization: GatsbyNode["createSchemaCustomization"] 
       liveItemCount: Int!
       performanceCount: Int!
       nextLive: SiteStatsNextLive
+      latestShow: SiteStatsLatestShow
+    }
+    type SiteStatsLatestShow {
+      title: String
+      itemName: String
+      slug: String!
     }
     type SiteStatsNextLive {
       title: String

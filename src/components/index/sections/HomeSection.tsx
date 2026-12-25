@@ -28,6 +28,8 @@ export interface SiteStats {
   liveItemCount: number;
   performanceCount: number;
   nextLive: SiteStatsNextLive | null;
+  /** 昨日までで、いちばん新しい公演(PERFORMANCES の飛び先) */
+  latestShow: { title: string | null; itemName: string | null; slug: string } | null;
 }
 
 /** HOME の「読みもの」欄に出す楽曲記事(gatsby-node.ts の onCreatePage で渡す) */
@@ -58,14 +60,20 @@ const formatMonthDay = (iso: string | null): string => {
 };
 
 const HomeSection: React.FC<HomeSectionProps> = ({ recommend, siteStats, homeArticles }) => {
-  const { songCount, liveItemCount, performanceCount, nextLive } = siteStats;
+  const { songCount, liveItemCount, performanceCount, nextLive, latestShow } = siteStats;
   const dict = useDict();
   const t = dict.home;
   const features = usePageDict(featuresDict);
   const stats = [
-    { value: songCount, label: "SONGS" },
-    { value: liveItemCount, label: "LIVES" },
-    { value: performanceCount, label: "PERFORMANCES" },
+    { value: songCount, label: "SONGS", to: "/songs/stats/" },
+    { value: liveItemCount, label: "LIVES", to: "/live/" },
+    {
+      value: performanceCount,
+      label: "PERFORMANCES",
+      to: latestShow ? `/live/${latestShow.slug}/` : "/live/",
+      // 飛び先が数字と札だけでは分からないので、読み上げと吹き出しに公演名を添える
+      note: latestShow ? [latestShow.title, latestShow.itemName].filter(Boolean).join(" ") : undefined,
+    },
   ];
 
   // 読みもの(日本語の HOME だけ)がある時は、いちばん新しい1本を大きく出し、残りをカルーセルにする(plan/59 段3)
@@ -110,19 +118,29 @@ const HomeSection: React.FC<HomeSectionProps> = ({ recommend, siteStats, homeArt
         {/* 統計3枚 */}
         <div className="flex mt-10 border-y border-bx-line">
           {stats.map((stat, i) => (
-            <div
+            <LangLink
               key={stat.label}
-              className={`flex-1 px-4 sm:px-6 py-5 ${
+              to={stat.to}
+              title={stat.note}
+              aria-label={`${stat.value.toLocaleString()} ${stat.label}${stat.note ? ` — ${stat.note}` : ""}`}
+              onClick={() =>
+                trackEvent("entry_card_click", {
+                  category: "navigation",
+                  label: stat.label,
+                  card_type: `home_stat_${stat.label.toLowerCase()}`,
+                })
+              }
+              className={`group block flex-1 px-4 sm:px-6 py-5 transition-colors hover:bg-bx-surface/5 ${
                 i < stats.length - 1 ? "border-r border-bx-line" : ""
               }`}
             >
-              <div className="text-3xl sm:text-5xl font-extrabold leading-none tabular-nums text-bx-ink">
+              <div className="text-3xl sm:text-5xl font-extrabold leading-none tabular-nums text-bx-ink transition-colors group-hover:text-bx-blueLight">
                 <StatCounter value={stat.value} />
               </div>
               <div className="mt-2 text-[10px] font-extrabold tracking-[0.26em] text-bx-ink3">
                 {stat.label}
               </div>
-            </div>
+            </LangLink>
           ))}
         </div>
       </div>
