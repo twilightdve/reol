@@ -794,7 +794,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -989,7 +989,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -9298,7 +9298,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -10966,7 +10966,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
   },
   {
     "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
@@ -11154,7 +11154,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -12478,7 +12478,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b"
   },
   {
     "discographyUuid": "019e8282-75fe-7b0b-a80a-8f786730c963",
@@ -14807,7 +14807,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -15500,7 +15500,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
   },
   {
     "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
@@ -16772,7 +16772,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
   },
   {
     "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
@@ -17909,7 +17909,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
   },
   {
     "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
@@ -17965,6 +17965,12 @@
         "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
         "discographyReportName": "Reol「第六感」の研ぎ澄まされし歌詞のセンスに迫る",
         "discographyReportUrl": "https://utaten.com/specialArticle/index/5693"
+      },
+      {
+        "discographyRepoUuid": "01a2adaf-3af0-7841-9578-aae88e11ffb3",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyReportName": "第六感｜MV解説に見る曲名の掛詞と制作の背景",
+        "discographyReportUrl": "https://jrocknews.com/2020/08/reol-explains-the-sixth-sense-behind-the-scenes.html"
       }
     ],
     "posts": [
@@ -19004,7 +19010,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
   },
   {
     "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
@@ -22621,6 +22627,414 @@
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "discographyPostId": "1040559965767839744",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">💿予約受付中💿<br><br>Reol / 事実上 <br>≪DVD付初回限定盤≫<br>▶<a href=\"https://t.co/iSepRyBCAa\">https://t.co/iSepRyBCAa</a><br>≪通常盤≫<br>▶<a href=\"https://t.co/YQ5HESO9gQ\">https://t.co/YQ5HESO9gQ</a><br><br>🎁ヴィレヴァン特典<br>「事実上」オリジナル　ロゴステッカー<br><br>数に限りがございますのでお早めにッ👏 <a href=\"https://t.co/kU1EbfORr0\">pic.twitter.com/kU1EbfORr0</a></p>&mdash; ヴィレッジヴァンガードオンラインストア (@vgvd) <a href=\"https://x.com/vgvd/status/1040559965767839744?ref_src=twsrc%5Etfw\">September 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-885e-7717-9b4c-061ed003b651",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1041346357619961857",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">M09、M10のアレンジ担当しております！<br>どの楽曲も秋ツアーでのお披露目が楽しみです🙃✨ <a href=\"https://t.co/xAKRN7b04l\">https://t.co/xAKRN7b04l</a></p>&mdash; 瀬恒啓 / Satoshi Setsune / setsat (@setsat666) <a href=\"https://x.com/setsat666/status/1041346357619961857?ref_src=twsrc%5Etfw\">September 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7030-bf71-a54167de01df",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050244036575940609",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">iTunes Store、レコチョク他主要ダウンロードサイト、Apple Music、LINE MUSICなど主要定額制音楽ストリーミングサービスでも「激白」先行配信中！<br><br>各サイトへはこちら↓<a href=\"https://t.co/mujiD3n5ye\">https://t.co/mujiD3n5ye</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1050244036575940609?ref_src=twsrc%5Etfw\">October 11, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7087-bfb1-eee95dadeb64",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052212981654646784",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">◆Reol 1st Full Album「事実上(Jijitsujo)」Release today!!◆<br><br>You can listen Reol&#39;s New Alubum on music distribution service! Please check this URL below!<a href=\"https://t.co/9NNwNWJ2qZ\">https://t.co/9NNwNWJ2qZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1052212981654646784?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-70dd-9d7a-5950507bb3f3",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052476338056060928",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日発売のフルアルバム「事実上」、おかげさまでご好評を頂きありがとうございます！気に入ってくれた方は、是非iTunes Storeやamazon等のレビューに感想を書き込んでくださいませ！<br><br>ファンの方と共にリリース週を盛り上げられると嬉しいです！何卒よろしくお願いします！！</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1052476338056060928?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-70e1-9522-9dec0dae1d12",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050243875363639298",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆いよいよ来週10/17(水)「事実上」発売！◆<br><br>アルバム『事実上』はiTunes Storeで予約受付中！ご予約いただきますと、「激白」「サイサキ」「SAIREN」を先行ダウンロードできます。是非！！<a href=\"https://t.co/n9amTt6pWq\">https://t.co/n9amTt6pWq</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1050243875363639298?ref_src=twsrc%5Etfw\">October 11, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-70fe-b304-bac1b868014c",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1041937220540674048",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Bonus Image Revelaed: CDJapan exclusive IC card sticker<br><br>[Eligible Item]<br>Reol new album / Jijitsu Jo<a href=\"https://t.co/swDPn1f5vz\">https://t.co/swDPn1f5vz</a> <br><br>Be sure to check it out before the bonus run out!<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Jpop?src=hash&amp;ref_src=twsrc%5Etfw\">#Jpop</a> <a href=\"https://x.com/hashtag/JRock?src=hash&amp;ref_src=twsrc%5Etfw\">#JRock</a> <a href=\"https://x.com/hashtag/Music?src=hash&amp;ref_src=twsrc%5Etfw\">#Music</a> <a href=\"https://x.com/hashtag/Video?src=hash&amp;ref_src=twsrc%5Etfw\">#Video</a><a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://t.co/8Wb99NZBSa\">pic.twitter.com/8Wb99NZBSa</a></p>&mdash; CDJapan (@CDJapan) <a href=\"https://x.com/CDJapan/status/1041937220540674048?ref_src=twsrc%5Etfw\">September 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7166-990e-7cab0db0987f",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052496832306143232",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">家の壁から勝手に生えるパセリ(枯れかけ)  ×  本日発売した事実上   夢のコラボ <a href=\"https://t.co/di68yL7aAd\">pic.twitter.com/di68yL7aAd</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/1052496832306143232?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7227-9822-7d2120938476",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052228110974824448",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> がアルバム「事実上」をついにリリース🎉<br>専門学校HALのCMソング“サイサキ”、NHK Eテレのアニメ「メジャーセカンド」EDテーマ“SAIREN”を収録した超強力作です🔥<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1052228110974824448?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7246-b44b-09549ced1dc4",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052064814577512450",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/%E3%82%BF%E3%83%AF%E6%B8%8B%E3%83%95%E3%83%A9%E3%82%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#タワ渋フラゲ</a>】<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 「事実上」入荷しました！<br>Reolとして再起動したカリスマ・シンガーソングライター、マルチ・クリエイターの1stアルバム！<br>テーマは〈生々しさ。〉！<br>ぜひ、お堪能あれ。(福)<a href=\"https://x.com/hashtag/CD%E5%85%A5%E8%8D%B7%E6%83%85%E5%A0%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#CD入荷情報</a> <a href=\"https://t.co/FSFdig5jMc\">pic.twitter.com/FSFdig5jMc</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1052064814577512450?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-728b-a28b-56baafce0f24",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052429926928982017",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Thank you very much folks for ordering really a lots of<br><br>Reol new album / Jijitsu Jo<br><br>We&#39;ve just has uploaded an <a href=\"https://x.com/hashtag/unboxing?src=hash&amp;ref_src=twsrc%5Etfw\">#unboxing</a> video for its regular edition.<br>Hope you enjoy!<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Jpop?src=hash&amp;ref_src=twsrc%5Etfw\">#Jpop</a> <a href=\"https://x.com/hashtag/JRock?src=hash&amp;ref_src=twsrc%5Etfw\">#JRock</a> <a href=\"https://x.com/hashtag/Music?src=hash&amp;ref_src=twsrc%5Etfw\">#Music</a><a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><a href=\"https://t.co/cuPcjdft96\">https://t.co/cuPcjdft96</a></p>&mdash; CDJapan (@CDJapan) <a href=\"https://x.com/CDJapan/status/1052429926928982017?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-729d-bb14-a301e20e1fdd",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052385941677981696",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】 <br>「事実上」本日発売！<br>Reolとして再起動したカリスマ・シンガーソングライター、マルチ・クリエイターの1stアルバム！<br>作品のテーマは〈生々しさ。〉(福)<a href=\"https://x.com/hashtag/CD%E5%85%A5%E8%8D%B7%E6%83%85%E5%A0%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#CD入荷情報</a> <a href=\"https://t.co/jsfMk1L6hW\">pic.twitter.com/jsfMk1L6hW</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1052385941677981696?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-729e-b642-eefee48721fb",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052138837764435973",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆「事実上」が韓国で販売決定！◆<br><br>10月19日(金)より1stフルアルバム「事実上」が、韓国でも販売＆配信されることが決定しました！<br><br>멀티 크리에이터 &quot;Reol(레오루)&quot;의 첫 정규앨범 [事実上 / Jijitsujo]<br>※10/19(금) 한국 디지털 음원 및 라이선스 패키지 동시 발매</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1052138837764435973?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-733b-bf24-651e2318a557",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050249738111483904",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> がアルバム「事実上」からリード曲「激白」を先行配信中🔥🔥🔥<br>今なら、プレオーダーでアルバムから3曲を先行DLできます🎧ぜひチェックしてください👊🏼</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1050249738111483904?ref_src=twsrc%5Etfw\">October 11, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7367-9a25-66a30f949a6b",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049954173867835394",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Reol just has uploaded a preview video for all the tracks in her upcoming<br><br>Reol new album / Jijitsu Jo<a href=\"https://t.co/Jk71XowEpN\">https://t.co/Jk71XowEpN</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Jpop?src=hash&amp;ref_src=twsrc%5Etfw\">#Jpop</a> <a href=\"https://x.com/hashtag/JRock?src=hash&amp;ref_src=twsrc%5Etfw\">#JRock</a> <a href=\"https://x.com/hashtag/Music?src=hash&amp;ref_src=twsrc%5Etfw\">#Music</a> <a href=\"https://x.com/hashtag/Video?src=hash&amp;ref_src=twsrc%5Etfw\">#Video</a><a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <br>Preview video is by <a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a><a href=\"https://t.co/5l7GqU8TjE\">https://t.co/5l7GqU8TjE</a></p>&mdash; CDJapan (@CDJapan) <a href=\"https://x.com/CDJapan/status/1049954173867835394?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-73d1-9c2b-fb8887b0e32e",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052453667159314432",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】<br> Reolとして再起動して<br>初となるファーストアルバム！<br>『<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a>』本日発売‼️<br> そしてっ‼️<br>タワレコ全店での別冊TOWER PLUS+発行とポスター掲出してますっ‼️（ゆい） <a href=\"https://x.com/hashtag/CD%E5%85%A5%E8%8D%B7%E6%83%85%E5%A0%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#CD入荷情報</a><br>詳細⇒<a href=\"https://t.co/X0xQ1Gdlqa\">https://t.co/X0xQ1Gdlqa</a> <a href=\"https://t.co/rIpjTDghKT\">pic.twitter.com/rIpjTDghKT</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1052453667159314432?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7452-a9f4-67c1bf02f162",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1042733670438596614",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆1stフルアルバム『事実上』限定グッズ付き予約受注は明日まで！◆<br><br>1stフルアルバム『事実上』の、オフィシャルファンクラブ&quot;秘密結社L&quot;社員限定グッズ付き予約受注は、明日【2018年9月21日(金)23時59分】まで！<br><br>詳しくは、Reolオフィシャルショップをご覧ください！<a href=\"https://t.co/cmvkjN5UL1\">https://t.co/cmvkjN5UL1</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1042733670438596614?ref_src=twsrc%5Etfw\">September 20, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7483-b794-49c5fba1dcdf",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049948234569801728",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆iTunesプレオーダー開始！◆<br><br>また、本日から『事実上』のiTunesプレオーダー（予約注文）が開始しております。「サイサキ」、「SAIREN」、そしてアルバムリード曲「激白」を先行配信中ですので、是非チェックお願いします。<a href=\"https://t.co/n9amTt6pWq\">https://t.co/n9amTt6pWq</a><a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1049948234569801728?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-752d-8bca-d29bdc02bb19",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049847277227978752",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">発売まで一週間そわそわそわ</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1049847277227978752?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-755b-8801-e9e7261b61d1",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052138495806820352",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【エンディングテーマ　CD情報】<br>アニメ「メジャーセカンド」エンディングテーマ「SAIREN」収録、Reolさんの1stフルアルバム『事実上』は明日10/17(水)発売<br>＜店舗別特典＞<br>アニメイト全国各店、アニメイトオンライン特典は「SAIREN」アコースティックVer.ダウンロードカード<a href=\"https://t.co/wdCbr4Q60o\">https://t.co/wdCbr4Q60o</a></p>&mdash; 「MAJOR(メジャー)」情報 (@info_MAJOR) <a href=\"https://x.com/info_MAJOR/status/1052138495806820352?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-75ea-864b-e100ea96ca51",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050324011945623552",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆フルアルバム「事実上」プレオーダー受付中！◆<br><br>現在iTunes Storeのアルバム予約注文コーナーのトップに「事実上」が掲載されております。10月17日の発売日が待ちきれない方は是非ぜひ予約注文をよろしくお願いします！<a href=\"https://t.co/n9amTt6pWq\">https://t.co/n9amTt6pWq</a> <a href=\"https://t.co/DjMuDMENfl\">pic.twitter.com/DjMuDMENfl</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1050324011945623552?ref_src=twsrc%5Etfw\">October 11, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7696-bf72-ce5d682ad18a",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052060292195074048",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】1st FULLALBUM「事実上」入荷🌹彼女の個性的な魅力がここぞとばかりに詰まった1枚😘1度ハマるともう抜けられないReolワールドへようこそ💞 <a href=\"https://x.com/hashtag/CD%E5%85%A5%E8%8D%B7%E6%83%85%E5%A0%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#CD入荷情報</a> <a href=\"https://x.com/hashtag/%E3%83%95%E3%83%A9%E3%82%B2%E6%97%A5?src=hash&amp;ref_src=twsrc%5Etfw\">#フラゲ日</a> <a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a> <a href=\"https://t.co/IJxdChaTQR\">pic.twitter.com/IJxdChaTQR</a></p>&mdash; タワーレコード新宿店 (@TOWER_Shinjuku) <a href=\"https://x.com/TOWER_Shinjuku/status/1052060292195074048?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7762-bb22-d2bc09afa7ba",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052348634803535872",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【エンディングテーマ CD】<br>本日発売！アニメ「メジャーセカンド」エンディングテーマ「SAIREN」収録、Reol『事実上』<br>アニメイト全国各店、アニメイトオンライン特典は「SAIREN」アコースティックアレンジ音源ダウンロードカード（プレイパスコード有効期限：2019年4月15日）<a href=\"https://t.co/wdCbr4Q60o\">https://t.co/wdCbr4Q60o</a> <a href=\"https://t.co/23lZJQR2aN\">pic.twitter.com/23lZJQR2aN</a></p>&mdash; 「MAJOR(メジャー)」情報 (@info_MAJOR) <a href=\"https://x.com/info_MAJOR/status/1052348634803535872?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-77ba-940a-70f521142129",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049947647040077824",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、『事実上』全曲試聴トレーラー公開＆＜Reol展＞開催決定<a href=\"https://t.co/fic4CmnWkm\">https://t.co/fic4CmnWkm</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1049947647040077824?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-77c5-847a-455ea97a9733",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050194925499760640",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Reol&#39;s coming back to CDJapan&#39;s current top chart with her upcoming new album,<br><br>Reol new album / Jijitsu Jo<a href=\"https://t.co/4MU0glVRKP\">https://t.co/4MU0glVRKP</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Jpop?src=hash&amp;ref_src=twsrc%5Etfw\">#Jpop</a> <a href=\"https://x.com/hashtag/JRock?src=hash&amp;ref_src=twsrc%5Etfw\">#JRock</a> <a href=\"https://x.com/hashtag/Music?src=hash&amp;ref_src=twsrc%5Etfw\">#Music</a> <a href=\"https://x.com/hashtag/Video?src=hash&amp;ref_src=twsrc%5Etfw\">#Video</a><a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://t.co/tyUhNI9j9f\">pic.twitter.com/tyUhNI9j9f</a></p>&mdash; CDJapan (@CDJapan) <a href=\"https://x.com/CDJapan/status/1050194925499760640?ref_src=twsrc%5Etfw\">October 11, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7804-8a91-b4db3699a9db",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052389744775127040",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">😍📢<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>『<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a>』は<br>全収録曲 <a href=\"https://x.com/hashtag/%E3%83%97%E3%83%AC%E3%82%A4%E3%83%91%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#プレイパス</a> 対応‼️<br>プレイパスとは👉<a href=\"https://t.co/xwP3ffs0Xn\">https://t.co/xwP3ffs0Xn</a><br><br>しかも！以下でご購入頂いた方限定<br>特別音源の特典も…🎁💕<br><br>▼<a href=\"https://x.com/hashtag/TSUTAYA?src=hash&amp;ref_src=twsrc%5Etfw\">#TSUTAYA</a><a href=\"https://x.com/hashtag/%E3%82%B5%E3%82%A4%E3%82%B5%E3%82%AD?src=hash&amp;ref_src=twsrc%5Etfw\">#サイサキ</a> アコースティックVer.<br><br>▼<a href=\"https://x.com/hashtag/%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw\">#アニメイト</a><a href=\"https://x.com/hashtag/SAIREN?src=hash&amp;ref_src=twsrc%5Etfw\">#SAIREN</a> アコースティックVer.<br><br>▼<a href=\"https://x.com/hashtag/%E3%82%BF%E3%83%AF%E3%83%BC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw\">#タワーレコード</a><a href=\"https://x.com/hashtag/%E6%BF%80%E7%99%BD?src=hash&amp;ref_src=twsrc%5Etfw\">#激白</a> アコースティックVer. <a href=\"https://t.co/WD46nd5DYJ\">pic.twitter.com/WD46nd5DYJ</a></p>&mdash; プレイパス (PlayPASS)【公式】 (@playpass_) <a href=\"https://x.com/playpass_/status/1052389744775127040?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7875-a1e6-29d5616acc0a",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049970348249116673",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol 1st album&quot;事実上&quot; XFDMovie <a href=\"https://t.co/mLGR9ntSGP\">https://t.co/mLGR9ntSGP</a> <br><br>ReolNewAlbum・クロスフェード・公開された🌴ギガ・いっぱい・音作ってる🌴<br>ちなみに劣等上等で・少し・ラップもしてる🌴</p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1049970348249116673?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-78e7-8162-fcf5d9245829",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052213198575661059",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今日は　　Reol 事実上　発売日　　ﾊﾟﾁﾊﾟﾁﾊﾟﾁﾊﾟﾁ👏👏<a href=\"https://t.co/BzI5LUVfwC\">https://t.co/BzI5LUVfwC</a> <a href=\"https://t.co/cZPbgGb9NN\">pic.twitter.com/cZPbgGb9NN</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1052213198575661059?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-79e3-8f72-dc7fe45b4166",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052212679438360576",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆本日「事実上」配信スタート！◆<br><br>本日10月17日から、各種音楽配信サイトよりフルアルバム「事実上」の配信がスタートしました！！！是非とも聴き込んでください！！！<a href=\"https://t.co/9NNwNWJ2qZ\">https://t.co/9NNwNWJ2qZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1052212679438360576?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7a27-959e-4f30a929e923",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052421673121705984",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【本日開店から配布開始！】<br>「<a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a>」が再起動！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>『<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a>』本日発売日！<br>＜Reol×TOWER RECORDS＞で本日から別冊TOWER PLUS+を配布プラ！<br>※無くなり次第終了となります。<br><br>オリジナルポスターもタワレコ全店で掲出中プラ！<br><br>詳細⇒<a href=\"https://t.co/CZrquvuBIu\">https://t.co/CZrquvuBIu</a><a href=\"https://x.com/hashtag/CD%E5%85%A5%E8%8D%B7%E6%83%85%E5%A0%B1?src=hash&amp;ref_src=twsrc%5Etfw\">#CD入荷情報</a> <a href=\"https://t.co/XzpopTw7gc\">pic.twitter.com/XzpopTw7gc</a></p>&mdash; TOWER PLUS+（タワープラス） (@TOWER_Plus) <a href=\"https://x.com/TOWER_Plus/status/1052421673121705984?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7a4d-a93e-55ec491c3c20",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052411991430696961",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【インタヴュー】<br>Reol 『事実上』 〈私は、サブカルチャーではないんじゃないかな〉メインストリームを意識して間口を広げるためのアルバム（別冊TOWER PLUS+） <a href=\"https://t.co/CmMeiWZE8z\">https://t.co/CmMeiWZE8z</a> <a href=\"https://t.co/wgmeV5ptdK\">pic.twitter.com/wgmeV5ptdK</a></p>&mdash; Mikiki　タワーレコードの音楽ガイドメディア (@mikiki_tokyo_jp) <a href=\"https://x.com/mikiki_tokyo_jp/status/1052411991430696961?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7a4f-be14-3d4339649d13",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049985142045822976",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol 1st album&quot;事実上&quot; XFDMovie <a href=\"https://t.co/LvV3hxE87J\">https://t.co/LvV3hxE87J</a><br><br>動画作りました～！良い曲たくさんあるから良いよ～！～！<br>初回限定盤DVDのメニュー画面なども作ったのでその辺もよろしくです🐰</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/1049985142045822976?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7aea-9b5c-088474b9a963",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052413694108405760",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日発行！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>『<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a>』のリリースを記念して発行される別冊TOWER PLUS+。そこに掲載されているインタビューがMikikiで公開されたプラ！ <a href=\"https://t.co/AlUN7dnCSO\">https://t.co/AlUN7dnCSO</a> <a href=\"https://t.co/q1pCHeIyKp\">pic.twitter.com/q1pCHeIyKp</a></p>&mdash; TOWER PLUS+（タワープラス） (@TOWER_Plus) <a href=\"https://x.com/TOWER_Plus/status/1052413694108405760?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7bbb-b96c-4bc149d20e32",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052354163206569985",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆iTunesアルバムチャート1位！◆<br><br>本日発売となったフルアルバム「事実上」が現在iTunes Storeのアルバムチャート1位を獲得しております。引き続きよろしくお願いします！<br><br>サブスク等、各配信サイトはこちらから↓<a href=\"https://t.co/9NNwNWJ2qZ\">https://t.co/9NNwNWJ2qZ</a> <a href=\"https://t.co/KHdCK3LiJj\">pic.twitter.com/KHdCK3LiJj</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1052354163206569985?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7c21-ac38-b89b5860762b",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1043519592209952769",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">MUSICB.B.、この一週間ご覧くださった色んな地域の皆様ありがとう、！カメラの前で喋るのにまだ慣れないな、、ぇぃ<br><br>アルバム「事実上」からの全国ツアー「MADE IN FACTION」怒涛の秋冬が楽しみ〜〜💭💭</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1043519592209952769?ref_src=twsrc%5Etfw\">September 22, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7c66-a08e-ce2099f6d121",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052137128040124416",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ko\" dir=\"ltr\">또한, Reol와 오랜 기간 제작 파트너로 함께 활동해왔던 Giga가 트랙 메이커로 참여한 Reol의 첫 정규앨범 [事実上 / Jijitsujo]을 한국에서도 만나보실 수 있습니다! 10/19(금) 한국 디지털 음원 및 라이선스 패키지가 동시 발매되니, 이쪽도 꼭 체크해주세요!</p>&mdash; NEXTIV, INC. (@NextivInc) <a href=\"https://x.com/NextivInc/status/1052137128040124416?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7c75-b008-bc1da61be216",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049950224364404736",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> がアルバム『事実上』の全曲トレーラーを公開🎉<br>映像制作はユニット「REOL」時代のメンバー <a href=\"https://x.com/hashtag/%E3%81%8A%E8%8F%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#お菊</a> が担当しています👀<br>また、iTunesプレオーダーも開始🔥予約するとリード曲“激白”など3曲を先行DLも🎧</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1049950224364404736?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7cd6-a31c-8767101733d5",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1044959788847718402",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/%E7%A7%98%E5%AF%86%E7%B5%90%E7%A4%BEL?src=hash&amp;ref_src=twsrc%5Etfw\">#秘密結社L</a><br><br>【秘書の目】「「事実上」ジャケ写撮影時のオフショットなど」を更新いたしました。<a href=\"https://t.co/gMneJAeETZ\">https://t.co/gMneJAeETZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1044959788847718402?ref_src=twsrc%5Etfw\">September 26, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7d6c-966d-ee91af7b327f",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050568126063030272",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> がアルバム「事実上」からリード曲「激白」を先行配信中🔥🔥🔥<br>今なら、プレオーダーでアルバムから3曲を先行DLできます👊🏼ぜひチェックしてください🎧<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1050568126063030272?ref_src=twsrc%5Etfw\">October 12, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7de0-aa25-380ddb2de9d1",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052346018065350656",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日リリースの <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の作品『事実上』がiTunesアルバムランキングで総合1位を獲得🎉<br>ぜひチェックしてください‼️<a href=\"https://t.co/TaCtvOPRdM\">https://t.co/TaCtvOPRdM</a> <a href=\"https://t.co/L1KWwomNyO\">pic.twitter.com/L1KWwomNyO</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1052346018065350656?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7e12-b058-d1f3e8465d61",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052362978056531968",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Finally, out today!<br><br>Reol new album / Jijitsu Jo<a href=\"https://t.co/eoOjZsI78L\">https://t.co/eoOjZsI78L</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Jpop?src=hash&amp;ref_src=twsrc%5Etfw\">#Jpop</a> <a href=\"https://x.com/hashtag/JRock?src=hash&amp;ref_src=twsrc%5Etfw\">#JRock</a> <a href=\"https://x.com/hashtag/Music?src=hash&amp;ref_src=twsrc%5Etfw\">#Music</a><a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://t.co/D1p07K7Ny4\">pic.twitter.com/D1p07K7Ny4</a></p>&mdash; CDJapan (@CDJapan) <a href=\"https://x.com/CDJapan/status/1052362978056531968?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7e2f-9073-4e2a19c99113",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1051713920656859136",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> がアルバム「事実上」からリード曲「激白」を先行配信中🎧<br>今なら、プレオーダーでアルバムから3曲を先行DLできます👊🏼ぜひチェックしてください👀<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1051713920656859136?ref_src=twsrc%5Etfw\">October 15, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7e5f-8def-7acbbe676533",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1050604726838935553",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Hello! Reol fans overseas!<br><br>Now you are able to pre-order Reol&#39;s 1st full album&quot;事実上(Jijitsujo) on iTunes Store!<br><br>We hope you guys will check&amp;reserve it on URL below!<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a> <a href=\"https://t.co/n9amTt6pWq\">https://t.co/n9amTt6pWq</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1050604726838935553?ref_src=twsrc%5Etfw\">October 12, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7ed3-bbb7-fe4025f2e10a",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1049947727105220608",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆事実上XFD公開◆<br><br>フルアルバム「事実上」の全曲試聴トレーラーを公開しました。発売日は来週10月17日(水)です。是非ともご試聴&amp;拡散よろしくお願いします！！<a href=\"https://t.co/fUCW75Fdaq\">https://t.co/fUCW75Fdaq</a><a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1049947727105220608?ref_src=twsrc%5Etfw\">October 10, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad24-89fc-7f51-9716-2ff9811cddba",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052213522854174720",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">On Spotify<a href=\"https://t.co/ZVO7laWkXz\">https://t.co/ZVO7laWkXz</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1052213522854174720?ref_src=twsrc%5Etfw\">October 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7058-9afc-8645b44b870a",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052868666839035904",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">💥今夜の <a href=\"https://x.com/hashtag/%E3%82%A4%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#イマリアル</a>💥<br><br>💿IMALBUM💿<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>(<a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a>)(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)『<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a>』ピックアップ最終日💥<br><br>🎣フィッシャーズステーション🎣<a href=\"https://x.com/hashtag/JuiceJuice?src=hash&amp;ref_src=twsrc%5Etfw\">#JuiceJuice</a>(<a href=\"https://x.com/JuiceJuice_uf?ref_src=twsrc%5Etfw\">@JuiceJuice_uf</a>)<a href=\"https://x.com/hashtag/%E7%A8%B2%E5%A0%B4%E6%84%9B%E9%A6%99?src=hash&amp;ref_src=twsrc%5Etfw\">#稲場愛香</a> の <a href=\"https://x.com/hashtag/%E3%81%BE%E3%81%AA%E3%82%8A%E3%81%82%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#まなりある</a>☺️<br><br>20時〜 <a href=\"https://x.com/hashtag/AbemaRADIO?src=hash&amp;ref_src=twsrc%5Etfw\">#AbemaRADIO</a>📻 <a href=\"https://t.co/VBXFCbGalv\">https://t.co/VBXFCbGalv</a><br><br>💻<a href=\"https://t.co/kJ93u4forI\">https://t.co/kJ93u4forI</a><a href=\"https://x.com/hashtag/air_g?src=hash&amp;ref_src=twsrc%5Etfw\">#air_g</a> <a href=\"https://t.co/u3PLzCFUkf\">pic.twitter.com/u3PLzCFUkf</a></p>&mdash; IMAREAL /イマリアル🍊 (@airg_ima) <a href=\"https://x.com/airg_ima/status/1052868666839035904?ref_src=twsrc%5Etfw\">October 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7135-a3fd-3291190bfd6e",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053537142176006144",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/%E3%82%BF%E3%83%AF%E6%B8%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw\">#タワ渋イベント</a> 】Reol アルバム「事実上」発売記念インストアイベントが終了いたしました！極彩色インストア以来のCUT UP  STUDIO！圧巻の歌声と迫力に鳥肌が立ちました✨アコースティック&amp;トークありがとうございました😍(床) <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a> <a href=\"https://t.co/jFayrKYvpi\">pic.twitter.com/jFayrKYvpi</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1053537142176006144?ref_src=twsrc%5Etfw\">October 20, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7399-89d0-6bb5bf9d7bce",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052543306880540673",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">💥10月18日(木)💥<br><br>💿IMALBUM💿<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>(<a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a>)(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)『<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a>』ピックアップ最終日💥<br><br>コーナー🎣フィッシャーズステーション🎣<a href=\"https://x.com/hashtag/JuiceJuice?src=hash&amp;ref_src=twsrc%5Etfw\">#JuiceJuice</a>(<a href=\"https://x.com/JuiceJuice_uf?ref_src=twsrc%5Etfw\">@JuiceJuice_uf</a>)<a href=\"https://x.com/hashtag/%E7%A8%B2%E5%A0%B4%E6%84%9B%E9%A6%99?src=hash&amp;ref_src=twsrc%5Etfw\">#稲場愛香</a> の <a href=\"https://x.com/hashtag/%E3%81%BE%E3%81%AA%E3%82%8A%E3%81%82%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#まなりある</a>☺️<br><br>20時〜 <a href=\"https://x.com/hashtag/AbemaRADIO?src=hash&amp;ref_src=twsrc%5Etfw\">#AbemaRADIO</a>📻 <a href=\"https://t.co/VBXFCbGalv\">https://t.co/VBXFCbGalv</a><br><br>💻<a href=\"https://t.co/kJ93u4forI\">https://t.co/kJ93u4forI</a><a href=\"https://x.com/hashtag/air_g?src=hash&amp;ref_src=twsrc%5Etfw\">#air_g</a> <a href=\"https://x.com/hashtag/%E3%82%A4%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#イマリアル</a> <a href=\"https://t.co/KoXRHOIPSr\">pic.twitter.com/KoXRHOIPSr</a></p>&mdash; IMAREAL /イマリアル🍊 (@airg_ima) <a href=\"https://x.com/airg_ima/status/1052543306880540673?ref_src=twsrc%5Etfw\">October 17, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-742f-8ea2-fbe8978b1e3a",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052861631770767360",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">とてもよい音楽（中でもミラージュが好き、と言いながらぜんぶ好き）<br><br>Reol「事実上」<a href=\"https://t.co/IMUvjXJqR4\">https://t.co/IMUvjXJqR4</a> <a href=\"https://t.co/vlqVmbKo46\">pic.twitter.com/vlqVmbKo46</a></p>&mdash; ルシュカ/LUSCHKA (@luschka_nico) <a href=\"https://x.com/luschka_nico/status/1052861631770767360?ref_src=twsrc%5Etfw\">October 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-744d-9486-7de3679c5caf",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053453049325219840",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【本日のイベント②】13:00～　B1F CUTUP STUDIOにて！<br>Reol　アルバム「事実上」発売記念インストアイベント開催！詳細→<a href=\"https://t.co/ruU1jS2tZ7\">https://t.co/ruU1jS2tZ7</a>　（クキ） <a href=\"https://t.co/gKrHw6KfAa\">pic.twitter.com/gKrHw6KfAa</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1053453049325219840?ref_src=twsrc%5Etfw\">October 20, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-747e-8f87-39067cafb6df",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053174548567216128",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【ご来店！】<br>本日、新作「事実上」をリリースされました <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんにご来店頂きました😆7F特設コーナーにサインなど頂きました❗️ありがとうございます‼️<br>これからも大注目のReolさん👏🏻まずはコチラを刮目して聴くべし👈🏻<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a> <a href=\"https://t.co/uX1A10VEUF\">pic.twitter.com/uX1A10VEUF</a></p>&mdash; タワーレコード新宿店 (@TOWER_Shinjuku) <a href=\"https://x.com/TOWER_Shinjuku/status/1053174548567216128?ref_src=twsrc%5Etfw\">October 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-74ae-b7ac-10e84ea80bc4",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053509999199023104",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">事実上レコ発イン、タワレコ渋谷  ありがとうございました！和気藹々  さとしは寝るな<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a> <a href=\"https://t.co/ws1wPxEdSw\">pic.twitter.com/ws1wPxEdSw</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1053509999199023104?ref_src=twsrc%5Etfw\">October 20, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7627-b328-c98a14474825",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053218995078230016",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日、10/17発売の1st Full Album「事実上」を記念して、Reolさんにご来店いただきましたカブー！<br>初回限定盤と通常盤にて発売中です♪<br>これから初の全国ツアーも控えているReolさん！是非ご注目下さいませー！<br>Reolさん、本日はありがとうございます！ <a href=\"https://t.co/o6u5tkKXc6\">pic.twitter.com/o6u5tkKXc6</a></p>&mdash; アニメイト新宿 (@animateshinjuku) <a href=\"https://x.com/animateshinjuku/status/1053218995078230016?ref_src=twsrc%5Etfw\">October 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7638-8dd5-7b16121cf480",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053181270539128834",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">事実上発売祝い！Reol本人と店舗さんにご挨拶させていただきました。お陰様で事実上、ご好評いだいております。タワレコ渋谷・新宿様、渋谷ツタヤ様、アニメイト新宿様、ありがとうございました！<br><br>ポップのReol直筆サインやメッセージ、皆様も是非見に行ってみてくださいね🔴 <a href=\"https://t.co/Vl7SqaUFHv\">pic.twitter.com/Vl7SqaUFHv</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1053181270539128834?ref_src=twsrc%5Etfw\">October 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7647-acfc-2a70bcce257b",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053251663329251328",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/%E3%82%BF%E3%83%AF%E6%B8%8B%E8%A8%AA%E5%BA%97?src=hash&amp;ref_src=twsrc%5Etfw\">#タワ渋訪店</a>】10/17に「事実上」をリリースした <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんがご来店！Reolとして再起動したカリスマ・シンガーソングライター、マルチ・クリエイターの1stアルバム！注目の一枚です☺　明日10/20には渋谷店でイベントもございます！詳しくはこちら(邉)→<a href=\"https://t.co/ruU1jS2tZ7\">https://t.co/ruU1jS2tZ7</a> <a href=\"https://t.co/0TO6Rgtguf\">pic.twitter.com/0TO6Rgtguf</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1053251663329251328?ref_src=twsrc%5Etfw\">October 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7890-a3aa-cfd8885e5cd9",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053835781897420801",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【インタヴュー】<br>Reol 『事実上』 〈私は、サブカルチャーではないんじゃないかな〉メインストリームを意識して間口を広げるためのアルバム <a href=\"https://t.co/CmMeiWZE8z\">https://t.co/CmMeiWZE8z</a></p>&mdash; Mikiki　タワーレコードの音楽ガイドメディア (@mikiki_tokyo_jp) <a href=\"https://x.com/mikiki_tokyo_jp/status/1053835781897420801?ref_src=twsrc%5Etfw\">October 21, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7b07-aa71-011b8c73c45c",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052898351287595009",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【インタヴュー】<br>Reol 『事実上』 〈私は、サブカルチャーではないんじゃないかな〉メインストリームを意識して間口を広げるためのアルバム（TOWER PLUS+ 別冊）<a href=\"https://t.co/CmMeiWZE8z\">https://t.co/CmMeiWZE8z</a></p>&mdash; Mikiki　タワーレコードの音楽ガイドメディア (@mikiki_tokyo_jp) <a href=\"https://x.com/mikiki_tokyo_jp/status/1052898351287595009?ref_src=twsrc%5Etfw\">October 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7cb9-9088-f8764fbde123",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053205617085579264",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ko\" dir=\"ltr\">[10/19(금) 서비스앨범]<br>멀티 크리에이터 &quot;Reol(레오루)&quot;의 솔로 첫 정규앨범 [事実上 / Jijitsujo (Special Edition)]<br><br>10/19(금) 디지털 음원 및 정식 라이선스 패키지 앨범 동시 발매!!<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%EB%A0%88%EC%98%A4%EB%A3%A8?src=hash&amp;ref_src=twsrc%5Etfw\">#레오루</a><a href=\"https://t.co/OqcRND9Pfz\">https://t.co/OqcRND9Pfz</a> <a href=\"https://t.co/4Qa5IFMNof\">https://t.co/4Qa5IFMNof</a></p>&mdash; J-BOX Entertainment (@jboxent) <a href=\"https://x.com/jboxent/status/1053205617085579264?ref_src=twsrc%5Etfw\">October 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7d13-aed7-390ee192078b",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1053096494490767360",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol 『事実上』 〈私は、サブカルチャーではないんじゃないかな〉メインストリームを意識して間口を広げるためのアルバム | INTERVIEW - Mikiki <a href=\"https://t.co/vqkGM9BB3p\">https://t.co/vqkGM9BB3p</a></p>&mdash; ふくりゅう＠キラキラポップジャパン (@fukuryu_76) <a href=\"https://x.com/fukuryu_76/status/1053096494490767360?ref_src=twsrc%5Etfw\">October 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7d40-925f-00955e20b44c",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052770476148187138",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">そう、「虚構集」に引き続き今回も店舗別特典のアコースティックアレンジ担当しております🎶「激白」「サイサキ」「SAIREN」どれも力作なので是非コンプリートしていただきたく👍<a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A_JJJ?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上_JJJ</a> <a href=\"https://t.co/rVAOtgTZFt\">https://t.co/rVAOtgTZFt</a></p>&mdash; 瀬恒啓 / Satoshi Setsune / setsat (@setsat666) <a href=\"https://x.com/setsat666/status/1052770476148187138?ref_src=twsrc%5Etfw\">October 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad59-e5a9-7fc8-8284-88d221da7b0e",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1052873590993866752",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">💿IMALBUM💿<br>㊗️きのう1stFullAlbum <a href=\"https://x.com/hashtag/%E4%BA%8B%E5%AE%9F%E4%B8%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#事実上</a> リリース<br> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)(<a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a>)さんピックアップ最終日✨<br>今夜はやっていた部活についてお聞きしました❗️<br>🎥 <a href=\"https://t.co/en2D9WvXNa\">https://t.co/en2D9WvXNa</a><br>💻<a href=\"https://t.co/GoqvtD4JHY\">https://t.co/GoqvtD4JHY</a><a href=\"https://x.com/hashtag/air_g?src=hash&amp;ref_src=twsrc%5Etfw\">#air_g</a> <a href=\"https://x.com/hashtag/%E3%82%A4%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#イマリアル</a> <a href=\"https://t.co/fcpDOheFGf\">pic.twitter.com/fcpDOheFGf</a></p>&mdash; IMAREAL /イマリアル🍊 (@airg_ima) <a href=\"https://x.com/airg_ima/status/1052873590993866752?ref_src=twsrc%5Etfw\">October 18, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2daa-7f1b-af05-5544b6409e94",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055021381182726144",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【今週の総合アルバム・チャート“HOT ALBUMS”】<br>1位 Mr.Children<br>2位 TWICE<br>3位 ジェニーハイ<br>4位 寿嶺二(森久保祥太郎),美風藍(蒼井翔太)<br>5位 黒崎蘭丸(鈴木達央),カミュ(前野智昭)<br>6位 Reol<br>7位 MY FIRST STORY<br>8位 米津玄師<br>9位 降谷建志<br>10位 スタァライト九九組<a href=\"https://t.co/RcDMl4xfnv\">https://t.co/RcDMl4xfnv</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1055021381182726144?ref_src=twsrc%5Etfw\">October 24, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2dab-7af9-9958-e52f1662f564",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055326059019698176",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">😀 <br>리트윗해요-<br><br>【이번주 종합 앨범 차트 “HOT ALBUMS”】<br>1위 Mr.Children<br>2위 TWICE<br>3위 제니하이<br>4위 寿嶺二(森久保祥太郎),美風藍(蒼井翔太)<br>5위 黒崎蘭丸(鈴木達央),カミュ(前野智昭)<br>6위 Reol ^^<br>7위 MY FIRST STORY<br>8위 米津玄師<br>9위 降谷建志<br>10위 スタァライト九九組<a href=\"https://x.com/hashtag/%EC%9D%BC%EB%B3%B8%EC%9D%8C%EC%95%85%EC%86%8C%EC%8B%9D?src=hash&amp;ref_src=twsrc%5Etfw\">#일본음악소식</a><a href=\"https://x.com/hashtag/%EC%9D%BC%EB%B3%B8?src=hash&amp;ref_src=twsrc%5Etfw\">#일본</a> <a href=\"https://t.co/kPpOt08EXB\">https://t.co/kPpOt08EXB</a></p>&mdash; J-BOX Entertainment (@jboxent) <a href=\"https://x.com/jboxent/status/1055326059019698176?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2dac-7919-bc9c-c787be7bcd92",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055386045628334080",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆ROCKIN’ON JAPANインタビュー掲載◆<br><br>2018年10月30日発売の『ROCKIN&#39;ON JAPAN』2018年12月号に、Reolのインタビューが掲載されます。ご期待ください。<a href=\"https://t.co/H7sIxkDAc2\">https://t.co/H7sIxkDAc2</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1055386045628334080?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2dad-7b4c-9455-5c3a7ed57c83",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055395298845978624",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolの1stフルアルバム『事実上』がすごい! 初インタビューは必読です - ROCKIN&#39;ON JAPAN 編集部日記  <a href=\"https://t.co/ljzQ3bcVpY\">https://t.co/ljzQ3bcVpY</a></p>&mdash; rockinon.com (@rockinon_com) <a href=\"https://x.com/rockinon_com/status/1055395298845978624?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2dae-74eb-84ca-686831f935ab",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055395301631000577",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolの1stフルアルバム『事実上』がすごい! 初インタビューは必読です - ROCKIN&#39;ON JAPAN 編集部日記  <a href=\"https://t.co/1o4VR0watw\">https://t.co/1o4VR0watw</a></p>&mdash; rockinon.com 邦楽 (@rockinon_hogaku) <a href=\"https://x.com/rockinon_hogaku/status/1055395301631000577?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2daf-75ca-875d-0a6ebf4abd29",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055398633435103232",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆オフィシャルインタビュー公開！◆<br><br>Reol 1stフルアルバム「事実上」について語った1万字のオフィシャルインタビューが公開されました。是非ご覧ください。<a href=\"https://t.co/MmIX9BtuNZ\">https://t.co/MmIX9BtuNZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1055398633435103232?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2db0-79bf-8691-39ff6fe8fb91",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055399472820174848",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">1stアルバム「事実上」の楽曲はこちらから↓<a href=\"https://t.co/9NNwNWJ2qZ\">https://t.co/9NNwNWJ2qZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1055399472820174848?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ad90-2db1-71f3-baa9-7d5b98fe9da4",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1055404691490693120",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ROCKIN&#39;ON JAPANの編集部日記にてReolのインタビューを取り上げくださいました。発売をお楽しみに。<a href=\"https://t.co/T3sMCAvvHB\">https://t.co/T3sMCAvvHB</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1055404691490693120?ref_src=twsrc%5Etfw\">October 25, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -23658,7 +24072,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd5c074e1fe882039bf0fd0a"
   },
   {
     "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
@@ -24109,7 +24523,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -24556,7 +24970,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
   },
   {
     "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",

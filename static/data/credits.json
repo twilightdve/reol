@@ -12290,6 +12290,54 @@
           "url": "https://reol.jp/feature/bijigaku"
         }
       ]
+    },
+    {
+      "uuid": "01a2ad33-df35-73a2-ae0f-06d6fc03c345",
+      "slug": "person-03c345",
+      "name": "佐藤有",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影",
+      "summary": "Reol「HYPE MODE」のミュージックビデオで撮影を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ad33-df35-7534-8fd9-23d93507aeea",
+      "slug": "nao-yoshida",
+      "name": "NAO YOSHIDA",
+      "type": "person",
+      "aliases": [],
+      "headline": "メイク",
+      "summary": "Reol「HYPE MODE」のミュージックビデオでメイクを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ad33-df35-7805-9d94-143730f5fe14",
+      "slug": "person-f5fe14",
+      "name": "清水貴栄",
+      "type": "person",
+      "aliases": [],
+      "headline": "撮影",
+      "summary": "Reol「HYPE MODE」のミュージックビデオで撮影を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ]
     }
   ],
   "credits": [
@@ -74812,6 +74860,234 @@
         }
       ],
       "order": 3111
+    },
+    {
+      "uuid": "01a2ad9e-1ab0-7ae1-9dac-ae712742eda7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿（ハーメルンの大号令 ツアーの音と映像の担当）",
+          "url": "https://x.com/RRReol/status/1231178302062153729"
+        }
+      ],
+      "order": 3112
+    },
+    {
+      "uuid": "01a2ad9e-1ab0-716f-b0db-c50c157534dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿（ハーメルンの大号令 ツアーの音と映像の担当）",
+          "url": "https://x.com/RRReol/status/1231178302062153729"
+        }
+      ],
+      "order": 3113
+    },
+    {
+      "uuid": "01a2ad33-df43-76d1-915c-ca3664e26e3f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3114
+    },
+    {
+      "uuid": "01a2ad33-df43-7f94-b4ab-a9f8048ead0b",
+      "personUuid": "01a2ad33-df35-7805-9d94-143730f5fe14",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3115
+    },
+    {
+      "uuid": "01a2ad33-df43-7c57-bc03-24d761719ff0",
+      "personUuid": "01a2ad33-df35-73a2-ae0f-06d6fc03c345",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3116
+    },
+    {
+      "uuid": "01a2ad33-df43-759f-8fb2-0495965c080b",
+      "personUuid": "01a2ad33-df35-7534-8fd9-23d93507aeea",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3117
+    },
+    {
+      "uuid": "01a2ad33-df43-7aa0-8447-aa741dcf21bb",
+      "personUuid": "01a2ab7c-422e-78c4-90fb-0a95bff79468",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ad45-712c-abc5-4dc5ed07cdc1",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3118
+    },
+    {
+      "uuid": "01a2ad33-df44-7204-96dd-1462d5199c51",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3119
+    },
+    {
+      "uuid": "01a2ad33-df44-71b9-8cbe-f307df298d7c",
+      "personUuid": "01a2ad33-df35-7805-9d94-143730f5fe14",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3120
+    },
+    {
+      "uuid": "01a2ad33-df44-7ddc-82b4-87c07b48659b",
+      "personUuid": "01a2ad33-df35-73a2-ae0f-06d6fc03c345",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3121
+    },
+    {
+      "uuid": "01a2ad33-df44-704e-92ac-3a038d3b621b",
+      "personUuid": "01a2ad33-df35-7534-8fd9-23d93507aeea",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3122
+    },
+    {
+      "uuid": "01a2ad33-df44-7a19-8d73-9493ecc643c6",
+      "personUuid": "01a2ab7c-422e-78c4-90fb-0a95bff79468",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "[MV] Reol - 'HYPE MODE' Music Video（映像内クレジット）",
+          "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        }
+      ],
+      "order": 3123
     }
   ]
 }
