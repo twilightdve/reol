@@ -12338,6 +12338,71 @@
           "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
         }
       ]
+    },
+    {
+      "uuid": "01a2ae0b-336d-77a2-ad36-ba0f51afc694",
+      "slug": "tacji-kikuchi",
+      "name": "菊地拓史",
+      "type": "person",
+      "aliases": [],
+      "headline": "作品提供",
+      "summary": "ミュージックビデオに作品を提供。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/tacji_Kikuchi"
+        }
+      ],
+      "sources": [
+        {
+          "label": "菊地拓史 本人のX投稿",
+          "url": "https://x.com/tacji_Kikuchi/status/1136258135868334081"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ae0b-336d-7997-96cf-941fea37fb32",
+      "slug": "kaoru-mori",
+      "name": "森馨",
+      "type": "person",
+      "aliases": [],
+      "headline": "人形作品",
+      "summary": "人形作家。ミュージックビデオに人形作品を提供。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/kaoru_mori"
+        }
+      ],
+      "sources": [
+        {
+          "label": "森馨 本人のX投稿",
+          "url": "https://x.com/kaoru_mori/status/1136245145395814405"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ae0b-336d-7f00-956e-722d137df1bb",
+      "slug": "zima",
+      "name": "ZIMA",
+      "type": "person",
+      "aliases": [
+        "ZIMA@縛師"
+      ],
+      "headline": "縛り",
+      "summary": "縛師。ミュージックビデオの縛りを担当。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/zima_1020_"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ZIMA 本人のX投稿",
+          "url": "https://x.com/zima_1020_/status/1014867227835805696"
+        }
+      ]
     }
   ],
   "credits": [
@@ -75088,6 +75153,410 @@
         }
       ],
       "order": 3123
+    },
+    {
+      "uuid": "01a2ae0b-336f-7958-b470-ad607d236333",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+      "itemSongUuid": null,
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "「DEAD CENTER」「二等星」",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "筆者 本人のX投稿",
+          "url": "https://x.com/hissya/status/2075920117779825083"
+        }
+      ],
+      "order": 3124
+    },
+    {
+      "uuid": "01a2ae0b-336e-704d-88ba-b72987a04e42",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ffe2-7778-a1ed-ca31a15d740d",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        }
+      ],
+      "order": 3125
+    },
+    {
+      "uuid": "01a2ae0b-336e-75ac-8119-380a82a3153c",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-00a9-7231-ae9e-45fa25b712e3",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        }
+      ],
+      "order": 3126
+    },
+    {
+      "uuid": "01a2ae0b-336e-7b97-9ac4-af3ddf514068",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-0425-7f2a-91f4-266ffe1c4c94",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        }
+      ],
+      "order": 3127
+    },
+    {
+      "uuid": "01a2ae0b-336e-796d-aa65-5744975f14bd",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-0b10-7515-9e1b-75c96fa876d9",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        }
+      ],
+      "order": 3128
+    },
+    {
+      "uuid": "01a2addd-608e-7fb6-abde-7f7f7e7813d7",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-00a9-7231-ae9e-45fa25b712e3",
+      "role": "ライブアレンジ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol×二家本亮介×中川絢音クロストークで紐解く一世一代の大舞台（音楽ナタリー）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 3129
+    },
+    {
+      "uuid": "01a2addd-608e-76bc-ad39-5bdb3ae454e5",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-0493-7217-9ac7-5b539076ed44",
+      "role": "アコーディオン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol×二家本亮介×中川絢音クロストークで紐解く一世一代の大舞台（音楽ナタリー 2ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/2"
+        }
+      ],
+      "order": 3130
+    },
+    {
+      "uuid": "01a2addd-608e-7a7f-8bbd-468c2f3621e3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-0493-7217-9ac7-5b539076ed44",
+      "role": "鍵盤ハーモニカ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol×二家本亮介×中川絢音クロストークで紐解く一世一代の大舞台（音楽ナタリー 2ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/2"
+        }
+      ],
+      "order": 3131
+    },
+    {
+      "uuid": "01a2ae0b-336d-7a7d-9580-95c31d9ad99f",
+      "personUuid": "01a2ae0b-336d-7f00-956e-722d137df1bb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+      "itemSongUuid": null,
+      "role": "縛り",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ZIMA 本人のX投稿",
+          "url": "https://x.com/zima_1020_/status/1014867227835805696"
+        }
+      ],
+      "order": 3132
+    },
+    {
+      "uuid": "01a2ae0b-336d-7de3-8a27-8115f6e57c20",
+      "personUuid": "01a2ae0b-336d-7f00-956e-722d137df1bb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9fde-74c9-907d-aa211e4a9e75",
+      "itemSongUuid": null,
+      "role": "縛り",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ZIMA 本人のX投稿",
+          "url": "https://x.com/zima_1020_/status/1014867227835805696"
+        }
+      ],
+      "order": 3133
+    },
+    {
+      "uuid": "01a2ae0b-336d-7d0b-8863-2faec7efbe02",
+      "personUuid": "01a2ae0b-336d-7997-96cf-941fea37fb32",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a7d9-7308-98f9-05fe78d54b53",
+      "itemSongUuid": null,
+      "role": "人形作品",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "森馨 本人のX投稿",
+          "url": "https://x.com/kaoru_mori/status/1136245145395814405"
+        }
+      ],
+      "order": 3134
+    },
+    {
+      "uuid": "01a2ae0b-336d-71b3-81f7-691a6b7c7474",
+      "personUuid": "01a2ae0b-336d-77a2-ad36-ba0f51afc694",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a7d9-7308-98f9-05fe78d54b53",
+      "itemSongUuid": null,
+      "role": "作品提供",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "菊地拓史 本人のX投稿",
+          "url": "https://x.com/tacji_Kikuchi/status/1136258135868334081"
+        }
+      ],
+      "order": 3135
+    },
+    {
+      "uuid": "01a2ae0b-336d-7b1d-9ca1-bc0e5e0da86e",
+      "personUuid": "01a2ae0b-336d-7f00-956e-722d137df1bb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a8b1-7023-9c98-628d5922bc73",
+      "itemSongUuid": null,
+      "role": "縛り",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ZIMA 本人のX投稿",
+          "url": "https://x.com/zima_1020_/status/1014867227835805696"
+        }
+      ],
+      "order": 3136
+    },
+    {
+      "uuid": "01a2ae0b-336d-7472-9766-0ba5ab4ea780",
+      "personUuid": "01a29183-bea3-7111-97b8-9b8924e03da8",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b7e3-730d-a541-f5b4804e1631",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中村涼真 本人のX投稿",
+          "url": "https://x.com/Nakamura_Ryoma/status/1559557287097692160"
+        }
+      ],
+      "order": 3137
+    },
+    {
+      "uuid": "01a2ae0b-336d-7f95-834e-d2f14323d2a2",
+      "personUuid": "01a2ae0b-336d-7f00-956e-722d137df1bb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-db36-7c90-b322-b2b3bf3a22b8",
+      "itemSongUuid": null,
+      "role": "縛り",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ZIMA 本人のX投稿",
+          "url": "https://x.com/zima_1020_/status/1014867227835805696"
+        }
+      ],
+      "order": 3138
+    },
+    {
+      "uuid": "01a2add7-cafc-7c8e-81c2-5cef5ff3fd2f",
+      "personUuid": "01a28f5c-4fb3-7318-8d90-fa887ae2ad67",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "Luka part",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        },
+        {
+          "label": "れをる投稿 ニコニコ動画「レッド・パージ！！！」",
+          "url": "https://www.nicovideo.jp/watch/sm24604247"
+        }
+      ],
+      "order": 3139
+    },
+    {
+      "uuid": "01a2add7-cafc-7969-95c5-f85c360fc382",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "Miku part",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 3140
+    },
+    {
+      "uuid": "01a2add7-cafc-7a9d-b4c0-4b326bcf21b9",
+      "personUuid": "01a28f5c-4fc1-70f2-953e-25a817e44f5c",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        },
+        {
+          "label": "Reol Official「cLick cRack ver NORISHIO味」映像内クレジット",
+          "url": "https://www.youtube.com/watch?v=z2xd9_MZtvQ"
+        },
+        {
+          "label": "れをる投稿 ニコニコ動画「ネトゲ廃人シュプレヒコール」",
+          "url": "https://www.nicovideo.jp/watch/sm18941148"
+        },
+        {
+          "label": "Reol Official「ネトゲ廃人シュプレヒコール」",
+          "url": "https://www.youtube.com/watch?v=xuX-9JuqQnQ"
+        }
+      ],
+      "order": 3141
+    },
+    {
+      "uuid": "01a2add7-cafc-7882-83b6-dcdbaae726ed",
+      "personUuid": "01a2a4d2-16bf-7dc6-931c-fac435574e89",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿 ニコニコ動画「cLick cRack ver NORISHIO味」",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        },
+        {
+          "label": "Reol Official「cLick cRack ver NORISHIO味」映像内クレジット",
+          "url": "https://www.youtube.com/watch?v=z2xd9_MZtvQ"
+        },
+        {
+          "label": "野良いぬ 公開マイリスト「お手伝い」",
+          "url": "https://www.nicovideo.jp/user/17556300/mylist/29464021"
+        }
+      ],
+      "order": 3142
+    },
+    {
+      "uuid": "01a2add7-cafc-7b96-97f5-3251bbd9b1ad",
+      "personUuid": "01a2a65b-2a64-7454-9be7-b4ba80e15342",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a7a-75a8-a0e9-58f231ab516f",
+      "itemSongUuid": null,
+      "role": "ボーカルマニピュレーター",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Official「cLick cRack ver NORISHIO味」映像内クレジット",
+          "url": "https://www.youtube.com/watch?v=z2xd9_MZtvQ"
+        }
+      ],
+      "order": 3143
     }
   ]
 }
