@@ -12263,6 +12263,33 @@
           "url": "https://x.com/ricono226/status/1215639130434162689"
         }
       ]
+    },
+    {
+      "uuid": "01a2acc0-b3b4-7f35-aa49-25e1c1c2ebee",
+      "slug": "pm-agency",
+      "name": "ピーエムエージェンシー",
+      "type": "team",
+      "aliases": [
+        "PM AGENCY"
+      ],
+      "headline": "公演問い合わせ窓口",
+      "summary": "沖縄で行う公演の問い合わせ窓口を担う会社。Reolの美辞学ツアー沖縄公演の窓口として掲載された。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.pmnet.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ピーエムエージェンシー 公式サイト",
+          "url": "https://www.pmnet.co.jp/"
+        },
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ]
     }
   ],
   "credits": [
@@ -74302,6 +74329,451 @@
         }
       ],
       "order": 3086
+    },
+    {
+      "uuid": "01a2acc0-b3ca-7600-bb89-1da35c0ac8a6",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8012b7d1f9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "本人の公演参加の投稿と、ベーシストとするプロフィールに基づく。投稿に担当楽器の記載はない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "芳井雅人 本人 Instagram｜UNBOX black 福岡",
+          "url": "https://www.instagram.com/p/C0VS6Dwx4Tx/"
+        },
+        {
+          "label": "キクタニミュージック 芳井雅人プロフィール",
+          "url": "https://www.kikutani.co.jp/news/yoshiimasato/"
+        }
+      ],
+      "order": 3087
+    },
+    {
+      "uuid": "01a2ac9e-1af3-72a4-b812-7d8a7dbf1378",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "上原俊亮 公式X（仙台公演当日）",
+          "url": "https://x.com/shunsukedrums/status/1753735442682503257"
+        },
+        {
+          "label": "Reol 公式X「UNBOX black member」",
+          "url": "https://x.com/RRReol/status/1759232740669653255"
+        }
+      ],
+      "order": 3088
+    },
+    {
+      "uuid": "01a2acc0-b3ca-7dab-aa6f-2e890f33f2c8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ギガンティックO.T.N [Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=Z-0-t4lcP48"
+        }
+      ],
+      "order": 3089
+    },
+    {
+      "uuid": "01a2acc0-b3bf-7f13-a095-e078b9c7534c",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e742-712a-b02a-6f4969cdb7e6",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3090
+    },
+    {
+      "uuid": "01a2acc0-b3c1-70f1-9e64-c666ce8fb3b0",
+      "personUuid": "01a29803-de60-731b-9619-39498e1ae30e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ea47-7700-b47f-ce07cf0cf38d",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": "デューク高松",
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3091
+    },
+    {
+      "uuid": "01a2acc0-b3c2-720d-978a-e0c9f6b2b73c",
+      "personUuid": "01a29784-6506-7d29-b16d-8b444909206c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-eaa8-7608-bcf7-a21340afa42d",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3092
+    },
+    {
+      "uuid": "01a2acc0-b3c3-7de2-917e-88f2cf35d1e5",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-eb96-7f88-882d-79cf86a6d621",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3093
+    },
+    {
+      "uuid": "01a2acc0-b3c4-7bbc-b5e2-3a47035676ea",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ec07-7b6b-a7d7-b2f7d742e3db",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3094
+    },
+    {
+      "uuid": "01a2acc0-b3c5-7942-9ab4-b244cc7c1940",
+      "personUuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ec68-7ef7-a62b-7b46f4ddcd9b",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3095
+    },
+    {
+      "uuid": "01a2acc0-b3c6-7660-837b-5af20dc14283",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ecc7-72d8-892d-6b5849778f8e",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3096
+    },
+    {
+      "uuid": "01a2acc0-b3c6-76cf-ad7b-a340217a3e4f",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ed23-7141-92cc-06d8f958f7c5",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3097
+    },
+    {
+      "uuid": "01a2acc0-b3c8-7396-a726-f01ea5ee0157",
+      "personUuid": "01a296a6-0448-7767-bcd7-0d94c3072096",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ede7-798a-83f6-183a50e8776a",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3098
+    },
+    {
+      "uuid": "01a2acc0-b3c9-70f4-9555-31422f38abd7",
+      "personUuid": "01a296a6-0448-7767-bcd7-0d94c3072096",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ee54-7b7c-a2aa-205a32069d45",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3099
+    },
+    {
+      "uuid": "01a2ac8e-c5c9-7488-a4fb-714ed12d8ab5",
+      "personUuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-eebd-7c61-baa5-d69014b33336",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "横浜公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3100
+    },
+    {
+      "uuid": "01a2ac8e-c5c9-774a-857a-0d353e751064",
+      "personUuid": "01a29527-57c9-735d-aa4d-22118284c8a4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ef25-7237-a199-1ebc13374624",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "長野公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3101
+    },
+    {
+      "uuid": "01a2ac8e-c5c8-755c-82fe-ac4dbb9c64dc",
+      "personUuid": "01a29527-57c9-735d-aa4d-22118284c8a4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-ef89-7f89-b54f-bbde3ec71efa",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "新潟公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3102
+    },
+    {
+      "uuid": "01a2ac8e-c5c8-7198-8d83-a32b263fb1da",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f00d-7421-8f35-22bb8786a7cb",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "京都公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3103
+    },
+    {
+      "uuid": "01a2ac8e-c5c3-76b5-8898-904cd8f5fc36",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f06e-7e8f-8887-51966ceb2597",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "岐阜公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3104
+    },
+    {
+      "uuid": "01a2ac8e-c5be-727e-a50b-b40d0281767b",
+      "personUuid": "01a29715-43f8-7312-8f52-4a7be5674ac0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f0d0-7c4c-b463-efb128b466db",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "宮城公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3105
+    },
+    {
+      "uuid": "01a2ac8e-c5bd-76a4-b273-4e4fd401f59b",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f128-7e46-8a9f-134032da24f1",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "大阪公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3106
+    },
+    {
+      "uuid": "01a2ac8e-c5bd-71d9-aeeb-6e3ded01b70b",
+      "personUuid": "01a29414-f131-75e7-9048-d0ba786c1f99",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f189-7ebe-8773-0c2f7f9259fd",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "福岡公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3107
+    },
+    {
+      "uuid": "01a2ac8e-c5bc-7287-b075-e3b9410e8996",
+      "personUuid": "01a2925a-8351-761e-b660-3bf7b4a99607",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f1e4-7eb6-afe7-88639d68c221",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "愛知公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3108
+    },
+    {
+      "uuid": "01a2ac8e-c5bb-7074-99ba-1514e3b38040",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f255-7f05-a5de-574ac6f9b6f6",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "東京公演の問い合わせ窓口として掲載。主催・制作は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2026 美辞学 公式特設",
+          "url": "https://reol.jp/feature/bijigaku"
+        }
+      ],
+      "order": 3109
     }
   ]
 }
