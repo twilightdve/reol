@@ -74073,6 +74073,189 @@
         }
       ],
       "order": 3075
+    },
+    {
+      "uuid": "01a2ac53-363e-73c0-9d2b-2606b23cd447",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a44f-7dd5-a05f-d8c850c7e6d4",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「刮目相待」全公演終了の本人投稿",
+          "url": "https://x.com/RRReol/status/1005065032135106560"
+        }
+      ],
+      "order": 3076
+    },
+    {
+      "uuid": "01a2ac53-363f-7900-a992-af8c44061d64",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a9ab-73bb-a2f5-5dcab3612283",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「文明ココロミー」東京公演後の本人投稿",
+          "url": "https://x.com/RRReol/status/1150051640281460741"
+        },
+        {
+          "label": "「文明ココロミー」東京公演のお礼の本人投稿",
+          "url": "https://x.com/RRReol/status/1150010890072154113"
+        }
+      ],
+      "order": 3077
+    },
+    {
+      "uuid": "01a2ac53-3640-7729-983b-14d1c53c4e4f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ROCK IN JAPAN 2019出演後の本人投稿",
+          "url": "https://x.com/RRReol/status/1157593838459899904"
+        }
+      ],
+      "order": 3078
+    },
+    {
+      "uuid": "01a2ac53-3640-7664-9355-1042e2701213",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-acc2-7e20-8699-e0223343a086",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「侵攻アップグレード」東京公演後の本人投稿",
+          "url": "https://x.com/RRReol/status/1185544027380187136"
+        }
+      ],
+      "order": 3079
+    },
+    {
+      "uuid": "01a2ac53-3641-7b17-bcbd-7be90fee3de9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「激情アラート」東京二夜目公演後の本人投稿",
+          "url": "https://x.com/RRReol/status/1525089873182736385"
+        }
+      ],
+      "order": 3080
+    },
+    {
+      "uuid": "01a2ac53-3643-743c-8948-efccb21befcb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「新式浪漫」東京公演後の本人投稿",
+          "url": "https://x.com/RRReol/status/1619663523533176832"
+        }
+      ],
+      "order": 3081
+    },
+    {
+      "uuid": "01a2ac53-3644-7c5d-8b89-dea5af111950",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式ニュース（日本武道館「No title」の公演内容）",
+          "url": "https://reol.jp/news/detail/402"
+        },
+        {
+          "label": "日本武道館公演当日の本人投稿",
+          "url": "https://x.com/RRReol/status/1824813187902140808"
+        }
+      ],
+      "order": 3082
+    },
+    {
+      "uuid": "01a2ac53-3645-7d04-a2a8-43a41ae609de",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「カルチュア・カリキュラム」東京公演後の本人投稿",
+          "url": "https://x.com/RRReol/status/1886387378048188914"
+        }
+      ],
+      "order": 3083
+    },
+    {
+      "uuid": "01a2ac53-3645-7eee-9f41-8c5c59d16417",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b6d4-7009-957e-239ac90dea11",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 映像作品「美辞学」in YOKOHAMA ARENA",
+          "url": "https://reol.jp/discography/detail/51/"
+        },
+        {
+          "label": "Reol横浜アリーナ公演レポート（音楽ナタリー／JOYSOUND）",
+          "url": "https://news.joysound.com/article/647738"
+        }
+      ],
+      "order": 3084
     }
   ]
 }
