@@ -74256,6 +74256,52 @@
         }
       ],
       "order": 3084
+    },
+    {
+      "uuid": "01a2ac53-3646-7cd5-a1a1-fbd9ee1b1881",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bbaf-7ef6-8fbd-2c95eda9668a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 映像作品「美辞学」in YOKOHAMA ARENA",
+          "url": "https://reol.jp/discography/detail/51/"
+        },
+        {
+          "label": "Reol横浜アリーナ公演レポート（音楽ナタリー／JOYSOUND）",
+          "url": "https://news.joysound.com/article/647738"
+        }
+      ],
+      "order": 3085
+    },
+    {
+      "uuid": "01a2ac53-3647-7728-a4f4-3dd32e52c0ca",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bdd1-7c1a-ae38-be79cb701701",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナの映像版。",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 映像作品「美辞学」in YOKOHAMA ARENA",
+          "url": "https://reol.jp/discography/detail/51/"
+        },
+        {
+          "label": "Reol横浜アリーナ公演レポート（音楽ナタリー／JOYSOUND）",
+          "url": "https://news.joysound.com/article/647738"
+        }
+      ],
+      "order": 3086
     }
   ]
 }
