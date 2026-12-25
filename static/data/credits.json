@@ -12403,6 +12403,83 @@
           "url": "https://x.com/zima_1020_/status/1014867227835805696"
         }
       ]
+    },
+    {
+      "uuid": "01a2ae7a-2f80-724e-8a10-6a0bc459121d",
+      "slug": "person-6a0bc459121d",
+      "name": "斉藤壮馬",
+      "type": "person",
+      "aliases": [],
+      "headline": "声優",
+      "summary": "声優。公演で楽曲にあわせた朗読を担当した。",
+      "links": [],
+      "sources": [
+        {
+          "label": "アニプレックス公式 公演セットリスト",
+          "url": "https://www.aniplex.co.jp/lineup/aniplex20th/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ae7a-2f80-7a85-9075-d1ec4bd6439b",
+      "slug": "person-d1ec4bd6439b",
+      "name": "高橋李依",
+      "type": "person",
+      "aliases": [],
+      "headline": "声優",
+      "summary": "声優。公演で楽曲にあわせた朗読を担当した。",
+      "links": [],
+      "sources": [
+        {
+          "label": "アニプレックス公式 公演セットリスト",
+          "url": "https://www.aniplex.co.jp/lineup/aniplex20th/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ae7a-2f80-7c35-8f2f-140f917f3407",
+      "slug": "aniplex",
+      "name": "株式会社アニプレックス",
+      "type": "team",
+      "aliases": [
+        "アニプレックス",
+        "Aniplex"
+      ],
+      "headline": "アニメ・音楽の企画会社",
+      "summary": "アニメ関連の作品やイベントを手がける会社。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.aniplex.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ANIPLEX 20th公式イベント",
+          "url": "https://20th.aniplex.co.jp/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ae7a-2f80-7f92-87b6-fd6cc1c96ca0",
+      "slug": "person-fd6cc1c96ca0",
+      "name": "石井悠也",
+      "type": "person",
+      "aliases": [],
+      "headline": "ドラマー",
+      "summary": "ドラマー。公演の演奏を担当した。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ishiiyuya_drums"
+        }
+      ],
+      "sources": [
+        {
+          "label": "石井悠也 本人投稿",
+          "url": "https://x.com/ishiiyuya_drums/status/1744030214869733848"
+        }
+      ]
     }
   ],
   "credits": [
@@ -75557,6 +75634,491 @@
         }
       ],
       "order": 3143
+    },
+    {
+      "uuid": "01a2ae42-4c18-7723-8f24-0c6e44e690ed",
+      "personUuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a664-7242-93a4-8f27649c332a",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ルシュカ 本人X｜MADE IN FACTION 札幌公演の終演後",
+          "url": "https://x.com/luschka_nico/status/1058672793380765696"
+        },
+        {
+          "label": "ルシュカ 本人X｜ツアー参加の告知",
+          "url": "https://x.com/luschka_nico/status/1053678961102794752"
+        }
+      ],
+      "order": 3144
+    },
+    {
+      "uuid": "01a2ae42-4c18-7f11-a846-9b0bc60db387",
+      "personUuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a664-7242-93a4-8f27649c332a",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ルシュカ 本人X｜MADE IN FACTION 札幌公演の終演後",
+          "url": "https://x.com/luschka_nico/status/1058672793380765696"
+        },
+        {
+          "label": "ルシュカ 本人X｜ツアー参加の告知",
+          "url": "https://x.com/luschka_nico/status/1053678961102794752"
+        }
+      ],
+      "order": 3145
+    },
+    {
+      "uuid": "01a2ae42-4c18-72cb-a145-5cf01bb7e88d",
+      "personUuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a664-7242-93a4-8f27649c332a",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SHiN 本人X｜MADE IN FACTION 札幌公演の終演後",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1058684541223596032"
+        },
+        {
+          "label": "SHiN 本人X｜ツアー参加の告知",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1053675569693384706"
+        }
+      ],
+      "order": 3146
+    },
+    {
+      "uuid": "01a2ae42-4c1a-75d4-86fe-77449e0ee3ac",
+      "personUuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a6c7-795c-8c06-e825d8986a10",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ルシュカ 本人X｜MADE IN FACTION 福岡公演の終演後",
+          "url": "https://x.com/luschka_nico/status/1061577497744105472"
+        },
+        {
+          "label": "ルシュカ 本人X｜ツアー参加の告知",
+          "url": "https://x.com/luschka_nico/status/1053678961102794752"
+        }
+      ],
+      "order": 3147
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7e06-bdf4-44b674b832c5",
+      "personUuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a6c7-795c-8c06-e825d8986a10",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ルシュカ 本人X｜MADE IN FACTION 福岡公演の終演後",
+          "url": "https://x.com/luschka_nico/status/1061577497744105472"
+        },
+        {
+          "label": "ルシュカ 本人X｜ツアー参加の告知",
+          "url": "https://x.com/luschka_nico/status/1053678961102794752"
+        }
+      ],
+      "order": 3148
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7396-aee0-b80e53075191",
+      "personUuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a6c7-795c-8c06-e825d8986a10",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SHiN 本人X｜MADE IN FACTION 福岡公演の終演後",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1061601343599599617"
+        },
+        {
+          "label": "SHiN 本人X｜ツアー参加の告知",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1053675569693384706"
+        }
+      ],
+      "order": 3149
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7dbb-b86e-28bb75e5200a",
+      "personUuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a735-740d-8851-826e4a1bc770",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ルシュカ 本人X｜MADE IN FACTION 名古屋公演の終演後",
+          "url": "https://x.com/luschka_nico/status/1063749763076513797"
+        },
+        {
+          "label": "ルシュカ 本人X｜ツアー参加の告知",
+          "url": "https://x.com/luschka_nico/status/1053678961102794752"
+        }
+      ],
+      "order": 3150
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7c13-abe9-550bfada2bb6",
+      "personUuid": "01a2a5af-60d3-709e-96c2-3d7a52259f7f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a735-740d-8851-826e4a1bc770",
+      "itemSongUuid": null,
+      "role": "コーラス",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ルシュカ 本人X｜MADE IN FACTION 名古屋公演の終演後",
+          "url": "https://x.com/luschka_nico/status/1063749763076513797"
+        },
+        {
+          "label": "ルシュカ 本人X｜ツアー参加の告知",
+          "url": "https://x.com/luschka_nico/status/1053678961102794752"
+        }
+      ],
+      "order": 3151
+    },
+    {
+      "uuid": "01a2ae7a-2f85-7d96-bddf-8aaba343d94c",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜衣装とヘアメイク",
+          "url": "https://x.com/RRReol/status/1744671508688261300"
+        }
+      ],
+      "order": 3152
+    },
+    {
+      "uuid": "01a2ae7a-2f85-79aa-96d4-7fae89e915ff",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d57d-78b7-948b-c1fb96e15a7e",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜衣装とヘアメイク",
+          "url": "https://x.com/RRReol/status/1744671508688261300"
+        }
+      ],
+      "order": 3153
+    },
+    {
+      "uuid": "01a2ae42-4c1c-71e8-8473-720bd9a30f2d",
+      "personUuid": "01a28f5c-4f69-739d-a43a-bd69f5ab9057",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ee94-77a8-b274-270d4d301d22",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式YouTube「うつくしじごく」横浜アリーナ映像の概要欄",
+          "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        }
+      ],
+      "order": 3154
+    },
+    {
+      "uuid": "01a2ae42-4c1d-7f60-82fa-5ca3a2352e82",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ef5c-7711-bf91-eddf15d1cc2c",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式YouTube「うつくしじごく」横浜アリーナ映像の概要欄",
+          "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        }
+      ],
+      "order": 3155
+    },
+    {
+      "uuid": "01a2ae42-4c1f-7995-936d-25af34767920",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-efb9-7c6f-9b6a-d09e11f67b28",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式YouTube「うつくしじごく」横浜アリーナ映像の概要欄",
+          "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        }
+      ],
+      "order": 3156
+    },
+    {
+      "uuid": "01a2ae42-4c20-7613-b89d-bed3303e3eec",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f1d0-762a-8341-562f4b122f0b",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式YouTube「うつくしじごく」横浜アリーナ映像の概要欄",
+          "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        }
+      ],
+      "order": 3157
+    },
+    {
+      "uuid": "01a2ae7a-2f83-7f7b-b363-eaa37b228943",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "stage",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 出演告知",
+          "url": "https://reol.jp/news/detail/232"
+        },
+        {
+          "label": "アニプレックス公式 公演セットリスト",
+          "url": "https://www.aniplex.co.jp/lineup/aniplex20th/"
+        },
+        {
+          "label": "ANIPLEX 20th公式イベント",
+          "url": "https://20th.aniplex.co.jp/"
+        }
+      ],
+      "order": 3158
+    },
+    {
+      "uuid": "01a2ae7a-2f83-7a08-af78-99e91abb6653",
+      "personUuid": "01a2ae7a-2f80-7c35-8f2f-140f917f3407",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ANIPLEX 20th公式イベント",
+          "url": "https://20th.aniplex.co.jp/"
+        }
+      ],
+      "order": 3159
+    },
+    {
+      "uuid": "01a2ae7a-2f83-7b66-98ac-42aee4072869",
+      "personUuid": "01a2ae7a-2f80-7c35-8f2f-140f917f3407",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "企画",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ANIPLEX 20th公式イベント",
+          "url": "https://20th.aniplex.co.jp/"
+        }
+      ],
+      "order": 3160
+    },
+    {
+      "uuid": "01a2ae7a-2f83-79f3-83c2-e9a036087040",
+      "personUuid": "01a291ee-3e96-7c63-a1aa-e5c2a62adda4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ANIPLEX 20th公式イベント",
+          "url": "https://20th.aniplex.co.jp/"
+        }
+      ],
+      "order": 3161
+    },
+    {
+      "uuid": "01a2ae7a-2f83-7524-8c94-fb9f8cabc1bc",
+      "personUuid": "01a2ae7a-2f80-724e-8a10-6a0bc459121d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": "019e82a9-191b-788b-b141-9a1d5a8dc1fc",
+      "role": "朗読",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニプレックス公式 公演セットリスト",
+          "url": "https://www.aniplex.co.jp/lineup/aniplex20th/"
+        }
+      ],
+      "order": 3162
+    },
+    {
+      "uuid": "01a2ae7a-2f83-79eb-9631-c1acccc6863e",
+      "personUuid": "01a2ae7a-2f80-7a85-9075-d1ec4bd6439b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": "019e82a9-191b-788b-b141-9a1d5a8dc1fc",
+      "role": "朗読",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニプレックス公式 公演セットリスト",
+          "url": "https://www.aniplex.co.jp/lineup/aniplex20th/"
+        }
+      ],
+      "order": 3163
+    },
+    {
+      "uuid": "01a2ae7a-2f83-7fc0-a78a-f2df39b853a5",
+      "personUuid": "01a2ae7a-2f80-7f92-87b6-fd6cc1c96ca0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": "019e82a9-191b-788b-b141-9a1d5a8dc1fc",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "本人投稿が演奏した出演者の一人にReolを挙げている。公式セットリストのReolの演目は「切っ先」。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "石井悠也 本人投稿",
+          "url": "https://x.com/ishiiyuya_drums/status/1744030214869733848"
+        },
+        {
+          "label": "アニプレックス公式 公演セットリスト",
+          "url": "https://www.aniplex.co.jp/lineup/aniplex20th/"
+        }
+      ],
+      "order": 3164
+    },
+    {
+      "uuid": "01a2ae7a-2f83-7635-b707-e0c4a424da44",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜衣装とヘアメイク",
+          "url": "https://x.com/RRReol/status/1744671508688261300"
+        }
+      ],
+      "order": 3165
+    },
+    {
+      "uuid": "01a2ae7a-2f83-772b-9801-18be1fb178c8",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜衣装とヘアメイク",
+          "url": "https://x.com/RRReol/status/1744671508688261300"
+        },
+        {
+          "label": "Reol本人 Instagram｜アニプレックス20周年",
+          "url": "https://www.instagram.com/p/C14AGRzp05w/"
+        }
+      ],
+      "order": 3166
     }
   ]
 }
