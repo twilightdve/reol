@@ -25,6 +25,7 @@ const zhHans: SiteDict = {
     disclaimer: "本网站为非官方粉丝网站，与 Reol 官方无任何关系。歌曲与视频仅使用官方嵌入及链接。",
     operator: "运营者(非官方粉丝网站)",
     privacy: "隐私政策(日文)",
+    updates: "更新记录(日文)",
     mtNotice: "本页由日文机器翻译而成。如发现翻译错误或不自然的表达，欢迎告诉我们：",
     mtContact: "X @twilightplc",
   },

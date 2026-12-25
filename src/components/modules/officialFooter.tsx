@@ -127,6 +127,11 @@ const OfficialFooter: React.FC = () => {
           {dict.footer.privacy}
         </Link>
         <span aria-hidden>|</span>
+        {/* リリースノートも日本語版だけ(/updates/。plan/87) */}
+        <Link to="/updates/" className="hover:text-bx-ink transition-colors">
+          {dict.footer.updates}
+        </Link>
+        <span aria-hidden>|</span>
         {/* SSGのためビルド時点の年で焼き込まれる(デプロイごとに更新される) */}
         <span>&copy; 2023–{new Date().getFullYear()} Pochi</span>
       </div>

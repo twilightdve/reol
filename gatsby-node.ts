@@ -65,6 +65,8 @@ import {
   MusicBrainzService,
   Record as MbRecord,
 } from "./src/services/MusicBrainzService";
+import { SITE_UPDATE_NOTES } from "./src/data/siteUpdateNotes";
+import type { UpdateDay } from "./src/utils/siteUpdates";
 
 const fileExists = async (filepath: string) => {
   try {
@@ -1940,6 +1942,36 @@ export const createPages: GatsbyNode["createPages"] = async ({
       path: "/people/",
       component: path.resolve("./src/templates/people.tsx"),
       context: { rows: buildPeopleIndex(creditPages.people, new Date(BUILT_AT)) },
+    });
+  }
+
+  // リリースノート(plan/87)。日本語版だけ。データの分はデプロイ前に scripts/collect-site-updates.ts が書いたファイルから(無ければ手書きの分だけ)
+  const updatesPath = ".updates-local/updates.json";
+  const updateDays: UpdateDay[] = existsSync(updatesPath) ? JSON.parse(await fs.readFile(updatesPath, "utf8")).days : [];
+  const personPaths = new Set(creditPages.people.map((p) => `/people/${p.person.slug}/`));
+  const updateDates = Array.from(new Set([...updateDays.map((d) => d.date), ...SITE_UPDATE_NOTES.map((n) => n.date)])).sort().reverse();
+  const updateMonths = Array.from(new Set(updateDates.map((d) => d.slice(0, 7)))).map((month, i) => ({
+    month,
+    path: i === 0 ? "/updates/" : `/updates/${month}/`,
+  }));
+  for (const { month, path: pagePath } of updateMonths) {
+    createPage({
+      path: pagePath,
+      component: path.resolve("./src/templates/updates.tsx"),
+      context: {
+        month,
+        months: updateMonths,
+        days: updateDates
+          .filter((date) => date.startsWith(month))
+          .map((date) => ({
+            date,
+            notes: SITE_UPDATE_NOTES.filter((n) => n.date === date),
+            // 人物は、ページを作った人だけリンクにする(曲ページの無い曲だけに参加した人などは、ページが無い)
+            groups: (updateDays.find((d) => d.date === date)?.groups ?? []).map((g) =>
+              g.kind === "person" ? { ...g, items: g.items.map((i) => ({ ...i, to: i.to && personPaths.has(i.to) ? i.to : null })) } : g
+            ),
+          })),
+      },
     });
   }
 
