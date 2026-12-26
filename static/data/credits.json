@@ -77759,6 +77759,67 @@
         }
       ],
       "order": 3236
+    },
+    {
+      "uuid": "01a2b143-962f-7694-8e39-97780fc0329e",
+      "personUuid": "01a2a4d2-16bf-7dc6-931c-fac435574e89",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": "019e82a6-943c-7446-80f2-aa9a5584f8a1",
+      "role": "映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "野良いぬ本人 X｜MADE IN FACTION ライヴ映像の制作",
+          "url": "https://x.com/norainu03019/status/1093892394490028033"
+        }
+      ],
+      "order": 3237
+    },
+    {
+      "uuid": "01a2b143-962f-7636-9f33-ab93bd74d081",
+      "personUuid": "01a2a4d2-16bf-7dc6-931c-fac435574e89",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": "019e82a6-8960-79dd-9c63-8b2a7ea12a53",
+      "role": "映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "野良いぬ本人 X｜MADE IN FACTION ライヴ映像の制作",
+          "url": "https://x.com/norainu03019/status/1093892394490028033"
+        }
+      ],
+      "order": 3238
+    },
+    {
+      "uuid": "01a2b0d5-6872-7d8a-b041-c254321ee847",
+      "personUuid": "01a2b0d5-684c-7074-bc4e-2d1e09c255b5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c793-7d38-804e-ee0da3207283",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X｜ジャイガ2023",
+          "url": "https://x.com/RRReol/status/1682634680611504128"
+        },
+        {
+          "label": "@tasus_plus9 プロフィール",
+          "url": "https://x.com/tasus_plus9"
+        }
+      ],
+      "order": 3239
     }
   ]
 }
