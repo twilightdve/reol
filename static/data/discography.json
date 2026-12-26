@@ -647,7 +647,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb"
   },
   {
     "discographyUuid": "01a1afd0-02af-7a6e-9d30-05bb7e8049f7",
@@ -794,7 +794,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -989,7 +989,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -4246,7 +4246,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
   },
   {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
@@ -11154,7 +11154,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -11240,7 +11240,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
   },
   {
     "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
@@ -14198,7 +14198,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
   },
   {
     "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
@@ -17257,7 +17257,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031"
   },
   {
     "discographyUuid": "019e8282-6ed0-727e-b63a-55eb8d543635",
@@ -17909,7 +17909,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02514fdfa2c453d4ec72ece999"
   },
   {
     "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
@@ -21099,7 +21099,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
   },
   {
     "discographyUuid": "019e8282-6a4d-7a37-ab02-a4b40f372a33",
@@ -21548,7 +21548,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -21948,6 +21948,180 @@
         "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
         "discographyPostId": "ig:BtD2niYAsi4",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2019-01-25\",\"url\":\"https://www.instagram.com/p/BtD2niYAsi4/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2aeda-0fd1-7929-89ac-297fe17c7e67",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088724220828213248",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆新EP「文明EP」発売決定◆<br><br>3/20(水)、4曲入りEP「文明EP」を発売します。今回は初回盤に加えて、全国ツアーのライヴ映像が付いたDVD盤とBlu-ray盤も発売。更にライヴフォトブックが付いた&quot;コンプリート盤&quot;もファンクラブ限定で発売。お見逃しなく。<br><br>詳細はこちら↓<a href=\"https://t.co/2FBSlan2UQ\">https://t.co/2FBSlan2UQ</a> <a href=\"https://t.co/OTMo9truF5\">pic.twitter.com/OTMo9truF5</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1088724220828213248?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aeda-0fd4-7191-8529-096725f38c40",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088724252054904832",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆文明EP&quot;コンプリート盤&quot;予約受注開始◆<br><br>Reolオフィシャルショップにて新EP『文明EP』の予約受注が開始いたしました！<br>秘密結社L社員だけが購入出来るライヴフォトブック付き「コンプリート盤」はオフィシャルショップ限定販売となりますのでお見逃しなく。<br><br>詳細はこちら↓<a href=\"https://t.co/X8VNGmdEJa\">https://t.co/X8VNGmdEJa</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1088724252054904832?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aeda-0fd7-7761-a963-c12b0e107cd3",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088724405507801088",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の新作「文明EP」リリース決定🎉<br>今作は、自身初となるライブ映像を収録したDVD盤／Blu-ray盤など全4形態となります👊🏼<br>さらに、この映像を一足先に体感できるトレーラーも公開中👀ぜひチェックしてください🎧</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1088724405507801088?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aeda-0fda-7938-b5ae-b44c85a0ddd4",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088724439229812736",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolが4曲入り新作「文明EP」リリース、初回盤はライブ映像付き（動画あり）<a href=\"https://t.co/2WAb3Qh1hA\">https://t.co/2WAb3Qh1hA</a><br><br> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/mxXhmifWH6\">pic.twitter.com/mxXhmifWH6</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1088724439229812736?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aeda-0fdd-7f00-ad3d-139bcde98e6e",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088726495906783232",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ライヴ総監督は大好き番場監督、ライヴトレーラーはお菊とギガのエディット！最高のライヴを最高な形で撮ってもらえてうれしーなー、みんなで文明を作るのよ、君もその一人だよ</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1088726495906783232?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aeda-0fe0-7e62-8ad7-fe28f486ba05",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088727519367290882",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">出ます📀EPの曲も絶賛お作り中💿 <a href=\"https://t.co/77cpkZdw7h\">https://t.co/77cpkZdw7h</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1088727519367290882?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e49d-7562-92e3-0c7c31e45f2c",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1088842490612920320",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">3/20発売のReol - 文明EP初回盤、<br>MIFツアー東京ファイナルの映像が収録されます。<br>バンマスGt.Vln.として全力投球した感慨深いツアー、是非初回盤にてチェックしてみてください👍<br>Teaserかっけぇ〜〜<br><br>Reol New EP “文明EP / Bunmei EP” Trailer Movie <a href=\"https://t.co/h3Qiqmrwra\">https://t.co/h3Qiqmrwra</a></p>&mdash; 瀬恒啓 / Satoshi Setsune / setsat (@setsat666) <a href=\"https://x.com/setsat666/status/1088842490612920320?ref_src=twsrc%5Etfw\">January 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4a2-78ef-8f90-4168aba824f0",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1089778762227404801",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">““Bunmei EP”” 3/20 on sale!<br><br>Worldwide shipping available at↓<a href=\"https://t.co/iZJSdm5cdb\">https://t.co/iZJSdm5cdb</a> <a href=\"https://t.co/o48FevSRHT\">pic.twitter.com/o48FevSRHT</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1089778762227404801?ref_src=twsrc%5Etfw\">January 28, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4a7-7c56-bce2-13c015302060",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1089892790148853761",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ko\" dir=\"ltr\">😀<a href=\"https://x.com/hashtag/%EC%9D%BC%EB%B3%B8?src=hash&amp;ref_src=twsrc%5Etfw\">#일본</a> <a href=\"https://x.com/hashtag/%EB%B9%85%ED%84%B0%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8?src=hash&amp;ref_src=twsrc%5Etfw\">#빅터엔터테인먼트</a> <a href=\"https://x.com/hashtag/%EC%86%8C%EC%86%8D%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8?src=hash&amp;ref_src=twsrc%5Etfw\">#소속아티스트</a> <a href=\"https://x.com/hashtag/%EB%A0%88%EC%98%A4%EB%A3%A8?src=hash&amp;ref_src=twsrc%5Etfw\">#레오루</a> 소식 리트윗 해요<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 의 신작 「文明EP」 발매 (일본) 결정!<br>이번 작품은 첫라이브 영상을 수록한 DVD盤/ Blu-ray 盤 등 총 4 형태 입니다 <br>또한 한발 앞서 라이브 영상을 체험 할 수 있는 트레일러도 공개 중 입니다<br>많은 관심 부탁드려요 <a href=\"https://t.co/NLzxR1C4f5\">https://t.co/NLzxR1C4f5</a></p>&mdash; J-BOX Entertainment (@jboxent) <a href=\"https://x.com/jboxent/status/1089892790148853761?ref_src=twsrc%5Etfw\">January 28, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4ab-75a1-8513-ea4cd07f43da",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1089901491127644160",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">😀<a href=\"https://x.com/hashtag/%EB%A0%88%EC%98%A4%EB%A3%A8?src=hash&amp;ref_src=twsrc%5Etfw\">#레오루</a>  의 신작 「文明EP」 발매 전 예고편 영상 공개<a href=\"https://t.co/IZrBVuxlYT\">https://t.co/IZrBVuxlYT</a><a href=\"https://t.co/RPL8QwKiOX\">https://t.co/RPL8QwKiOX</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/%EC%9D%BC%EB%B3%B8%EC%9D%8C%EC%95%85?src=hash&amp;ref_src=twsrc%5Etfw\">#일본음악</a><a href=\"https://x.com/hashtag/%EC%9D%BC%EB%B3%B8%EB%AE%A4%EC%A7%80%EC%85%98?src=hash&amp;ref_src=twsrc%5Etfw\">#일본뮤지션</a> <a href=\"https://t.co/1RdkJ9B8Re\">pic.twitter.com/1RdkJ9B8Re</a></p>&mdash; J-BOX Entertainment (@jboxent) <a href=\"https://x.com/jboxent/status/1089901491127644160?ref_src=twsrc%5Etfw\">January 28, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4b0-7525-8ef5-40c783fd8451",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1092243006596378624",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolオフィシャルショップでの『文明EP』の予約受注は本日2/4(月)23:59まで。<br>秘密結社L社員だけが購入出来るライヴフォトブック付き「コンプリート盤」はReolオフィシャルショップ限定販売となりますのでお見逃しなく。<br>ご予約はこちらから▼<a href=\"https://t.co/cmvkjN5UL1\">https://t.co/cmvkjN5UL1</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1092243006596378624?ref_src=twsrc%5Etfw\">February 4, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4b4-77cc-a095-b421105a9738",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1093797835487698944",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が『十中八九』のライブ映像を解禁🔥<br>この映像は3月20日にリリースする「文明EP」初回限定版に付属のDVD/Blu-rayに収録されます👊🏼ぜひチェックしてください⭐</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1093797835487698944?ref_src=twsrc%5Etfw\">February 8, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4b9-7365-bf3a-1c10d78d322d",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1093798233078288385",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆「十中八九」ライヴ映像公開◆<br><br>Reol New EP「文明EP」の初回盤に収録されるライヴ映像から『十中八九』を公開しました。この映像は昨年11月にZepp Tokyoで開催された「Reol Japan Tour 2018 MADE IN FACTION」東京公演のライヴパフォーマンスです。是非ご覧ください。<a href=\"https://t.co/SXm5Ifdn82\">https://t.co/SXm5Ifdn82</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1093798233078288385?ref_src=twsrc%5Etfw\">February 8, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4bd-7c45-bfc8-07e42288c7a5",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1093798577149624320",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆「文明EP」ジャケ写&amp;新アー写◆<br><br>3月20日に発売される「文明EP」のジャケット写真とアーティスト写真が公開されました。前作「事実上」と同じく、木村豊氏(Central67)にアートディレクターを担当して頂きました。 <a href=\"https://t.co/QqzGIW3F9c\">pic.twitter.com/QqzGIW3F9c</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1093798577149624320?ref_src=twsrc%5Etfw\">February 8, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4c2-7186-8153-9865d24bc2d2",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1093799127157170176",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol「文明EP」収録のライブ映像より「十中八九」公開（動画あり）<a href=\"https://t.co/D6N0Jf7nov\">https://t.co/D6N0Jf7nov</a> <a href=\"https://t.co/pHZS91khgi\">pic.twitter.com/pHZS91khgi</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1093799127157170176?ref_src=twsrc%5Etfw\">February 8, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af11-e4c6-79c5-a10c-aefd1d9aa5c1",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1095270919272976384",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">文明EP！！！！！音源出来た！！！！！！！！！！！、、１，１１１，１１！！！！！！！！！！！！！！！！！！！！！！！！！！ <a href=\"https://t.co/PpYGelR56K\">pic.twitter.com/PpYGelR56K</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/1095270919272976384?ref_src=twsrc%5Etfw\">February 12, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af47-8f4d-728a-8ff1-bafa27096809",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1096321866371805184",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Cover artworks came in for;<br><br>Reol / Bunmei EP<a href=\"https://t.co/wDvKnDPqvg\">https://t.co/wDvKnDPqvg</a><br><br>At this point, you can still get its first pressing bonus (details not revealed yet).<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/JPop?src=hash&amp;ref_src=twsrc%5Etfw\">#JPop</a> <a href=\"https://x.com/hashtag/Jrock?src=hash&amp;ref_src=twsrc%5Etfw\">#Jrock</a> <a href=\"https://t.co/xLSWKHWVae\">pic.twitter.com/xLSWKHWVae</a></p>&mdash; CDJapan (@CDJapan) <a href=\"https://x.com/CDJapan/status/1096321866371805184?ref_src=twsrc%5Etfw\">February 15, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af47-8f4d-73e3-a871-fab7d03bd7e5",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1098802451581300736",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">😀<a href=\"https://x.com/hashtag/%EC%8B%B1%EC%96%B4%EC%86%A1%EB%9D%BC%EC%9D%B4%ED%84%B0?src=hash&amp;ref_src=twsrc%5Etfw\">#싱어송라이터</a> <a href=\"https://x.com/hashtag/%EB%A0%88%EC%98%A4%EB%A3%A8?src=hash&amp;ref_src=twsrc%5Etfw\">#레오루</a> 3/20 발매(일본) 소식 <br>리트윗해요 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 입니다<br>2019.03.20에 「文明EP」 를 발매합니다  <br>ウテナ、たい、シンカロン、失楽園 전 4곡의 작품 <br>초회 한정반의 DVD / Blu-ray에는 첫 라이브 영상 「MADE IN FACTION」 도쿄 공연의 모습이 수록되어 있습니다<br><br>^^<a href=\"https://x.com/hashtag/%EC%9D%BC%EB%B3%B8%EC%9D%8C%EC%95%85?src=hash&amp;ref_src=twsrc%5Etfw\">#일본음악</a> <a href=\"https://t.co/IyPSnr1nLE\">https://t.co/IyPSnr1nLE</a></p>&mdash; J-BOX Entertainment (@jboxent) <a href=\"https://x.com/jboxent/status/1098802451581300736?ref_src=twsrc%5Etfw\">February 22, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af47-8f4d-747e-b373-e5360474a423",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1096226889985740800",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【特典情報】<br>Reol、4曲入りのニューEP『文明EP』3月20日発売✨<br>タワレコ特典はコラボポストカード（直筆サイン入りポスターが当たる応募QRコード付き）に決定💥<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/%E6%96%87%E6%98%8EEP?src=hash&amp;ref_src=twsrc%5Etfw\">#文明EP</a><br><br>詳細 ➡️ <a href=\"https://t.co/YN2nOgU9W7\">https://t.co/YN2nOgU9W7</a> <a href=\"https://t.co/oWNNvmCfI3\">pic.twitter.com/oWNNvmCfI3</a></p>&mdash; タワーレコード オンライン (@TOWER_Online) <a href=\"https://x.com/TOWER_Online/status/1096226889985740800?ref_src=twsrc%5Etfw\">February 15, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af47-8f4d-7897-91e7-80cca63a0142",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1096061574186496004",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol『文明EP』アニメイト特典決定🤩<br><br>絵柄はコチラ👍<br><br>全形態対象に『Reol ロゴ缶バッチ』をご用意して好評予約受付中😀📢<br><br>▽予約▽<a href=\"https://t.co/yWSJhuNmwd\">https://t.co/yWSJhuNmwd</a> <a href=\"https://t.co/k6VHoq4PEG\">pic.twitter.com/k6VHoq4PEG</a></p>&mdash; アニメイト商品情報局 (@animateonline) <a href=\"https://x.com/animateonline/status/1096061574186496004?ref_src=twsrc%5Etfw\">February 14, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af47-8f4d-7c68-acfa-8c7f33f1d0a5",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1096062029541060609",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【特典決定】3月20日発売のReolさんの1st EP「文明EP」に予約特典として「オリジナルポストカード」が決定！画像もUP！　<a href=\"https://t.co/9AMUTqXXzN\">https://t.co/9AMUTqXXzN</a>　<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/xKEg5OScu7\">pic.twitter.com/xKEg5OScu7</a></p>&mdash; あにツタ（TSUTAYAアニメ） (@TSUTAYAanitsuta) <a href=\"https://x.com/TSUTAYAanitsuta/status/1096062029541060609?ref_src=twsrc%5Etfw\">February 14, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af47-8f4d-7e4d-9b00-7a4146857cc1",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1096061935395602433",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆文明EPの各チェーン別特典を公開◆<br><br>3/20発売「文明EP」の各チェーン特典が発表になりました。今回の特典は、コラボアイテム以外は全てお菊さん( <a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a> )にデザインして頂きました。謎のムービーダウンロードも含めて、是非チェックしてください。<br><br>詳細はこちらから↓<a href=\"https://t.co/4sR2V7NcTN\">https://t.co/4sR2V7NcTN</a> <a href=\"https://t.co/gpr3ngTkLj\">pic.twitter.com/gpr3ngTkLj</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1096061935395602433?ref_src=twsrc%5Etfw\">February 14, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-704b-b501-53761c33df7c",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1101320413697593345",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【解禁】＜Reol×TOWER RECORDS＞<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> と『<a href=\"https://x.com/hashtag/%E6%96%87%E6%98%8EEP?src=hash&amp;ref_src=twsrc%5Etfw\">#文明EP</a>』で再びタッグ！<br><br>本日発行＜TOWER PLUS+3月1日号＞特集記事とタワレコ全店でポスター掲出が決定プラ！<br><br>更にポスター絵柄のポストカードもオリ特に決定！しかもサイン入りポスターが当たる応募抽選付！<br><br>詳細⇒<a href=\"https://t.co/xfeNbxtq1Z\">https://t.co/xfeNbxtq1Z</a> <a href=\"https://t.co/CrhE7tI8Bn\">pic.twitter.com/CrhE7tI8Bn</a></p>&mdash; TOWER PLUS+（タワープラス） (@TOWER_Plus) <a href=\"https://x.com/TOWER_Plus/status/1101320413697593345?ref_src=twsrc%5Etfw\">March 1, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-716b-ad8f-3723f4f05e51",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1099957881003110400",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆「文明EP」全店共通特典の詳細◆<br><br>先日「???(????? ?????)」と発表していた、文明EPの全店共通特典は「ウテナ(Dance Video)」でした！先ほど公開したMV本編以上にダンスをじっくり見れるビデオになっているので、是非こちらもチェックお願いします！<br><br>詳細は公式HPにて↓<a href=\"https://t.co/KvwlOu0mhe\">https://t.co/KvwlOu0mhe</a> <a href=\"https://t.co/RpIFcC7qhl\">pic.twitter.com/RpIFcC7qhl</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1099957881003110400?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-7212-baa3-428e416bb7b2",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1099964363891298306",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">321 シブヤ タワレコ／324 ヌーチャヤ タワレコ<a href=\"https://t.co/auyKxtqc5y\">https://t.co/auyKxtqc5y</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1099964363891298306?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-7714-b33a-aa4f690176c8",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1099957171284922368",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が新曲“ウテナ”のMVを公開🎉<br>この楽曲は3/20発売の作品「文明EP」に収録されます🎧ぜひチェックしてください👊🏼</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1099957171284922368?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-7a75-9046-072dbaaf8d30",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1099968714689064960",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/%E3%82%BF%E3%83%AF%E6%B8%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw\">#タワ渋イベント</a>】3/21(木)Reol「文明EP」発売記念インストアイベントの開催が決定しました。詳細→<a href=\"https://t.co/H3gTVryAwX\">https://t.co/H3gTVryAwX</a> (廣) <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://t.co/J5CigLZgqM\">pic.twitter.com/J5CigLZgqM</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1099968714689064960?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-7cb9-81d0-48fbb7491eba",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1099957223776694272",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆新MV公開◆<br><br>3/20発売「文明EP」のリード曲『ウテナ』のミュージックビデオが公開されました。是非チェックをお願いします！<br><br>Music Video of “Utena” from BunmeiEP has been released! Please check it out!<a href=\"https://t.co/FDrutwJg6e\">https://t.co/FDrutwJg6e</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1099957223776694272?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2af7e-7947-7eb8-a435-93311cd1001b",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "1099957508821508099",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆インストアイベントが決定◆<br><br>「文明EP」の発売を記念して、東京と大阪でインストアイベントが決定しました！ぜひお越しくださいませ！<br><br>3/21(木・祝)タワーレコード渋谷店5F<br>3/24(日)タワーレコード梅田NU茶屋町店イベントスペース<br><br>詳細は公式HPにて↓<a href=\"https://t.co/7rQ3zR40sK\">https://t.co/7rQ3zR40sK</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1099957508821508099?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -23065,6 +23239,66 @@
         "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
         "discographyPostId": "1056855854220161024",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">チャートを賑わす新しい才能Reol、メインストリームへと照準を合わせた1stアルバムに込めたもの <a href=\"https://t.co/rXGlgk8A4K\">https://t.co/rXGlgk8A4K</a> <a href=\"https://t.co/b8NUpaWdFA\">pic.twitter.com/b8NUpaWdFA</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1056855854220161024?ref_src=twsrc%5Etfw\">October 29, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-7090-9111-e4e6c44e5771",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075332718433456128",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">同居する女性を飼育!? Reol、新曲「激白」MV公開 <a href=\"https://t.co/8DZLEz7b0T\">https://t.co/8DZLEz7b0T</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>【その他写真あり】【動画あり】</p>&mdash; THE FIRST TIMES_NEWS (@The_FirstTimesN) <a href=\"https://x.com/The_FirstTimesN/status/1075332718433456128?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-730f-a3af-46e8d2c78d8f",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075314797539803136",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、「激白」MVは“共依存”がテーマ<a href=\"https://t.co/aURv0Sig1y\">https://t.co/aURv0Sig1y</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/1075314797539803136?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-7366-8753-ce9237a44988",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075314906482626560",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆MV解禁◆<br><br>1stフルアルバム『事実上』から「激白」のMVが公開されました。映像監督は前作に続いて番場秀一氏(MAZRI inc)が担当しています。歌詞に込められた&quot;共依存&quot;を、鮮やかな色彩と小気味良いトランジションで素晴らしい映像に仕上げて頂きました。是非ご覧ください。<a href=\"https://t.co/Fo471VtNYz\">https://t.co/Fo471VtNYz</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1075314906482626560?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-73e3-b03e-3540536b8e44",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075327042197975040",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、テーマは“共依存” 同居する女性を飼育するMV「激白」公開 <a href=\"https://t.co/rFfhrFXHeJ\">https://t.co/rFfhrFXHeJ</a> <a href=\"https://t.co/swuMzQu9Ar\">pic.twitter.com/swuMzQu9Ar</a></p>&mdash; Musicman（ミュージックマン） (@musicman_net) <a href=\"https://x.com/musicman_net/status/1075327042197975040?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-742b-aa2e-8f807d864d74",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075651839692021760",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">Reol depicts unhealthy relationship in “Gekihaku” music video<a href=\"https://t.co/QFt9CDaH74\">https://t.co/QFt9CDaH74</a><a href=\"https://x.com/hashtag/JROCK?src=hash&amp;ref_src=twsrc%5Etfw\">#JROCK</a> <a href=\"https://x.com/hashtag/visualkei?src=hash&amp;ref_src=twsrc%5Etfw\">#visualkei</a></p>&mdash; JROCK NEWS (@JROCK_NEWS) <a href=\"https://x.com/JROCK_NEWS/status/1075651839692021760?ref_src=twsrc%5Etfw\">December 20, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-77e9-aedc-60292e595c05",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1080765713713774592",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> から <a href=\"https://x.com/hashtag/%E6%96%B0%E5%B9%B4%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B82019?src=hash&amp;ref_src=twsrc%5Etfw\">#新年メッセージ2019</a> が到着🔥<br>彼女の今年の目標は❗❓<br>最新作「事実上」は絶賛配信中です👊🏼<a href=\"https://t.co/TaCtvOPRdM\">https://t.co/TaCtvOPRdM</a> <a href=\"https://t.co/hAimrMjzA2\">pic.twitter.com/hAimrMjzA2</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1080765713713774592?ref_src=twsrc%5Etfw\">January 3, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-7804-b558-4537a0ba13b6",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075315453898223619",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、同居女性を飼育する「激白」MV公開 <a href=\"https://t.co/QifeVm1NwR\">https://t.co/QifeVm1NwR</a> <a href=\"https://t.co/29kQscha5a\">pic.twitter.com/29kQscha5a</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1075315453898223619?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-78d8-b5a9-3b4e370cf5fc",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075314823724843008",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol　“共依存”がテーマの新MV「激白」公開　Reolともう一人の女性の歪な共同生活を描く | <a href=\"https://t.co/Q2HDvLkyyF\">https://t.co/Q2HDvLkyyF</a> <a href=\"https://t.co/wLSy92yG0v\">pic.twitter.com/wLSy92yG0v</a></p>&mdash; SPICE[音楽情報メディア]／e＋ (@spice_mu) <a href=\"https://x.com/spice_mu/status/1075314823724843008?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-7b72-80d5-867d28b6cdc2",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075314795828506624",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が最新アルバムから「激白」のMVを公開🎉<br>歌詞に込められた「共依存」をテーマに、Reolと一人の女性の歪な共同生活が描かれています🔥監督は前作に引き続き <a href=\"https://x.com/hashtag/%E7%95%AA%E5%A0%B4%E7%A7%80%E4%B8%80?src=hash&amp;ref_src=twsrc%5Etfw\">#番場秀一</a>（MAZRI Inc）が担当。必見です👀</p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1075314795828506624?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2aea2-c0db-7fc0-a798-0ca520ad1499",
+        "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
+        "discographyPostId": "1075315323987845121",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、“共依存”生活を色鮮やかに描く「激白」MV（動画あり）<a href=\"https://t.co/jBgmwYOo6Q\">https://t.co/jBgmwYOo6Q</a> <a href=\"https://t.co/O57UaEwfRw\">pic.twitter.com/O57UaEwfRw</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1075315323987845121?ref_src=twsrc%5Etfw\">December 19, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -23496,7 +23730,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -24061,6 +24295,30 @@
         "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
         "discographyPostId": "1014436159777198080",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">アーティストとの共作って、こういうことなんだなという経験をさせてもらいました。<br>僕としてもやり切れた作品です。<br>是非、見て聞いてください！✨🙇‍♂️ <a href=\"https://t.co/LFbrlThvkg\">https://t.co/LFbrlThvkg</a></p>&mdash; 田村 啓介 / たむぅ (@tamoo0510) <a href=\"https://x.com/tamoo0510/status/1014436159777198080?ref_src=twsrc%5Etfw\">July 4, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2afb5-e755-73e5-9e15-a34df19751c0",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1002568941967851526",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、専門学校HAL2018年度TVCM曲「サイサキ」ティザー映像公開 <a href=\"https://t.co/sxn29bzuum\">https://t.co/sxn29bzuum</a> <a href=\"https://t.co/a17MFylBb1\">pic.twitter.com/a17MFylBb1</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/1002568941967851526?ref_src=twsrc%5Etfw\">June 1, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2afb5-e755-74f1-bfb7-1e00259a2cab",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1002535377909964802",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、新しいことへ一歩踏み出す「サイサキ」ティザー映像公開（動画あり） <a href=\"https://t.co/5cigTS5k4c\">https://t.co/5cigTS5k4c</a> <a href=\"https://t.co/XbbQMjcPCM\">pic.twitter.com/XbbQMjcPCM</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1002535377909964802?ref_src=twsrc%5Etfw\">June 1, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2afb5-e755-7952-9912-b3407daf3973",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1002535294216822784",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆Movie公開◆<br>ミュージックビデオ公開に先駆けて、 「サイサキ」 TeaserMovieを公開しました。是非ご覧ください！<a href=\"https://t.co/PfFUNooGzr\">https://t.co/PfFUNooGzr</a> <a href=\"https://t.co/n3bZtPWK3c\">pic.twitter.com/n3bZtPWK3c</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1002535294216822784?ref_src=twsrc%5Etfw\">June 1, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2afb5-e755-7f60-89b3-42af69ca1a37",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "1002535232849899523",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">先ほどEX THEATERで迫力のワンマン公演を終えた“Reol”、専門学校ＨＡＬ(東京・大阪・名古屋)2018年度TVCMソングとして書き下ろした新曲「サイサキ」のティザー映像を公開🎉✨「サイサキ」は現在配信シングルとして絶賛発売中🎵 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://t.co/GhNoVxZCIe\">https://t.co/GhNoVxZCIe</a><br>🔽各配信サイト<a href=\"https://t.co/PghCgZRJcA\">https://t.co/PghCgZRJcA</a> <a href=\"https://t.co/syMOLCLJkp\">pic.twitter.com/syMOLCLJkp</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1002535232849899523?ref_src=twsrc%5Etfw\">June 1, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -24553,7 +24811,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -24811,6 +25069,66 @@
         "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
         "discographyPostId": "1299022114574352384",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">パッケージでは出せていないのですが、ユニットREOL名義のエンドレスEPというもので音源化しています！宜しければ、ぜひそちらで✦</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1299022114574352384?ref_src=twsrc%5Etfw\">August 27, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b023-96fa-70c2-b1f3-86c6b7bd21f3",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "913931427569311744",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL“発展的解散”前に新作音源「エンドレス EP」リリース <a href=\"https://t.co/xZKDLryi0B\">https://t.co/xZKDLryi0B</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/913931427569311744?ref_src=twsrc%5Etfw\">September 30, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-725e-a7d6-3f594d2fe766",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "917328998346059776",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">LINE BLOG更新(by Giga)<br><br>TITLE : エンドレスEPのことです<a href=\"https://t.co/asbDofyoH4\">https://t.co/asbDofyoH4</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/917328998346059776?ref_src=twsrc%5Etfw\">October 9, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-75e5-acb7-8714e7711dfe",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "919100402217422848",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL 「エンドレスEP」costume 担当しました〜〜<br>とても素敵！皆さまダウンロードしてーー！ 次世代感あるある！！ <a href=\"https://t.co/DMyqGQcZ5y\">https://t.co/DMyqGQcZ5y</a><a href=\"https://x.com/hashtag/reol?src=hash&amp;ref_src=twsrc%5Etfw\">#reol</a> <a href=\"https://x.com/hashtag/endlessep?src=hash&amp;ref_src=twsrc%5Etfw\">#endlessep</a> <a href=\"https://t.co/7nP3yCA1lG\">https://t.co/7nP3yCA1lG</a> <a href=\"https://t.co/lZzr5RPIMo\">pic.twitter.com/lZzr5RPIMo</a></p>&mdash; MI ya b (@Miyabi20002001) <a href=\"https://x.com/Miyabi20002001/status/919100402217422848?ref_src=twsrc%5Etfw\">October 14, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-798f-9b48-d68a45fb0878",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "913964988833738752",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">10/11に　REOLとして最後の　配信限定EP　出まぢゅ<a href=\"https://t.co/IxuKwhfuvP\">https://t.co/IxuKwhfuvP</a> <a href=\"https://t.co/hMIDeoioeh\">pic.twitter.com/hMIDeoioeh</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/913964988833738752?ref_src=twsrc%5Etfw\">September 30, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-79a1-9450-29e480d016b4",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "917663145358798848",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">明後日、REOLのエンドレスEP、配信発売です！<br>めちゃやばいすよ！<br>今回アマナ異次元でクリエイティブディレクションという形でジャケ制作に参加いたしました！<br>アートディレクターは林さん(<a href=\"https://x.com/884h?ref_src=twsrc%5Etfw\">@884h</a> )です！<br>素敵なデザインありがとうございました！ <a href=\"https://t.co/SLRsLha6hT\">pic.twitter.com/SLRsLha6hT</a></p>&mdash; 篠田利隆/異次元TOKYO/VRC:dshino(しのだ) (@dshino) <a href=\"https://x.com/dshino/status/917663145358798848?ref_src=twsrc%5Etfw\">October 10, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-7a62-a7ef-7f3be6a1d7f2",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "918407084223242240",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL「エンドレスEP」ジャケットとアー写のアートディレクションしました〜！昨日より配信されてますので何卒よろしくお願い致します！m(_ _)m <a href=\"https://t.co/g3jGYHe4td\">https://t.co/g3jGYHe4td</a> <a href=\"https://t.co/H3DM6Sd4UU\">pic.twitter.com/H3DM6Sd4UU</a></p>&mdash; 林弘樹 Hiroki Hayashi (@884h) <a href=\"https://x.com/884h/status/918407084223242240?ref_src=twsrc%5Etfw\">October 12, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-7a73-8833-94c01757fe0a",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "917927213344763904",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL - <a href=\"https://x.com/hashtag/%E3%82%A8%E3%83%B3%E3%83%89%E3%83%AC%E3%82%B9EP?src=hash&amp;ref_src=twsrc%5Etfw\">#エンドレスEP</a><br>配信開始しております！<a href=\"https://t.co/csLcKixsy1\">https://t.co/csLcKixsy1</a><br><br>めちゃカッコ良いです！<br><br>アマナ異次元でジャケットデザイン、制作してます！クリエイティブで参加してます！<br>アートディレクターは林さん(<a href=\"https://x.com/884h?ref_src=twsrc%5Etfw\">@884h</a> )です！<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://t.co/5NCPwuUXrY\">pic.twitter.com/5NCPwuUXrY</a></p>&mdash; 篠田利隆/異次元TOKYO/VRC:dshino(しのだ) (@dshino) <a href=\"https://x.com/dshino/status/917927213344763904?ref_src=twsrc%5Etfw\">October 11, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-7bd0-a87b-5756d4ddd775",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "917922343233523712",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】“発展的解散”をすることが決定しているREOL。配信限定の4曲入り「エンドレスEP」リリース。　<a href=\"https://t.co/MODXAYHMlz\">https://t.co/MODXAYHMlz</a> <a href=\"https://t.co/wR1Y6G3QZh\">pic.twitter.com/wR1Y6G3QZh</a></p>&mdash; オトトイ (@ototoy_info) <a href=\"https://x.com/ototoy_info/status/917922343233523712?ref_src=twsrc%5Etfw\">October 11, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-7d80-9a09-0543140382b4",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "918407733870596100",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL「エンドレスEP」のアー写でございます。こちらもアートディレクションしました！何卒です〜〜m(_ _)m <a href=\"https://t.co/aiJiNWc25v\">pic.twitter.com/aiJiNWc25v</a></p>&mdash; 林弘樹 Hiroki Hayashi (@884h) <a href=\"https://x.com/884h/status/918407733870596100?ref_src=twsrc%5Etfw\">October 12, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b05a-7d8b-7eb0-a679-95c5d9361662",
+        "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
+        "discographyPostId": "919035749239889920",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">なんかiTunesのストアでエンドレスEP見るとiTunes Reviewってやつ書いてあって嬉</p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/919035749239889920?ref_src=twsrc%5Etfw\">October 14, 2017</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -24963,7 +25281,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
   },
   {
     "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
@@ -25412,6 +25730,12 @@
         "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
         "discographyPostId": "1544622623724040193",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">おまつり冥利🙏THX <a href=\"https://t.co/7mm8pF5mnQ\">https://t.co/7mm8pF5mnQ</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1544622623724040193?ref_src=twsrc%5Etfw\">July 6, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b023-96f5-71ca-9c79-e5753fe77532",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "887613757836283904",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">DAM、JOYSOUNDで「Σ」の収録曲が多数追加になりました！<br>カラオケでも「Σ」、楽しんでください！<br>※一部店舗では取り扱いがない場合があるのでお問い合わせを🐟🐟🐟<a href=\"https://t.co/pD76wT7gHU\">https://t.co/pD76wT7gHU</a><a href=\"https://t.co/JPpARqPtdZ\">https://t.co/JPpARqPtdZ</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/887613757836283904?ref_src=twsrc%5Etfw\">July 19, 2017</a></blockquote>\n\n"
       }
     ],
     "songs": [

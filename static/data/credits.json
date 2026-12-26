@@ -12480,6 +12480,143 @@
           "url": "https://x.com/ishiiyuya_drums/status/1744030214869733848"
         }
       ]
+    },
+    {
+      "uuid": "01a2aeb2-d82f-72b1-9665-5bf933a08d51",
+      "slug": "kaori-oike",
+      "name": "オイケカオリ",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ヴォーカルマガジンWeb｜UNBOX pure神戸公演レポート",
+          "url": "https://vocalmagazine.jp/news/live/231211_reol/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2aeb2-d82f-78a8-b770-adf28ae677c4",
+      "slug": "chris-gehringer",
+      "name": "Chris Gehringer",
+      "type": "person",
+      "aliases": [],
+      "headline": "マスタリング",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人投稿｜SCORPIONの担当",
+          "url": "https://x.com/RRReol/status/1585988660196827136"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2af1f-2854-73df-bee8-a93d732d20de",
+      "slug": "koji-iwase",
+      "name": "Koji Iwase",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol「テンカイ ノ コウシキ」大阪公演レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/223374"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2af1f-2855-7093-a341-2faa0c664de8",
+      "slug": "kazushi-hamano",
+      "name": "浜野カズシ",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/hamanokazushi/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/hamanokazushi"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ARABAKI ROCK FEST.23 公式フォトギャラリー（Reol）",
+          "url": "https://2023.arabaki.com/gallery/dtl/?a=51"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2af1f-2855-7426-b976-80664282b1d6",
+      "slug": "person-80664282b1d6",
+      "name": "にしゆきみ",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 公式ライヴレポート",
+          "url": "https://www.rockmatsuri.com/2018/roar/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2af1f-2855-7fdf-abed-f60d06c1a716",
+      "slug": "person-f60d06c1a716",
+      "name": "ヤマダマサヒロ",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "yama公式 軌道共鳴2024 なんばHatch公演の投稿",
+          "url": "https://x.com/yama_official0/status/1837126824629051666"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2af58-7422-77ba-886f-7a2453ab1581",
+      "slug": "azusa-takada",
+      "name": "AZUSA TAKADA",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブ写真撮影",
+      "summary": "ライブイベントの公演写真を撮影。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Real Sound『LIVE YEAH !!!』オンラインイベントレポ",
+          "url": "https://realsound.jp/2021/03/post-718250.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b031-7026-7d13-80d3-7e0409bf81d0",
+      "slug": "person-7e0409bf81d0",
+      "name": "奥村大爆発",
+      "type": "person",
+      "aliases": [],
+      "headline": "ドラム",
+      "summary": "Lanndo「仇なす光 feat. Reol」などでドラムを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Lanndo 1st Album「ULTRAPANIC」Album Trailer",
+          "url": "https://www.youtube.com/watch?v=cjWxovQJufY"
+        }
+      ]
     }
   ],
   "credits": [
@@ -48848,7 +48985,7 @@
       "role": "歌唱",
       "scope": "vocal",
       "creditedAs": null,
-      "detail": "宮下遊 feat. Reolの客演ボーカル。",
+      "detail": "トップハムハット狂×武富士アコムの楽曲への客演ボーカル。",
       "spoiler": false,
       "sources": [
         {
@@ -76119,6 +76256,1127 @@
         }
       ],
       "order": 3166
+    },
+    {
+      "uuid": "01a2af8c-0f40-7fba-baa2-2963a78abc21",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式の投稿（ハーメルンの大号令 グッズのデザイン担当）",
+          "url": "https://x.com/RRReol_official/status/1215637828673134593"
+        },
+        {
+          "label": "Reol公式の投稿（ハーメルンの大号令 グッズルック公開）",
+          "url": "https://x.com/RRReol_official/status/1225424850199535616"
+        }
+      ],
+      "order": 3167
+    },
+    {
+      "uuid": "01a2af8c-0f40-73eb-ad28-02c7c1e4facc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式の投稿（ハーメルンの大号令 グッズルック公開）",
+          "url": "https://x.com/RRReol_official/status/1225424850199535616"
+        }
+      ],
+      "order": 3168
+    },
+    {
+      "uuid": "01a2af8c-0f40-7bec-929d-25cf3b5c728b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ No.1・No.2・No.5・No.6。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.1）",
+          "url": "https://www.instagram.com/p/C9rpqKnJgo7/"
+        },
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.2）",
+          "url": "https://www.instagram.com/p/C9rp7DdpUYk/"
+        },
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.5）",
+          "url": "https://www.instagram.com/p/C9rqYbxpPbw/"
+        },
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.6）",
+          "url": "https://www.instagram.com/p/C9rqeOPpPq9/"
+        }
+      ],
+      "order": 3169
+    },
+    {
+      "uuid": "01a2af8c-0f40-7f17-b1f0-d6d5006af85c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公式グッズ No.6。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.6）",
+          "url": "https://www.instagram.com/p/C9rqeOPpPq9/"
+        }
+      ],
+      "order": 3170
+    },
+    {
+      "uuid": "01a2af8c-0f40-7cfd-9db7-7638ae7e3010",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7c3e2d165d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ No.3・No.4。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.3）",
+          "url": "https://www.instagram.com/p/C9rqLntJLVY/"
+        },
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.4）",
+          "url": "https://www.instagram.com/p/C9rqQHGpUQk/"
+        }
+      ],
+      "order": 3171
+    },
+    {
+      "uuid": "01a2af8c-0f40-705d-9f74-8b4858513f10",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ No.5。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式のInstagram（No title グッズ No.5）",
+          "url": "https://www.instagram.com/p/C9rqYbxpPbw/"
+        }
+      ],
+      "order": 3172
+    },
+    {
+      "uuid": "01a2af93-9d41-76c7-8f17-6e5e2718e1dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "アートワーク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演の告知ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人のInstagram（No title 一般発売の告知ビジュアル）",
+          "url": "https://www.instagram.com/p/C7FzdfovkuQ/"
+        }
+      ],
+      "order": 3173
+    },
+    {
+      "uuid": "01a2af93-9d41-77fd-99c5-b5f0c286c277",
+      "personUuid": "01a28f5c-4fa3-77e5-aa38-647753e93da7",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演の告知ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人のInstagram（No title 一般発売の告知ビジュアル）",
+          "url": "https://www.instagram.com/p/C7FzdfovkuQ/"
+        }
+      ],
+      "order": 3174
+    },
+    {
+      "uuid": "01a2af8c-0f41-77ea-92de-b44ce033e49f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人のInstagram（美辞学 グッズラインナップ公開）",
+          "url": "https://www.instagram.com/p/DUaLyppk9PG/"
+        }
+      ],
+      "order": 3175
+    },
+    {
+      "uuid": "01a2af8c-0f41-7414-b4b9-fbd3fd9230d0",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7c3e2d165d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人のInstagram（美辞学 グッズラインナップ公開）",
+          "url": "https://www.instagram.com/p/DUaLyppk9PG/"
+        }
+      ],
+      "order": 3176
+    },
+    {
+      "uuid": "01a2af8c-0f41-7c59-bce4-bbb1bb4e8143",
+      "personUuid": "01a2a7a1-11f4-766b-a1cb-8762d1408d8c",
+      "targetKind": "live",
+      "targetUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人のInstagram（美辞学 グッズラインナップ公開）",
+          "url": "https://www.instagram.com/p/DUaLyppk9PG/"
+        }
+      ],
+      "order": 3177
+    },
+    {
+      "uuid": "01a2af93-9d42-78c9-b3ec-657e72406dc6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": "019e82a6-95e8-7ec2-aad3-96355e83f1c9",
+      "role": "トランペット",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "「ROXY」のトランペットソロ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MOSHI MOSHI NIPPON（MADE IN FACTION 東京公演レポート）",
+          "url": "https://www.moshimoshi-nippon.jp/150322"
+        }
+      ],
+      "order": 3178
+    },
+    {
+      "uuid": "01a2af1f-285c-71dc-b333-583a36f21ecb",
+      "personUuid": "01a2a689-900c-7751-abca-34d8c4fd49e0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-acc2-7e20-8699-e0223343a086",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「侵攻アップグレード」新木場公演レポート（rockinon.com）",
+          "url": "https://rockinon.com/live/detail/190269"
+        }
+      ],
+      "order": 3179
+    },
+    {
+      "uuid": "01a2affc-3dd1-7818-aede-0ba0ca00bda1",
+      "personUuid": "01a29a4b-209f-7cbc-bd57-c51b78c257d6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol OFFICIAL の投稿（COUNTDOWN JAPAN 19/20 終演後）",
+          "url": "https://x.com/RRReol_official/status/1211268115482365952"
+        }
+      ],
+      "order": 3180
+    },
+    {
+      "uuid": "01a2affc-3dd1-7b13-9504-a99b77c65aa3",
+      "personUuid": "01a29a4b-20a0-70bb-b6da-327fb07b80cb",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol OFFICIAL の投稿（COUNTDOWN JAPAN 19/20 終演後）",
+          "url": "https://x.com/RRReol_official/status/1211268115482365952"
+        }
+      ],
+      "order": 3181
+    },
+    {
+      "uuid": "01a2af1f-285e-7dd0-b18c-4885f4f00096",
+      "personUuid": "01a2a689-900c-7751-abca-34d8c4fd49e0",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「ハーメルンの大号令 -接続編-」レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/392261"
+        }
+      ],
+      "order": 3182
+    },
+    {
+      "uuid": "01a2af1f-285e-7c04-9871-2e5e0000298a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": null,
+      "role": "場内アナウンス",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Gigaとともに担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「ハーメルンの大号令 -接続編-」レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/392261"
+        }
+      ],
+      "order": 3183
+    },
+    {
+      "uuid": "01a2af1f-285e-77a4-8d25-ca94d9247fb5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": null,
+      "role": "場内アナウンス",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "お菊とともに担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「ハーメルンの大号令 -接続編-」レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/392261"
+        }
+      ],
+      "order": 3184
+    },
+    {
+      "uuid": "01a2af1f-285f-745b-8d78-1adc72073c4f",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8a590c392b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「カルチュア・カリキュラム」東京公演レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/610228"
+        }
+      ],
+      "order": 3185
+    },
+    {
+      "uuid": "01a2b005-225b-7996-a6c7-e9be24507a9b",
+      "personUuid": "01a28f5c-4fab-71f0-8b3c-d8e63c885ab3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9b94-7dd6-8594-018b304cfdcb",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound『虚構集』インタビュー",
+          "url": "https://realsound.jp/2018/04/post-180394.html"
+        }
+      ],
+      "order": 3186
+    },
+    {
+      "uuid": "01a2b005-225b-78a6-aae8-5ae054ef3342",
+      "personUuid": "01a28f55-ac7a-7a62-af86-3b4a5e917763",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9b94-7dd6-8594-018b304cfdcb",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound『虚構集』インタビュー",
+          "url": "https://realsound.jp/2018/04/post-180394.html"
+        }
+      ],
+      "order": 3187
+    },
+    {
+      "uuid": "01a2aeb2-d84e-70b3-ba1d-108bb56d902b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9f54-7887-9472-340713e38467",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3188
+    },
+    {
+      "uuid": "01a2aeb2-d84e-73a0-9c08-415828ce87f2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9fde-74c9-907d-aa211e4a9e75",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3189
+    },
+    {
+      "uuid": "01a2aeb2-d84e-70aa-8bff-ecf4e556485b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3190
+    },
+    {
+      "uuid": "01a2aeb2-d84f-74a4-8fd4-7fb753894aaf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3191
+    },
+    {
+      "uuid": "01a2aeb2-d84f-7f2f-b395-8285bbe968cc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3192
+    },
+    {
+      "uuid": "01a2aeb2-d84f-7e2f-a2ce-e037ad073849",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a173-7574-883d-03ba2a816c1a",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3193
+    },
+    {
+      "uuid": "01a2aeb2-d84f-7c2a-9f12-75f06868fbf1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a3bf-78da-920a-67daf07accf9",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3194
+    },
+    {
+      "uuid": "01a2aeb2-d84f-71e3-86e1-c3ec9953c277",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        },
+        {
+          "label": "Reol公式｜fullAL「事実上」収録内容",
+          "url": "https://reol.jp/discography/detail/7/"
+        }
+      ],
+      "order": 3195
+    },
+    {
+      "uuid": "01a2aee8-ef7c-7246-b2c5-9ef2906e21bd",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿｜「事実上」公式トラックリスト画像",
+          "url": "https://x.com/RRReol/status/1040530391982006272"
+        }
+      ],
+      "order": 3196
+    },
+    {
+      "uuid": "01a2aee8-ef7c-79df-87fc-0f2acf781aa1",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a55e-7762-a9ca-0995bc06f57f",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿｜「事実上」公式トラックリスト画像",
+          "url": "https://x.com/RRReol/status/1040530391982006272"
+        }
+      ],
+      "order": 3197
+    },
+    {
+      "uuid": "01a2aee8-ef7d-7d75-b188-e7c039e49eab",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a5c3-7479-a563-f338a6fdab57",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式トラックリストのM11（パッケージ版とダウンロード版で曲が異なる）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿｜「事実上」公式トラックリスト画像",
+          "url": "https://x.com/RRReol/status/1040530391982006272"
+        },
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        }
+      ],
+      "order": 3198
+    },
+    {
+      "uuid": "01a2aeb2-d84f-7e4a-9f67-97ab5ce76154",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
+      "itemSongUuid": null,
+      "role": "ラップ",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "一部",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Giga本人投稿｜『事実上』XFD公開",
+          "url": "https://x.com/GigaMozuku/status/1049970348249116673"
+        }
+      ],
+      "order": 3199
+    },
+    {
+      "uuid": "01a2aee8-ef7d-7c41-a4ec-8855d41afcc0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "公式トラックリストのM11（パッケージ版とダウンロード版で曲が異なる）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の投稿｜「事実上」公式トラックリスト画像",
+          "url": "https://x.com/RRReol/status/1040530391982006272"
+        },
+        {
+          "label": "Giga本人投稿｜『事実上』の担当",
+          "url": "https://x.com/GigaMozuku/status/1040536986224754688"
+        }
+      ],
+      "order": 3200
+    },
+    {
+      "uuid": "01a2aee8-ef7b-788c-9415-b27d9df444d8",
+      "personUuid": "01a2a38c-51c1-78fe-9181-950030ce20bc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "ボーカルレコーディング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "土岐彩香（X表示名 ときあやか）本人の投稿",
+          "url": "https://x.com/lemmingdisease/status/1527296808208125952"
+        }
+      ],
+      "order": 3201
+    },
+    {
+      "uuid": "01a2aeb2-d84f-7e51-98aa-53ac511899a7",
+      "personUuid": "01a2a31c-d742-717c-b02d-32e071b09c9f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人投稿｜SCORPIONの担当",
+          "url": "https://x.com/RRReol/status/1585988660196827136"
+        }
+      ],
+      "order": 3202
+    },
+    {
+      "uuid": "01a2aeb2-d84f-7a83-bce3-b3375f725bfc",
+      "personUuid": "01a2aeb2-d82f-78a8-b770-adf28ae677c4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人投稿｜SCORPIONの担当",
+          "url": "https://x.com/RRReol/status/1585988660196827136"
+        }
+      ],
+      "order": 3203
+    },
+    {
+      "uuid": "01a2aeb2-d84f-76c8-a0ae-4b22d9b52f2e",
+      "personUuid": "01a293dd-c592-7a44-bcd1-feb0bc9f7ca5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "Music Video",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人投稿｜SCORPIONの担当",
+          "url": "https://x.com/RRReol/status/1585988660196827136"
+        }
+      ],
+      "order": 3204
+    },
+    {
+      "uuid": "01a2aeb2-d850-7c23-b5c1-3a336a2f6516",
+      "personUuid": "01a293dd-c592-7a44-bcd1-feb0bc9f7ca5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b8c5-71a2-b3fc-e57afa0fd8d0",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "Music Video",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人投稿｜SCORPIONの担当",
+          "url": "https://x.com/RRReol/status/1585988660196827136"
+        }
+      ],
+      "order": 3205
+    },
+    {
+      "uuid": "01a2aeb2-d850-7dec-8b43-20c98b64420a",
+      "personUuid": "01a293dd-c592-7a44-bcd1-feb0bc9f7ca5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-be52-76e0-897f-1f3f72d5a44c",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "Music Video",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人投稿｜SCORPIONの担当",
+          "url": "https://x.com/RRReol/status/1585988660196827136"
+        }
+      ],
+      "order": 3206
+    },
+    {
+      "uuid": "01a2affc-3dd0-7aba-85ae-0748596605e2",
+      "personUuid": "01a29b97-49a0-75d3-a73e-941f632969de",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c184-7739-9a88-78744e2b2316",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ミュージックビデオにダンサーとして出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        },
+        {
+          "label": "ホリプロデジタルエンターテインメント 七瀬恋彩プロフィール",
+          "url": "https://horipro-digital-entertainment.co.jp/artist/nanase_cocoa/"
+        }
+      ],
+      "order": 3207
+    },
+    {
+      "uuid": "01a2affc-3dd0-7190-9f2b-97dca0225a59",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c184-7739-9a88-78744e2b2316",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": "conoa",
+      "detail": "五人囃子のダンサーとしてミュージックビデオに出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Conoa本人 Instagram「煽げや尊し」MV参加報告",
+          "url": "https://www.instagram.com/p/Cgjv_5NPQhw/"
+        },
+        {
+          "label": "Conoa本人 Instagram「煽げや尊し」MVクレジット",
+          "url": "https://www.instagram.com/p/CgmMcNjPMoZ/"
+        }
+      ],
+      "order": 3208
+    },
+    {
+      "uuid": "01a2af5d-f00c-785c-9205-54135339ba3d",
+      "personUuid": "01a28f5c-4f6c-769d-93f5-d321ccb2024b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d776-70df-b9dc-d510f145a2f5",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ギター演奏",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー「SHINOBI」MV公開の記事",
+          "url": "https://natalie.mu/music/news/605856"
+        }
+      ],
+      "order": 3209
+    },
+    {
+      "uuid": "01a2affc-3dcf-7052-966b-acd12bf0363f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "MV監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターエンタテインメント Reol『第六感』収録映像",
+          "url": "https://www.jvcmusic.co.jp/-/Artist/A025153.html"
+        }
+      ],
+      "order": 3210
+    },
+    {
+      "uuid": "01a2affc-3dcf-79da-9ad2-2fe75500237b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜白夜 Music Video",
+          "url": "https://www.instagram.com/p/CVA3iguJ41u/"
+        }
+      ],
+      "order": 3211
+    },
+    {
+      "uuid": "01a2affc-3dcf-7a1d-81b2-ace0d37a81ca",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "共同振付。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜白夜 Music Video",
+          "url": "https://www.instagram.com/p/CVA3iguJ41u/"
+        }
+      ],
+      "order": 3212
+    },
+    {
+      "uuid": "01a2affc-3dcf-7819-a94e-96609b3d5aaf",
+      "personUuid": "01a2999d-749a-738c-8ec8-996ab3614a39",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ヘアメイク",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜白夜 Music Video",
+          "url": "https://www.instagram.com/p/CVA3iguJ41u/"
+        }
+      ],
+      "order": 3213
+    },
+    {
+      "uuid": "01a2affc-3dcf-79fb-b4e1-8256119914de",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "スタイリスト",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜白夜 Music Video",
+          "url": "https://www.instagram.com/p/CVA3iguJ41u/"
+        }
+      ],
+      "order": 3214
+    },
+    {
+      "uuid": "01a2affc-3dcf-799e-9308-fce71c9c2780",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜白夜 Music Video",
+          "url": "https://www.instagram.com/p/CVA3iguJ41u/"
+        }
+      ],
+      "order": 3215
+    },
+    {
+      "uuid": "01a2affc-3dd1-77e6-af49-9d1d59b3d07b",
+      "personUuid": "01a29b97-49a0-75d3-a73e-941f632969de",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e3f0-71e0-b1dd-d05e87f39b32",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ミュージックビデオにダンサーとして出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「煽げや尊し」Music Video公開",
+          "url": "https://reol.jp/news/detail/80"
+        },
+        {
+          "label": "ホリプロデジタルエンターテインメント 七瀬恋彩プロフィール",
+          "url": "https://horipro-digital-entertainment.co.jp/artist/nanase_cocoa/"
+        }
+      ],
+      "order": 3216
+    },
+    {
+      "uuid": "01a2affc-3dd1-7b8d-abbf-0893edc98c17",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e3f0-71e0-b1dd-d05e87f39b32",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "mv",
+      "creditedAs": "conoa",
+      "detail": "五人囃子のダンサーとしてミュージックビデオに出演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Conoa本人 Instagram「煽げや尊し」MV参加報告",
+          "url": "https://www.instagram.com/p/Cgjv_5NPQhw/"
+        },
+        {
+          "label": "Conoa本人 Instagram「煽げや尊し」MVクレジット",
+          "url": "https://www.instagram.com/p/CgmMcNjPMoZ/"
+        }
+      ],
+      "order": 3217
+    },
+    {
+      "uuid": "01a2af5d-f00d-72b9-a83e-ae0b546f8c1d",
+      "personUuid": "01a28f5c-4f6c-769d-93f5-d321ccb2024b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f083-7d2a-aea0-683e4252df4e",
+      "itemSongUuid": null,
+      "role": "出演",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "ギター演奏",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー「SHINOBI」MV公開の記事",
+          "url": "https://natalie.mu/music/news/605856"
+        }
+      ],
+      "order": 3218
+    },
+    {
+      "uuid": "01a2b031-7029-71e7-84d0-1d5bfbf72021",
+      "personUuid": "01a2b031-7026-7d13-80d3-7e0409bf81d0",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo 1st Album「ULTRAPANIC」Album Trailer",
+          "url": "https://www.youtube.com/watch?v=cjWxovQJufY"
+        }
+      ],
+      "order": 3219
+    },
+    {
+      "uuid": "01a2b031-7029-7268-9534-42fc4b49e657",
+      "personUuid": "01a29183-bea3-7111-97b8-9b8924e03da8",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "レコーディング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo 1st Album「ULTRAPANIC」Album Trailer",
+          "url": "https://www.youtube.com/watch?v=cjWxovQJufY"
+        }
+      ],
+      "order": 3220
+    },
+    {
+      "uuid": "01a2b031-7029-75a2-ab5d-01b337f692e9",
+      "personUuid": "01a29183-bea3-7111-97b8-9b8924e03da8",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d3-7a90-8f31-b129307fe001",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Lanndo 1st Album「ULTRAPANIC」Album Trailer",
+          "url": "https://www.youtube.com/watch?v=cjWxovQJufY"
+        }
+      ],
+      "order": 3221
     }
   ]
 }
