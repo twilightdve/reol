@@ -77377,6 +77377,128 @@
         }
       ],
       "order": 3221
+    },
+    {
+      "uuid": "01a2af1f-285a-726f-a3cd-7283f7bc4b3c",
+      "personUuid": "01a2af1f-2854-73df-bee8-a93d732d20de",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「テンカイ ノ コウシキ」大阪公演レポート（音楽ナタリー）",
+          "url": "https://natalie.mu/music/news/223374"
+        }
+      ],
+      "order": 3222
+    },
+    {
+      "uuid": "01a2af1f-285c-755a-8216-f429924743e4",
+      "personUuid": "01a2af1f-2855-7426-b976-80664282b1d6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ビクターロック祭り2018 公式ライヴレポート",
+          "url": "https://www.rockmatsuri.com/2018/roar/"
+        }
+      ],
+      "order": 3223
+    },
+    {
+      "uuid": "01a2af58-7426-70c8-98d6-2c5d44074fbe",
+      "personUuid": "01a2af58-7422-77ba-886f-7a2453ab1581",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound『LIVE YEAH !!!』オンラインイベントレポ",
+          "url": "https://realsound.jp/2021/03/post-718250.html"
+        }
+      ],
+      "order": 3224
+    },
+    {
+      "uuid": "01a2af1f-2860-7444-b2c4-0f97b2f08bcf",
+      "personUuid": "01a2af1f-2855-7093-a341-2faa0c664de8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c5dd-7801-a88e-dd2b973f0b77",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ARABAKI ROCK FEST.23 公式フォトギャラリー（Reol）",
+          "url": "https://2023.arabaki.com/gallery/dtl/?a=51"
+        }
+      ],
+      "order": 3225
+    },
+    {
+      "uuid": "01a2aeb2-d850-735e-a961-ec74721cdc79",
+      "personUuid": "01a2aeb2-d82f-72b1-9665-5bf933a08d51",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cb29-73f0-b6a5-f671b79962bc",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式ライヴレポートの写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ヴォーカルマガジンWeb｜UNBOX pure神戸公演レポート",
+          "url": "https://vocalmagazine.jp/news/live/231211_reol/"
+        },
+        {
+          "label": "ヴォーカルマガジン公式｜神戸公演のオフィシャルライブレポ掲載",
+          "url": "https://x.com/VMW_jp/status/1734135936001421667"
+        },
+        {
+          "label": "Reol公式｜神戸公演ライヴレポ公開",
+          "url": "https://x.com/RRReol_official/status/1734142526444175702"
+        }
+      ],
+      "order": 3226
+    },
+    {
+      "uuid": "01a2af1f-2860-791c-81db-305e1b420350",
+      "personUuid": "01a2af1f-2855-7fdf-abed-f60d06c1a716",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db67-7983-b404-0dff42e5887c",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "yama公式 軌道共鳴2024 なんばHatch公演の投稿",
+          "url": "https://x.com/yama_official0/status/1837126824629051666"
+        }
+      ],
+      "order": 3227
     }
   ]
 }
