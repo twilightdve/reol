@@ -624,6 +624,12 @@
         "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
         "discographyPostId": "ig:DhU8D6etjMM",
         "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-12-24\",\"url\":\"https://www.instagram.com/reel/DhU8D6etjMM/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2b18a-20ac-7960-bf2a-0b18d8eba004",
+        "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
+        "discographyPostId": "2136733894011433079",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol「Signal」（12/23releaseTK from 凛として時雨「Tribute to Khaos」収録）が<br>各種公式プレイリストに選曲されています🎙️<br><br>Spotify <a href=\"https://x.com/SpotifyJP?ref_src=twsrc%5Etfw\">@SpotifyJP</a> <br>◆Cloud Archive<a href=\"https://t.co/vSU0SBddMh\">https://t.co/vSU0SBddMh</a><br><br>◆エレクトロポリス<a href=\"https://t.co/pFEYbxVkMx\">https://t.co/pFEYbxVkMx</a><br><br>Apple Music <a href=\"https://x.com/AppleMusicJapan?ref_src=twsrc%5Etfw\">@AppleMusicJapan</a> <br>◆トゥデイズ J-ROCK… <a href=\"https://t.co/uv0wogVitj\">pic.twitter.com/uv0wogVitj</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/2136733894011433079?ref_src=twsrc%5Etfw\">December 26, 2026</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -794,7 +800,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -2008,7 +2014,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
   },
   {
     "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
@@ -3785,7 +3791,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a559fefe69f445e167fd9a30"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a559fefe69f445e167fd9a30"
   },
   {
     "discographyUuid": "01a29493-7f77-705d-a549-317a1ea974ef",
@@ -3829,7 +3835,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
   },
   {
     "discographyUuid": "019e8282-7bc5-788e-b1dd-ae8c0d910051",
@@ -3921,7 +3927,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d813e09117e0ea2b5f3059a4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d813e09117e0ea2b5f3059a4"
   },
   {
     "discographyUuid": "019e8282-7c2e-7bfc-bc78-1e14d19839eb",
@@ -6610,7 +6616,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
   },
   {
     "discographyUuid": "019e8282-78f1-73fc-a385-038b060a52dc",
@@ -10966,7 +10972,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
   },
   {
     "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
@@ -11240,7 +11246,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
   },
   {
     "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
@@ -11938,7 +11944,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1"
   },
   {
     "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
@@ -12763,7 +12769,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
   },
   {
     "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
@@ -12802,6 +12808,24 @@
         "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
         "discographyPostId": "1584832178248044545",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ぬゆりソロプロジェクト・Lanndoの１stアルバムに須田景凪、Reol、七滝今、びす<a href=\"https://t.co/r8JyNns5tH\">https://t.co/r8JyNns5tH</a><a href=\"https://x.com/hashtag/%E3%81%AC%E3%82%86%E3%82%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#ぬゆり</a> <a href=\"https://x.com/hashtag/Lanndo?src=hash&amp;ref_src=twsrc%5Etfw\">#Lanndo</a> <a href=\"https://t.co/gSaq6qUhLi\">pic.twitter.com/gSaq6qUhLi</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1584832178248044545?ref_src=twsrc%5Etfw\">October 25, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2ed-f41f-7cfc-ae77-f20ab08c2374",
+        "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
+        "discographyPostId": "1597878110430511104",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Lanndo 1st Album 「ULTRAPANIC」Album Trailer <a href=\"https://t.co/GDG8s9rNSD\">https://t.co/GDG8s9rNSD</a> <br><br>アルバムの試聴動画を投稿しました。何卒よろしくお願いします。</p>&mdash; ぬゆり / Lanndo (@nulut) <a href=\"https://x.com/nulut/status/1597878110430511104?ref_src=twsrc%5Etfw\">November 30, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2ed-f420-7360-9ee9-567d5e344b4d",
+        "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
+        "discographyPostId": "1597919139800420352",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Lanndoアルバム発売おめでとう！<br><br>わたしも参加しています🫡<br>仇なす光、お楽しみに<a href=\"https://t.co/fuRt3XWikC\">https://t.co/fuRt3XWikC</a> <a href=\"https://t.co/YMUqPmQ1AM\">https://t.co/YMUqPmQ1AM</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1597919139800420352?ref_src=twsrc%5Etfw\">November 30, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2ed-f420-78b0-952a-a2a6523f1e9d",
+        "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
+        "discographyPostId": "1597885426584649731",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">アルバムに寄せて参加アーティスト様よりコメントを頂いております。<br>本日はReolさんより頂いたコメントを公開いたします。<a href=\"https://x.com/hashtag/ULTRAPANIC?src=hash&amp;ref_src=twsrc%5Etfw\">#ULTRAPANIC</a> <a href=\"https://t.co/7p762OJARA\">pic.twitter.com/7p762OJARA</a></p>&mdash; ぬゆり / Lanndo (@nulut) <a href=\"https://x.com/nulut/status/1597885426584649731?ref_src=twsrc%5Etfw\">November 30, 2022</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -12825,7 +12849,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462"
   },
   {
     "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
@@ -13544,7 +13568,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a"
   },
   {
     "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
@@ -18969,6 +18993,30 @@
         "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
         "discographyPostId": "1374328775274467337",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">第六感、ストリーミング5000万回再生！嬉しいです、ありがとう</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1374328775274467337?ref_src=twsrc%5Etfw\">March 23, 2021</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2b8-6602-7631-8d53-56a8f216712b",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1288671046875271168",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️”第六感ラジオ”INFO◽️<br><br>新曲『第六感』リリースを記念し、全6回にわたるラジオ番組がスタート！記念すべき第一回はスペシャルゲストに <a href=\"https://x.com/hashtag/%E7%9F%B3%E7%94%B0%E3%82%B9%E3%82%A4?src=hash&amp;ref_src=twsrc%5Etfw\">#石田スイ</a> 先生をを迎え 7/31(fri)21:00より配信開始します。<br>リマインダーセットをお忘れなく！<br><br>Reol - 第六感ラジオ　Part1<a href=\"https://t.co/DBS4DtPKKv\">https://t.co/DBS4DtPKKv</a><a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a> <a href=\"https://t.co/cRxa8abMyu\">pic.twitter.com/cRxa8abMyu</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1288671046875271168?ref_src=twsrc%5Etfw\">July 30, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2b8-6606-7b8a-96ab-0cbb9e33d281",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1288791528865849344",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️「第六感」メイキング公開◽️<br><br>「第六感」ミュージックビデオのメイキング映像を公開しました！<br><br>Reol – 第六感 / THE SIXTH SENSE Making Part1<a href=\"https://t.co/prfrQSvE78\">https://t.co/prfrQSvE78</a><a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a> <a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a> <a href=\"https://t.co/tm4f6A6cJY\">pic.twitter.com/tm4f6A6cJY</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1288791528865849344?ref_src=twsrc%5Etfw\">July 30, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2b8-660b-7e0d-a437-50f86fde692c",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1289516277040480257",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️「第六感」メイキング公開◽️<br><br>「第六感」ミュージックビデオのメイキング映像Part2を公開しました！<br><br>第六感 / THE SIXTH SENSE Making Part2<a href=\"https://t.co/nPqL0ggI2h\">https://t.co/nPqL0ggI2h</a><a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a> <a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a> <a href=\"https://t.co/mxQzU9zuN8\">pic.twitter.com/mxQzU9zuN8</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1289516277040480257?ref_src=twsrc%5Etfw\">August 1, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b2b8-660f-78b3-8024-8f58178d96a8",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "1289878737723383811",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◽️「第六感」MV解説公開◽️<br><br>Reolによる、「第六感」ミュージックビデオの解説動画を公開しました！<br><br>Reol - 第六感 / THE SIXTH SENSE &quot;MV EXPLAINED&quot;<a href=\"https://t.co/fACvDInLXd\">https://t.co/fACvDInLXd</a><a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a> <a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a> <a href=\"https://t.co/aDqc1h5wbP\">pic.twitter.com/aDqc1h5wbP</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1289878737723383811?ref_src=twsrc%5Etfw\">August 2, 2020</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -19010,7 +19058,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0253172aaf6f532e9e45cbb841"
   },
   {
     "discographyUuid": "019e8282-6ba8-7f5a-a24f-e77eeed01722",
@@ -21099,7 +21147,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
   },
   {
     "discographyUuid": "019e8282-6a4d-7a37-ab02-a4b40f372a33",
@@ -24319,6 +24367,132 @@
         "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
         "discographyPostId": "1002535232849899523",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">先ほどEX THEATERで迫力のワンマン公演を終えた“Reol”、専門学校ＨＡＬ(東京・大阪・名古屋)2018年度TVCMソングとして書き下ろした新曲「サイサキ」のティザー映像を公開🎉✨「サイサキ」は現在配信シングルとして絶賛発売中🎵 <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://t.co/GhNoVxZCIe\">https://t.co/GhNoVxZCIe</a><br>🔽各配信サイト<a href=\"https://t.co/PghCgZRJcA\">https://t.co/PghCgZRJcA</a> <a href=\"https://t.co/syMOLCLJkp\">pic.twitter.com/syMOLCLJkp</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1002535232849899523?ref_src=twsrc%5Etfw\">June 1, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f12b-703c-b48a-db184e841054",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979644478288838657",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">＜動画あり＞<br>2018年度TVCM「ジブン覚醒」篇<br>HAL東京のWEBサイトにて先行公開中<a href=\"https://t.co/UtxKRz122V\">https://t.co/UtxKRz122V</a><br>.<br>オンエアは4/1から！お楽しみに！<br>.<a href=\"https://x.com/hashtag/%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1HAL?src=hash&amp;ref_src=twsrc%5Etfw\">#専門学校HAL</a> <a href=\"https://x.com/hashtag/HAL%E6%9D%B1%E4%BA%AC?src=hash&amp;ref_src=twsrc%5Etfw\">#HAL東京</a> <a href=\"https://x.com/hashtag/TVCM?src=hash&amp;ref_src=twsrc%5Etfw\">#TVCM</a> <a href=\"https://x.com/hashtag/%E3%82%BC%E3%83%8E%E3%83%93%E3%82%A2%E3%83%8F%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#ゼノビアハルフォンス</a> <a href=\"https://x.com/hashtag/%E7%AF%A0%E6%9C%88%E3%81%97%E3%81%AE%E3%81%B6?src=hash&amp;ref_src=twsrc%5Etfw\">#篠月しのぶ</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E7%94%9F%E3%81%BE%E3%82%8C%E5%A4%89%E3%82%8F%E3%82%8C%E5%BC%B7%E3%81%84%E3%82%B8%E3%83%96%E3%83%B3%E3%81%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#生まれ変われ強いジブンに</a> <a href=\"https://t.co/VDCJCQSCPo\">pic.twitter.com/VDCJCQSCPo</a></p>&mdash; HAL東京｜ゲーム・CG・IT専門学校 (@HALTOKYO) <a href=\"https://x.com/HALTOKYO/status/979644478288838657?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f12c-7217-8e58-5804442a5967",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979644499944095744",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆お知らせ◆<br>Reolの新曲「サイサキ」が、専門学校ＨＡＬ（東京・大阪・名古屋）2018年度TVCMソングに決定しました！オンエアは4月1日から。<br>本日からHPでもCM映像公開中！<br><br>HAL東京 <a href=\"https://t.co/GDndgVDzST\">https://t.co/GDndgVDzST</a><br>HAL大阪 <a href=\"https://t.co/w18m7M3pbh\">https://t.co/w18m7M3pbh</a><br>HAL名古屋 <a href=\"https://t.co/Xdi3KNiqyB\">https://t.co/Xdi3KNiqyB</a> <a href=\"https://t.co/SJZPOtNimB\">pic.twitter.com/SJZPOtNimB</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/979644499944095744?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f12d-788a-a8e2-163f2de0b702",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979644513282023424",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">＜動画あり＞<br>2018年度TVCM「ジブン覚醒」篇<br>HAL大阪のWEBサイトにて先行公開中<a href=\"https://t.co/sIACeqwmfB\">https://t.co/sIACeqwmfB</a><br>.<br>オンエアは4/1から！お楽しみに！<br>.<a href=\"https://x.com/hashtag/%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1HAL?src=hash&amp;ref_src=twsrc%5Etfw\">#専門学校HAL</a> <a href=\"https://x.com/hashtag/HAL%E5%A4%A7%E9%98%AA?src=hash&amp;ref_src=twsrc%5Etfw\">#HAL大阪</a> <a href=\"https://x.com/hashtag/TVCM?src=hash&amp;ref_src=twsrc%5Etfw\">#TVCM</a> <a href=\"https://x.com/hashtag/%E3%82%BC%E3%83%8E%E3%83%93%E3%82%A2%E3%83%8F%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#ゼノビアハルフォンス</a> <a href=\"https://x.com/hashtag/%E7%AF%A0%E6%9C%88%E3%81%97%E3%81%AE%E3%81%B6?src=hash&amp;ref_src=twsrc%5Etfw\">#篠月しのぶ</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E7%94%9F%E3%81%BE%E3%82%8C%E5%A4%89%E3%82%8F%E3%82%8C%E5%BC%B7%E3%81%84%E3%82%B8%E3%83%96%E3%83%B3%E3%81%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#生まれ変われ強いジブンに</a> <a href=\"https://t.co/qcp9DewPUm\">pic.twitter.com/qcp9DewPUm</a></p>&mdash; HAL大阪｜ゲーム・CG・IT専門学校 (@hal_osaka) <a href=\"https://x.com/hal_osaka/status/979644513282023424?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f12e-7454-b588-f04323d6192f",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979644535440474113",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">＜動画あり＞<br>2018年度TVCM「ジブン覚醒」篇<br>HAL名古屋WEBサイトにて先行公開中<a href=\"https://t.co/EA7YcE2tqQ\">https://t.co/EA7YcE2tqQ</a><br>.<br>オンエアは4/1から！お楽しみに！<br>.<a href=\"https://x.com/hashtag/%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1HAL?src=hash&amp;ref_src=twsrc%5Etfw\">#専門学校HAL</a> <a href=\"https://x.com/hashtag/HAL%E5%90%8D%E5%8F%A4%E5%B1%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#HAL名古屋</a> <a href=\"https://x.com/hashtag/TVCM?src=hash&amp;ref_src=twsrc%5Etfw\">#TVCM</a> <a href=\"https://x.com/hashtag/%E3%82%BC%E3%83%8E%E3%83%93%E3%82%A2%E3%83%8F%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#ゼノビアハルフォンス</a> <a href=\"https://x.com/hashtag/%E7%AF%A0%E6%9C%88%E3%81%97%E3%81%AE%E3%81%B6?src=hash&amp;ref_src=twsrc%5Etfw\">#篠月しのぶ</a> <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E7%94%9F%E3%81%BE%E3%82%8C%E5%A4%89%E3%82%8F%E3%82%8C%E5%BC%B7%E3%81%84%E3%82%B8%E3%83%96%E3%83%B3%E3%81%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#生まれ変われ強いジブンに</a> <a href=\"https://t.co/W4fpg7BhCr\">pic.twitter.com/W4fpg7BhCr</a></p>&mdash; HAL名古屋｜ゲーム・CG・IT専門学校 (@hal_nagoya) <a href=\"https://x.com/hal_nagoya/status/979644535440474113?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f12f-70a7-bdda-805659efaeb4",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979652798298992641",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の新曲「サイサキ」が専門学校ＨＡＬ（東京・大阪・名古屋）2018年度TVCMソングに決定‼CMは”生まれ変われ、強いジブンに。”をテーマに制作されたもので、目に焼きつくほど強烈な表情を浮かべるこのCMキャラクターの意思の如く、力強く攻撃的な楽曲に仕上がっています👏<a href=\"https://t.co/EQLlBMsK0D\">https://t.co/EQLlBMsK0D</a> <a href=\"https://t.co/8juxgHf4m2\">pic.twitter.com/8juxgHf4m2</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/979652798298992641?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f130-7927-9858-c59e87e20d33",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979668337285390337",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol新曲「サイサキ」が専門学校HALのCMソングに（動画あり） <a href=\"https://t.co/KLrAno5fOu\">https://t.co/KLrAno5fOu</a> <a href=\"https://t.co/v8ZgtkcJPr\">pic.twitter.com/v8ZgtkcJPr</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/979668337285390337?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f131-70d0-838d-9ab6d2847315",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979685864581210112",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">4/1から放映される専門学校HALのCMソング「サイサキ」の<br>編曲を担当しました。作詞作曲はReol。<br>公式HPで視聴ができるのでチェックしてね。<br><br>HAL東京 <a href=\"https://t.co/VeJDNDrckV\">https://t.co/VeJDNDrckV</a> <br>HAL大阪 <a href=\"https://t.co/kLo96GARQY\">https://t.co/kLo96GARQY</a> <br>HAL名古屋 <a href=\"https://t.co/r9Dqza0HRK\">https://t.co/r9Dqza0HRK</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/979685864581210112?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f132-7dc0-9be7-397a19a1b2c4",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "979689733570797569",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">HAL×篠月しのぶ×Reolがタッグを組み「ジブン覚醒」篇が完成！2018年度「HAL」新CM  <a href=\"https://t.co/osBODz1gtM\">https://t.co/osBODz1gtM</a> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a> <a href=\"https://x.com/hashtag/%E7%AF%A0%E6%9C%88%E3%81%97%E3%81%AE%E3%81%B6?src=hash&amp;ref_src=twsrc%5Etfw\">#篠月しのぶ</a> <a href=\"https://x.com/hashtag/HAL?src=hash&amp;ref_src=twsrc%5Etfw\">#HAL</a> <a href=\"https://t.co/9QFZi8Q2xC\">pic.twitter.com/9QFZi8Q2xC</a></p>&mdash; music.jp (@musicjp_mti) <a href=\"https://x.com/musicjp_mti/status/979689733570797569?ref_src=twsrc%5Etfw\">March 30, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f133-7cc0-a9d2-08cfc4e4ad8a",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "980068699964022784",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL、新曲が専門学校ＨＡＬ（東京・大阪・名古屋） 2018年度TVCMソングに決定！: <a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://t.co/8KxF7WFgHr\">https://t.co/8KxF7WFgHr</a></p>&mdash; 歌詞・音楽情報メディアUtaTen(うたてん) (@utaten) <a href=\"https://x.com/utaten/status/980068699964022784?ref_src=twsrc%5Etfw\">March 31, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f134-7759-9a23-b2e1495be8a9",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "980312978007367680",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">HALのTVCM今日から  これは嘘じゃない🔗🔗</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/980312978007367680?ref_src=twsrc%5Etfw\">April 1, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f0-7f96-a6a7-60b9b8b8e184",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "995951913660178432",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆リリース情報◆<br>専門学校ＨＡＬ（東京・大阪・名古屋）2018年度TVCMソングとしてReolが書き下ろした新曲「サイサキ」が、今週5/16（水）に配信シングルとしてリリース決定致しました！<br>iTunes Storeほか主要配信サイト、LINE MUSIC、Apple Music、dヒッツほか定額制聴き放題サービスで配信予定です。 <a href=\"https://t.co/fzfOKhfUCf\">pic.twitter.com/fzfOKhfUCf</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/995951913660178432?ref_src=twsrc%5Etfw\">May 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f1-73a2-9669-80c50e469102",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "995952170699710464",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolの新曲「サイサキ」が、配信シングルとして5/16にリリース決定🎉✨「サイサキ」は、専門学校ＨＡＬ（東京・大阪・名古屋）2018年度TVCMソングとして書き下ろされた新曲で、現在CMが絶賛オンエア中🎵ジャケット写真はデザイン・撮影・レイアウト全て <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> が担当✨5/16をお楽しみに📣 <a href=\"https://t.co/4wBkzVyvjS\">pic.twitter.com/4wBkzVyvjS</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/995952170699710464?ref_src=twsrc%5Etfw\">May 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f2-7bf7-93be-97d1884889a5",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "995952365801897985",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「サイサキ」のジャケット写真は、Reolが作りました。“新しいことへ一歩を踏み出すあなたとわたしの進む先が、それぞれ&quot;幸先&quot;へと繋がっていることを願って”制作された曲です。アートワークにも込められています。<br>明後日、皆様に聴いて頂けるのが楽しみです！<br>（スタッフ） <a href=\"https://t.co/0nEseK3tFn\">pic.twitter.com/0nEseK3tFn</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/995952365801897985?ref_src=twsrc%5Etfw\">May 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f3-7abb-ae1f-f18644b21b2d",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "995953402373783552",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、専門学校HAL TVCMソングを配信リリース決定　自身でデザイン・撮影・レイアウトを手掛けたジャケットも公開に | <a href=\"https://t.co/j6ptcI6Bsg\">https://t.co/j6ptcI6Bsg</a> <a href=\"https://t.co/IcvAY54Jcx\">pic.twitter.com/IcvAY54Jcx</a></p>&mdash; SPICE[音楽情報メディア]／e＋ (@spice_mu) <a href=\"https://x.com/spice_mu/status/995953402373783552?ref_src=twsrc%5Etfw\">May 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f4-7d3e-9b06-462f1f9dd08a",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "995956412764180485",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol書き下ろし専門学校HALのCMソング配信決定（コメントあり） <a href=\"https://t.co/xCDoEGWw0C\">https://t.co/xCDoEGWw0C</a> <a href=\"https://t.co/WV58OguAYK\">pic.twitter.com/WV58OguAYK</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/995956412764180485?ref_src=twsrc%5Etfw\">May 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f5-7981-bb4f-6255be3f70f5",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "995981680715313153",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、専門学校HALのCMソング「サイサキ」配信決定<a href=\"https://t.co/1BZtpRLTbc\">https://t.co/1BZtpRLTbc</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/995981680715313153?ref_src=twsrc%5Etfw\">May 14, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f6-7920-bab4-ebe96d3bd0cb",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "996403905276723201",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">れをげねーやん(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)が書き下ろした専門学校HALのCMソング &quot;サイサキ&quot; たった今配信開始したょ🍀✨<br>ギガは編曲をしたょ☘かっこいいょ☘ <a href=\"https://t.co/p5l6mcFP2u\">pic.twitter.com/p5l6mcFP2u</a></p>&mdash; ギガちゃん(ママ) (@GigaMozuku) <a href=\"https://x.com/GigaMozuku/status/996403905276723201?ref_src=twsrc%5Etfw\">May 15, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f7-7b7b-885f-227f5a3e488a",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "996431075336306690",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆リリース情報◆<br><br>専門学校ＨＡＬ（東京・大阪・名古屋）2018年度TVCMソングとしてReolが書き下ろした、「サイサキ」配信スタートしました！<a href=\"https://t.co/CCATOj5HKe\">https://t.co/CCATOj5HKe</a><br><br>生まれ変われ、強いジブンに。 <a href=\"https://t.co/K4VxTNpjyJ\">pic.twitter.com/K4VxTNpjyJ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/996431075336306690?ref_src=twsrc%5Etfw\">May 15, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f8-7358-a3a5-8907529c37e4",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "996590052644831232",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> 「サイサキ」本日ハイレゾ含め配信スタート！<br>HAL(東京・大阪・名古屋)TVCM書き下ろし楽曲！moraでは現在ハイレゾランキング1位にランクイン！本人が担当したアートワークにも注目です。<br>ハイレゾ　<a href=\"https://t.co/8cW0CladlR\">https://t.co/8cW0CladlR</a><br>AAC　<a href=\"https://t.co/SR8USG6tUl\">https://t.co/SR8USG6tUl</a> <a href=\"https://t.co/pj1H6VE6Rh\">pic.twitter.com/pj1H6VE6Rh</a></p>&mdash; 音楽配信サイト【mora】🎧 (@mora_info) <a href=\"https://x.com/mora_info/status/996590052644831232?ref_src=twsrc%5Etfw\">May 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10f9-71a4-bc7d-ccc4657f54b5",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "996606566374633472",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>、専門学校HAL（東京・大阪・名古屋）2018年度TVCMソングとして現在絶賛オンエア中の新曲「サイサキ」が本日配信スタート🎉✨CMのテーマ”生まれ変われ、強いジブンに。”にシンクロし制作された、力強く攻撃的な楽曲🔥配信各サイトはこちらより📣<a href=\"https://t.co/PghCgZRJcA\">https://t.co/PghCgZRJcA</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/996606566374633472?ref_src=twsrc%5Etfw\">May 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-10fa-7f6d-923a-bb346b62daf5",
+        "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
+        "discographyPostId": "996643037286559744",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「サイサキ」1位！ありがとうございます。 <a href=\"https://t.co/X7du4PxWIm\">https://t.co/X7du4PxWIm</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/996643037286559744?ref_src=twsrc%5Etfw\">May 16, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -24796,6 +24970,12 @@
         "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
         "discographyPostId": "974668908232826881",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">キョコーシューリリース記念で色々告知出ました　<a href=\"https://t.co/RG4KdzH78I\">https://t.co/RG4KdzH78I</a> …　直筆サイン入りのあれこれのプレゼント企画などもあるらしい　詳細はReol Official Siteニュース欄で一挙まとめてご覧ください、ちぇきよろしゅう、！</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/974668908232826881?ref_src=twsrc%5Etfw\">March 16, 2018</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b16c-f129-7244-a7c2-297515aec0e4",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "975352782088634370",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【RECOMMENDED ROOKIE】<br><br>Reolさん(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> )からのメッセージお届けしました！<br><br>miniAL &quot;虚構集&quot; 是非チェックしてみて下さい！<a href=\"https://t.co/h00GE37ZiU\">https://t.co/h00GE37ZiU</a><a href=\"https://x.com/hashtag/zipfm?src=hash&amp;ref_src=twsrc%5Etfw\">#zipfm</a>  <a href=\"https://x.com/hashtag/%E3%83%AB%E3%83%BC%E3%82%AD%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw\">#ルーキー</a> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a> <a href=\"https://t.co/TDx0pW7ZGQ\">pic.twitter.com/TDx0pW7ZGQ</a></p>&mdash; SUNDAY ROOKIE(3/25に無事最終回を迎えました！) (@zip_rookie) <a href=\"https://x.com/zip_rookie/status/975352782088634370?ref_src=twsrc%5Etfw\">March 18, 2018</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -24985,7 +25165,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -25503,7 +25683,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
   },
   {
     "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
@@ -25958,6 +26138,324 @@
         "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
         "discographyPostId": "887613757836283904",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">DAM、JOYSOUNDで「Σ」の収録曲が多数追加になりました！<br>カラオケでも「Σ」、楽しんでください！<br>※一部店舗では取り扱いがない場合があるのでお問い合わせを🐟🐟🐟<a href=\"https://t.co/pD76wT7gHU\">https://t.co/pD76wT7gHU</a><a href=\"https://t.co/JPpARqPtdZ\">https://t.co/JPpARqPtdZ</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/887613757836283904?ref_src=twsrc%5Etfw\">July 19, 2017</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1204-7f8c-a96e-13e167de2704",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766197955053268992",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">New Upload [MV] REOL - ギミアブレスタッナウ / Give me a break Stop now <a href=\"https://t.co/R7wabw1qOV\">https://t.co/R7wabw1qOV</a> が公開されました～！</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/766197955053268992?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1205-7340-8646-e1a660dc3d9d",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766198534576017408",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【動画】[MV] REOL - ギミアブレスタッナウ (3:47) <a href=\"https://t.co/AMoZWHy6Vt\">https://t.co/AMoZWHy6Vt</a> を投稿しました～！！！！　 <a href=\"https://x.com/hashtag/sm29470010?src=hash&amp;ref_src=twsrc%5Etfw\">#sm29470010</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/766198534576017408?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1206-7dc1-b89e-e92c9a201d83",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766203436169736192",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">新曲「ギミアブレスタッナウ」のMusic Videoを公開！<a href=\"https://t.co/PBKTeGNrfS\">https://t.co/PBKTeGNrfS</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/766203436169736192?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1207-7ecc-b204-0b68f614edb7",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766204037574254592",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ついに…天才クリエイター集団で創り上げた傑作が…！公開です！振付とポージング等担当しております！感謝！みんな絶対、観てください！<a href=\"https://t.co/N294vqRivf\">https://t.co/N294vqRivf</a></p>&mdash; Sho from YZ Entertainment. (@yz_ent_sho) <a href=\"https://x.com/yz_ent_sho/status/766204037574254592?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1208-799a-9d97-6903d29c5870",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766205557212483584",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">れをる×ギガ×お菊ユニット初音源リリース、3種の新ビジュアルも公開 <a href=\"https://t.co/RAEgHC37JJ\">https://t.co/RAEgHC37JJ</a> <a href=\"https://t.co/LLaf10zhzF\">pic.twitter.com/LLaf10zhzF</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/766205557212483584?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1209-7e73-b584-712bb45d1b8d",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766205628750495744",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL、姿を現す　<a href=\"https://t.co/BKzjDrbmsD\">https://t.co/BKzjDrbmsD</a>　<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://t.co/tFt3g2R524\">pic.twitter.com/tFt3g2R524</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/766205628750495744?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-120a-7026-b7dc-edad6b4acc4a",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766205794492702721",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】新曲「ギミアブレスタッナウ」のMusic Videoを公開！<br>YouTube URL <a href=\"https://t.co/baVO7flL3i\">https://t.co/baVO7flL3i</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/766205794492702721?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-120b-7a3c-a467-c9251ab62404",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766206533835169792",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】10/19（水）にREOL結成第一弾のAlbum「Σ」（読み：シグマ）の<br>リリースが決定！ <a href=\"https://t.co/HEDLUxTZel\">https://t.co/HEDLUxTZel</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/766206533835169792?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-120c-7f93-84eb-2b888ea9a410",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766207073528885248",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】10/19（水）発売のAlbum「Σ」のジャケット写真はこちら！ <a href=\"https://t.co/qnh0vXAHl4\">pic.twitter.com/qnh0vXAHl4</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/766207073528885248?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-120d-7163-b8d8-7cacd94a9f8c",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766207245939990528",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】REOLアーティスト写真も公開！上から、れをるver.、ギガver.、お菊ver.! <a href=\"https://t.co/WzcUPWkSgb\">pic.twitter.com/WzcUPWkSgb</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/766207245939990528?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-120e-78c4-8b9b-871c8852ffbc",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766209218454192128",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【News】REOL 1stアルバム今秋リリース！ 収録曲MV＆アー写公開で遂にヴェールを脱ぐインターネットの申し子たち <a href=\"https://t.co/SslnUwl0yT\">https://t.co/SslnUwl0yT</a> <a href=\"https://t.co/iRUXoQ6Bbs\">pic.twitter.com/iRUXoQ6Bbs</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/766209218454192128?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-120f-7889-a1ac-870cf6b7a7da",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766214055488958464",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">2016年10月19日、REOL 1st Full Album「Σ」(SIGMA)をリリースします！よろしくお願い致します！<br>◆Official Site　　<a href=\"https://t.co/y1ZrovacG9\">https://t.co/y1ZrovacG9</a>   <a href=\"https://x.com/hashtag/REOL_SIGMA?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL_SIGMA</a> <a href=\"https://t.co/TjwO7RQkkr\">pic.twitter.com/TjwO7RQkkr</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/766214055488958464?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1210-7f6c-b280-2229d29e9b13",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766217957437386752",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">お菊さん企画のもとお菊さんと共にMV監督させていただきましたー！REOLさん達のめくるめくアイデアを映像化するの楽しかった！[MV] REOL - ギミアブレスタッナウ / Give me a break Stop now <a href=\"https://t.co/r4qTH4eafy\">https://t.co/r4qTH4eafy</a> が公開</p>&mdash; 篠田利隆/異次元TOKYO/VRC:dshino(しのだ) (@dshino) <a href=\"https://x.com/dshino/status/766217957437386752?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1211-7972-8758-273638db46b4",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766226391981371393",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOLの1stアルバム&quot;Σ&quot;のデザインしました(目下進行中)。写真はお世話なりまくり曽根原さん。グループロゴも作ったり。本人たちからのアイデアもモリモリとりいれつつ形にしてます。  <a href=\"https://t.co/8LH9YxcMXb\">https://t.co/8LH9YxcMXb</a> <a href=\"https://t.co/nxDxAiI7GB\">pic.twitter.com/nxDxAiI7GB</a></p>&mdash; sasakishun (@nuhsikasas) <a href=\"https://x.com/nuhsikasas/status/766226391981371393?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1212-7131-b320-48bcadd5bff6",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766227743386198016",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">このMVの文字周りもちょっとお手伝いしたんですが、とりあえず井原さんの変態モーションがすごい。<br>[MV] REOL - ギミアブレスタッナウ/ Give me a break Stop now <a href=\"https://t.co/nq2zBk08Pe\">https://t.co/nq2zBk08Pe</a></p>&mdash; sasakishun (@nuhsikasas) <a href=\"https://x.com/nuhsikasas/status/766227743386198016?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1213-7385-80b9-ed4c030689b6",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766230090363445249",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL「ギミアブレスタッナウ/Give me a break Stop now」Music videoの振付/ポージング指導のお手伝いをさせて頂きました。<a href=\"https://t.co/urUiYgFZiN\">https://t.co/urUiYgFZiN</a></p>&mdash; (株)TOKYO ON STAGE (@TokyoOnStage) <a href=\"https://x.com/TokyoOnStage/status/766230090363445249?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1214-700d-b700-c1a689c951f0",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766230919946526720",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">素敵アーティストREOLさんの無敵MV、アー写、ジャケットのスタイリング、衣装製作させて頂きました！いっぱい見て欲しいデス〜〜[MV] REOL - ギミアブレスタッナウ / Give me a break Stop now <a href=\"https://t.co/yxy6j05fJi\">https://t.co/yxy6j05fJi</a> が公開</p>&mdash; MI ya b (@Miyabi20002001) <a href=\"https://x.com/Miyabi20002001/status/766230919946526720?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1215-7b8b-b872-39b3f44ea56f",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766236000708243456",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">MIYABIさんのステキ衣装も必見！ <a href=\"https://t.co/R2wmXUy7RZ\">https://t.co/R2wmXUy7RZ</a></p>&mdash; Sho from YZ Entertainment. (@yz_ent_sho) <a href=\"https://x.com/yz_ent_sho/status/766236000708243456?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1216-724d-90b9-b6e23d7adf8c",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766248533733220353",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">アー写、ジャケットのADは佐々木くん<a href=\"https://x.com/nuhsikasas?ref_src=twsrc%5Etfw\">@nuhsikasas</a> 大好きアマナ異次元チーム篠田さん<a href=\"https://x.com/dshino?ref_src=twsrc%5Etfw\">@dshino</a> とのお仕事最高でした😍REOLの3人もとっても素敵でインスピレーション湧く現場でした〜 感謝です〜 <a href=\"https://x.com/REOL_INFO?ref_src=twsrc%5Etfw\">@REOL_INFO</a> <a href=\"https://t.co/gfgmXvK7lT\">pic.twitter.com/gfgmXvK7lT</a></p>&mdash; MI ya b (@Miyabi20002001) <a href=\"https://x.com/Miyabi20002001/status/766248533733220353?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1217-7aa4-82bb-6ff4cb4e81c4",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766274391512526848",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">レッスンの時も収録の時もこの目線がスペシャルにカッコよくて何度も「その目線だけ忘れないで！遠く観て！」って言ってました。映像で観てもスペシャルにカッコイイ！<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://x.com/hashtag/REOL_SIGMA?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL_SIGMA</a> <a href=\"https://t.co/Fl4DR9WRcp\">pic.twitter.com/Fl4DR9WRcp</a></p>&mdash; Sho from YZ Entertainment. (@yz_ent_sho) <a href=\"https://x.com/yz_ent_sho/status/766274391512526848?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1218-7abb-91a8-97b6a1512376",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766275712152055811",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">あとね、見落としちゃいけないのがここのポージング。僕自身、指先から足先までこだわるタイプなのでいつもすんげー細かく言うのだけれど、ほぼ一発でバシッと決めるんです。これは、スクショ残すべし。<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://x.com/hashtag/REOL_SIGMA?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL_SIGMA</a> <a href=\"https://t.co/gIan9XXzJp\">pic.twitter.com/gIan9XXzJp</a></p>&mdash; Sho from YZ Entertainment. (@yz_ent_sho) <a href=\"https://x.com/yz_ent_sho/status/766275712152055811?ref_src=twsrc%5Etfw\">August 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-1219-7bda-8d9b-9692cdde0da4",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "766492700069593088",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ギミアブレスタッナウはクレジットに載っている方々の他にも、沢山の方々が関わってくださっているので、すごい <a href=\"https://t.co/WqQD2DYH58\">pic.twitter.com/WqQD2DYH58</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/766492700069593088?ref_src=twsrc%5Etfw\">August 19, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b1db-121a-7f77-883d-b6eb810e759f",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "768688211094745089",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】10/19発売の1st Album『Σ』より新曲「ギミアブレスタッナウ」のMusic Videoを公開中！こちらのMVは初回盤のDVDに付属されます！<a href=\"https://t.co/Xztg2d9pMU\">https://t.co/Xztg2d9pMU</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/768688211094745089?ref_src=twsrc%5Etfw\">August 25, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c84-775a-952d-5db691f69bfc",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776360061748654080",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL、古語を紡いだ「宵々古今」MV公開　<a href=\"https://t.co/Yr2WrWIdZo\">https://t.co/Yr2WrWIdZo</a>　<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://t.co/3RMfRs7wNU\">pic.twitter.com/3RMfRs7wNU</a></p>&mdash; BARKS編集部 (@barks_news) <a href=\"https://x.com/barks_news/status/776360061748654080?ref_src=twsrc%5Etfw\">September 15, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c87-74c3-b284-4b3d502998ee",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776360295383961601",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">[MV] REOL - 宵々古今 / YoiYoi Kokon <a href=\"https://t.co/NOkVMFp9Dy\">https://t.co/NOkVMFp9Dy</a> <br>投稿されました～～～～～～～</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/776360295383961601?ref_src=twsrc%5Etfw\">September 15, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c8a-77d4-ad66-0d3632523e70",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776360991407812608",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【動画】[MV] REOL - 宵々古今 (4:31) <a href=\"https://t.co/uHBiWcPlYu\">https://t.co/uHBiWcPlYu</a>  <a href=\"https://x.com/hashtag/sm29650324?src=hash&amp;ref_src=twsrc%5Etfw\">#sm29650324</a> を投稿し</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/776360991407812608?ref_src=twsrc%5Etfw\">September 15, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c8d-7c77-94be-dd7d796817ad",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776361331234639872",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【News】インターネットの申し子3人グループ・REOL 1stアルバムより収録曲「宵々古今」MV公開 <a href=\"https://t.co/2gVIA9KAFu\">https://t.co/2gVIA9KAFu</a> <a href=\"https://t.co/c9EBhrnlSN\">pic.twitter.com/c9EBhrnlSN</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/776361331234639872?ref_src=twsrc%5Etfw\">September 15, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c90-7980-86f9-fd6338a61250",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776361960635899904",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】1st Album 「Σ」より「宵々古今」のMusic Videoを公開！<br>[MV] 宵々古今 / YoiYoi Kokon<a href=\"https://t.co/Kwr8vPB9cz\">https://t.co/Kwr8vPB9cz</a> <a href=\"https://t.co/FpqBh7Lgya\">pic.twitter.com/FpqBh7Lgya</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/776361960635899904?ref_src=twsrc%5Etfw\">September 15, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c93-7cdb-9ce1-0b5090785a59",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776363673656766464",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】10/19発売の1st Album「Σ」（読み：シグマ）の全貌を公開！<a href=\"https://t.co/7wU0njyxU3\">https://t.co/7wU0njyxU3</a> <a href=\"https://t.co/Z6rBsf9GcQ\">pic.twitter.com/Z6rBsf9GcQ</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/776363673656766464?ref_src=twsrc%5Etfw\">September 15, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c96-7c2d-bf34-8e4bda5bf255",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "776622514046836737",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】昨日、10/19発売の1st Album「Σ」より最新曲『宵々古今』のMVをアップしました！まだご覧になっていない方、映像も楽曲も最高な感じなので、皆さん是非観てみてください！はじめましての方にもみていただきたいです！<a href=\"https://t.co/Kwr8vPB9cz\">https://t.co/Kwr8vPB9cz</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/776622514046836737?ref_src=twsrc%5Etfw\">September 16, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c99-720c-aebb-6fb906ec6f13",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "784047212846129152",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">10/7よりiTunesにて「Σ」のプレオーダー始まりました*<a href=\"https://t.co/QYTaNEFHXb\">https://t.co/QYTaNEFHXb</a><br>ギミアブレスタッナウ/宵々古今/ちるちるがいち早くGetできます*<br>iTunes限定でアルバム購入者にﾃﾞｼﾞﾀﾙﾌﾞｯｸﾚｯﾄが付きます*<br>よろしくお願いします～～*</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/784047212846129152?ref_src=twsrc%5Etfw\">October 6, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c9c-7961-8b94-9448832e18af",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "784279875226001408",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日10/7締め切りですよ！貴方の質問、メッセージをREOLのメンバーが、記念すべき1st Albumのアニメイトの購入者特典でよんじゃうかも！？まだまだお待ちしております！<a href=\"https://t.co/kNVpiFRGNW\">https://t.co/kNVpiFRGNW</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/784279875226001408?ref_src=twsrc%5Etfw\">October 7, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2c9f-71fc-9e27-8597d9646626",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "784408908697743360",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本当にたくさんのメッセージ、ありがとうございました！<br>只今をもちまして、メッセージ、質問の受付は終了させていただきます！<br>ぜひ、アニメイトさんの特典をお楽しみに！<a href=\"https://t.co/kNVpiFRGNW\">https://t.co/kNVpiFRGNW</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/784408908697743360?ref_src=twsrc%5Etfw\">October 7, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2ca2-7840-8f5d-141e7a668a82",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "785361669966802944",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今日の夜にね～～～∑(SIGMA)のクロスフェード動画がね～あがるかもしれないかも～～！！</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/785361669966802944?ref_src=twsrc%5Etfw\">October 10, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2ca5-7470-82fc-56ce7aedc6c7",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "785456811746791426",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL 1st Album &quot;Σ&quot; XFDMovie <a href=\"https://t.co/77nMFqdaFp\">https://t.co/77nMFqdaFp</a>  <a href=\"https://x.com/YouTube?ref_src=twsrc%5Etfw\">@YouTube</a> Σの全曲試聴動画を公開しました～～～～～～～～～！</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/785456811746791426?ref_src=twsrc%5Etfw\">October 10, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2ca8-7f96-b816-9520ffb45f16",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "785458219535642625",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】10/19（水）発売の1st Album『Σ』ティザー映像公開！！ オリジナル特典の紹介も！特典の未公開音源も少しだけ聴けちゃう〜〜〜！<a href=\"https://t.co/hrlazRXysR\">https://t.co/hrlazRXysR</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/785458219535642625?ref_src=twsrc%5Etfw\">October 10, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2cab-74f3-a311-bff139f9f6c4",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "785459354338078721",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【動画】REOL 1st Album &quot;Σ&quot; XFD Movie (7:10) <a href=\"https://t.co/3eK9L2lItw\">https://t.co/3eK9L2lItw</a>  <a href=\"https://x.com/hashtag/sm29812133?src=hash&amp;ref_src=twsrc%5Etfw\">#sm29812133</a>　を投稿しました～～～～～*</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/785459354338078721?ref_src=twsrc%5Etfw\">October 10, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2cae-70bc-aee9-1e9b4759a013",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "786563884916146177",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】いよいよ来週発売となる1st Album『Σ』の全曲試聴動画公開中です！！<a href=\"https://t.co/hrlazRXysR\">https://t.co/hrlazRXysR</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/786563884916146177?ref_src=twsrc%5Etfw\">October 13, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2cb1-79ee-85f6-d146ba15ae39",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "786749700120518656",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL 1st Album &quot;Σ&quot; XFDMovie <br>＊YouTube <a href=\"https://t.co/77nMFqdaFp\">https://t.co/77nMFqdaFp</a> <br>＊niconico <a href=\"https://t.co/3eK9L2lItw\">https://t.co/3eK9L2lItw</a> <br>これはとても良いものですからね～～！見てね～！あと少し～～！ <a href=\"https://t.co/Z9KjcaZtR7\">pic.twitter.com/Z9KjcaZtR7</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/786749700120518656?ref_src=twsrc%5Etfw\">October 14, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2cb4-7463-bf82-a48470d77536",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "787688548832989185",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今週はついにREOLのアルバム「Σ」の発売ですね。実はね、サビではない振付もあるのですよ。(とある日のワークショップ)<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://x.com/hashtag/%CE%A3?src=hash&amp;ref_src=twsrc%5Etfw\">#Σ</a> <a href=\"https://x.com/hashtag/%E3%82%AE%E3%83%9F%E3%82%A2%E3%83%96%E3%83%AC%E3%82%B9%E3%82%BF%E3%83%83%E3%83%8A%E3%82%A6?src=hash&amp;ref_src=twsrc%5Etfw\">#ギミアブレスタッナウ</a> <a href=\"https://t.co/qaPsTjqhdN\">pic.twitter.com/qaPsTjqhdN</a></p>&mdash; Sho from YZ Entertainment. (@yz_ent_sho) <a href=\"https://x.com/yz_ent_sho/status/787688548832989185?ref_src=twsrc%5Etfw\">October 16, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b249-2cb7-703d-8048-2029a3023be0",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788032338168913921",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">∑  発売まであと１日～！ｷｬｰ！！！<a href=\"https://x.com/hashtag/REOL_SIGMA?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL_SIGMA</a> <a href=\"https://t.co/CLI3RNA03M\">pic.twitter.com/CLI3RNA03M</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/788032338168913921?ref_src=twsrc%5Etfw\">October 17, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d7f-7c3b-b28b-2c2ae9be6c33",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788306235770548225",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL（<a href=\"https://x.com/REOL_INFO?ref_src=twsrc%5Etfw\">@REOL_INFO</a>）さんの1st Album『Σ』購入者特典にはSONOCAが使用されています！タワーレコード、アニメイト、TSUTAYAのオリジナル特典です。お見逃しなく！詳細はこちら→　<a href=\"https://t.co/GC4CLwBlm2\">https://t.co/GC4CLwBlm2</a> <a href=\"https://x.com/hashtag/SONOCA?src=hash&amp;ref_src=twsrc%5Etfw\">#SONOCA</a> <a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a></p>&mdash; SONOCA(ソノカ)公式 (@cfm_sonoca) <a href=\"https://x.com/cfm_sonoca/status/788306235770548225?ref_src=twsrc%5Etfw\">October 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d83-7825-9cb7-621cc98b5149",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788400345550499840",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】本日、10/19は、1st album「Σ」発売日!!iTunes、レコチョク他、配信もスタート! iTunesでは、お菊デザインのブックレットも!<br>全曲試聴動画も公開中！<a href=\"https://t.co/M0JXzTORRD\">https://t.co/M0JXzTORRD</a><a href=\"https://t.co/hrlazRXysR\">https://t.co/hrlazRXysR</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/788400345550499840?ref_src=twsrc%5Etfw\">October 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d85-7670-81f1-064f1818c337",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788524731129470978",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">今日は∑の発売日～！やった～～～！！！</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/788524731129470978?ref_src=twsrc%5Etfw\">October 18, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d88-799e-a595-1a058fc37656",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788681163829235712",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">REOL 公式ブログ : 本日は∑の発売日！ <a href=\"https://t.co/PjhIyUlhWx\">https://t.co/PjhIyUlhWx</a> <a href=\"https://t.co/D91n2SZYSr\">pic.twitter.com/D91n2SZYSr</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/788681163829235712?ref_src=twsrc%5Etfw\">October 19, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d8b-7c02-8c8d-d6bdc22c395c",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788980855104339968",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【インタビュー】REOL、1stアルバム『Σ（シグマ）』のコメント動画公開しました★マイ検索ワードは「江戸幕府（れをる）」ほかメンバーのワードもチェック！　<a href=\"https://x.com/hashtag/REOL?src=hash&amp;ref_src=twsrc%5Etfw\">#REOL</a> <a href=\"https://t.co/o0vnOnwGNt\">https://t.co/o0vnOnwGNt</a></p>&mdash; Fan+Headline (@Fanpla_official) <a href=\"https://x.com/Fanpla_official/status/788980855104339968?ref_src=twsrc%5Etfw\">October 20, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d8f-75b8-9c3c-b48cf529c8f5",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788981067185205248",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">[スペシャル] REOL、全神経を揺さぶる1stアルバム『Σ（シグマ）』インタビュー <a href=\"https://t.co/6CQ1mby4Ec\">https://t.co/6CQ1mby4Ec</a> <a href=\"https://x.com/hashtag/emtgmusic?src=hash&amp;ref_src=twsrc%5Etfw\">#emtgmusic</a></p>&mdash; Fan+Headline (@Fanpla_official) <a href=\"https://x.com/Fanpla_official/status/788981067185205248?ref_src=twsrc%5Etfw\">October 20, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d91-7114-8842-7a55846cdb36",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "788984871314010112",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">700万再生な楽曲などが気になり取材してきましたが次世代感ハンパ無いエッジーな才能を感じる3人組でした☆／REOL、全神経を揺さぶる1stアルバム『Σ（シグマ）』インタビュー <a href=\"https://t.co/3cGvjBAaTQ\">https://t.co/3cGvjBAaTQ</a></p>&mdash; ふくりゅう＠キラキラポップジャパン (@fukuryu_76) <a href=\"https://x.com/fukuryu_76/status/788984871314010112?ref_src=twsrc%5Etfw\">October 20, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d95-7016-a2fa-80bdab6a794e",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "789101587398483968",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ポスターが特典の対象店舗に在庫があれば、まだ特典としてプレゼント可能です。ポスターの在庫は店舗様にお問い合わせくださいませ。<br>ポスター特典対象応援店は下記に記載しております。宜しくお願い致します。<a href=\"https://t.co/TOjzPKQ5GW\">https://t.co/TOjzPKQ5GW</a></p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/789101587398483968?ref_src=twsrc%5Etfw\">October 20, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d98-7f61-9eac-0c6f4162959c",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "789809500836409344",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【REOL】今週発売の1st Album「Σ」の全曲試聴動画公開中です！<br>ぜひ、まだ聴いたことのない方は聴いてみてくださいね。<a href=\"https://t.co/S38ujAvyw1\">https://t.co/S38ujAvyw1</a></p>&mdash; TOY&#39;S FACTORY (@toysfactory) <a href=\"https://x.com/toysfactory/status/789809500836409344?ref_src=twsrc%5Etfw\">October 22, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d9a-7403-9322-c40a1fa8fafa",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "791099693237309440",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">まるでモニターから飛び出したゲームキャラのような強烈な個性が生み出すカオティックな世界観がヤバイです。いま要注目の3人組に取材させて頂きました〜！／REOL、全神経を揺さぶる1stアルバム『Σ（シグマ）』インタビュー <a href=\"https://t.co/3cGvjBAaTQ\">https://t.co/3cGvjBAaTQ</a></p>&mdash; ふくりゅう＠キラキラポップジャパン (@fukuryu_76) <a href=\"https://x.com/fukuryu_76/status/791099693237309440?ref_src=twsrc%5Etfw\">October 26, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1d9d-79cc-9617-ebe73e2b3566",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "793669598935560192",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日11/2よりSpotify、Google Play Music、LINE Music、KKBOX、AWA、レコチョクBest等のサビースで「Σ」の配信をスタートいたしました！<br>ぜひ、お楽しみください！ byマネ</p>&mdash; REOL INFO (@REOL_INFO) <a href=\"https://x.com/REOL_INFO/status/793669598935560192?ref_src=twsrc%5Etfw\">November 2, 2016</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2b280-1da0-7b52-8ad8-9a221b444235",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "795823549202067456",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">[Power Push公開中] REOL「Σ」インタビュー｜本当にやりたいことを形にした3人の“第2章” <a href=\"https://t.co/JyKifHAMbo\">https://t.co/JyKifHAMbo</a> <a href=\"https://t.co/MxtvYxWXh9\">pic.twitter.com/MxtvYxWXh9</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/795823549202067456?ref_src=twsrc%5Etfw\">November 8, 2016</a></blockquote>\n\n"
       }
     ],
     "songs": [

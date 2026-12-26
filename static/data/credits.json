@@ -12698,6 +12698,117 @@
           "url": "https://band.co.jp/profile/kitazawa/"
         }
       ]
+    },
+    {
+      "uuid": "01a2a5af-60db-7669-9717-6778f2eb419b",
+      "slug": "shiyu1123",
+      "name": "志雄",
+      "type": "person",
+      "aliases": [
+        "shiyu1123"
+      ],
+      "headline": "ドラム",
+      "summary": null,
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/shiyu1123"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reol本人 X｜MADE IN FACTION 名古屋公演",
+          "url": "https://x.com/RRReol/status/1063584067273207809"
+        },
+        {
+          "label": "志雄 本人X｜MADE IN FACTION 名古屋公演の代打告知",
+          "url": "https://x.com/shiyu1123/status/1053690330858500096"
+        },
+        {
+          "label": "志雄 本人X｜MADE IN FACTION 名古屋公演の終演後",
+          "url": "https://x.com/shiyu1123/status/1063751529713135616"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b17c-388c-7ed6-b11a-5fbcbed03e07",
+      "slug": "masahiko-fukui",
+      "name": "Masahiko Fukui",
+      "type": "person",
+      "aliases": [],
+      "headline": "ミキシングエンジニア",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学「感情御中」の制作担当",
+          "url": "https://x.com/RRReol/status/2017860324632961068"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b2fb-bada-708e-8fd2-75bfca7a5886",
+      "slug": "katsuhisa-minami",
+      "name": "南勝久",
+      "type": "person",
+      "aliases": [],
+      "headline": "漫画家",
+      "summary": "漫画『ザ・ファブル』の原作者。CDシングルのジャケットに描き下ろしイラストを提供している。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol公式 NOIR 配信・CD発売発表",
+          "url": "https://reol.jp/news/detail/607"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b338-82d6-76db-b2fa-4bd3028e87dc",
+      "slug": "creativeman-productions",
+      "name": "クリエイティブマンプロダクション",
+      "type": "team",
+      "aliases": [
+        "株式会社クリエイティブマンプロダクション",
+        "CREATIVEMAN PRODUCTIONS"
+      ],
+      "headline": "コンサート・フェスティバルの企画・制作・運営会社",
+      "summary": "海外アーティストの招聘や国内外の公演、フェスティバルの企画・制作・運営を行う会社。SUMMER SONICの主催者として案内された。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.creativeman.co.jp/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "クリエイティブマンプロダクション 公式会社概要",
+          "url": "https://www.creativeman.co.jp/company/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b338-82d6-7ea4-b78c-278f13308a07",
+      "slug": "bea",
+      "name": "BEA",
+      "type": "team",
+      "aliases": [
+        "株式会社ビッグイヤーアンツ",
+        "Big Ear Ants Co.,Ltd."
+      ],
+      "headline": "コンサートの企画・問い合わせ窓口を担う会社",
+      "summary": "九州のコンサートなどを扱う会社。Dios対バンツアー福岡公演の問い合わせ窓口として案内された。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.bea-net.com/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "BEA公式サイト",
+          "url": "https://www.bea-net.com/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -77976,6 +78087,992 @@
         }
       ],
       "order": 3247
+    },
+    {
+      "uuid": "01a2b1e9-dddb-760f-b920-ff334f99c689",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
+      "itemSongUuid": null,
+      "role": "グッズコラボレーション",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "物販アクリルキーホルダー",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "望月けい 本人X｜MADE IN FACTION 物販アクリルキーホルダー",
+          "url": "https://x.com/key_999/status/1055707463272488960"
+        }
+      ],
+      "order": 3248
+    },
+    {
+      "uuid": "01a2b2fb-bae5-7984-b182-df547b196f0e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "会場限定グッズ「サイサキクジ」の缶バッジ",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜MADE IN FACTION 会場限定グッズ",
+          "url": "https://x.com/RRReol_official/status/1054296596471402503"
+        }
+      ],
+      "order": 3249
+    },
+    {
+      "uuid": "01a2b28c-b91e-7743-906b-d36e90dd92ac",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "映像演出",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "演目「シンカロン」の映像演出。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X 秋赤音の個展の投稿",
+          "url": "https://x.com/RRReol/status/1186689360835428352"
+        }
+      ],
+      "order": 3250
+    },
+    {
+      "uuid": "01a2b28c-b920-7676-b7c7-a42214eff61f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019f545f-8666-731a-89e3-417d86337c10",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "ニットポシェットの絵。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X 極秘LEGIT #2 グッズの投稿",
+          "url": "https://x.com/RRReol/status/2111007451890028674"
+        }
+      ],
+      "order": 3251
+    },
+    {
+      "uuid": "01a2b2fb-bae5-74c8-bbc3-610001c04e4f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "東京公演限定TシャツのBACKプリント",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜MADE IN FACTION 東京公演限定Tシャツ",
+          "url": "https://x.com/RRReol_official/status/1067343195590189057"
+        }
+      ],
+      "order": 3252
+    },
+    {
+      "uuid": "01a2b1b1-64e9-7799-a8ca-77fbe1b1e143",
+      "personUuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a862-7b80-986e-1434d04549db",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SHiN本人X MADE IN FACTION 広州公演の終演後の投稿",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1083539830351421445"
+        },
+        {
+          "label": "Reol公式X MADE IN FACTION バンド紹介投稿",
+          "url": "https://x.com/RRReol/status/1053673681572913152"
+        },
+        {
+          "label": "SHiN 本人X｜ツアー参加の告知",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1053675569693384706"
+        }
+      ],
+      "order": 3253
+    },
+    {
+      "uuid": "01a2b1b1-64ec-7c65-9d0d-dd8887ff87c2",
+      "personUuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a8c0-77d1-be32-c1ab1b630350",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SHiN本人X MADE IN FACTION 上海公演の終演後の投稿",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1084115319453495297"
+        },
+        {
+          "label": "Reol公式X MADE IN FACTION バンド紹介投稿",
+          "url": "https://x.com/RRReol/status/1053673681572913152"
+        },
+        {
+          "label": "SHiN 本人X｜ツアー参加の告知",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1053675569693384706"
+        }
+      ],
+      "order": 3254
+    },
+    {
+      "uuid": "01a2b1b1-64ec-7e4b-9550-c1b5dded905c",
+      "personUuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a943-774f-8ea1-89d72f2bd5c1",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SHiN本人X MADE IN FACTION 北京公演の終演後の投稿",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1084622145940992001"
+        },
+        {
+          "label": "Reol公式X MADE IN FACTION バンド紹介投稿",
+          "url": "https://x.com/RRReol/status/1053673681572913152"
+        },
+        {
+          "label": "SHiN 本人X｜ツアー参加の告知",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1053675569693384706"
+        }
+      ],
+      "order": 3255
+    },
+    {
+      "uuid": "01a2b17c-3899-723d-936f-f572272cfeab",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": "019e82a7-0063-74ca-999a-c856503a87f1",
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜JAPAN ONLINE FESTIVAL の背景映像担当",
+          "url": "https://x.com/RRReol/status/1325047314092748800"
+        }
+      ],
+      "order": 3256
+    },
+    {
+      "uuid": "01a2b17c-389d-703f-b248-127a549e6bb3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": "019e82a7-00cc-7fc8-a0b2-17e7d1ab696e",
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜JAPAN ONLINE FESTIVAL の背景映像担当",
+          "url": "https://x.com/RRReol/status/1325047314092748800"
+        }
+      ],
+      "order": 3257
+    },
+    {
+      "uuid": "01a2b17c-38a0-7bfa-bdc3-418551eaacd9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": "019e82a7-0130-7ef2-907d-10b411e193d0",
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜JAPAN ONLINE FESTIVAL の背景映像担当",
+          "url": "https://x.com/RRReol/status/1325047314092748800"
+        }
+      ],
+      "order": 3258
+    },
+    {
+      "uuid": "01a2b17c-38a3-745a-855c-b7b52df68477",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": "019e82a7-019c-7d6b-8610-e181b6c44415",
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜JAPAN ONLINE FESTIVAL の背景映像担当",
+          "url": "https://x.com/RRReol/status/1325047314092748800"
+        }
+      ],
+      "order": 3259
+    },
+    {
+      "uuid": "01a2b17c-38a6-7b8e-8edf-85aee04d6295",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": "019e82a7-01ff-7204-8726-2444ce6d4bb3",
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜JAPAN ONLINE FESTIVAL の背景映像担当",
+          "url": "https://x.com/RRReol/status/1325047314092748800"
+        }
+      ],
+      "order": 3260
+    },
+    {
+      "uuid": "01a2b17c-38a9-7bff-8432-6cc0562d3a4f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": "019e82a7-0307-7b0b-8bbc-825d9cf52118",
+      "role": "背景映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜JAPAN ONLINE FESTIVAL の背景映像担当",
+          "url": "https://x.com/RRReol/status/1325047314092748800"
+        }
+      ],
+      "order": 3261
+    },
+    {
+      "uuid": "01a2b256-bbec-7ca4-9148-934d7c1c381b",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2022「激情アラート」特設サイト",
+          "url": "https://reol.jp/feature/tour2022"
+        }
+      ],
+      "order": 3262
+    },
+    {
+      "uuid": "01a2b256-bbed-7708-bdcb-f1071d409000",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2023「新式浪漫」特設サイト",
+          "url": "https://reol.jp/feature/onemanlive_2023"
+        }
+      ],
+      "order": 3263
+    },
+    {
+      "uuid": "01a2b1e9-dddb-7d95-9ca4-711935162492",
+      "personUuid": "01a28e11-9951-7666-a9fa-0873d813dd50",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜2023年7月の夏フェス3公演の編成",
+          "url": "https://x.com/RRReol/status/1679827043641589761"
+        },
+        {
+          "label": "イガラシ 公式X｜IMPACTNATION JAPAN FESTIVAL 2023",
+          "url": "https://x.com/ygarshy/status/1686030156958203905"
+        }
+      ],
+      "order": 3264
+    },
+    {
+      "uuid": "01a2b1e9-dddb-7776-a4fe-4649b1eb0794",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜2023年7月の夏フェス3公演の編成",
+          "url": "https://x.com/RRReol/status/1679827043641589761"
+        },
+        {
+          "label": "上原俊亮 公式X｜IMPACTNATION JAPAN FESTIVAL 2023",
+          "url": "https://x.com/shunsukedrums/status/1685662379118571520"
+        }
+      ],
+      "order": 3265
+    },
+    {
+      "uuid": "01a2b338-82db-7fec-97dd-37522ed6e434",
+      "personUuid": "01a29527-57c9-735d-aa4d-22118284c8a4",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c8ba-7fac-bb0e-991e29f13957",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式告知の問い合わせ先。主催・制作と断定しない。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ホクチケ MIRRORBALL PARADE vol.3 新潟公演（2023-06-10のアーカイブ）",
+          "url": "https://web.archive.org/web/20230610203524/https://hokurikuticket.com/event_artist.php?id=12814"
+        }
+      ],
+      "order": 3266
+    },
+    {
+      "uuid": "01a2b21e-8a28-7221-82ca-ccb55c7605b8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": "019e82a8-e684-7fd8-a607-f05bb7faecf1",
+      "role": "ライヴイントロ編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 本人X｜VIP KID ライヴ映像公開",
+          "url": "https://x.com/RRReol/status/1789266886418665750"
+        },
+        {
+          "label": "Reol公式YouTube｜VIP KID Live at UNBOX black",
+          "url": "https://www.youtube.com/watch?v=yEof7tbrSog"
+        }
+      ],
+      "order": 3267
+    },
+    {
+      "uuid": "01a2b256-bbee-7eb9-80ff-d0ed6bb41f64",
+      "personUuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d45e-7903-8593-b127a4cf4c5c",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2023/24「UNBOX」特設サイト",
+          "url": "https://reol.jp/feature/unbox_2324"
+        }
+      ],
+      "order": 3268
+    },
+    {
+      "uuid": "01a2b256-bbf1-7f55-92ca-87c208cf3377",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d8b1-724c-b430-ca48389886e9",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Secret Live「極秘LEGIT」特設サイト",
+          "url": "https://reol.jp/feature/secret_LEGIT"
+        }
+      ],
+      "order": 3269
+    },
+    {
+      "uuid": "01a2b256-bbf2-7e24-bf77-913401a87fae",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d90e-715d-8ca3-5bb5c3855258",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Secret Live「極秘LEGIT」特設サイト",
+          "url": "https://reol.jp/feature/secret_LEGIT"
+        }
+      ],
+      "order": 3270
+    },
+    {
+      "uuid": "01a2b256-bbf5-7ea3-9197-849dff1a4c71",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live 2025「カルチュア・カリキュラム」特設サイト",
+          "url": "https://reol.jp/feature/Culture_Curriculum"
+        }
+      ],
+      "order": 3271
+    },
+    {
+      "uuid": "01a2b28b-d41d-7d6e-8b94-ab79fd446560",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "演出映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "上海公演向けに映像を調整。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X 上海公演後の投稿",
+          "url": "https://x.com/RRReol/status/1957388399829987805"
+        }
+      ],
+      "order": 3272
+    },
+    {
+      "uuid": "01a2b2c6-0906-7f21-b4df-9ad1ec64e1d0",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-012a-7b4a-937b-e7be4546c85b",
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「SCORPION」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=ySIo97Csk8I"
+        }
+      ],
+      "order": 3273
+    },
+    {
+      "uuid": "01a2b2c6-0909-7c41-b7c0-d73a49eef3ca",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-012a-7b4a-937b-e7be4546c85b",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「SCORPION」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=ySIo97Csk8I"
+        }
+      ],
+      "order": 3274
+    },
+    {
+      "uuid": "01a2b2c6-090c-74ba-9c0e-dff3f0c5e58b",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-012a-7b4a-937b-e7be4546c85b",
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「SCORPION」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=ySIo97Csk8I"
+        }
+      ],
+      "order": 3275
+    },
+    {
+      "uuid": "01a2b2c6-090f-77ac-b908-b39be978d96e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-012a-7b4a-937b-e7be4546c85b",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「SCORPION」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=ySIo97Csk8I"
+        }
+      ],
+      "order": 3276
+    },
+    {
+      "uuid": "01a2b2c6-0912-7e40-ad2f-d5bc63301674",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ff7b-7489-8517-f47f2ce5870a",
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title - Seaside Remix」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=qa43WMCgRi8"
+        }
+      ],
+      "order": 3277
+    },
+    {
+      "uuid": "01a2b2c6-0915-7765-86aa-12bbc7cfaaf3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ff7b-7489-8517-f47f2ce5870a",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title - Seaside Remix」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=qa43WMCgRi8"
+        }
+      ],
+      "order": 3278
+    },
+    {
+      "uuid": "01a2b2c6-0918-7d08-8d42-4d68a4655820",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ff7b-7489-8517-f47f2ce5870a",
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title - Seaside Remix」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=qa43WMCgRi8"
+        }
+      ],
+      "order": 3279
+    },
+    {
+      "uuid": "01a2b2c6-091b-7f80-a4d4-0fd9cf7da758",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ff7b-7489-8517-f47f2ce5870a",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「No title - Seaside Remix」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=qa43WMCgRi8"
+        }
+      ],
+      "order": 3280
+    },
+    {
+      "uuid": "01a2b2c6-091e-7dc9-9e1b-3763f758bb06",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ffe2-7778-a1ed-ca31a15d740d",
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「アストロノーツ」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=btnfEZ1cnak"
+        }
+      ],
+      "order": 3281
+    },
+    {
+      "uuid": "01a2b2c6-0921-778c-ba0f-495ede64be2f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ffe2-7778-a1ed-ca31a15d740d",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「アストロノーツ」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=btnfEZ1cnak"
+        }
+      ],
+      "order": 3282
+    },
+    {
+      "uuid": "01a2b2c6-0924-7744-b375-863ac244f2e0",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ffe2-7778-a1ed-ca31a15d740d",
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式「アストロノーツ」横浜アリーナ公演ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=btnfEZ1cnak"
+        }
+      ],
+      "order": 3283
+    },
+    {
+      "uuid": "01a2b17c-38ba-746c-ab46-8b6eb548b4f0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ffe2-7778-a1ed-ca31a15d740d",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜アストロノーツ（横浜アリーナ）の演奏者",
+          "url": "https://x.com/RRReol/status/2061767010699366875"
+        }
+      ],
+      "order": 3284
+    },
+    {
+      "uuid": "01a2b256-bbf3-72eb-84de-1a0821e424b9",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Secret Live「極秘LEGIT #2」特設サイト",
+          "url": "https://reol.jp/feature/secret_LEGIT-2"
+        }
+      ],
+      "order": 3285
+    },
+    {
+      "uuid": "01a2b256-bbf5-78e9-916a-2c047aeacb28",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019f545f-88be-74fc-a5c1-9cb452b5ee4e",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "主催・制作とは区別。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Secret Live「極秘LEGIT #2」特設サイト",
+          "url": "https://reol.jp/feature/secret_LEGIT-2"
+        }
+      ],
+      "order": 3286
+    },
+    {
+      "uuid": "01a2b21e-8a28-7879-8300-bfb6cf2915bf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9eea-7677-822b-93f7cf6fbc6a",
+      "itemSongUuid": null,
+      "role": "アートワーク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 本人X｜SAIREN 配信リリースの告知",
+          "url": "https://x.com/RRReol/status/1019212151171366912"
+        }
+      ],
+      "order": 3287
+    },
+    {
+      "uuid": "01a2b21e-8a28-764f-986e-8b8420f48029",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9eea-7677-822b-93f7cf6fbc6a",
+      "itemSongUuid": null,
+      "role": "ボーカルエンジニアリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 本人X｜SAIREN 配信リリースの告知",
+          "url": "https://x.com/RRReol/status/1019212151171366912"
+        }
+      ],
+      "order": 3288
+    },
+    {
+      "uuid": "01a2b2fb-bae4-7a25-abb0-755a4e35a159",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "MV監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "Lyric Video",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 / THE SIXTH SENSE Lyric Video",
+          "url": "https://www.youtube.com/watch?v=XKOtUV_7izo"
+        }
+      ],
+      "order": 3289
+    },
+    {
+      "uuid": "01a2b17c-38b3-7bf3-823f-8ab86dc989dc",
+      "personUuid": "01a2a42c-f540-733f-966b-9e78acd48d15",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜Boy の制作担当",
+          "url": "https://x.com/RRReol/status/1464152813538217988"
+        }
+      ],
+      "order": 3290
+    },
+    {
+      "uuid": "01a2b17c-38b6-7c71-9139-ccd66efece25",
+      "personUuid": "01a2a31c-d746-7c57-a5c4-c802240c4141",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜Boy の制作担当",
+          "url": "https://x.com/RRReol/status/1464152813538217988"
+        }
+      ],
+      "order": 3291
+    },
+    {
+      "uuid": "01a2b1b1-64ee-7634-81e6-3c796c25ae74",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人Instagram「Boyの爪」",
+          "url": "https://www.instagram.com/p/CW0wccwPV2m/"
+        }
+      ],
+      "order": 3292
+    },
+    {
+      "uuid": "01a2b2fb-bae2-7abf-b568-dbcd4597a832",
+      "personUuid": "01a28f5c-4f91-75b5-9c6d-8bc163587868",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "Bメロのダンスパート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜赤裸裸 Bメロダンスパートの振付",
+          "url": "https://x.com/RRReol_official/status/1536692974301904898"
+        }
+      ],
+      "order": 3293
+    },
+    {
+      "uuid": "01a2b2fb-bae4-7275-80e6-8252b504d857",
+      "personUuid": "01a28f5c-4f91-75b5-9c6d-8bc163587868",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c1f3-738e-85de-49da988a8dd5",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "Bメロのダンスパート",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜赤裸裸 Bメロダンスパートの振付",
+          "url": "https://x.com/RRReol_official/status/1536692974301904898"
+        }
+      ],
+      "order": 3294
+    },
+    {
+      "uuid": "01a2b21e-8a27-7171-9e43-6891a5d56ef1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e5da-7ff7-8611-8e53d66915be",
+      "itemSongUuid": null,
+      "role": "アートワーク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 本人X｜オオエドランヴ新録の告知",
+          "url": "https://x.com/RRReol/status/1932000691494805949"
+        }
+      ],
+      "order": 3295
+    },
+    {
+      "uuid": "01a2b17c-38b0-7822-a7fc-29c06340e248",
+      "personUuid": "01a2b17c-388c-7ed6-b11a-5fbcbed03e07",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eef7-72ba-beb4-fc9d404110ef",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学「感情御中」の制作担当",
+          "url": "https://x.com/RRReol/status/2017860324632961068"
+        }
+      ],
+      "order": 3296
+    },
+    {
+      "uuid": "01a2b2fb-bae1-7b6c-89de-d67cfad4ddca",
+      "personUuid": "01a2b2fb-bada-708e-8fd2-75bfca7a5886",
+      "targetKind": "song",
+      "targetUuid": "01a28f35-52bb-7001-908a-dceec55790d3",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "CDジャケット表面の描き下ろしイラスト（2027年1月27日発売）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 NOIR 配信・CD発売発表",
+          "url": "https://reol.jp/news/detail/607"
+        }
+      ],
+      "order": 3297
     }
   ]
 }
