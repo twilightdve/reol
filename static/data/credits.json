@@ -77820,6 +77820,162 @@
         }
       ],
       "order": 3239
+    },
+    {
+      "uuid": "01a2b0d5-686f-781f-a5a4-c310df4747a3",
+      "personUuid": "01a293a3-050a-7b39-acd6-5e311cb5f282",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ナレーション",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "History of Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X｜横浜アリーナ公演のナレーション",
+          "url": "https://x.com/RRReol/status/1987815061969338559"
+        }
+      ],
+      "order": 3240
+    },
+    {
+      "uuid": "01a2b0d5-686f-7824-9a6b-91089491c591",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ナレーション",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "History of Reol",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X｜横浜アリーナ公演のナレーション",
+          "url": "https://x.com/RRReol/status/1987815061969338559"
+        }
+      ],
+      "order": 3241
+    },
+    {
+      "uuid": "01a2b0d5-686f-769d-bf42-ccbca135ff17",
+      "personUuid": "01a2b0d5-684c-755d-b050-dbc950a7a303",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-02e8-73ec-b49d-a236d29d9d14",
+      "role": "ボイス",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "曲冒頭のボイス",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X｜横浜アリーナ公演のナレーション",
+          "url": "https://x.com/RRReol/status/1987815061969338559"
+        },
+        {
+          "label": "RIETI｜成田悠輔の寄稿",
+          "url": "https://www.rieti.go.jp/jp/papers/contribution/narita-yusuke/03.html"
+        }
+      ],
+      "order": 3242
+    },
+    {
+      "uuid": "01a2b143-962e-7fcd-9580-439bf1daf3da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "演出映像全体統括",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        }
+      ],
+      "order": 3243
+    },
+    {
+      "uuid": "01a2b143-962e-7942-8b94-6d63fbcbecdc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ロゴデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        }
+      ],
+      "order": 3244
+    },
+    {
+      "uuid": "01a2b143-962e-744f-aff7-88ce619ec50e",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-ff7b-7489-8517-f47f2ce5870a",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        }
+      ],
+      "order": 3245
+    },
+    {
+      "uuid": "01a2b143-962e-7737-83c6-7d663f4d6b37",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-075b-7434-8c56-37e9c06b5eef",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        }
+      ],
+      "order": 3246
+    },
+    {
+      "uuid": "01a2b143-962e-7237-a1c6-7470ea44e822",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-07c2-7207-adc6-02d31ed234a4",
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        }
+      ],
+      "order": 3247
     }
   ]
 }
