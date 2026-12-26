@@ -4768,7 +4768,7 @@
     {
       "month": "2026-12",
       "songCount": 123,
-      "liveItemCount": 184,
+      "liveItemCount": 185,
       "performanceCount": 2446,
       "latestRelease": {
         "title": "Tribute to Khaos",
@@ -4776,11 +4776,11 @@
         "releaseDate": "2026-12-23"
       },
       "nextLive": {
-        "title": "COUNTDOWN JAPAN 26/27",
-        "itemName": null,
-        "date": "2026-12-26",
-        "place": "幕張メッセ",
-        "liveSlug": "countdown-japan-2627"
+        "title": "Reol Installation Concert 2027 「音沙汰」",
+        "itemName": "神奈川 1st",
+        "date": "2027-01-13",
+        "place": "ビルボードライブ横浜",
+        "liveSlug": "reol-installation-concert-2027"
       },
       "releases": [
         {
