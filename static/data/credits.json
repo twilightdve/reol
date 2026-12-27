@@ -12871,6 +12871,261 @@
           "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559546"
         }
       ]
+    },
+    {
+      "uuid": "01a2b3df-0bd1-7b7a-9fa9-fc0b5b762383",
+      "slug": "person-fc0b5b762383",
+      "name": "真貝聡",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "THE FIRST TIMES VIVALレポート",
+          "url": "https://www.thefirsttimes.jp/report/0000603657/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0bd9-75e3-a166-acda55c3cca6",
+      "slug": "fukuryuu",
+      "name": "ふくりゅう",
+      "type": "person",
+      "aliases": [
+        "Fukuryuu"
+      ],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Fanplus Music 2017年2月26日公演レポート",
+          "url": "https://music.fanplus.co.jp/liveReport/20170309491003dd6"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0be7-735a-817c-6099c945fa6f",
+      "slug": "person-6099c945fa6f",
+      "name": "梶原有紀子",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Vocal Magazine 神戸公演レポート",
+          "url": "https://vocalmagazine.jp/news/live/231211_reol/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0bef-797b-9b6e-d539b912ad89",
+      "slug": "maiko-murata",
+      "name": "Maiko Murata",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Billboard JAPAN 新式浪漫 東京公演レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/121428/2"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0bf5-796f-8894-2e88e9b4c024",
+      "slug": "person-2e88e9b4c024",
+      "name": "阿部美香",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "SPICE ANIMAX MUSIX 2026 DAY1レポート",
+          "url": "https://spice.eplus.jp/articles/350892"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0bfc-7382-bede-9b529a34fcba",
+      "slug": "person-9b529a34fcba",
+      "name": "田中尚道",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "リスアニ！ ANIPLEX THANXレポート",
+          "url": "https://www.lisani.jp/0000249011/?show_more=1"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c03-776f-8d12-ff95519663e3",
+      "slug": "person-ff95519663e3",
+      "name": "斉藤直樹",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "SPICE ANIPLEX THANXレポート",
+          "url": "https://spice.eplus.jp/articles/325401"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c0a-75de-b031-b7f319d9bdcc",
+      "slug": "person-b7f319d9bdcc",
+      "name": "日高愛",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Real Sound LIVE YEAH!!! vol.3レポート",
+          "url": "https://realsound.jp/2021/03/post-718250.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c11-76ca-ab35-e364e5b9921a",
+      "slug": "ishihara-mai",
+      "name": "イシハラマイ",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "encore ビクターロック祭り2018レポート",
+          "url": "https://e.usen.com/archive/sub-archive/20781.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c19-7aaa-b571-f1fb5f551324",
+      "slug": "person-f1fb5f551324",
+      "name": "渡辺彰浩",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Real Sound 侵攻アップグレード最終公演レポート",
+          "url": "https://realsound.jp/2019/11/post-446011_2.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c20-715a-a698-0805f9a62bd8",
+      "slug": "person-0805f9a62bd8",
+      "name": "高木\"JET\"晋一郎",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブレポート執筆",
+      "summary": "公演レポートを執筆するライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c26-744a-929b-639477f9a7f3",
+      "slug": "person-639477f9a7f3",
+      "name": "粂井健太",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブ写真撮影",
+      "summary": "公演の写真を手がけるカメラマン。",
+      "links": [],
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b3df-0c2b-7b16-bd04-3068a51dbf6c",
+      "slug": "nishinaga-saicho-isao",
+      "name": "nishinaga \"saicho\" isao",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライブ写真撮影",
+      "summary": "公演の写真を手がけるカメラマン。",
+      "links": [],
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b900-0e49-7508-ab78-0457e86c6cb2",
+      "slug": "fake-type",
+      "name": "FAKE TYPE.",
+      "type": "group",
+      "aliases": [],
+      "headline": "ラッパーとトラックメイカーによる音楽ユニット",
+      "summary": "TOPHAMHAT-KYOとDYES IWASAKIによる音楽ユニット。Reolの「煽げや尊し」をリミックスした。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://www.faketype.net/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FAKE TYPE. 公式プロフィール",
+          "url": "https://www.faketype.net/news/2/"
+        },
+        {
+          "label": "UNIVERSAL MUSIC JAPAN FAKE TYPE. プロフィール",
+          "url": "https://www.universal-music.co.jp/faketype/biography/"
+        },
+        {
+          "label": "Reol公式「切っ先」収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b902-34ca-7b57-b0b7-c1009eb15c88",
+      "slug": "saori-yoshiba",
+      "name": "吉羽さおり",
+      "type": "person",
+      "aliases": [],
+      "headline": "ライター",
+      "summary": "音楽記事の執筆で公演に関わるライター。",
+      "links": [],
+      "sources": [
+        {
+          "label": "ぴあ音楽｜Reol Oneman Live「No title」in BUDOKAN ライブレポート",
+          "url": "https://lp.p.pia.jp/article/news/380630/index.html?detail=true"
+        }
+      ]
     }
   ],
   "credits": [
@@ -79482,6 +79737,67 @@
         }
       ],
       "order": 3314
+    },
+    {
+      "uuid": "01a2b900-0e55-7fd9-9884-3aa636994b55",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "公式MVの振付。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音本人 Instagram｜Reol「Boy」MV参加報告",
+          "url": "https://www.instagram.com/p/CWtAfn1PCBq/"
+        }
+      ],
+      "order": 3315
+    },
+    {
+      "uuid": "01a2b900-0e55-77fe-bb60-d78700d48a55",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b6bf-7eb0-8f1b-e06756fc6fc0",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "公式MVの振付。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音本人 Instagram｜Reol「Boy」MV参加報告",
+          "url": "https://www.instagram.com/p/CWtAfn1PCBq/"
+        }
+      ],
+      "order": 3316
+    },
+    {
+      "uuid": "01a2b900-0e54-779f-9dd9-512384eb1aa4",
+      "personUuid": "01a2b900-0e49-7508-ab78-0457e86c6cb2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "ユニット名義でのリミックス。Spotifyの担当表記はRemixer。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol「切っ先」MVメイキング・収録内容発表",
+          "url": "https://reol.jp/news/detail/199"
+        },
+        {
+          "label": "Spotify Web Player「View credits」",
+          "url": "https://open.spotify.com/track/3ScmMzh4kEqbrrJcHBKoJz"
+        }
+      ],
+      "order": 3317
     }
   ]
 }
