@@ -2251,7 +2251,9 @@
       "slug": "satoshi-setsune",
       "name": "Satoshi Setsune",
       "type": "person",
-      "aliases": [],
+      "aliases": [
+        "瀬恒啓"
+      ],
       "headline": "コンサートマスター",
       "summary": null,
       "links": [
@@ -2264,6 +2266,14 @@
         {
           "label": "Reol - un, deux, trois [Live at 音沙汰 Tokyo]",
           "url": "https://www.youtube.com/watch?v=PT0ShEWN3fE"
+        },
+        {
+          "label": "渡辺シュンスケ公演記録 2021-06-26 LINE CUBE SHIBUYA",
+          "url": "https://www.schroeder-headz-mania.com/20210626/"
+        },
+        {
+          "label": "ビクターエンタテインメント Reolオフィシャルインタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
         }
       ]
     },
@@ -12807,6 +12817,33 @@
         {
           "label": "BEA公式サイト",
           "url": "https://www.bea-net.com/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b7ee-cd6f-723a-82a9-3d666fa92d75",
+      "slug": "wutiao-culture",
+      "name": "五条文化股份有限公司",
+      "type": "team",
+      "aliases": [
+        "五条文化"
+      ],
+      "headline": "台湾の音楽・文化企画制作会社",
+      "summary": "台湾の音楽・文化企画を手がける制作会社。Reolが出演した『樂團祭』前夜祭の公演写真を提供した。",
+      "links": [
+        {
+          "label": "樂團祭 Bandstival 公式の制作紹介",
+          "url": "https://www.bandstival.com/about"
+        }
+      ],
+      "sources": [
+        {
+          "label": "樂團祭 Bandstival 公式 企画と制作チーム",
+          "url": "https://www.bandstival.com/about"
+        },
+        {
+          "label": "台視新聞 樂團祭 前夜祭 Reol公演写真",
+          "url": "https://news.ttv.com.tw/news/11412060000900W"
         }
       ]
     }
@@ -79161,6 +79198,25 @@
         }
       ],
       "order": 3301
+    },
+    {
+      "uuid": "01a2b7ee-cd6f-72ba-ba81-2e8ccd442e86",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "メイキング映像監督",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "Reol Officialの『Making of Boy』を担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Official『Making of Boy』",
+          "url": "https://www.youtube.com/watch?v=4XXnravRHhc"
+        }
+      ],
+      "order": 3302
     }
   ]
 }
