@@ -10197,6 +10197,63 @@
         "songUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2b89f-fddf-71a1-9acb-328c0287f205",
+      "canonicalTitle": "WAVE",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "wave"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2b89f-fdd7-7931-84f3-afbe0e4f70ed",
+        "songUuid": "01a2b89f-fddf-71a1-9acb-328c0287f205",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2b89f-fde6-7c2c-8d33-60d628692607",
+      "canonicalTitle": "サイバーサンダーサイダー",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "サイバーサンダーサイダー"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2b89f-fdd7-7931-84f3-afbe0e4f70ed",
+        "songUuid": "01a2b89f-fde6-7c2c-8d33-60d628692607",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+      "canonicalTitle": "ツギハギスタッカート",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "ツギハギスタッカート"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2b89f-fdd7-7931-84f3-afbe0e4f70ed",
+        "songUuid": "01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

@@ -748,22 +748,6 @@
       ]
     },
     {
-      "name": "ギガンティックO.T.N",
-      "count": 2,
-      "sources": [
-        {
-          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
-          "liveSlug": "gigabanana-za-besuto-shikurettoraibu",
-          "date": "2013-09-23"
-        },
-        {
-          "liveTitle": "ウタカツ！スーパーライブ2015",
-          "liveSlug": "2015",
-          "date": "2015-03-22"
-        }
-      ]
-    },
-    {
       "name": "LUVORATORRRRRY!",
       "count": 2,
       "sources": [
@@ -776,6 +760,22 @@
           "liveTitle": "COUNTDOWN JAPAN 19/20",
           "liveSlug": "countdown-japan-1920",
           "date": "2019-12-29"
+        }
+      ]
+    },
+    {
+      "name": "宵々古今",
+      "count": 2,
+      "sources": [
+        {
+          "liveTitle": "REOL LAST LIVE「終楽章」",
+          "liveSlug": "reol-last-live",
+          "date": "2017-10-20"
+        },
+        {
+          "liveTitle": "ROCK IN JAPAN FESTIVAL 2019 BUZZ STAGE",
+          "liveSlug": "rock-in-japan-festival-2019-buzz-stage",
+          "date": "2019-08-03"
         }
       ]
     }
@@ -1184,7 +1184,7 @@
     },
     {
       "year": "2015",
-      "topSong": "ギガンティックO.T.N",
+      "topSong": "WAVE",
       "count": 1,
       "sources": [
         {
@@ -2228,6 +2228,18 @@
       "firstPlayedDate": "2014-02-01",
       "lastPlayedDate": "2014-02-01",
       "coverageRate": 1
+    },
+    {
+      "discographyUuid": "01a2b89f-fdd7-7931-84f3-afbe0e4f70ed",
+      "discographyTitle": "ニコラボ",
+      "discographySlug": "nicollabo",
+      "releaseDate": "2015-12-30",
+      "songCount": 3,
+      "playedSongCount": 1,
+      "totalPlays": 1,
+      "firstPlayedDate": "2015-03-22",
+      "lastPlayedDate": "2015-03-22",
+      "coverageRate": 0.333
     },
     {
       "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",

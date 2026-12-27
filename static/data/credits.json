@@ -12846,6 +12846,31 @@
           "url": "https://news.ttv.com.tw/news/11412060000900W"
         }
       ]
+    },
+    {
+      "uuid": "01a2b8c8-8618-7941-925d-1e0e89a4bcd2",
+      "slug": "fzmz",
+      "name": "FZMZ",
+      "type": "group",
+      "aliases": [],
+      "headline": "5人組の覆面アバターバンド",
+      "summary": "ゲームやVRと関わりの深い5人のアーティストが結成した覆面アバターバンド。「Danger Danger」にReolがicy名義でゲスト歌唱に参加した。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://fzmz.jp/about/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "FZMZ 公式サイト｜プロフィール",
+          "url": "https://fzmz.jp/about/"
+        },
+        {
+          "label": "Sony Music｜FZMZ feat. icy『Danger Danger』リリース発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559546"
+        }
+      ]
     }
   ],
   "credits": [
@@ -79434,6 +79459,29 @@
         }
       ],
       "order": 3313
+    },
+    {
+      "uuid": "01a2b8c8-8618-79cd-8d59-2172e3973023",
+      "personUuid": "01a2b8c8-8618-7941-925d-1e0e89a4bcd2",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7ba3-bd9f-670bb3a817b7",
+      "itemSongUuid": null,
+      "role": "メインアーティスト",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "FZMZ feat. icy 名義のうち、SpotifyのMain Artist表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify Web Player｜楽曲クレジット",
+          "url": "https://open.spotify.com/track/72fowNtwZtSkYFDEYMDjQo"
+        },
+        {
+          "label": "Sony Music｜FZMZ feat. icy『Danger Danger』リリース発表",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/559546"
+        }
+      ],
+      "order": 3314
     }
   ]
 }

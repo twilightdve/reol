@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2200,
-    "unmatchedInstances": 275,
-    "uniqueSongsPlayed": 123,
-    "uniqueUnmatched": 135
+    "matchedInstances": 2201,
+    "unmatchedInstances": 274,
+    "uniqueSongsPlayed": 124,
+    "uniqueUnmatched": 134
   },
   "unmatched": [
     {
@@ -558,18 +558,6 @@
     },
     {
       "name": "magnet（赤飯×ピコ）",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2015-03-22",
-          "liveTitle": "ウタカツ！スーパーライブ2015",
-          "liveItemName": null
-        }
-      ]
-    },
-    {
-      "name": "WAVE（kradness）",
       "count": 1,
       "type": "cover",
       "samples": [

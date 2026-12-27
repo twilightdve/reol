@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T20:02:14.729Z",
+  "generatedAt": "2026-12-27T21:02:21.997Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 119,
-    "sourceSongs": 349,
-    "generatedTracks": 349,
+    "sourceDiscographies": 120,
+    "sourceSongs": 352,
+    "generatedTracks": 352,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2189,
+    "matchedEntries": 2190,
     "candidateEntries": 23,
     "specialEntries": 120,
-    "unmatchedEntries": 152
+    "unmatchedEntries": 151
   },
   "unmatchedRawTitles": [
     {
@@ -371,15 +371,6 @@
     {
       "rawTitle": "View（蝶々P×rairu）",
       "normalizedTitle": "view蝶々prairu",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "WAVE（kradness）",
-      "normalizedTitle": "wavekradness",
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
