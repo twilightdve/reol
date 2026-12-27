@@ -55316,6 +55316,14 @@
         {
           "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
           "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "THE FIRST TIMES「DDD」ライブ映像の公開記事",
+          "url": "https://www.thefirsttimes.jp/news/0000436764/"
         }
       ],
       "order": 2076
@@ -79217,6 +79225,215 @@
         }
       ],
       "order": 3302
+    },
+    {
+      "uuid": "01a2b826-fc78-78c9-a190-b29873945c9f",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "ツアー全体の振付。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Instagram公開原文 B36_T6-nYQH",
+          "url": "https://www.instagram.com/p/B36_T6-nYQH/"
+        }
+      ],
+      "order": 3303
+    },
+    {
+      "uuid": "01a2b7ee-cd6f-7940-af71-2cab56b943ab",
+      "personUuid": "01a2b7ee-cd6f-723a-82a9-3d666fa92d75",
+      "targetKind": "live_item",
+      "targetUuid": "01a256e3-2265-7c5a-a790-9a66780df02c",
+      "itemSongUuid": null,
+      "role": "写真提供",
+      "scope": "artwork",
+      "creditedAs": "五条文化",
+      "detail": "台視新聞の前夜祭記事に掲載されたReolのステージ写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "台視新聞 樂團祭 前夜祭 Reol公演写真",
+          "url": "https://news.ttv.com.tw/news/11412060000900W"
+        }
+      ],
+      "order": 3304
+    },
+    {
+      "uuid": "01a2b826-fc76-7699-9308-8ad46e948243",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "メイキング映像撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "MVのメイキング映像での担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Instagram公開原文 CW7-jWthqKt",
+          "url": "https://www.instagram.com/p/CW7-jWthqKt/"
+        }
+      ],
+      "order": 3305
+    },
+    {
+      "uuid": "01a2b826-fc76-76d7-9dcd-7ac1b1b66e58",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "メイキング映像編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "MVのメイキング映像での担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Instagram公開原文 CW7-jWthqKt",
+          "url": "https://www.instagram.com/p/CW7-jWthqKt/"
+        }
+      ],
+      "order": 3306
+    },
+    {
+      "uuid": "01a2b826-fc77-77bc-9334-d4803b4c0a05",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "メイキング映像撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "MVのメイキング映像での担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Instagram公開原文 Cf9ElLUhoCR",
+          "url": "https://www.instagram.com/p/Cf9ElLUhoCR/"
+        }
+      ],
+      "order": 3307
+    },
+    {
+      "uuid": "01a2b826-fc77-70d2-9b49-24c5750824da",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "メイキング映像編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "MVのメイキング映像での担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Instagram公開原文 Cf9ElLUhoCR",
+          "url": "https://www.instagram.com/p/Cf9ElLUhoCR/"
+        }
+      ],
+      "order": 3308
+    },
+    {
+      "uuid": "01a2a31c-d778-7c6e-88ce-b1eb2e9a133d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2945c-f754-75f0-a54e-b915a703f2ca",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「21世紀難民」",
+          "url": "https://open.spotify.com/track/0QoPVvzTo4i7dS2ChMFPPb"
+        }
+      ],
+      "order": 3309
+    },
+    {
+      "uuid": "01a2a3f7-66fb-794b-84d1-4bd68be6b425",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-7102-b661-39ae4618e0e8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「モザイク feat. Reol」楽曲クレジット",
+          "url": "https://open.spotify.com/track/5cpEPusIiM45awSihM7Tsu"
+        }
+      ],
+      "order": 3310
+    },
+    {
+      "uuid": "01a2a3f7-66fb-7365-8a65-0ed1db6967a3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-7102-b661-39ae4618e0e8",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「モザイク feat. Reol」楽曲クレジット",
+          "url": "https://open.spotify.com/track/5cpEPusIiM45awSihM7Tsu"
+        }
+      ],
+      "order": 3311
+    },
+    {
+      "uuid": "01a2a3f7-66fb-70ba-9b51-e728d2126a83",
+      "personUuid": "01a291ee-3e96-7324-a18c-d88554a048cb",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-7102-b661-39ae4618e0e8",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「モザイク feat. Reol」楽曲クレジット",
+          "url": "https://open.spotify.com/track/5cpEPusIiM45awSihM7Tsu"
+        }
+      ],
+      "order": 3312
+    },
+    {
+      "uuid": "01a2a31c-d77b-7a23-b215-e4d987241e99",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify 楽曲クレジット「Winners feat. Reol & Giga」",
+          "url": "https://open.spotify.com/track/3r3CCBGy7lsaGDPJT4ypmh"
+        }
+      ],
+      "order": 3313
     }
   ]
 }
