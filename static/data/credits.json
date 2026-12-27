@@ -79798,6 +79798,261 @@
         }
       ],
       "order": 3317
+    },
+    {
+      "uuid": "01a2b3df-0bdf-7bee-a527-06f95214e315",
+      "personUuid": "01a2b3df-0bd9-75e3-a166-acda55c3cca6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e35-7021-9816-80e8102d0a47",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Fanplus Music 2017年2月26日公演レポート",
+          "url": "https://music.fanplus.co.jp/liveReport/20170309491003dd6"
+        }
+      ],
+      "order": 3318
+    },
+    {
+      "uuid": "01a2b3df-0c17-7851-aee6-6873f0cf969e",
+      "personUuid": "01a2b3df-0c11-76ca-ab35-e364e5b9921a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a333-7756-b5da-740b4cfddb36",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "encore ビクターロック祭り2018レポート",
+          "url": "https://e.usen.com/archive/sub-archive/20781.html"
+        },
+        {
+          "label": "ビクターロック祭り2018公式サイト ライブレポート",
+          "url": "https://www.rockmatsuri.com/2018/roar/"
+        }
+      ],
+      "order": 3319
+    },
+    {
+      "uuid": "01a2b3df-0be2-77d1-a37b-26f2fd06c8de",
+      "personUuid": "01a2b3df-0bd9-75e3-a166-acda55c3cca6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a3e5-708f-a9b3-30be6dc3e62f",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Fanplus Music 刮目相待 東京公演レポート",
+          "url": "https://music.fanplus.co.jp/liveReport/20180611988057514"
+        }
+      ],
+      "order": 3320
+    },
+    {
+      "uuid": "01a2b3df-0be7-73bc-8b8a-e2dbcb530d0d",
+      "personUuid": "01a2b3df-0bd9-75e3-a166-acda55c3cca6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MOSHI MOSHI NIPPON ツアー最終公演レポート",
+          "url": "https://www.moshimoshi-nippon.jp/150322"
+        }
+      ],
+      "order": 3321
+    },
+    {
+      "uuid": "01a2b3df-0c1f-75cc-ae05-d817a6baa4cb",
+      "personUuid": "01a2b3df-0c19-7aaa-b571-f1fb5f551324",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-acc2-7e20-8699-e0223343a086",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound 侵攻アップグレード最終公演レポート",
+          "url": "https://realsound.jp/2019/11/post-446011_2.html"
+        }
+      ],
+      "order": 3322
+    },
+    {
+      "uuid": "01a2b3df-0c10-7d81-aab1-f392e660c9b4",
+      "personUuid": "01a2b3df-0c0a-75de-b031-b7f319d9bdcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Real Sound LIVE YEAH!!! vol.3レポート",
+          "url": "https://realsound.jp/2021/03/post-718250.html"
+        }
+      ],
+      "order": 3323
+    },
+    {
+      "uuid": "01a2b3df-0bf4-7bf4-bd02-ffe6e7cdb966",
+      "personUuid": "01a2b3df-0bef-797b-9b6e-d539b912ad89",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c0e9-7551-aec4-a75ac40dfd28",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Billboard JAPAN 新式浪漫 東京公演レポート",
+          "url": "https://www.billboard-japan.com/d_news/detail/121428/2"
+        }
+      ],
+      "order": 3324
+    },
+    {
+      "uuid": "01a2b3df-0bed-72d3-825a-10d7553067f0",
+      "personUuid": "01a2b3df-0be7-735a-817c-6099c945fa6f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-cb29-73f0-b6a5-f671b79962bc",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Vocal Magazine 神戸公演レポート",
+          "url": "https://vocalmagazine.jp/news/live/231211_reol/"
+        },
+        {
+          "label": "THE FIRST TIMES 神戸公演レポート",
+          "url": "https://www.thefirsttimes.jp/report/0000361056/"
+        }
+      ],
+      "order": 3325
+    },
+    {
+      "uuid": "01a2b3df-0c02-75d5-9b1d-5854f5ea705f",
+      "personUuid": "01a2b3df-0bfc-7382-bede-9b529a34fcba",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "リスアニ！ ANIPLEX THANXレポート",
+          "url": "https://www.lisani.jp/0000249011/?show_more=1"
+        }
+      ],
+      "order": 3326
+    },
+    {
+      "uuid": "01a2b3df-0c08-78e7-911b-df69a1ec0125",
+      "personUuid": "01a2b3df-0c03-776f-8d12-ff95519663e3",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d5df-70ab-84d1-89141895c04c",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE ANIPLEX THANXレポート",
+          "url": "https://spice.eplus.jp/articles/325401"
+        }
+      ],
+      "order": 3327
+    },
+    {
+      "uuid": "01a2b902-34ca-7d08-97d7-48add2734399",
+      "personUuid": "01a2b902-34ca-7b57-b0b7-c1009eb15c88",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ぴあ音楽｜Reol Oneman Live「No title」in BUDOKAN ライブレポート",
+          "url": "https://lp.p.pia.jp/article/news/380630/index.html?detail=true"
+        }
+      ],
+      "order": 3328
+    },
+    {
+      "uuid": "01a2b3df-0bd7-75c5-a64f-b509addfe398",
+      "personUuid": "01a2b3df-0bd1-7b7a-9fa9-fc0b5b762383",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "THE FIRST TIMES VIVALレポート",
+          "url": "https://www.thefirsttimes.jp/report/0000603657/"
+        }
+      ],
+      "order": 3329
+    },
+    {
+      "uuid": "01a2b3df-0bfb-70f8-a694-0f86d496a37f",
+      "personUuid": "01a2b3df-0bf5-796f-8894-2e88e9b4c024",
+      "targetKind": "live_item",
+      "targetUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE ANIMAX MUSIX 2026 DAY1レポート",
+          "url": "https://spice.eplus.jp/articles/350892"
+        }
+      ],
+      "order": 3330
     }
   ]
 }
