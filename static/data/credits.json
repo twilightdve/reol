@@ -2411,14 +2411,25 @@
       "slug": "akiko-isobe",
       "name": "Akiko Isobe",
       "type": "person",
-      "aliases": [],
+      "aliases": [
+        "磯部昭子"
+      ],
       "headline": "撮影・小道具",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/akikoisobe/"
+        }
+      ],
       "sources": [
         {
           "label": "[MV] Reol - 'HYPE MODE' Music Video",
           "url": "https://www.youtube.com/watch?v=JhqtYOnNrTs"
+        },
+        {
+          "label": "alter. 2025｜Akiko Isobe 磯部 昭子",
+          "url": "https://altertokyo.com/2025/creator/akiko-isobe/"
         }
       ]
     },
@@ -13126,6 +13137,248 @@
           "url": "https://lp.p.pia.jp/article/news/380630/index.html?detail=true"
         }
       ]
+    },
+    {
+      "uuid": "01a2b939-5d1a-7b9f-9bef-fce9f0be890e",
+      "slug": "toa",
+      "name": "とあ",
+      "type": "person",
+      "aliases": [],
+      "headline": "ボカロP・音楽制作者",
+      "summary": "VOCALOIDを使った楽曲を制作するボカロP。れをると96猫が『ニコラボ』で歌う「ツギハギスタッカート」の原曲を手がけた。",
+      "links": [
+        {
+          "label": "公式YouTube",
+          "url": "https://www.youtube.com/@0toa0oto0"
+        }
+      ],
+      "sources": [
+        {
+          "label": "公式YouTube｜とあ",
+          "url": "https://www.youtube.com/@0toa0oto0"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b939-5d1a-7bb8-b7c9-fb022f161238",
+      "slug": "koyori",
+      "name": "koyori",
+      "type": "person",
+      "aliases": [
+        "電ポルP"
+      ],
+      "headline": "ボカロP・音楽制作者",
+      "summary": "VOCALOIDを使ったオリジナル楽曲を制作するボカロP。『ニコラボ』で、れをると96猫が歌う「ツギハギスタッカート」のリミックスを担当。",
+      "links": [
+        {
+          "label": "公式YouTube",
+          "url": "https://www.youtube.com/channel/UCt59wlJI-jW8vvq08CmQV1g"
+        }
+      ],
+      "sources": [
+        {
+          "label": "公式YouTube｜koyori",
+          "url": "https://www.youtube.com/channel/UCt59wlJI-jW8vvq08CmQV1g"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b969-ba72-70f5-acde-2a89d8f756d7",
+      "slug": "saata",
+      "name": "さー太",
+      "type": "person",
+      "aliases": [],
+      "headline": "ギター・キーボード",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2b969-ba75-7488-ada4-1e4260d0a018",
+      "slug": "shu2",
+      "name": "shu2",
+      "type": "person",
+      "aliases": [],
+      "headline": "ベース",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ba0f-280e-741e-962d-7be4fe6b1e64",
+      "slug": "kyodo-kansai",
+      "name": "株式会社キョードー関西",
+      "type": "team",
+      "aliases": [
+        "キョードー関西",
+        "KYODO KANSAI"
+      ],
+      "headline": "コンサートプロモーター",
+      "summary": "関西で公演の企画・運営を行うキョードー関西グループの会社。Reolが出演したジャイガ2026では主催および企画・制作を担当。",
+      "links": [
+        {
+          "label": "グループの会社情報",
+          "url": "https://kyodo-osaka.co.jp/about/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "キョードー大阪｜会社情報",
+          "url": "https://kyodo-osaka.co.jp/about/"
+        },
+        {
+          "label": "ジャイガ2026 公式開催概要",
+          "url": "https://giga-osaka.com/about/"
+        },
+        {
+          "label": "キョードー大阪｜ジャイガ2026開催告知",
+          "url": "https://kyodo-osaka.co.jp/news/detail/702"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ba48-f810-74e8-820c-29d2bb65540a",
+      "slug": "279-domins-cafe-committee",
+      "name": "279ど～みん’ずCafe実行委員会",
+      "type": "team",
+      "aliases": [
+        "279どーみんずCAFE実行委員会"
+      ],
+      "headline": "イベント実行委員会",
+      "summary": "札幌芸術の森で開催された夏フェス「279ど～みん’ずCafe」の主催団体。2016年8月28日のBIG FOREST LIVEの開催に携わった。",
+      "links": [
+        {
+          "label": "2016年開催サイト",
+          "url": "https://201608.279domins.cafe/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "トライフル株式会社｜イベント実績",
+          "url": "https://tryfull-japan.com/contents.html"
+        },
+        {
+          "label": "伊東歌詞太郎公式｜279ど～みん’ずCafe出演案内",
+          "url": "https://www.kashitaro.com/live-event/689/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2ba81-c03c-7e46-9f67-5edfd9a201bb",
+      "slug": "ban8ku",
+      "name": "BAN8KU",
+      "type": "person",
+      "aliases": [
+        "バンパク"
+      ],
+      "headline": "ピクセルアーティスト",
+      "summary": "ピクセルアートを軸にグラフィックとイラストを制作する。Reolがicy名義で参加するFZMZの「Danger Danger (Remix)」でジャケットイラストを担当。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://ban-8ku.jp/"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/ban8ku"
+        }
+      ],
+      "sources": [
+        {
+          "label": "BAN8KU公式プロフィール",
+          "url": "https://ban-8ku.jp/concept"
+        },
+        {
+          "label": "BAN8KU公式「FZMZ Danger Danger (Remix)」制作実績",
+          "url": "https://ban-8ku.jp/work01/1330.html"
+        },
+        {
+          "label": "ソニーミュージック公式「Danger Danger (Remix)」配信告知",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/570064"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2baf2-6e61-7b3d-b069-89cd2be39431",
+      "slug": "na-gixx",
+      "name": "na__gixx",
+      "type": "person",
+      "aliases": [],
+      "headline": "デザイン",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/na__gixx/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "yar_wagatsuma本人 Instagram｜UNBOXツアービジュアルの担当",
+          "url": "https://www.instagram.com/p/Cyi4wDwyn3U/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2baf2-6e61-7efd-8cbe-1f8b5bfd91ab",
+      "slug": "kurono",
+      "name": "KURONO",
+      "type": "person",
+      "aliases": [
+        "a.kurono"
+      ],
+      "headline": "アートディレクター・セットデザイン・小道具",
+      "summary": null,
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/a.kurono/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "yar_wagatsuma本人 Instagram｜UNBOXツアービジュアルの担当",
+          "url": "https://www.instagram.com/p/Cyi4wDwyn3U/"
+        },
+        {
+          "label": "@a.kurono Instagramプロフィール",
+          "url": "https://www.instagram.com/a.kurono/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bb23-c880-770a-beef-7cf31dd083fa",
+      "slug": "yuna-ishibashi",
+      "name": "YUNA ISHIBASHI",
+      "type": "person",
+      "aliases": [],
+      "headline": "スタイリストアシスタント",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "misaishibashi_本人Instagram｜「Q?」MVの衣装担当",
+          "url": "https://www.instagram.com/p/CHLA6Lghy7P/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -20678,6 +20931,10 @@
         {
           "label": "Reol - 赤裸裸 / NAKED Lyric Video",
           "url": "https://www.youtube.com/watch?v=5qY9eSlEHsA"
+        },
+        {
+          "label": "Reol本人 Instagram「赤裸裸 / NAKED」配信告知",
+          "url": "https://www.instagram.com/p/CdijZVJpRk1/"
         }
       ],
       "order": 382
@@ -20701,6 +20958,10 @@
         {
           "label": "Reol - 赤裸裸 / NAKED Lyric Video",
           "url": "https://www.youtube.com/watch?v=5qY9eSlEHsA"
+        },
+        {
+          "label": "Reol本人 Instagram「赤裸裸 / NAKED」配信告知",
+          "url": "https://www.instagram.com/p/CdijZVJpRk1/"
         }
       ],
       "order": 383
@@ -20724,6 +20985,10 @@
         {
           "label": "Reol - 赤裸裸 / NAKED Lyric Video",
           "url": "https://www.youtube.com/watch?v=5qY9eSlEHsA"
+        },
+        {
+          "label": "Reol本人 Instagram「赤裸裸 / NAKED」配信告知",
+          "url": "https://www.instagram.com/p/CdijZVJpRk1/"
         }
       ],
       "order": 384
@@ -20747,6 +21012,10 @@
         {
           "label": "Reol - 赤裸裸 / NAKED Lyric Video",
           "url": "https://www.youtube.com/watch?v=5qY9eSlEHsA"
+        },
+        {
+          "label": "Reol本人 Instagram「赤裸裸 / NAKED」配信告知",
+          "url": "https://www.instagram.com/p/CdijZVJpRk1/"
         }
       ],
       "order": 385
@@ -49066,6 +49335,10 @@
         {
           "label": "-Neo Nostalgia-（Sony Music Labels提供）",
           "url": "https://www.youtube.com/watch?v=o4RZdUekBb4"
+        },
+        {
+          "label": "MONJOE本人 Instagram｜BLACK BOXの作曲・共同制作",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
         }
       ],
       "order": 1754
@@ -49165,6 +49438,14 @@
         {
           "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
           "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "MONJOE本人 Instagram｜BLACK BOXの作曲・共同制作",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
+        },
+        {
+          "label": "Hiromu本人 Instagram｜BLACK BOX M7 共同制作",
+          "url": "https://www.instagram.com/p/Cyj75D4R5_s/"
         }
       ],
       "order": 1759
@@ -49203,6 +49484,10 @@
         {
           "label": "ぴあ音楽「BLACK BOX」収録曲クレジット",
           "url": "https://lp.p.pia.jp/article/news/289761/index.html"
+        },
+        {
+          "label": "Hiromu本人 Instagram｜BLACK BOX M7 共同制作",
+          "url": "https://www.instagram.com/p/Cyj75D4R5_s/"
         }
       ],
       "order": 1761
@@ -53274,6 +53559,10 @@
         {
           "label": "Reol公式「煽げや尊し」Music Video公開",
           "url": "https://reol.jp/news/detail/80"
+        },
+        {
+          "label": "SUNNY BOY本人 Instagram｜煽げや尊しの共同プロデュース",
+          "url": "https://www.instagram.com/p/CiWTKM_LxM1/"
         }
       ],
       "order": 1958
@@ -53293,6 +53582,10 @@
         {
           "label": "Reol公式「煽げや尊し」Music Video公開",
           "url": "https://reol.jp/news/detail/80"
+        },
+        {
+          "label": "SUNNY BOY本人 Instagram｜煽げや尊しの共同プロデュース",
+          "url": "https://www.instagram.com/p/CiWTKM_LxM1/"
         }
       ],
       "order": 1959
@@ -60312,6 +60605,10 @@
         {
           "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
           "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        },
+        {
+          "label": "ソニーミュージック Cö shu Nie公式｜松本駿介のサポートベース出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/coshunie/info/541925"
         }
       ],
       "order": 2320
@@ -62327,6 +62624,10 @@
         {
           "label": "Spotify 楽曲クレジット「赤裸裸」",
           "url": "https://open.spotify.com/track/2fws0PJcupSLyCNCarcxGM"
+        },
+        {
+          "label": "Reol本人 Instagram「赤裸裸 / NAKED」配信告知",
+          "url": "https://www.instagram.com/p/CdijZVJpRk1/"
         }
       ],
       "order": 2425
@@ -63566,6 +63867,10 @@
         {
           "label": "Yuki Nagase本人 Instagram｜ROCK IN JAPAN 2022 Team Reol",
           "url": "https://www.instagram.com/p/ChxKYzshJ2w/"
+        },
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg6opK-LbP_/"
         }
       ],
       "order": 2490
@@ -73682,6 +73987,10 @@
         {
           "label": "岸田勇気 公式X｜COUNTDOWN JAPAN 25/26",
           "url": "https://x.com/yukikishida/status/2005174080635625687"
+        },
+        {
+          "label": "岸田勇気本人 Instagram｜COUNTDOWN JAPAN 25/26",
+          "url": "https://www.instagram.com/p/DSzFleCicMS/"
         }
       ],
       "order": 3010
@@ -74674,6 +74983,10 @@
         {
           "label": "MEG公式サイト About",
           "url": "https://www.megthemusic.com/about"
+        },
+        {
+          "label": "MEG本人 Instagram｜BLACK BOX M8 切っ先",
+          "url": "https://www.instagram.com/p/Cyic4IOvVB3/"
         }
       ],
       "order": 3062
@@ -80053,6 +80366,1252 @@
         }
       ],
       "order": 3330
+    },
+    {
+      "uuid": "01a2b969-ba9d-75ee-bf2f-861a9484212c",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9998-73ba-9d7c-ecb64e09dc3a",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演グッズのイラストとデザイン",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "望月けい X｜極彩色HighFidelity 東の宴・西の宴のグッズ",
+          "url": "https://x.com/key_999/status/652441243524272128"
+        }
+      ],
+      "order": 3331
+    },
+    {
+      "uuid": "01a2b977-337d-79fc-8c6f-40f8f2de680f",
+      "personUuid": "01a2af1f-2854-73df-bee8-a93d732d20de",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公演レポートの掲載写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー「REOL、熱狂のラストライブで“発展的解散”へ」",
+          "url": "https://natalie.mu/music/news/253785"
+        }
+      ],
+      "order": 3332
+    },
+    {
+      "uuid": "01a2b977-3380-70ab-baf4-7d788f6b64d9",
+      "personUuid": "01a2a689-9013-78ea-b5ad-883ae2f3bddd",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公演レポートの掲載写真",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー「REOL、熱狂のラストライブで“発展的解散”へ」",
+          "url": "https://natalie.mu/music/news/253785"
+        }
+      ],
+      "order": 3333
+    },
+    {
+      "uuid": "01a2b969-baa1-7ebe-bf85-146e19ef4e26",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a2ce-7636-a86a-6b2e5d88a5d2",
+      "itemSongUuid": null,
+      "role": "舞台美術",
+      "scope": "staff",
+      "creditedAs": "れをる",
+      "detail": "ステージセットの鳥居のデザイン",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー「REOL、熱狂のラストライブで“発展的解散”へ」",
+          "url": "https://natalie.mu/music/news/253785"
+        }
+      ],
+      "order": 3334
+    },
+    {
+      "uuid": "01a2a540-cd2f-79f0-a1ef-4862ae76ccff",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-500b-7f9c-86d4-932b9e4f8dc1",
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ヒビカセ[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=Jt_8Ek2tiLA"
+        }
+      ],
+      "order": 3335
+    },
+    {
+      "uuid": "01a2a540-cd30-707d-9855-0ceb0962e571",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-5074-701e-9934-8264ccfe468a",
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 劣等上等[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=28fCmxXk2C0"
+        }
+      ],
+      "order": 3336
+    },
+    {
+      "uuid": "01a2a540-cd31-7be5-8e99-4f8be5fcc1da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3337
+    },
+    {
+      "uuid": "01a2a540-cd31-7de3-a013-8bee9af202c0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3338
+    },
+    {
+      "uuid": "01a2a540-cd31-78c6-a952-b25c5cded824",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3339
+    },
+    {
+      "uuid": "01a2a540-cd31-7c34-a976-35ae2a2cc5cf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3340
+    },
+    {
+      "uuid": "01a2a540-cd31-746b-b2be-41fa122cc35d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3341
+    },
+    {
+      "uuid": "01a2a540-cd31-7636-bd15-90c788d8d594",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3342
+    },
+    {
+      "uuid": "01a2a540-cd31-71f7-bc7e-e3affd69dd4a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3343
+    },
+    {
+      "uuid": "01a2a540-cd31-7b85-9843-a88af330affc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7337dd0b2c6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3344
+    },
+    {
+      "uuid": "01a2a540-cd31-761a-ac9a-467bf641bc5b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3345
+    },
+    {
+      "uuid": "01a2a540-cd31-74f5-951a-9c06c928c06d",
+      "personUuid": "01a2a540-cd29-7164-a96c-f43fcf6588a7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "ゲスト出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3346
+    },
+    {
+      "uuid": "01a2ba47-a294-7f3c-99e6-91b9eb6c695c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「オオエドランヴ」日本武道館 公式ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        }
+      ],
+      "order": 3347
+    },
+    {
+      "uuid": "01a2b9ab-6b22-7120-a97f-cddb1527fd09",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞（X）｜横浜アリーナ公演の振付・出演",
+          "url": "https://x.com/suimega8/status/1987546297231188316"
+        }
+      ],
+      "order": 3348
+    },
+    {
+      "uuid": "01a2bab6-9f90-7017-bb3a-cfaba9bec7e8",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "live_item",
+      "targetUuid": "019f545f-888f-7d58-9a33-aafb2fd8747d",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "出演ダンサー本人Instagram 極秘LEGIT #2 大阪公演",
+          "url": "https://www.instagram.com/p/Dg4KNZJljjo/"
+        }
+      ],
+      "order": 3349
+    },
+    {
+      "uuid": "01a2b969-ba7d-7572-95d8-e6acea3142d7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "中川絢音との共同振付",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 Instagram｜「Boy」MVの振付と出演",
+          "url": "https://www.instagram.com/reel/CW7yYwilfkm/"
+        }
+      ],
+      "order": 3350
+    },
+    {
+      "uuid": "01a2b969-ba81-7e89-959c-3f1839343a20",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b6bf-7eb0-8f1b-e06756fc6fc0",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "中川絢音との共同振付",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 Instagram｜「Boy」MVの振付と出演",
+          "url": "https://www.instagram.com/reel/CW7yYwilfkm/"
+        }
+      ],
+      "order": 3351
+    },
+    {
+      "uuid": "01a2a4d2-16c4-702a-8871-c079fba0a4b0",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "Hiromuと共同",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MONJOE 本人 Instagram｜BLACK BOX",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
+        }
+      ],
+      "order": 3352
+    },
+    {
+      "uuid": "01a2a4d2-16c4-7c9d-8bd8-cb293b79a5e7",
+      "personUuid": "01a29a16-326e-7a02-9075-79eff24434d9",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bfff-71fe-9248-52ba962bd28c",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "MONJOEと共同",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MONJOE 本人 Instagram｜BLACK BOX",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
+        }
+      ],
+      "order": 3353
+    },
+    {
+      "uuid": "01a2ba12-f4df-7209-b738-89281a89d901",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c184-7739-9a88-78744e2b2316",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MONJOE本人 Instagram｜BLACK BOXの作曲・共同制作",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
+        }
+      ],
+      "order": 3354
+    },
+    {
+      "uuid": "01a2ba12-f4df-76c8-ab01-7135628029c2",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c184-7739-9a88-78744e2b2316",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "SUNNY BOYと共同。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MONJOE本人 Instagram｜BLACK BOXの作曲・共同制作",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
+        }
+      ],
+      "order": 3355
+    },
+    {
+      "uuid": "01a2ba12-f4df-7b88-8fbf-dc637af346b5",
+      "personUuid": "01a29b97-499f-7ebc-99e1-2e63adb6096c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c184-7739-9a88-78744e2b2316",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "MONJOEと共同。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MONJOE本人 Instagram｜BLACK BOXの作曲・共同制作",
+          "url": "https://www.instagram.com/p/Cyj4n94Pu1P/"
+        }
+      ],
+      "order": 3356
+    },
+    {
+      "uuid": "01a2b933-1b29-7adb-b9d4-43d3973095e9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e0a4-76ee-ac81-54084e1e606d",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "公式MVの振付。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音本人 Instagram｜Reol「Boy」MV参加報告",
+          "url": "https://www.instagram.com/p/CWtAfn1PCBq/"
+        }
+      ],
+      "order": 3357
+    },
+    {
+      "uuid": "01a2b969-ba84-7772-b871-0443ab187452",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e0a4-76ee-ac81-54084e1e606d",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "中川絢音との共同振付",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 Instagram｜「Boy」MVの振付と出演",
+          "url": "https://www.instagram.com/reel/CW7yYwilfkm/"
+        }
+      ],
+      "order": 3358
+    },
+    {
+      "uuid": "01a2bab6-9f91-73db-8171-be13b4548ea0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ee36-7d02-919b-36babd0173f5",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "MVの振付。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞ Instagram うつくしじごくの振付",
+          "url": "https://www.instagram.com/reel/DVDsc_BElYs/"
+        },
+        {
+          "label": "水中めがね∞公式｜Reol『うつくしじごく』MVの振付",
+          "url": "https://www.suichumegane.com/post/2026-2-16-reol%E3%80%8E%E3%81%86%E3%81%A4%E3%81%8F%E3%81%97%E3%81%98%E3%81%94%E3%81%8F%E3%80%8F%E3%80%90mv%E3%80%91"
+        }
+      ],
+      "order": 3359
+    },
+    {
+      "uuid": "01a2b9ab-6b24-7f9e-ba36-f146299ab612",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "01a27d52-d190-7fd2-a493-fbbd3ee4fe62",
+      "itemSongUuid": null,
+      "role": "メイキング映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "koshi-kun（X）｜「DDD」MVメイキング映像の制作",
+          "url": "https://x.com/koshi_kun/status/1724056004055195805"
+        }
+      ],
+      "order": 3360
+    },
+    {
+      "uuid": "01a2ba81-c03c-7ec5-9d81-769aed636f43",
+      "personUuid": "01a2ba81-c03c-7e46-9f67-5edfd9a201bb",
+      "targetKind": "song",
+      "targetUuid": "01a2a406-cbe9-76c7-b4aa-6553a7ac19ee",
+      "itemSongUuid": null,
+      "role": "ジャケットイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公式映像にも同じドット絵を使用。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ソニーミュージック公式「Danger Danger (Remix)」配信告知",
+          "url": "https://www.sonymusic.co.jp/artist/FZMZ/info/570064"
+        },
+        {
+          "label": "BAN8KU公式「FZMZ Danger Danger (Remix)」制作実績",
+          "url": "https://ban-8ku.jp/work01/1330.html"
+        }
+      ],
+      "order": 3361
+    },
+    {
+      "uuid": "01a2b939-5d1a-7551-b423-fd456c1bb59f",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fddf-71a1-9acb-328c0287f205",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「WAVE」原曲の公式クレジット",
+          "url": "https://www.youtube.com/watch?v=Tjoq6bhKyHg"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3362
+    },
+    {
+      "uuid": "01a2b939-5d1a-79d1-ab18-5aeb4c23e131",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fddf-71a1-9acb-328c0287f205",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「WAVE」原曲の公式クレジット",
+          "url": "https://www.youtube.com/watch?v=Tjoq6bhKyHg"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3363
+    },
+    {
+      "uuid": "01a2b939-5d1a-798f-9f55-d98e1c3b8911",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fddf-71a1-9acb-328c0287f205",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『ニコラボ』CDの第3曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜WAVE（ニコラボ収録アレンジ）",
+          "url": "https://www.youtube.com/watch?v=36SxEHQeDi8"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3364
+    },
+    {
+      "uuid": "01a2b939-5d1a-785e-8a13-dddfcfca6d75",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fddf-71a1-9acb-328c0287f205",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜WAVE（ニコラボ収録アレンジ）",
+          "url": "https://www.youtube.com/watch?v=36SxEHQeDi8"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3365
+    },
+    {
+      "uuid": "01a2b939-5d1a-7086-968b-2a42a5439d28",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fddf-71a1-9acb-328c0287f205",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜WAVE（ニコラボ収録アレンジ）",
+          "url": "https://www.youtube.com/watch?v=36SxEHQeDi8"
+        }
+      ],
+      "order": 3366
+    },
+    {
+      "uuid": "01a2b939-5d1a-7134-bc1d-bd7281f6b804",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fde6-7c2c-8d33-60d628692607",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「サイバーサンダーサイダー」原曲の公式クレジット",
+          "url": "https://www.youtube.com/watch?v=XDIYCytmpUg"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3367
+    },
+    {
+      "uuid": "01a2b939-5d1a-7880-a800-6aef826adba7",
+      "personUuid": "01a28f5c-4fad-7304-a9c2-da9cfe8eee47",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fde6-7c2c-8d33-60d628692607",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「サイバーサンダーサイダー」原曲の公式クレジット",
+          "url": "https://www.youtube.com/watch?v=XDIYCytmpUg"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3368
+    },
+    {
+      "uuid": "01a2b939-5d1a-7467-9e25-f2ef97cfaf12",
+      "personUuid": "01a28f5c-4fb0-7cb3-b2be-d82913d83c89",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fde6-7c2c-8d33-60d628692607",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『ニコラボ』CDの第4曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3369
+    },
+    {
+      "uuid": "01a2b939-5d1a-7e3a-8405-35adb14be0f8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fde6-7c2c-8d33-60d628692607",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3370
+    },
+    {
+      "uuid": "01a2b939-5d1a-7c42-b125-f015cfe3955b",
+      "personUuid": "01a2b939-5d1a-7b9f-9bef-fce9f0be890e",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「ツギハギスタッカート」原曲の公式クレジット",
+          "url": "https://www.youtube.com/watch?v=p2Irc9NPCtk"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3371
+    },
+    {
+      "uuid": "01a2b939-5d1a-7d75-986d-bd3c6185fae0",
+      "personUuid": "01a2b939-5d1a-7b9f-9bef-fce9f0be890e",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "「ツギハギスタッカート」原曲の公式クレジット",
+          "url": "https://www.youtube.com/watch?v=p2Irc9NPCtk"
+        },
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3372
+    },
+    {
+      "uuid": "01a2b939-5d1a-744b-9f47-0c2c3771beb2",
+      "personUuid": "01a2b939-5d1a-7bb8-b7c9-fb022f161238",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『ニコラボ』CDの第10曲。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3373
+    },
+    {
+      "uuid": "01a2b939-5d1a-7c80-8c4f-3156dbc2b0a2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3374
+    },
+    {
+      "uuid": "01a2b939-5d1a-77ff-9906-e13a22561787",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "song",
+      "targetUuid": "01a2b89f-fdec-7443-a73f-c5bef11e74b6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE｜コンピレーションCD『ニコラボ』収録予定曲",
+          "url": "https://spice.eplus.jp/articles/23526"
+        }
+      ],
+      "order": 3375
+    },
+    {
+      "uuid": "01a2ba48-f810-7c83-8674-b62872135244",
+      "personUuid": "01a2ba48-f810-74e8-820c-29d2bb65540a",
+      "targetKind": "live",
+      "targetUuid": "019e8284-6fb3-7eff-9d85-01c4e051436a",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": "279どーみんずCAFE実行委員会",
+      "detail": "2016年8月28日の札幌芸術の森でのフェスティバル全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "トライフル株式会社｜イベント実績",
+          "url": "https://tryfull-japan.com/contents.html"
+        },
+        {
+          "label": "伊東歌詞太郎公式｜279ど～みん’ずCafe出演案内",
+          "url": "https://www.kashitaro.com/live-event/689/"
+        }
+      ],
+      "order": 3376
+    },
+    {
+      "uuid": "01a2ba0f-280e-7fb5-b57c-e364a394690a",
+      "personUuid": "01a2ba0f-280e-741e-962d-7be4fe6b1e64",
+      "targetKind": "live",
+      "targetUuid": "019e8284-91ae-7ed9-b2fd-9d57a699a55c",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": "KYODO KANSAI",
+      "detail": "ジャイガ2026本編全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジャイガ2026 公式開催概要",
+          "url": "https://giga-osaka.com/about/"
+        },
+        {
+          "label": "キョードー大阪｜ジャイガ2026開催告知",
+          "url": "https://kyodo-osaka.co.jp/news/detail/702"
+        },
+        {
+          "label": "キョードー大阪｜会社情報",
+          "url": "https://kyodo-osaka.co.jp/about/"
+        }
+      ],
+      "order": 3377
+    },
+    {
+      "uuid": "01a2ba0f-280e-70e8-877c-a3c6ae2de170",
+      "personUuid": "01a2ba0f-280e-741e-962d-7be4fe6b1e64",
+      "targetKind": "live",
+      "targetUuid": "019e8284-91ae-7ed9-b2fd-9d57a699a55c",
+      "itemSongUuid": null,
+      "role": "企画・制作",
+      "scope": "staff",
+      "creditedAs": "KYODO KANSAI",
+      "detail": "ジャイガ2026本編全体。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ジャイガ2026 公式開催概要",
+          "url": "https://giga-osaka.com/about/"
+        },
+        {
+          "label": "キョードー大阪｜ジャイガ2026開催告知",
+          "url": "https://kyodo-osaka.co.jp/news/detail/702"
+        },
+        {
+          "label": "キョードー大阪｜会社情報",
+          "url": "https://kyodo-osaka.co.jp/about/"
+        }
+      ],
+      "order": 3378
+    },
+    {
+      "uuid": "01a2b969-ba88-7aa5-a2ba-4a581e7a6793",
+      "personUuid": "01a2b969-ba72-70f5-acde-2a89d8f756d7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        }
+      ],
+      "order": 3379
+    },
+    {
+      "uuid": "01a2b969-ba8b-7d66-b0e2-7a2a6d8b190a",
+      "personUuid": "01a2b969-ba72-70f5-acde-2a89d8f756d7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        }
+      ],
+      "order": 3380
+    },
+    {
+      "uuid": "01a2b969-ba8e-719b-b2c2-7dcf78cfca95",
+      "personUuid": "01a2b969-ba75-7488-ada4-1e4260d0a018",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        }
+      ],
+      "order": 3381
+    },
+    {
+      "uuid": "01a2b969-ba91-7e28-9ffc-3dbc3dad0248",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        },
+        {
+          "label": "瀬恒啓 X｜東の宴の終演投稿",
+          "url": "https://x.com/setsat666/status/657538050738663424"
+        }
+      ],
+      "order": 3382
+    },
+    {
+      "uuid": "01a2b969-ba94-785b-8974-08e162699927",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        },
+        {
+          "label": "瀬恒啓 X｜東の宴の終演投稿",
+          "url": "https://x.com/setsat666/status/657538050738663424"
+        }
+      ],
+      "order": 3383
+    },
+    {
+      "uuid": "01a2b969-ba97-7820-a8e8-1ad748a4a1be",
+      "personUuid": "01a28f5c-4fb7-7792-b782-4b19280504ec",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "本人の投稿では「ササキアキラ」として紹介",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "山葵 X｜東の宴の終演後のバンドメンバー紹介",
+          "url": "https://x.com/wasabist/status/657555377467232256"
+        }
+      ],
+      "order": 3384
+    },
+    {
+      "uuid": "01a2b969-ba9a-74e9-87fd-ddb01256da7f",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-98f1-7e5d-89a7-0f5786ec0141",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演グッズのイラストとデザイン",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "望月けい X｜極彩色HighFidelity 東の宴・西の宴のグッズ",
+          "url": "https://x.com/key_999/status/652441243524272128"
+        }
+      ],
+      "order": 3385
+    },
+    {
+      "uuid": "01a2bb23-c884-707e-8993-84f8b8e6f3a5",
+      "personUuid": "01a28f61-be5c-713e-91c7-db3b80a82884",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg6opK-LbP_/"
+        }
+      ],
+      "order": 3386
+    },
+    {
+      "uuid": "01a2bb23-c883-7dec-8186-a3d12d648057",
+      "personUuid": "01a2bb23-c880-770a-beef-7cf31dd083fa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "スタイリストアシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "misaishibashi_本人Instagram｜「Q?」MVの衣装担当",
+          "url": "https://www.instagram.com/p/CHLA6Lghy7P/"
+        }
+      ],
+      "order": 3387
+    },
+    {
+      "uuid": "01a2bb23-c884-7d8f-a88b-55f942d30d84",
+      "personUuid": "01a2bb23-c880-770a-beef-7cf31dd083fa",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "スタイリストアシスタント",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "misaishibashi_本人Instagram｜「Q?」MVの衣装担当",
+          "url": "https://www.instagram.com/p/CHLA6Lghy7P/"
+        }
+      ],
+      "order": 3388
+    },
+    {
+      "uuid": "01a2baf2-6e68-7704-b368-bed5f600ea33",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7b1c7a960a",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "アートディレクション",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "ツアー告知ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "yar_wagatsuma本人 Instagram｜UNBOXツアービジュアルの担当",
+          "url": "https://www.instagram.com/p/Cyi4wDwyn3U/"
+        }
+      ],
+      "order": 3389
+    },
+    {
+      "uuid": "01a2baf2-6e68-7ad9-bfbb-3c921edefb1e",
+      "personUuid": "01a2baf2-6e61-7b3d-b069-89cd2be39431",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "デザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "ツアー告知ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "yar_wagatsuma本人 Instagram｜UNBOXツアービジュアルの担当",
+          "url": "https://www.instagram.com/p/Cyi4wDwyn3U/"
+        }
+      ],
+      "order": 3390
+    },
+    {
+      "uuid": "01a2baf2-6e68-7de5-8fae-ab02285035c7",
+      "personUuid": "01a28f5c-4fa3-77e5-aa38-647753e93da7",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "ツアー告知ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "yar_wagatsuma本人 Instagram｜UNBOXツアービジュアルの担当",
+          "url": "https://www.instagram.com/p/Cyi4wDwyn3U/"
+        }
+      ],
+      "order": 3391
+    },
+    {
+      "uuid": "01a2baf2-6e68-7cbf-864c-85c4df80cd3c",
+      "personUuid": "01a2baf2-6e61-7efd-8cbe-1f8b5bfd91ab",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "小道具",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "ツアー告知ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "yar_wagatsuma本人 Instagram｜UNBOXツアービジュアルの担当",
+          "url": "https://www.instagram.com/p/Cyi4wDwyn3U/"
+        }
+      ],
+      "order": 3392
     }
   ]
 }
