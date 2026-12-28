@@ -6602,7 +6602,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a7c26ed17a13b3feb701c2c"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a7c26ed17a13b3feb701c2c"
   },
   {
     "discographyUuid": "019e8282-7956-7e4e-ab1b-48aca3abe472",
@@ -7212,7 +7212,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
   },
   {
     "discographyUuid": "019e8282-7884-7467-8aa1-92dd754093a9",
@@ -9164,6 +9164,12 @@
         "discographyUuid": "019e8282-780c-7488-b7d0-eaaa2772bbe8",
         "discographyPostId": "ig:C5GW1uiJYUu",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2024-03-29\",\"url\":\"https://www.instagram.com/reel/C5GW1uiJYUu/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bdab-3ba2-7d01-9a00-fb81b9cd6bac",
+        "discographyUuid": "019e8282-780c-7488-b7d0-eaaa2772bbe8",
+        "discographyPostId": "ig:C4s3PZ8JaCb",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2024-03-20\",\"url\":\"https://www.instagram.com/p/C4s3PZ8JaCb/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -9205,7 +9211,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
   },
   {
     "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
@@ -9534,7 +9540,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -13174,7 +13180,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357"
   },
   {
     "discographyUuid": "01a2838c-f1d1-7393-80fb-559af225e986",
@@ -15296,7 +15302,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -16055,7 +16061,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c0cce4dedc9b1bf02a4d2d0"
   },
   {
     "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
@@ -17096,7 +17102,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a"
   },
   {
     "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
@@ -21354,7 +21360,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7"
   },
   {
     "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
@@ -21906,7 +21912,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d8fca6e63a22276364b17af6"
   },
   {
     "discographyUuid": "019e8282-6a4d-7a37-ab02-a4b40f372a33",
@@ -22361,7 +22367,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -24543,7 +24549,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -27844,7 +27850,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
   },
   {
     "discographyUuid": "019e8282-6394-7946-8d73-5f4c8bba1514",
@@ -27919,7 +27925,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
   },
   {
     "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
@@ -28454,6 +28460,54 @@
         "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
         "discographyPostId": "613318896318218241",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">1枚でも多く作れるといいな！ RT <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> 極彩色にランダム封入するリリックノートフラグメントをつくっておるよ  デザインが素敵だよいいでしょ  <a href=\"https://x.com/hashtag/%E6%A5%B5%E5%BD%A9%E8%89%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#極彩色</a> <a href=\"http://t.co/wsh9iXWfR4\">http://t.co/wsh9iXWfR4</a></p>&mdash; s.uchida (@s_u_music) <a href=\"https://x.com/s_u_music/status/613318896318218241?ref_src=twsrc%5Etfw\">June 23, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f54e-7d6f-b914-7d0ce3b0d350",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "602776373753716736",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【予約開始】女性歌い手&quot;れをる&quot;のアルバム「極彩色」が7月29日発売！ギガP（作曲＆MIX）・お菊（映像）とのタッグも健在！　<a href=\"http://t.co/dZtrTeHSKr\">http://t.co/dZtrTeHSKr</a></p>&mdash; あにツタ（TSUTAYAアニメ） (@TSUTAYAanitsuta) <a href=\"https://x.com/TSUTAYAanitsuta/status/602776373753716736?ref_src=twsrc%5Etfw\">May 25, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f54f-71c7-b626-14c723164564",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "602776747805773824",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">7月29日に発売される、れをる1st Solo Album「極彩色」の<br>映像やデザイン周りを担当させていただきました！よろしくお願いします！ <br>▽Official Site <a href=\"http://t.co/RLcpdRoW28\">http://t.co/RLcpdRoW28</a> <a href=\"https://x.com/hashtag/%E6%A5%B5%E5%BD%A9%E8%89%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#極彩色</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/602776747805773824?ref_src=twsrc%5Etfw\">May 25, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f550-7a85-afcf-e4763783a455",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "602776940764729344",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">7月29日にリリースされる、れをる1st Solo Album「極彩色」のイラスト全般担当させていただきました！よろしくお願いします！<br>■Official Site <a href=\"http://t.co/PWsPkr7pjE\">http://t.co/PWsPkr7pjE</a> <a href=\"https://x.com/hashtag/%E6%A5%B5%E5%BD%A9%E8%89%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#極彩色</a> <a href=\"http://t.co/BXeRFN9z0U\">pic.twitter.com/BXeRFN9z0U</a></p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/602776940764729344?ref_src=twsrc%5Etfw\">May 25, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f551-7966-a1eb-5942dba0895e",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "602785175370485760",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【告知】情報公開です！そしてソロアルバムおめでとうございます！7/29発売、れをるさんソロアルバム「 <a href=\"https://x.com/hashtag/%E6%A5%B5%E5%BD%A9%E8%89%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#極彩色</a> 」書き下ろし楽曲提供致しました。「水底游歩道」と言うタイトルで穏やかなドラムステップポップな一曲です。是非とも！ <a href=\"https://t.co/3yUtKuLdwS\">https://t.co/3yUtKuLdwS</a></p>&mdash; かめりあ (Camellia) (@cametek) <a href=\"https://x.com/cametek/status/602785175370485760?ref_src=twsrc%5Etfw\">May 25, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f552-7ccd-a1a0-88790cf92b50",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "603020822043701248",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">[新着] 極彩色 /れをる -ネオウィング <a href=\"http://t.co/7JMGRoPRqf\">http://t.co/7JMGRoPRqf</a> <a href=\"https://x.com/hashtag/neowing?src=hash&amp;ref_src=twsrc%5Etfw\">#neowing</a><br>ネットシーンNo.1 女性ボーカリスト&quot;れをる&quot;ついに1stフルアルバムリリース<a href=\"https://x.com/hashtag/%E6%A5%B5%E5%BD%A9%E8%89%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#極彩色</a> <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a></p>&mdash; 通販のNeowing アニメ部門 (@neowing_anime) <a href=\"https://x.com/neowing_anime/status/603020822043701248?ref_src=twsrc%5Etfw\">May 26, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f553-79ef-ad90-f138b4768e02",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "603117771258400768",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【6/1発売 歌ってみたの本 July 2015】1stアルバム「極彩色」リリースを発表した、れをるさんに速報インタビュー！　現在の心境やアルバムの内容などを伺いました。さらに私物拝見も♪ <a href=\"http://t.co/DgpV56V73V\">pic.twitter.com/DgpV56V73V</a></p>&mdash; 「ミレニアルズ」 (@utattemitanohon) <a href=\"https://x.com/utattemitanohon/status/603117771258400768?ref_src=twsrc%5Etfw\">May 26, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2baa7-f554-7fd6-87c1-40efcec36913",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "603396483774218241",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【 <a href=\"https://x.com/hashtag/%E3%82%8C%E3%82%92%E3%82%8B?src=hash&amp;ref_src=twsrc%5Etfw\">#れをる</a> 】動画サイト発の人気女性ボーカリスト、1stアルバム『極彩色』発売。初回限定盤AはミュージックビデオDVD、初回限定盤Bはビジュアルメイキングブック付 ⇒<a href=\"http://t.co/LULV9rT7zo\">http://t.co/LULV9rT7zo</a> <a href=\"https://x.com/hashtag/RRReol?src=hash&amp;ref_src=twsrc%5Etfw\">#RRReol</a> <a href=\"http://t.co/hT8SyRgfRq\">pic.twitter.com/hT8SyRgfRq</a></p>&mdash; Amazon JP music (アマゾン) (@AmazonJPmusic) <a href=\"https://x.com/AmazonJPmusic/status/603396483774218241?ref_src=twsrc%5Etfw\">May 27, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bb19-ed97-73d2-b428-7b9f49eb2fa4",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "ig:5RZzt4CYfT",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2015-07-18\",\"url\":\"https://www.instagram.com/p/5RZzt4CYfT/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -29760,7 +29814,7 @@
     "reports": [],
     "posts": [],
     "songs": [],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e703cf1ba6968d7dcddacd91"
   },
   {
     "discographyUuid": "019e8282-63f7-788b-9423-89cba3226638",

@@ -13400,6 +13400,132 @@
           "url": "https://x.com/TokyoOnStage/status/766230090363445249"
         }
       ]
+    },
+    {
+      "uuid": "01a2bd0f-3a35-7388-97d9-305f56ec67ad",
+      "slug": "hoyo-mix",
+      "name": "HOYO-MiX",
+      "type": "team",
+      "aliases": [],
+      "headline": "ゲーム音楽制作チーム",
+      "summary": "miHoYoの音楽スタジオ。Reolが歌唱した『不乱不破』の配信名義。",
+      "links": [
+        {
+          "label": "公式YouTube",
+          "url": "https://www.youtube.com/channel/UC6pM_fjt__KO-KS61goPlGQ"
+        }
+      ],
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アーティストチャンネル",
+          "url": "https://www.youtube.com/channel/UC6pM_fjt__KO-KS61goPlGQ"
+        },
+        {
+          "label": "Spotify｜不乱不破（日本語表記シングル、曲別クレジット）",
+          "url": "https://open.spotify.com/track/3CRuCqyf1FT65kwS2DcpKM"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bd0f-3a35-738b-81c6-9dd817da26e0",
+      "slug": "azurehead",
+      "name": "AzureHead",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞",
+      "summary": "Reolが歌唱した『不乱不破』で堀江晶太とともに作詞を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bd0f-3a35-7fba-88b7-e5289c991716",
+      "slug": "tsar",
+      "name": "TSAR",
+      "type": "person",
+      "aliases": [],
+      "headline": "編曲家・音楽プロデューサー",
+      "summary": "Reolが歌唱した『不乱不破』で編曲、プロデュース、リミックス、マスタリングを担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdb7-33bf-79bd-a1bc-ae60be7bc4e2",
+      "slug": "mamoru-hinata",
+      "name": "Mamoru Hinata",
+      "type": "person",
+      "aliases": [],
+      "headline": "小道具",
+      "summary": "小道具の制作に携わる。",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mamoruhinata/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdb7-33c0-79c2-8ffe-3cd1636bf4dd",
+      "slug": "kyodo-tohoku",
+      "name": "キョードー東北",
+      "type": "team",
+      "aliases": [],
+      "headline": "コンサート制作",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ROCK IN JAPAN FESTIVAL 2019 公式サイト",
+          "url": "https://rijfes.jp/2019/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdb7-33c1-7438-b9db-edd368f9eb6f",
+      "slug": "au",
+      "name": "au",
+      "type": "team",
+      "aliases": [],
+      "headline": "通信サービスブランド",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "清水翔太公式（Sony Music）｜LIVE YEAH!!! vol.3 出演のお知らせ",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdb7-33c1-7a24-a5a6-4e1f027f7c3d",
+      "slug": "space-shower-tv",
+      "name": "SPACE SHOWER TV",
+      "type": "team",
+      "aliases": [],
+      "headline": "音楽専門チャンネル",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "清水翔太公式（Sony Music）｜LIVE YEAH!!! vol.3 出演のお知らせ",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ]
     }
   ],
   "credits": [
@@ -38877,6 +39003,10 @@
         {
           "label": "Reol本人 Weibo（新浪の公開プロフィール掲載）",
           "url": "https://www.sina.cn/media/7330631722"
+        },
+        {
+          "label": "Reol本人 Instagram：XIHU MUSIC FESTIVAL 2024",
+          "url": "https://www.instagram.com/p/DB6EnNZh-4h/"
         }
       ],
       "order": 1297
@@ -38896,6 +39026,10 @@
         {
           "label": "Reol本人 Weibo（新浪の公開プロフィール掲載）",
           "url": "https://www.sina.cn/media/7330631722"
+        },
+        {
+          "label": "Reol本人 Instagram：XIHU MUSIC FESTIVAL 2024",
+          "url": "https://www.instagram.com/p/DB6EnNZh-4h/"
         }
       ],
       "order": 1298
@@ -57277,6 +57411,10 @@
         {
           "label": "Reol本人 Instagram｜美辞学 曲別制作表記",
           "url": "https://www.instagram.com/p/DTvMx68ExIN/"
+        },
+        {
+          "label": "Sony Music Taiwan／Japan Instagram：美辞学・DEAD CENTER feat. LiSA",
+          "url": "https://www.instagram.com/p/DTz00AOkXrQ/"
         }
       ],
       "order": 2145
@@ -61619,6 +61757,10 @@
         {
           "label": "Reol本人 Instagramの担当表記",
           "url": "https://www.instagram.com/p/C3iMKMYvY4c/"
+        },
+        {
+          "label": "JOYSOUND 音楽ニュース（音楽ナタリー）公演写真の撮影表記",
+          "url": "https://news.joysound.com/article/561737"
         }
       ],
       "order": 2371
@@ -82434,6 +82576,1861 @@
         }
       ],
       "order": 3431
+    },
+    {
+      "uuid": "01a2bdb7-33c9-7326-8ccb-bb76517e58b4",
+      "personUuid": "01a297b1-af05-798a-947d-cb1120e1f237",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-af9f-74a2-a6b0-fe9eac4e09f2",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "COUNTDOWN JAPAN 19/20 公式サイト",
+          "url": "https://countdownjapan.jp/1920/"
+        }
+      ],
+      "order": 3432
+    },
+    {
+      "uuid": "01a2bd5d-6681-700e-8c86-c8f640dfbc90",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c9ec-7172-be5b-80373aea39b6",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音本人 X｜UNBOX black Zepp Fukuoka 公演の終演報告",
+          "url": "https://x.com/aoooooooooo6/status/1730570413154177264"
+        },
+        {
+          "label": "Reol本人 X｜UNBOX black のメンバー紹介",
+          "url": "https://x.com/RRReol/status/1759232740669653255"
+        }
+      ],
+      "order": 3433
+    },
+    {
+      "uuid": "01a2bd5d-6680-7f52-a1d6-2ebccceb64a3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d336-72f4-8727-231880cee737",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音本人 X｜UNBOX black 仙台GIGSの終演報告",
+          "url": "https://x.com/aoooooooooo6/status/1753762199703892200"
+        },
+        {
+          "label": "Reol本人 X｜UNBOX black のメンバー紹介",
+          "url": "https://x.com/RRReol/status/1759232740669653255"
+        }
+      ],
+      "order": 3434
+    },
+    {
+      "uuid": "01a2bdb7-33ce-7d32-abb2-0672b83a62c2",
+      "personUuid": "01a2944a-a4cb-7c06-8539-01d803045484",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-d978-7444-bec2-7ce4b9e8cba0",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "超音楽祭公式 開催概要",
+          "url": "https://www.choongakusai.jp/"
+        }
+      ],
+      "order": 3435
+    },
+    {
+      "uuid": "01a2bd0e-af1f-79a9-89b2-4b46f8fb6df5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Namba Culture Terminal 2024の担当",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ],
+      "order": 3436
+    },
+    {
+      "uuid": "01a2bd0e-af1f-70e7-9ae8-0945f511d227",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-dd72-7b0f-a168-892a0ff78b01",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Namba Culture Terminal 2024の担当",
+          "url": "https://www.instagram.com/p/DBqIYkABt6Q/"
+        }
+      ],
+      "order": 3437
+    },
+    {
+      "uuid": "01a2bdb7-33cc-730e-b3cb-ed53fb4e6da8",
+      "personUuid": "01a2ba0f-280e-741e-962d-7be4fe6b1e64",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f38d-7338-b056-9a34bdf355fe",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "キョードー大阪｜ジャイガ2026開催告知",
+          "url": "https://kyodo-osaka.co.jp/news/detail/702"
+        }
+      ],
+      "order": 3438
+    },
+    {
+      "uuid": "01a2bdb7-33cc-76f1-b714-bd6451cee5db",
+      "personUuid": "01a2ba0f-280e-741e-962d-7be4fe6b1e64",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f38d-7338-b056-9a34bdf355fe",
+      "itemSongUuid": null,
+      "role": "企画制作",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "キョードー大阪｜ジャイガ2026開催告知",
+          "url": "https://kyodo-osaka.co.jp/news/detail/702"
+        }
+      ],
+      "order": 3439
+    },
+    {
+      "uuid": "01a2bdb7-33cb-7feb-bad6-fd5d45826bf2",
+      "personUuid": "01a292c8-2d00-79b2-8f17-103dd37bd6c7",
+      "targetKind": "live_item",
+      "targetUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニマックス 追加出演者発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000590.000003633.html"
+        }
+      ],
+      "order": 3440
+    },
+    {
+      "uuid": "01a2bdb7-33cb-70e7-96c8-8c51401c7104",
+      "personUuid": "01a292c8-2d00-7032-a8c8-12a289b8f0fe",
+      "targetKind": "live_item",
+      "targetUuid": "01a15a41-f40c-70ed-b9d3-f7be6fed8c07",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "アニマックス 追加出演者発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000590.000003633.html"
+        }
+      ],
+      "order": 3441
+    },
+    {
+      "uuid": "01a2bcd8-5580-7cb8-9244-c27524d4a99e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-80f0-74e0-9c8b-0191e39556a8",
+      "itemSongUuid": null,
+      "role": "客演",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "配信クレジットのFeatured Artist。歌唱・楽器の指定なし。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify「drop pop candy (feat. ギガ)」曲別クレジット",
+          "url": "https://open.spotify.com/track/3fao1RoZVQPtkHY8upjezr"
+        }
+      ],
+      "order": 3442
+    },
+    {
+      "uuid": "01a2bd0e-af1d-7257-b7e9-cd507bada538",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「サイサキ」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1377575177"
+        }
+      ],
+      "order": 3443
+    },
+    {
+      "uuid": "01a2bd49-9cbf-7929-8a5f-0963dac4149a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9f54-7887-9472-340713e38467",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜幽居のワルツ（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229800"
+        }
+      ],
+      "order": 3444
+    },
+    {
+      "uuid": "01a2bd49-9cc1-785b-8294-e3ebbd2628ee",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9fde-74c9-907d-aa211e4a9e75",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜サイサキ（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229801"
+        }
+      ],
+      "order": 3445
+    },
+    {
+      "uuid": "01a2bd49-9cc3-720f-8cc8-450e580d6b63",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜激白（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229804"
+        }
+      ],
+      "order": 3446
+    },
+    {
+      "uuid": "01a2bd49-9cc5-7c1c-aed9-a161bb98683c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜十中八九（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229805"
+        }
+      ],
+      "order": 3447
+    },
+    {
+      "uuid": "01a2bd49-9cc6-7e41-9ba7-2fbe3b8def0c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜煩悩遊戯（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229808"
+        }
+      ],
+      "order": 3448
+    },
+    {
+      "uuid": "01a2bd49-9cc8-766a-88c3-0d7a165e9d27",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a3bf-78da-920a-67daf07accf9",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜真空オールドローズ（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229810"
+        }
+      ],
+      "order": 3449
+    },
+    {
+      "uuid": "01a2bd49-9cc9-719b-9b07-2437e32f6c4d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜ミラージュ（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229872"
+        }
+      ],
+      "order": 3450
+    },
+    {
+      "uuid": "01a2bd49-9ccb-7730-9914-b156f3e96ef9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜SAIREN（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229873"
+        }
+      ],
+      "order": 3451
+    },
+    {
+      "uuid": "01a2bd49-9ccd-7da3-ab20-dd9bde0ca4bb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a55e-7762-a9ca-0995bc06f57f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜秋映（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229874"
+        }
+      ],
+      "order": 3452
+    },
+    {
+      "uuid": "01a2bd49-9cce-7d1e-82a0-ddb92e856229",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a62a-7a15-87e8-7a8649c18930",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 曲ページのクレジット｜劣等上等（事実上(Special edition)）",
+          "url": "https://music.apple.com/jp/song/1437229875"
+        }
+      ],
+      "order": 3453
+    },
+    {
+      "uuid": "01a2bd0e-af19-70a2-94ef-dac37f9a532c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a69c-7448-bfb1-ae2273ccc08c",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「ウテナ」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1454210266"
+        }
+      ],
+      "order": 3454
+    },
+    {
+      "uuid": "01a2bd0e-af1a-7d71-bb3d-c548b86c3318",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「たい」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1454210268"
+        }
+      ],
+      "order": 3455
+    },
+    {
+      "uuid": "01a2bd0e-af1a-7ad3-a1aa-211a0decb508",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a763-7a98-ab53-31b9a3d16b68",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「シンカロン」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1454210269"
+        }
+      ],
+      "order": 3456
+    },
+    {
+      "uuid": "01a2bd0e-af1a-737e-85f6-6edfa08d2ae0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a7d9-7308-98f9-05fe78d54b53",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「失楽園」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1454210271"
+        }
+      ],
+      "order": 3457
+    },
+    {
+      "uuid": "01a2bcd8-f7e9-74f5-bc23-91fecf18056c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1472096050"
+        }
+      ],
+      "order": 3458
+    },
+    {
+      "uuid": "01a2bcd8-f7e9-74f5-bc23-91ffd76cd4b6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1472096050"
+        }
+      ],
+      "order": 3459
+    },
+    {
+      "uuid": "01a2bcd8-f7e9-74f5-bc23-92005e635376",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1472096050"
+        }
+      ],
+      "order": 3460
+    },
+    {
+      "uuid": "01a2bcd8-f7e9-74f5-bc23-9201b08f045c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1472096050"
+        }
+      ],
+      "order": 3461
+    },
+    {
+      "uuid": "01a2bca9-1a5d-74fa-80d6-f19514671f6d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 金字塔 クレジット",
+          "url": "https://music.apple.com/jp/song/1492402478"
+        }
+      ],
+      "order": 3462
+    },
+    {
+      "uuid": "01a2bca9-1a5e-74e8-823e-fcc1f7186d92",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-adad-7bc0-9325-9fe96e85c651",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 金字塔 クレジット",
+          "url": "https://music.apple.com/jp/song/1492402478"
+        }
+      ],
+      "order": 3463
+    },
+    {
+      "uuid": "01a2bca9-1a5e-74e8-823e-fcc2d7d0b36c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music HYPE MODE クレジット",
+          "url": "https://music.apple.com/jp/song/1492402479"
+        }
+      ],
+      "order": 3464
+    },
+    {
+      "uuid": "01a2bca9-1a5e-74e8-823e-fcc36667ec7c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music HYPE MODE クレジット",
+          "url": "https://music.apple.com/jp/song/1492402479"
+        }
+      ],
+      "order": 3465
+    },
+    {
+      "uuid": "01a2bca9-1a5e-74e8-823e-fcc48f6085a7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music HYPE MODE クレジット",
+          "url": "https://music.apple.com/jp/song/1492402479"
+        }
+      ],
+      "order": 3466
+    },
+    {
+      "uuid": "01a2bca9-1a5e-74e8-823e-fcc5267a10d1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae0d-7f10-81f1-a37b78d034be",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music HYPE MODE クレジット",
+          "url": "https://music.apple.com/jp/song/1492402479"
+        }
+      ],
+      "order": 3467
+    },
+    {
+      "uuid": "01a2bca9-1a5f-75d4-87b7-c1cd97d7e8b4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1492402480"
+        }
+      ],
+      "order": 3468
+    },
+    {
+      "uuid": "01a2bca9-1a5f-75d4-87b7-c1cef8f99c7b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1492402480"
+        }
+      ],
+      "order": 3469
+    },
+    {
+      "uuid": "01a2bca9-1a5f-75d4-87b7-c1cf4e91445e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1492402480"
+        }
+      ],
+      "order": 3470
+    },
+    {
+      "uuid": "01a2bca9-1a5f-75d4-87b7-c1d02b4ded60",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-ae77-7460-9f00-b3aea66a5050",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ゆーれいずみー クレジット",
+          "url": "https://music.apple.com/jp/song/1492402480"
+        }
+      ],
+      "order": 3471
+    },
+    {
+      "uuid": "01a2bcd8-f7e3-71cb-b898-067631c86fad",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-aede-7f64-a17b-7b73662a8470",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music -ムーブのための試奏曲 Nr.4- クレジット",
+          "url": "https://music.apple.com/jp/song/1492402481"
+        }
+      ],
+      "order": 3472
+    },
+    {
+      "uuid": "01a2bcd8-f7e3-71cb-b898-0677186ac88c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-aede-7f64-a17b-7b73662a8470",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music -ムーブのための試奏曲 Nr.4- クレジット",
+          "url": "https://music.apple.com/jp/song/1492402481"
+        }
+      ],
+      "order": 3473
+    },
+    {
+      "uuid": "01a2bca9-1a60-703d-b71e-b2d17215ccc3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ハーメルン クレジット",
+          "url": "https://music.apple.com/jp/song/1492402482"
+        }
+      ],
+      "order": 3474
+    },
+    {
+      "uuid": "01a2bca9-1a60-703d-b71e-b2d2aaf891d7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-af43-7216-898c-3e8d77c87b12",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ハーメルン クレジット",
+          "url": "https://music.apple.com/jp/song/1492402482"
+        }
+      ],
+      "order": 3475
+    },
+    {
+      "uuid": "01a2bca9-1a60-703d-b71e-b2d386657695",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music un, deux, trois クレジット",
+          "url": "https://music.apple.com/jp/song/1492402483"
+        }
+      ],
+      "order": 3476
+    },
+    {
+      "uuid": "01a2bca9-1a60-703d-b71e-b2d4ebfb55f8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-afa5-7e91-9c36-59164936111c",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music un, deux, trois クレジット",
+          "url": "https://music.apple.com/jp/song/1492402483"
+        }
+      ],
+      "order": 3477
+    },
+    {
+      "uuid": "01a2bca9-1a60-703d-b71e-b2d596bccb04",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music insider クレジット",
+          "url": "https://music.apple.com/jp/song/1492402484"
+        }
+      ],
+      "order": 3478
+    },
+    {
+      "uuid": "01a2bca9-1a60-703d-b71e-b2d6686f39db",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b012-7b78-8e55-fa91bc320dd8",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music insider クレジット",
+          "url": "https://music.apple.com/jp/song/1492402484"
+        }
+      ],
+      "order": 3479
+    },
+    {
+      "uuid": "01a2bca9-1a61-7601-b196-51e59bd5ffcf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ダリ クレジット",
+          "url": "https://music.apple.com/jp/song/1492402485"
+        }
+      ],
+      "order": 3480
+    },
+    {
+      "uuid": "01a2bca9-1a61-7601-b196-51e61f043ee1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b080-7b80-b17b-5b31ddfbe416",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ダリ クレジット",
+          "url": "https://music.apple.com/jp/song/1492402485"
+        }
+      ],
+      "order": 3481
+    },
+    {
+      "uuid": "01a2bca9-1a61-7601-b196-51e74d3b6ebc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b0ed-76e9-a147-07373358994e",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music -ルネの小品 Nr.9- クレジット",
+          "url": "https://music.apple.com/jp/song/1492402488"
+        }
+      ],
+      "order": 3482
+    },
+    {
+      "uuid": "01a2bca9-1a61-7601-b196-51e86b094a96",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b0ed-76e9-a147-07373358994e",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music -ルネの小品 Nr.9- クレジット",
+          "url": "https://music.apple.com/jp/song/1492402488"
+        }
+      ],
+      "order": 3483
+    },
+    {
+      "uuid": "01a2bca9-1a61-7601-b196-51e94490ffb4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music GRIMOIRE クレジット",
+          "url": "https://music.apple.com/jp/song/1492402489"
+        }
+      ],
+      "order": 3484
+    },
+    {
+      "uuid": "01a2bca9-1a61-7601-b196-51eaf6be8e30",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b15a-78b5-aba8-2ec6c1deb7cf",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music GRIMOIRE クレジット",
+          "url": "https://music.apple.com/jp/song/1492402489"
+        }
+      ],
+      "order": 3485
+    },
+    {
+      "uuid": "01a2bca9-1a62-71d2-b22a-68a49730e796",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 1LDK クレジット",
+          "url": "https://music.apple.com/jp/song/1492402490"
+        }
+      ],
+      "order": 3486
+    },
+    {
+      "uuid": "01a2bca9-1a62-71d2-b22a-68a5febf99ab",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 1LDK クレジット",
+          "url": "https://music.apple.com/jp/song/1492402490"
+        }
+      ],
+      "order": 3487
+    },
+    {
+      "uuid": "01a2bca9-1a62-71d2-b22a-68a6c8535bab",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 1LDK クレジット",
+          "url": "https://music.apple.com/jp/song/1492402490"
+        }
+      ],
+      "order": 3488
+    },
+    {
+      "uuid": "01a2bca9-1a62-71d2-b22a-68a793a12803",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 1LDK クレジット",
+          "url": "https://music.apple.com/jp/song/1492402490"
+        }
+      ],
+      "order": 3489
+    },
+    {
+      "uuid": "01a2bd0e-af1b-7369-a9e5-187c05b22b05",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「第六感」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1523255476"
+        }
+      ],
+      "order": 3490
+    },
+    {
+      "uuid": "01a2bd0e-af1b-7f36-99fa-22c0cacc2ab8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b248-7b59-943b-c6976419cc36",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「第六感」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1523255476"
+        }
+      ],
+      "order": 3491
+    },
+    {
+      "uuid": "01a2bd0e-af1c-720f-9b6b-4ab481cf84c1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b2ad-7dd6-9931-f352016f0f37",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「Q?」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1536361650"
+        }
+      ],
+      "order": 3492
+    },
+    {
+      "uuid": "01a2bd93-14a3-79be-a497-c2dc4f7f0eb3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「白夜」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1578425873"
+        }
+      ],
+      "order": 3493
+    },
+    {
+      "uuid": "01a2bd86-fe7f-7bf5-8bf2-342df1bf0bd7",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「Boy」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1595509128"
+        }
+      ],
+      "order": 3494
+    },
+    {
+      "uuid": "01a2bd86-fe7f-7d55-a218-518b00f051d0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b38d-7f15-8cf5-c31353acff03",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「Boy」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1595509128"
+        }
+      ],
+      "order": 3495
+    },
+    {
+      "uuid": "01a2bdb7-33c5-7c03-8988-e8395ed7c5aa",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7b1c7a960a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "アートディレクション",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ],
+      "order": 3496
+    },
+    {
+      "uuid": "01a2bdb7-33c5-7f4e-ad73-9db279938a25",
+      "personUuid": "01a28f5c-4fa3-77e5-aa38-647753e93da7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ],
+      "order": 3497
+    },
+    {
+      "uuid": "01a2bdb7-33c5-7d29-89ce-ba38ab639a0e",
+      "personUuid": "01a2bdb7-33bf-79bd-a1bc-ae60be7bc4e2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "小道具",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ],
+      "order": 3498
+    },
+    {
+      "uuid": "01a2bdb7-33c5-7697-bd46-e21c877dd065",
+      "personUuid": "01a28f61-be5b-72c2-abc5-38f530706582",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ],
+      "order": 3499
+    },
+    {
+      "uuid": "01a2bdb7-33c5-7fc8-8d8d-f3f976e1d853",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ],
+      "order": 3500
+    },
+    {
+      "uuid": "01a2bdb7-33c5-7821-b5f0-33c1ee40a721",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sakai本人 Instagram｜『第六感』アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVFh7fgpna-/"
+        }
+      ],
+      "order": 3501
+    },
+    {
+      "uuid": "01a2bcd8-f7e3-71cb-b898-06789228e925",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music Q? クレジット",
+          "url": "https://music.apple.com/jp/song/1597858206"
+        }
+      ],
+      "order": 3502
+    },
+    {
+      "uuid": "01a2bcd8-f7e3-71cb-b898-0679095c98ba",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b46d-7f31-9cf1-6b0c0ad48042",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music Q? クレジット",
+          "url": "https://music.apple.com/jp/song/1597858206"
+        }
+      ],
+      "order": 3503
+    },
+    {
+      "uuid": "01a2bcd8-f7e4-71bf-b882-26a319e55f96",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b605-7246-8348-d347270aa7e6",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ミュータント クレジット",
+          "url": "https://music.apple.com/jp/song/1597858209"
+        }
+      ],
+      "order": 3504
+    },
+    {
+      "uuid": "01a2bcd8-f7e4-71bf-b882-26a42251c09a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b605-7246-8348-d347270aa7e6",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music ミュータント クレジット",
+          "url": "https://music.apple.com/jp/song/1597858209"
+        }
+      ],
+      "order": 3505
+    },
+    {
+      "uuid": "01a2bcd8-f7e5-723e-8522-98cc9f80f683",
+      "personUuid": "01a28f5c-4f96-7e41-9ba5-f8bde5a84ec2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b6bf-7eb0-8f1b-e06756fc6fc0",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music Boy クレジット",
+          "url": "https://music.apple.com/jp/song/1597858211"
+        }
+      ],
+      "order": 3506
+    },
+    {
+      "uuid": "01a2bcd8-f7e5-723e-8522-98cde48a5d4a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b6bf-7eb0-8f1b-e06756fc6fc0",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music Boy クレジット",
+          "url": "https://music.apple.com/jp/song/1597858211"
+        }
+      ],
+      "order": 3507
+    },
+    {
+      "uuid": "01a2bcd8-f7e6-7502-9f0b-04423a8b0835",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music SCORPION クレジット",
+          "url": "https://music.apple.com/jp/song/1649707842"
+        }
+      ],
+      "order": 3508
+    },
+    {
+      "uuid": "01a2bd86-fe7f-7990-853a-a2665db7db28",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「SCORPION」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1649707842"
+        }
+      ],
+      "order": 3509
+    },
+    {
+      "uuid": "01a2bcd8-f7e7-711b-b989-aa5130f09b9c",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b8c5-71a2-b3fc-e57afa0fd8d0",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music SCORPION クレジット",
+          "url": "https://music.apple.com/jp/song/1650909343"
+        }
+      ],
+      "order": 3510
+    },
+    {
+      "uuid": "01a2bd86-fe7f-7c96-ab59-6397e384a8ce",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b8c5-71a2-b3fc-e57afa0fd8d0",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「SCORPION」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1650909343"
+        }
+      ],
+      "order": 3511
+    },
+    {
+      "uuid": "01a2bd0e-af1e-7e49-b0d3-72917f80f92b",
+      "personUuid": "01a2b900-0e49-7508-ab78-0457e86c6cb2",
+      "targetKind": "song",
+      "targetUuid": "019e8282-bbd8-71b5-a42a-f6e65a2cb154",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「煽げや尊し(FAKE TYPE. Remix)」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1701783240"
+        }
+      ],
+      "order": 3512
+    },
+    {
+      "uuid": "01a2bd86-fe80-7566-9b81-3b0b52751fa7",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c063-7b88-b3d4-4fbe2cc379f0",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「切っ先」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1707989844"
+        }
+      ],
+      "order": 3513
+    },
+    {
+      "uuid": "01a2bcd8-f7e7-711b-b989-aa5246fc0591",
+      "personUuid": "01a28ad8-c9e8-7ad2-8f6d-c397e6a4aee3",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c184-7739-9a88-78744e2b2316",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 煽げや尊し(Agitate) クレジット",
+          "url": "https://music.apple.com/jp/song/1707989854"
+        }
+      ],
+      "order": 3514
+    },
+    {
+      "uuid": "01a2bcd8-f7e8-7162-93a4-636f62a1efc3",
+      "personUuid": "01a28f5c-4f74-7862-8ad4-892f88473d9c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-c1f3-738e-85de-49da988a8dd5",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music 赤裸裸(NAKED) クレジット",
+          "url": "https://music.apple.com/jp/song/1707989858"
+        }
+      ],
+      "order": 3515
+    },
+    {
+      "uuid": "01a2bd86-fe7f-7901-ba29-bcdd3767f973",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d33d-7054-9fb7-2e120bf9e55d",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「ディア(Instrumental)」のクレジット欄",
+          "url": "https://music.apple.com/jp/song/1759333513"
+        }
+      ],
+      "order": 3516
+    },
+    {
+      "uuid": "01a2bd0e-af1e-774b-91cf-fd5cf219a388",
+      "personUuid": "01a2a352-06ac-721a-a44d-34e0f25f75fd",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「感情御中 -CRUSHedRemix-」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1774400367"
+        }
+      ],
+      "order": 3517
+    },
+    {
+      "uuid": "01a2bcd8-f7ea-7770-b1ef-cb2134e324be",
+      "personUuid": "01a28f5c-4f6c-769d-93f5-d321ccb2024b",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d776-70df-b9dc-d510f145a2f5",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music SHINOBI クレジット",
+          "url": "https://music.apple.com/jp/song/1784208331"
+        }
+      ],
+      "order": 3518
+    },
+    {
+      "uuid": "01a2bcd8-f7ea-7770-b1ef-cb22c7ca2ac2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d776-70df-b9dc-d510f145a2f5",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music SHINOBI クレジット",
+          "url": "https://music.apple.com/jp/song/1784208331"
+        }
+      ],
+      "order": 3519
+    },
+    {
+      "uuid": "01a2bd0e-af1d-73ff-abd2-8341aa33e404",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-f083-7d2a-aea0-683e4252df4e",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music「SHINOBI」曲ページのクレジット欄",
+          "url": "https://music.apple.com/jp/song/1850916208"
+        }
+      ],
+      "order": 3520
+    },
+    {
+      "uuid": "01a2bd0f-3a35-70b5-8af7-d1677be9f103",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式｜「不乱不破」配信リリース",
+          "url": "https://reol.jp/news/detail/388"
+        }
+      ],
+      "order": 3521
+    },
+    {
+      "uuid": "01a2bd0f-3a35-7bad-b616-3df365070465",
+      "personUuid": "01a28f5c-4f6c-769d-93f5-d321ccb2024b",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ],
+      "order": 3522
+    },
+    {
+      "uuid": "01a2bd0f-3a35-734b-8379-2b7b437d815f",
+      "personUuid": "01a2bd0f-3a35-738b-81c6-9dd817da26e0",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ],
+      "order": 3523
+    },
+    {
+      "uuid": "01a2bd0f-3a35-7105-b46d-0610162dbd5b",
+      "personUuid": "01a2bd0f-3a35-7fba-88b7-e5289c991716",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ],
+      "order": 3524
+    },
+    {
+      "uuid": "01a2bd0f-3a35-7443-8a35-768fc5e5a7a7",
+      "personUuid": "01a2bd0f-3a35-7fba-88b7-e5289c991716",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        },
+        {
+          "label": "Spotify｜不乱不破（日本語表記シングル、曲別クレジット）",
+          "url": "https://open.spotify.com/track/3CRuCqyf1FT65kwS2DcpKM"
+        }
+      ],
+      "order": 3525
+    },
+    {
+      "uuid": "01a2bd0f-3a35-72e7-930d-f0d86e8467aa",
+      "personUuid": "01a2bd0f-3a35-7fba-88b7-e5289c991716",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "リミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ],
+      "order": 3526
+    },
+    {
+      "uuid": "01a2bd0f-3a35-794d-85fb-6c91d6f495b5",
+      "personUuid": "01a2bd0f-3a35-7fba-88b7-e5289c991716",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOYO-MiX公式アートトラック｜不乱不破",
+          "url": "https://www.youtube.com/watch?v=Lel2XDL1T7w"
+        }
+      ],
+      "order": 3527
+    },
+    {
+      "uuid": "01a2bd0f-3a35-7633-9eee-6099b9f64148",
+      "personUuid": "01a2bd0f-3a35-7388-97d9-305f56ec67ad",
+      "targetKind": "song",
+      "targetUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "itemSongUuid": null,
+      "role": "メインアーティスト",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Spotify｜不乱不破（日本語表記シングル、曲別クレジット）",
+          "url": "https://open.spotify.com/track/3CRuCqyf1FT65kwS2DcpKM"
+        }
+      ],
+      "order": 3528
     }
   ]
 }
