@@ -13379,6 +13379,27 @@
           "url": "https://www.instagram.com/p/CHLA6Lghy7P/"
         }
       ]
+    },
+    {
+      "uuid": "01a2bbc6-b5f6-7bfb-ad6c-d14affd9777e",
+      "slug": "tokyo-on-stage",
+      "name": "TOKYO ON STAGE",
+      "type": "team",
+      "aliases": [],
+      "headline": "振付・ポージング指導",
+      "summary": "「ギミアブレスタッナウ」MVの振付・ポージング指導に協力したと公表している。",
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/TokyoOnStage"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TOKYO ON STAGE公式投稿｜ギミアブレスタッナウMVの振付・ポージング指導",
+          "url": "https://x.com/TokyoOnStage/status/766230090363445249"
+        }
+      ]
     }
   ],
   "credits": [
@@ -81612,6 +81633,349 @@
         }
       ],
       "order": 3392
+    },
+    {
+      "uuid": "01a2bb5c-1230-7558-aa74-9c0793b828d0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
+      "itemSongUuid": null,
+      "role": "総合プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜刮目相待 セルフプロデュース告知",
+          "url": "https://x.com/RRReol_official/status/990207744119484416"
+        }
+      ],
+      "order": 3393
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-0356e751e234",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜刮目相待 追加グッズ",
+          "url": "https://x.com/RRReol_official/status/998488681588506624"
+        },
+        {
+          "label": "Reol公式 X｜刮目相待 セルフプロデュース告知",
+          "url": "https://x.com/RRReol_official/status/990207744119484416"
+        }
+      ],
+      "order": 3394
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-0357cf9c57ad",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜刮目相待 缶バッジイラスト",
+          "url": "https://x.com/RRReol/status/998497833354317824"
+        },
+        {
+          "label": "Reol公式 X｜刮目相待 追加グッズ",
+          "url": "https://x.com/RRReol_official/status/998488681588506624"
+        }
+      ],
+      "order": 3395
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-035c22d3c83c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜侵攻アップグレード グッズラインナップ",
+          "url": "https://x.com/RRReol_official/status/1177871184119001089"
+        }
+      ],
+      "order": 3396
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-035d171442ff",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜侵攻アップグレード グッズラインナップ",
+          "url": "https://x.com/RRReol_official/status/1177871184119001089"
+        }
+      ],
+      "order": 3397
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-035afc551602",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜侵攻アップグレード グッズラインナップ",
+          "url": "https://x.com/RRReol_official/status/1177871184119001089"
+        }
+      ],
+      "order": 3398
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-035bfdd0f4c7",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7a1e1d6aee",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7468-7f47-be00-07706aa1fbb7",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜侵攻アップグレード グッズラインナップ",
+          "url": "https://x.com/RRReol_official/status/1177871184119001089"
+        }
+      ],
+      "order": 3399
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-035800cdae9d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜ハーメルンの大号令 グッズ第一弾",
+          "url": "https://x.com/RRReol_official/status/1215574069900267520"
+        },
+        {
+          "label": "Reol公式 X｜ハーメルンの大号令 接続編グッズ",
+          "url": "https://x.com/RRReol_official/status/1294243365672726530"
+        }
+      ],
+      "order": 3400
+    },
+    {
+      "uuid": "01a2bb5c-1231-732e-90b9-0359cd7269f3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜ハーメルンの大号令 グッズ第一弾",
+          "url": "https://x.com/RRReol_official/status/1215574069900267520"
+        }
+      ],
+      "order": 3401
+    },
+    {
+      "uuid": "01a2bb5a-afea-75cc-915b-49b13c9ea993",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-9148-7f4e-b33a-0a731e8b057e",
+      "itemSongUuid": null,
+      "role": "グッズ総合プロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式ツアーグッズ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人Instagram 美辞学ツアー公式グッズ発表",
+          "url": "https://www.instagram.com/p/DUaLyppk9PG/"
+        }
+      ],
+      "order": 3402
+    },
+    {
+      "uuid": "01a2bb90-9db1-748c-9aa6-1ea440f0f791",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b0fd-7243-b17e-17da81ebcf81",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音 本人投稿（ハーメルンの大号令の公演一覧）",
+          "url": "https://www.instagram.com/p/CECloOjle59/"
+        },
+        {
+          "label": "水中めがね∞ ハーメルンの大号令 出演告知",
+          "url": "https://x.com/suimega8/status/1226464795915771905"
+        }
+      ],
+      "order": 3403
+    },
+    {
+      "uuid": "01a2bb90-9db1-7b35-aa20-fca9e2c1a084",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b179-7b31-9b41-f89775761f42",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音 本人投稿（ハーメルンの大号令の公演一覧）",
+          "url": "https://www.instagram.com/p/CECloOjle59/"
+        },
+        {
+          "label": "水中めがね∞ ハーメルンの大号令 出演告知",
+          "url": "https://x.com/suimega8/status/1226464795915771905"
+        }
+      ],
+      "order": 3404
+    },
+    {
+      "uuid": "01a2bb90-9db2-79ec-9f1f-c3a3ba30514c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人投稿（接続編の終演報告）",
+          "url": "https://www.instagram.com/p/CEHaKfinYXi/"
+        }
+      ],
+      "order": 3405
+    },
+    {
+      "uuid": "01a2bb90-9db2-7dfa-8ffb-af105e8b9dc6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b3e6-7700-a8f3-930cd4f8c114",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人投稿（接続編の終演報告）",
+          "url": "https://www.instagram.com/p/CEHaKfinYXi/"
+        }
+      ],
+      "order": 3406
+    },
+    {
+      "uuid": "01a2bbc6-b5f7-7db7-b359-2469bec01a6d",
+      "personUuid": "01a2bbc6-b5f6-7bfb-ad6c-d14affd9777e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-916c-7afe-ad65-19e75b32b017",
+      "itemSongUuid": null,
+      "role": "振付・ポージング指導協力",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TOKYO ON STAGE公式投稿｜ギミアブレスタッナウMVの振付・ポージング指導",
+          "url": "https://x.com/TokyoOnStage/status/766230090363445249"
+        }
+      ],
+      "order": 3407
+    },
+    {
+      "uuid": "01a2bb90-9db2-72ee-b5ac-6104b97d1bbf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b1ba-7da3-b053-e30f89c4d9b9",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 本人投稿（「1LDK」MV出演）",
+          "url": "https://www.instagram.com/p/B-QZcrqnTvW/"
+        }
+      ],
+      "order": 3408
+    },
+    {
+      "uuid": "01a2bbc6-b5f8-7120-b5e2-455475780984",
+      "personUuid": "01a28f5c-4f82-74a6-804e-4b120dfd63b4",
+      "targetKind": "song",
+      "targetUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "itemSongUuid": null,
+      "role": "サウンドプロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Naoki Itai本人 Instagram｜切っ先 -Anime Ver.-の参加報告",
+          "url": "https://www.instagram.com/p/Ctq6_uNp8E5/"
+        }
+      ],
+      "order": 3409
     }
   ]
 }
