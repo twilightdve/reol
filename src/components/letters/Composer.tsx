@@ -596,7 +596,7 @@ export const Composer: React.FC<Props> = ({
             </div>
             <div data-side="back" hidden={frontOnly}>
               <ScaledCard label="カードの裏(本文)のプレビュー">
-                <CardBack motif={value.motif} font={value.font} sender={value.sender} body={value.body} over={!fits} />
+                <CardBack motif={value.motif} font={value.font} sender={value.sender} body={value.body} over={!fits} fit={false} />
               </ScaledCard>
               <p className="lp-caption">
                 <span>BACK</span>あなたからのメッセージ

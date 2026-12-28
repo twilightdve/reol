@@ -134,6 +134,53 @@ export const LetterBodyView: React.FC<{ body: LetterBody }> = ({ body }) => (
   </>
 );
 
+/** 本文が枠に入りきらない時の詰め方。行間を先に、それでも足りなければ文字を小さくする */
+const TIGHTER: { lh: number; mm?: number }[] = [
+  { lh: 1.85 }, { lh: 1.8 }, { lh: 1.75 }, { lh: 1.7 }, { lh: 1.65 }, { lh: 1.6 }, { lh: 1.55 },
+  { lh: 1.55, mm: 3.4 }, { lh: 1.55, mm: 3.2 }, { lh: 1.5, mm: 3 },
+];
+
+const fitMessage = (el: HTMLElement) => {
+  const set = (lh: string, size: string) => {
+    el.style.lineHeight = lh;
+    el.style.setProperty("--msg-min", lh ? `${lh}em` : "");
+    el.style.fontSize = size;
+  };
+  set("", "");
+  for (const step of TIGHTER) {
+    if (el.scrollHeight <= el.clientHeight) return;
+    set(String(step.lh), step.mm ? `${step.mm}mm` : "");
+  }
+};
+
+/**
+ * 投函済みの手紙は、端末や書体の違いで枠からはみ出すことがあるので、はみ出した分だけ詰める(2026-12-29)。
+ * 入りきっている手紙は変えない。畳んである面は、開いて大きさが付いた時に測る
+ */
+const useFitMessage = (enabled: boolean, key: string) => {
+  const ref = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!enabled || !el) return;
+    let cancelled = false;
+    const run = () => {
+      if (!cancelled) fitMessage(el);
+    };
+    run();
+    const fonts = (document as Document & { fonts?: FontFaceSet }).fonts;
+    fonts?.ready.then(run).catch(() => undefined);
+    fonts?.addEventListener?.("loadingdone", run);
+    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(run);
+    ro?.observe(el);
+    return () => {
+      cancelled = true;
+      fonts?.removeEventListener?.("loadingdone", run);
+      ro?.disconnect();
+    };
+  }, [enabled, key]);
+  return ref;
+};
+
 /**
  * 裏面。body が null なら「本文は贈る本だけ」の札を出す。
  * msgRef を渡すと本文の枠の要素を返す(枠に収まっているかを測る用)
@@ -148,25 +195,30 @@ export const CardBack: React.FC<{
   msgRef?: React.Ref<HTMLDivElement>;
   /** 運営の印刷画面で、どのカードかを測るための番号 */
   position?: number;
-}> = ({ motif, font, sender, body, hiddenNote, over, msgRef, position }) => (
-  <div className={`lp-card ${motif} f-${fontOf(font)} is-back`}>
-    <div className="motif" />
-    <div className="back-label">
-      <span>DEAR YOU,</span>
-      <span>WITH LOVE.</span>
+  /** 書いている途中は false(入りきらないことを、書く人に知らせるため) */
+  fit?: boolean;
+}> = ({ motif, font, sender, body, hiddenNote, over, msgRef, position, fit = true }) => {
+  const fitRef = useFitMessage(fit && !msgRef, `${font}|${JSON.stringify(body)}`);
+  return (
+    <div className={`lp-card ${motif} f-${fontOf(font)} is-back`}>
+      <div className="motif" />
+      <div className="back-label">
+        <span>DEAR YOU,</span>
+        <span>WITH LOVE.</span>
+      </div>
+      {body ? (
+        <div className={`msg${over ? " is-over" : ""}`} ref={msgRef ?? fitRef} data-position={position}>
+          <LetterBodyView body={body} />
+        </div>
+      ) : (
+        <div className="msg-hidden">
+          <span>{hiddenNote ?? "この手紙の本文は、\n贈る本だけに載せています。"}</span>
+        </div>
+      )}
+      <div className="sign">{sender}</div>
     </div>
-    {body ? (
-      <div className={`msg${over ? " is-over" : ""}`} ref={msgRef} data-position={position}>
-        <LetterBodyView body={body} />
-      </div>
-    ) : (
-      <div className="msg-hidden">
-        <span>{hiddenNote ?? "この手紙の本文は、\n贈る本だけに載せています。"}</span>
-      </div>
-    )}
-    <div className="sign">{sender}</div>
-  </div>
-);
+  );
+};
 
 /** 本文がカードの枠に入るか(実際の書体で組んで測る)。書体の読み込みを待ってから測る */
 export const useBodyFits = (body: LetterBody, motif: Motif, font?: LetterFont): { fits: boolean; measureNode: React.ReactNode } => {

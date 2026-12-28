@@ -385,7 +385,7 @@ background:var(--paper);color:var(--ink);font:14px/1.9 var(--serif);min-height:1
 .lp-card .from small{display:block;font-size:2.7mm;letter-spacing:.11em;color:#566865}
 .lp-card .back-label{position:absolute;top:9mm;left:9.3mm;right:9.3mm;border-bottom:.3mm solid #ced2c4;padding-bottom:4mm;display:flex;justify-content:space-between;font:2.7mm/1.5 var(--sans);letter-spacing:.13em}
 .lp-card .msg{position:absolute;top:24mm;left:9.7mm;right:9.7mm;bottom:21mm;font:3.6mm/1.95 var(--sans);z-index:1;overflow:hidden;overflow-wrap:anywhere;white-space:pre-wrap}
-.lp-card .msg p{margin:0;min-height:1.95em}
+.lp-card .msg p{margin:0;min-height:var(--msg-min,1.95em)}
 .lp-card.f-serif .msg,.lp-card.f-serif .sign,.lp-card.f-serif .from{font-family:var(--serif)}
 .lp-card.f-hand .msg,.lp-card.f-hand .sign,.lp-card.f-hand .from,.lp-card.f-hand .to{font-family:'Klee One',var(--serif)}
 .lp-card.f-hand .msg{line-height:1.9}
