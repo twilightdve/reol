@@ -161,6 +161,33 @@
       ]
     },
     {
+      "month": "2014-04",
+      "songCount": 3,
+      "liveItemCount": 2,
+      "performanceCount": 16,
+      "latestRelease": {
+        "title": "Blessing【SINGERS ver.B】",
+        "slug": "blessing-singers-ver-b",
+        "releaseDate": "2014-04-17"
+      },
+      "nextLive": {
+        "title": "nico nico Spirit.",
+        "itemName": null,
+        "date": "2015-02-01",
+        "place": "新宿ReNY",
+        "liveSlug": "nico-nico-spirit"
+      },
+      "releases": [
+        {
+          "title": "Blessing【SINGERS ver.B】",
+          "slug": "blessing-singers-ver-b",
+          "releaseDate": "2014-04-17"
+        }
+      ],
+      "lives": [],
+      "newSongs": []
+    },
+    {
       "month": "2014-08",
       "songCount": 3,
       "liveItemCount": 2,
@@ -1780,9 +1807,9 @@
       "liveItemCount": 49,
       "performanceCount": 438,
       "latestRelease": {
-        "title": "金字塔",
-        "slug": "kinjitou",
-        "releaseDate": "2020-01-22"
+        "title": "キテレツメンタルワールド",
+        "slug": "kiteretsu-mental-world",
+        "releaseDate": "2020-02-05"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
@@ -1791,7 +1818,13 @@
         "place": "なんばHatch",
         "liveSlug": "reol-oneman-live-2020"
       },
-      "releases": [],
+      "releases": [
+        {
+          "title": "キテレツメンタルワールド",
+          "slug": "kiteretsu-mental-world",
+          "releaseDate": "2020-02-05"
+        }
+      ],
       "lives": [
         {
           "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
@@ -1842,9 +1875,9 @@
       "liveItemCount": 51,
       "performanceCount": 438,
       "latestRelease": {
-        "title": "金字塔",
-        "slug": "kinjitou",
-        "releaseDate": "2020-01-22"
+        "title": "キテレツメンタルワールド",
+        "slug": "kiteretsu-mental-world",
+        "releaseDate": "2020-02-05"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2020「ハーメルンの大号令」",
@@ -1880,9 +1913,9 @@
       "liveItemCount": 52,
       "performanceCount": 438,
       "latestRelease": {
-        "title": "金字塔",
-        "slug": "kinjitou",
-        "releaseDate": "2020-01-22"
+        "title": "キテレツメンタルワールド",
+        "slug": "kiteretsu-mental-world",
+        "releaseDate": "2020-02-05"
       },
       "nextLive": {
         "title": "Reol Oneman Live 2020「ハーメルンの大号令」",

@@ -2433,6 +2433,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2be01-b826-7eaf-8646-9b8f44e23a13",
+      "discographyTitle": "キテレツメンタルワールド",
+      "discographySlug": "kiteretsu-mental-world",
+      "releaseDate": "2020-02-05",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }

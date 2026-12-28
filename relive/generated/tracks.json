@@ -10273,6 +10273,45 @@
         "songUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "canonicalTitle": "Blessing",
+      "aliases": [],
+      "artistNames": [
+        "れをる",
+        "Reol"
+      ],
+      "kind": "cover",
+      "matchHints": [
+        "blessing"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2bd6f-2335-732c-bf95-12c984292ca2",
+        "songUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "canonicalTitle": "HEART",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "heart"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2be01-b826-7eaf-8646-9b8f44e23a13",
+        "songUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

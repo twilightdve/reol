@@ -8542,14 +8542,25 @@
       "slug": "hiroya-takayama",
       "name": "Hiroya Takayama",
       "type": "person",
-      "aliases": [],
+      "aliases": [
+        "髙山 浩也"
+      ],
       "headline": "レコーディングエンジニア",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "ソニー・ミュージックスタジオ 公式プロフィール",
+          "url": "https://www.sonymusicstudio.jp/s/studio/artist/htakayama"
+        }
+      ],
       "sources": [
         {
           "label": "Reol『Signal』Official Audio",
           "url": "https://www.youtube.com/watch?v=eFE87_UX-OM"
+        },
+        {
+          "label": "ソニー・ミュージックスタジオ 公式プロフィール",
+          "url": "https://www.sonymusicstudio.jp/s/studio/artist/htakayama"
         }
       ]
     },
@@ -8579,14 +8590,25 @@
       "slug": "koki-seimiya",
       "name": "Koki Seimiya",
       "type": "person",
-      "aliases": [],
+      "aliases": [
+        "清宮 光貴"
+      ],
       "headline": "レコーディングエンジニア",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "prime sound studio form 公式プロフィール",
+          "url": "https://form-studios.com/profile/koki-seimiya/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol『Signal』Official Audio",
           "url": "https://www.youtube.com/watch?v=eFE87_UX-OM"
+        },
+        {
+          "label": "prime sound studio form 公式プロフィール",
+          "url": "https://form-studios.com/profile/koki-seimiya/"
         }
       ]
     },
@@ -13524,6 +13546,62 @@
         {
           "label": "清水翔太公式（Sony Music）｜LIVE YEAH!!! vol.3 出演のお知らせ",
           "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdef-fa25-7ff8-9b87-12951dbe164d",
+      "slug": "moyashi",
+      "name": "もやし",
+      "type": "person",
+      "aliases": [],
+      "headline": "PV映像の制作者",
+      "summary": "Reolがカバー映像で借りたPVの作者。",
+      "links": [],
+      "sources": [
+        {
+          "label": "〔れをる〕 エンヴィキャットウォーク 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm20154443"
+        },
+        {
+          "label": "【初音ミク】エンヴィキャットウォーク【PV】",
+          "url": "https://www.nicovideo.jp/watch/sm18693434"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdef-fa28-7373-8e12-d37c7ca2129c",
+      "slug": "person-d37c7ca2129c",
+      "name": "堀木とり",
+      "type": "person",
+      "aliases": [],
+      "headline": "PV映像の制作者",
+      "summary": "Reolがカバー映像で借りたPVの作者。",
+      "links": [],
+      "sources": [
+        {
+          "label": "〔れをる〕アストロノーツ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm25640893"
+        },
+        {
+          "label": "【初音ミク】アストロノーツ【勝手にPVっぽいの】",
+          "url": "https://www.nicovideo.jp/watch/sm14837845"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bdef-fa28-75ba-bd5c-42e76af43f74",
+      "slug": "honeyworks",
+      "name": "HoneyWorks",
+      "type": "group",
+      "aliases": [],
+      "headline": "クリエイターユニット",
+      "summary": "「ラズベリー＊モンスター」の原曲を手がけたユニット。Reolのカバーには雄叫びで参加。",
+      "links": [],
+      "sources": [
+        {
+          "label": "〔れをる〕 ラズベリー＊モンスター 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21170340"
         }
       ]
     }
@@ -84431,6 +84509,303 @@
         }
       ],
       "order": 3528
+    },
+    {
+      "uuid": "01a2bdb7-33ca-7923-8416-c95e2daaddc9",
+      "personUuid": "01a2bdb7-33c0-79c2-8ffe-3cd1636bf4dd",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-aafc-7167-a183-6bf1990d28e5",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ROCK IN JAPAN FESTIVAL 2019 公式サイト",
+          "url": "https://rijfes.jp/2019/"
+        }
+      ],
+      "order": 3529
+    },
+    {
+      "uuid": "01a2bdb7-33cf-75cd-87a0-61692a741f5f",
+      "personUuid": "01a2bdb7-33c1-7a24-a5a6-4e1f027f7c3d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music 清水翔太 LIVE YEAH!!! vol.3出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ],
+      "order": 3530
+    },
+    {
+      "uuid": "01a2bdb7-33cf-79ba-b328-f5320bc0bb47",
+      "personUuid": "01a2bdb7-33c1-7438-b9db-edd368f9eb6f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music 清水翔太 LIVE YEAH!!! vol.3出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ],
+      "order": 3531
+    },
+    {
+      "uuid": "01a2bdb7-33cf-7f68-9b41-9a4b5284cdd9",
+      "personUuid": "01a2bdb7-33c1-7a24-a5a6-4e1f027f7c3d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "企画",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music 清水翔太 LIVE YEAH!!! vol.3出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ],
+      "order": 3532
+    },
+    {
+      "uuid": "01a2bdb7-33cf-7376-bbee-28b0dd0b7688",
+      "personUuid": "01a2bdb7-33c1-7438-b9db-edd368f9eb6f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "企画",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music 清水翔太 LIVE YEAH!!! vol.3出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ],
+      "order": 3533
+    },
+    {
+      "uuid": "01a2bdb7-33cf-7251-88da-856d64d99065",
+      "personUuid": "01a2936c-7b90-71fc-ad6a-8db7e5de466f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b5ee-7bd0-9205-4618262b06af",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Sony Music 清水翔太 LIVE YEAH!!! vol.3出演告知",
+          "url": "https://www.sonymusic.co.jp/artist/shotashimizu/info/526864"
+        }
+      ],
+      "order": 3534
+    },
+    {
+      "uuid": "01a2bdef-fa2a-73fb-99a8-89ea66f75ed3",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live「No title」公式特設サイト（上海公演）",
+          "url": "https://reol.jp/feature/no_title"
+        }
+      ],
+      "order": 3535
+    },
+    {
+      "uuid": "01a2bd49-9ccf-7644-b023-ac4f54e39bad",
+      "personUuid": "01a28ddc-48de-72cf-92a1-eb89ebde948b",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "キーボード",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "金愛珠本人 Instagram｜横浜アリーナ公演の出演報告",
+          "url": "https://www.instagram.com/p/DRCGJ-DklzV/"
+        }
+      ],
+      "order": 3536
+    },
+    {
+      "uuid": "01a2bdef-fa29-7ca1-9950-782b627a3eb1",
+      "personUuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol Oneman Live in YOKOHAMA ARENA 公式特設サイト",
+          "url": "https://reol.jp/feature/Arena_Yokohama"
+        }
+      ],
+      "order": 3537
+    },
+    {
+      "uuid": "01a2bdef-fa20-7306-8d47-7cca167a4118",
+      "personUuid": "01a2a509-6545-7e82-8246-024cfff5c24f",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a6b-7088-b3d2-7509dc91dee7",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "カバー映像で使われたPV。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ゆるふわ樹海ガール 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm18143407"
+        },
+        {
+          "label": "××× ゆるふわ樹海ガール － 手描きＰＶ ×××",
+          "url": "https://www.nicovideo.jp/watch/sm16123432"
+        }
+      ],
+      "order": 3538
+    },
+    {
+      "uuid": "01a2bdef-fa25-79ad-b502-7af4eae970ce",
+      "personUuid": "01a2bdef-fa25-7ff8-9b87-12951dbe164d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a75-72e8-a48f-45f53ceaa67c",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "カバー映像で使われたPV。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 エンヴィキャットウォーク 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm20154443"
+        },
+        {
+          "label": "【初音ミク】エンヴィキャットウォーク【PV】",
+          "url": "https://www.nicovideo.jp/watch/sm18693434"
+        }
+      ],
+      "order": 3539
+    },
+    {
+      "uuid": "01a2bdef-fa28-7b5c-9663-0f6a3878ee42",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+      "itemSongUuid": null,
+      "role": "雄叫び",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "本人投稿の「雄叫び」表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ラズベリー＊モンスター 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21170340"
+        }
+      ],
+      "order": 3540
+    },
+    {
+      "uuid": "01a2bdef-fa28-7332-9d3f-35e295729c09",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+      "itemSongUuid": null,
+      "role": "雄叫び",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "本人投稿の「雄叫び」表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ラズベリー＊モンスター 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21170340"
+        }
+      ],
+      "order": 3541
+    },
+    {
+      "uuid": "01a2bdef-fa28-7cf3-acf7-727476dfd11d",
+      "personUuid": "01a2bdef-fa28-75ba-bd5c-42e76af43f74",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a79-782a-92f8-7ab84a6c0568",
+      "itemSongUuid": null,
+      "role": "雄叫び",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "本人投稿の「雄叫び」表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕 ラズベリー＊モンスター 〔歌ってみた〕",
+          "url": "https://www.nicovideo.jp/watch/sm21170340"
+        }
+      ],
+      "order": 3542
+    },
+    {
+      "uuid": "01a2bdef-fa28-706f-9960-c957d1c356f4",
+      "personUuid": "01a2bdef-fa28-7373-8e12-d37c7ca2129c",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8f-7bda-8da0-64d7b7e75545",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "カバー映像で使われたPV。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "〔れをる〕アストロノーツ〔歌ってみた〕（本人投稿）",
+          "url": "https://www.nicovideo.jp/watch/sm25640893"
+        },
+        {
+          "label": "【初音ミク】アストロノーツ【勝手にPVっぽいの】",
+          "url": "https://www.nicovideo.jp/watch/sm14837845"
+        }
+      ],
+      "order": 3543
     }
   ]
 }
