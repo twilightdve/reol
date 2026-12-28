@@ -800,7 +800,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -2014,7 +2014,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c7ab2ea9a0586835364a10a"
   },
   {
     "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
@@ -3560,6 +3560,18 @@
         "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
         "discographyPostId": "ig:DVDsc_BElYs",
         "discographyPostHTML": "{\"handle\":\"suimega8\",\"mode\":\"embed\",\"postedAt\":\"2026-02-22\",\"url\":\"https://www.instagram.com/reel/DVDsc_BElYs/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bbf2-a0d0-7bee-b0cf-ce2825b5cf70",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DTt3de3E6Jv",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2026-01-20\",\"url\":\"https://www.instagram.com/p/DTt3de3E6Jv/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bbf2-a0d1-7631-b509-a7a1abe1eee8",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DTxccI-Dxo5",
+        "discographyPostHTML": "{\"handle\":\"sky_twilight\",\"mode\":\"embed\",\"postedAt\":\"2026-01-21\",\"url\":\"https://www.instagram.com/p/DTxccI-Dxo5/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -4276,7 +4288,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021feb97039ace4dad3f0463e5"
   },
   {
     "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
@@ -6096,7 +6108,45 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a178703d5decc1be71f61bba"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a178703d5decc1be71f61bba"
+  },
+  {
+    "discographyUuid": "01a2bc16-b2cf-7ef6-abb5-09486eba481f",
+    "slug": "furan-fuha",
+    "title": "不乱不破",
+    "releaseDate": "2024-10-22",
+    "name": "Reol",
+    "format": "歌唱",
+    "siteUrl": "https://reol.jp/news/detail/388",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+        "slug": "furan-fuha",
+        "discographyUuid": "01a2bc16-b2cf-7ef6-abb5-09486eba481f",
+        "discographyTitle": "不乱不破",
+        "songNo": 1,
+        "songName": "不乱不破",
+        "tieupDescription": "「崩壊スターレイル」繚乱・忍俠A.K.A乱破のPVシングル",
+        "downloadUrl": "https://orcd.co/furanfuhaps",
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": "HOYO-MiX名義の配信SGに歌唱参加。",
+        "feature": null
+      }
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-7a2b-7261-a873-761451702a1c",
@@ -6493,6 +6543,12 @@
         "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
         "discographyPostId": "1836270567286292566",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol &amp; nqrse - &#39;ULTRA C&#39; 歌ってみた<a href=\"https://t.co/py9aAB7Zsy\">https://t.co/py9aAB7Zsy</a><a href=\"https://x.com/hashtag/YouTube?src=hash&amp;ref_src=twsrc%5Etfw\">#YouTube</a>  急上昇ランクイン✨️<br><br>ありがとうございます<br>是非各配信サイトでもお楽しみください♬<br>▶<a href=\"https://t.co/i5mAV7g7mT\">https://t.co/i5mAV7g7mT</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/nqrse?src=hash&amp;ref_src=twsrc%5Etfw\">#nqrse</a> <a href=\"https://t.co/IFLJBPPpGT\">pic.twitter.com/IFLJBPPpGT</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1836270567286292566?ref_src=twsrc%5Etfw\">September 18, 2024</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bc29-1534-71a7-b539-d77c9d0a8387",
+        "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
+        "discographyPostId": "1809942974186561803",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🎤<a href=\"https://x.com/hashtag/%E3%83%97%E3%83%AD%E3%82%BB%E3%82%AB?src=hash&amp;ref_src=twsrc%5Etfw\">#プロセカ</a>🎤<br><br>Giga × TeddyLoid × Reolが、ゲーム「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」に新曲「ULTRA C」を提供！<br>「Winners feat. Reol &amp; Giga」以来のチームとなります🔥<br><br>「ULTRA C」MV公開中🎞<br>2DMV：<a href=\"https://t.co/MOppusJ2jU\">https://t.co/MOppusJ2jU</a><br>3DMV：<a href=\"https://t.co/RIbXFuOEA1\">https://t.co/RIbXFuOEA1</a> <a href=\"https://t.co/EnWwhFPCy3\">https://t.co/EnWwhFPCy3</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1809942974186561803?ref_src=twsrc%5Etfw\">July 7, 2024</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -7660,7 +7716,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
     "discographyUuid": "01a2838c-f1d2-7ff8-8fc5-23d21ff276c2",
@@ -9113,7 +9169,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
   },
   {
     "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
@@ -9442,7 +9498,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -11260,7 +11316,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
   },
   {
     "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
@@ -11454,7 +11510,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -12797,7 +12853,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b"
   },
   {
     "discographyUuid": "019e8282-75fe-7b0b-a80a-8f786730c963",
@@ -14268,7 +14324,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026edcfc747ff93a902f703129"
   },
   {
     "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
@@ -15910,6 +15966,18 @@
         "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
         "discographyPostId": "ig:Cd2MJcnLBjM",
         "discographyPostHTML": "{\"handle\":\"yrtto\",\"mode\":\"embed\",\"postedAt\":null,\"url\":\"https://www.instagram.com/p/Cd2MJcnLBjM/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc2c-8433-729a-bdb2-2d1e63737be6",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "ig:CdyNzddv7W0",
+        "discographyPostHTML": "{\"handle\":\"yrtto\",\"mode\":\"embed\",\"postedAt\":\"2022-05-21\",\"url\":\"https://www.instagram.com/p/CdyNzddv7W0/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc2c-8438-77df-a93b-bf0e6e196f45",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "ig:Cdk_CSZp0Ut",
+        "discographyPostHTML": "{\"handle\":\"_chapanese_\",\"mode\":\"embed\",\"postedAt\":\"2022-05-15\",\"url\":\"https://www.instagram.com/p/Cdk_CSZp0Ut/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -16992,7 +17060,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a"
   },
   {
     "discographyUuid": "019e8282-6fcf-7e19-a929-db7fcb6a2146",
@@ -21422,6 +21490,12 @@
         "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
         "discographyPostId": "1294227340793282560",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">『撮影現場ではその場で思いついたことを、やってみる、撮ってみる、そのスピード感が最速でめちゃくちゃクリエイティブな体験でした。超絶ビビッドにハマっていた時期なので、仕上がりもドギツイ可愛さです。』<br>― <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><br><br>▶<a href=\"https://t.co/qq31sqNRcE\">https://t.co/qq31sqNRcE</a><a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a> <a href=\"https://x.com/hashtag/ReolYouTube?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolYouTube</a> <a href=\"https://x.com/hashtag/ReolStory?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolStory</a> <a href=\"https://t.co/qZQ2UiuRNY\">pic.twitter.com/qZQ2UiuRNY</a></p>&mdash; YouTube Japan (@YouTubeJapan) <a href=\"https://x.com/YouTubeJapan/status/1294227340793282560?ref_src=twsrc%5Etfw\">August 14, 2020</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-0dc8-7c4a-a462-23eacbe01184",
+        "discographyUuid": "019e8282-6b3c-7a32-9a9b-a57d5095c4be",
+        "discographyPostId": "ig:B7nCE9xp33o",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2020-01-22\",\"url\":\"https://www.instagram.com/p/B7nCE9xp33o/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -21731,6 +21805,12 @@
         "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
         "discographyPostId": "ig:B18bJF0HLEW",
         "discographyPostHTML": "{\"handle\":\"shimp_mn\",\"mode\":\"embed\",\"postedAt\":\"2019-09-03\",\"url\":\"https://www.instagram.com/p/B18bJF0HLEW/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-0dc8-7112-bf67-f90cdd4d1a42",
+        "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
+        "discographyPostId": "ig:B1ZDhEup-Hu",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2019-08-21\",\"url\":\"https://www.instagram.com/p/B1ZDhEup-Hu/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -22221,7 +22301,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
@@ -22984,7 +23064,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0267e380fb25594700ff176809"
   },
   {
     "discographyUuid": "019e8282-6974-7fe5-8d1f-f7e2364dc2b0",
@@ -24403,7 +24483,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736"
   },
   {
     "discographyUuid": "019e8282-6723-7295-a6a7-e8d7891ee6bd",
@@ -25631,6 +25711,42 @@
         "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
         "discographyPostId": "ig:BfvTKIQjASd",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-02-28\",\"url\":\"https://www.instagram.com/p/BfvTKIQjASd/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-c34d-718d-a28e-c2fbe2ce7030",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "ig:Bdsd5LxDn1k",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-01-09\",\"url\":\"https://www.instagram.com/p/Bdsd5LxDn1k/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-c350-7d3a-a24c-5259d5704709",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "ig:BeM9PZ7jOXQ",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-01-21\",\"url\":\"https://www.instagram.com/p/BeM9PZ7jOXQ/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-c353-7681-a2fc-6e8e0ca8ce61",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "ig:BenCorRjgao",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-01-31\",\"url\":\"https://www.instagram.com/p/BenCorRjgao/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-c356-7c0c-b161-27897acf55d4",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "ig:BenCv8FDrRr",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-01-31\",\"url\":\"https://www.instagram.com/p/BenCv8FDrRr/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-c359-7128-b8fc-46c5f1d9fafb",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "ig:BgQ_H2VDxyi",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-03-13\",\"url\":\"https://www.instagram.com/p/BgQ_H2VDxyi/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bc64-c35c-749e-a729-e3e5faa800ae",
+        "discographyUuid": "019e8282-6625-7bba-9205-f2afc5eaba07",
+        "discographyPostId": "ig:BgT4PDsjcjx",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2018-03-15\",\"url\":\"https://www.instagram.com/p/BgT4PDsjcjx/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -25820,7 +25936,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -27731,7 +27847,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
   },
   {
     "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
@@ -28254,6 +28370,18 @@
         "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
         "discographyPostId": "607922288730636288",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">サイト更新しました！「れをるさん1st楽曲提供」「EDM Extremeトラックリスト公開」多分明日明後日くらいでまた更新します！お楽しみに &gt;&gt; cametek.jp <a href=\"http://t.co/2VCtyOzgdn\">http://t.co/2VCtyOzgdn</a></p>&mdash; かめりあ (Camellia) (@cametek) <a href=\"https://x.com/cametek/status/607922288730636288?ref_src=twsrc%5Etfw\">June 8, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ba76-4a51-73e4-943d-68938ee72b06",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "605995601663127553",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【発売中 歌ってみたの本 July 2015】1stアルバム「極彩色」リリースを発表した、れをるさん。現在の心境やアルバムの内容などを伺いました。さらに私物拝見も♪ <a href=\"http://t.co/KWnjfDKQxP\">pic.twitter.com/KWnjfDKQxP</a></p>&mdash; 「ミレニアルズ」 (@utattemitanohon) <a href=\"https://x.com/utattemitanohon/status/605995601663127553?ref_src=twsrc%5Etfw\">June 3, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2ba76-4a54-775c-8d5f-cd6a5a6b8684",
+        "discographyUuid": "019e8282-6459-7811-ba95-f6f9b929a304",
+        "discographyPostId": "613318896318218241",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">1枚でも多く作れるといいな！ RT <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> 極彩色にランダム封入するリリックノートフラグメントをつくっておるよ  デザインが素敵だよいいでしょ  <a href=\"https://x.com/hashtag/%E6%A5%B5%E5%BD%A9%E8%89%B2?src=hash&amp;ref_src=twsrc%5Etfw\">#極彩色</a> <a href=\"http://t.co/wsh9iXWfR4\">http://t.co/wsh9iXWfR4</a></p>&mdash; s.uchida (@s_u_music) <a href=\"https://x.com/s_u_music/status/613318896318218241?ref_src=twsrc%5Etfw\">June 23, 2015</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -30076,7 +30204,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
     "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",

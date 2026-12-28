@@ -50709,6 +50709,10 @@
         {
           "label": "Reol公式 Simple Life Shanghai出演決定",
           "url": "https://reol.jp/news/detail/228"
+        },
+        {
+          "label": "Simple Life 2023 上海 10月5日 主催者終演レポート",
+          "url": "https://simplelife.streetvoice.cn/post/20231006/001/"
         }
       ],
       "order": 1821
@@ -81976,6 +81980,444 @@
         }
       ],
       "order": 3409
+    },
+    {
+      "uuid": "01a2bbfe-02c5-78f2-8107-e3ebc68391a8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3410
+    },
+    {
+      "uuid": "01a2bbfe-02c5-7cd6-bd77-ebed544d0093",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3411
+    },
+    {
+      "uuid": "01a2bbfe-02c5-7254-b071-cd52c6915a85",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3412
+    },
+    {
+      "uuid": "01a2bbfe-02c5-7994-9ae4-4d4bd874f5c1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3413
+    },
+    {
+      "uuid": "01a2bc07-2295-7026-9599-ddad116ade56",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3414
+    },
+    {
+      "uuid": "01a2bc07-2296-7c49-9f28-9a853e70b2e1",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3415
+    },
+    {
+      "uuid": "01a2bbfe-02c6-7164-b064-a511437c11c8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3416
+    },
+    {
+      "uuid": "01a2bbfe-02c6-7712-9bb7-f40521715448",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3417
+    },
+    {
+      "uuid": "01a2bbfe-02c6-7706-bd50-4e3dbddbc921",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3418
+    },
+    {
+      "uuid": "01a2bbfe-02c7-7914-a440-1085b20de36b",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e89ccb9250d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート福岡公演",
+          "url": "https://www.instagram.com/p/CdvRsY0J78l/"
+        }
+      ],
+      "order": 3419
+    },
+    {
+      "uuid": "01a2bbfe-02c7-7890-b1f2-819b3f34afd1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート宮城公演",
+          "url": "https://www.instagram.com/p/CdVcCUapwEC/"
+        }
+      ],
+      "order": 3420
+    },
+    {
+      "uuid": "01a2bbfe-02c7-7f9b-8d77-db22840456e2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート宮城公演",
+          "url": "https://www.instagram.com/p/CdVcCUapwEC/"
+        }
+      ],
+      "order": 3421
+    },
+    {
+      "uuid": "01a2bbfe-02c7-737c-bb0b-bcc763404ecf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート宮城公演",
+          "url": "https://www.instagram.com/p/CdVcCUapwEC/"
+        }
+      ],
+      "order": 3422
+    },
+    {
+      "uuid": "01a2bbfe-02c7-79b0-a131-08e6eb9c20c0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート宮城公演",
+          "url": "https://www.instagram.com/p/CdVcCUapwEC/"
+        }
+      ],
+      "order": 3423
+    },
+    {
+      "uuid": "01a2bc07-2296-721b-8031-b24a31b23c3c",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート宮城公演",
+          "url": "https://www.instagram.com/p/CdVcCUapwEC/"
+        }
+      ],
+      "order": 3424
+    },
+    {
+      "uuid": "01a2bbc8-4ce0-778b-94ae-060916ba7c39",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "日本武道館公演の密着ドキュメンタリー「NAKED 'No title'」。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@koshikun0 Instagram｜Reol Oneman Live「No title」",
+          "url": "https://www.instagram.com/p/DFM3edCzLEK/"
+        }
+      ],
+      "order": 3425
+    },
+    {
+      "uuid": "01a2bbc8-4ce0-7b3f-a696-1e1f9f2df06c",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "日本武道館公演の密着ドキュメンタリー「NAKED 'No title'」。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@koshikun0 Instagram｜Reol Oneman Live「No title」",
+          "url": "https://www.instagram.com/p/DFM3edCzLEK/"
+        }
+      ],
+      "order": 3426
+    },
+    {
+      "uuid": "01a2bc6d-b873-704c-85d2-e394d8383216",
+      "personUuid": "01a2a1d3-8461-76c8-bf72-6854b1f50ee8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "ヘアカット",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "終演後のヘアカット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学うつくしチーム",
+          "url": "https://x.com/RRReol/status/1988163583143039070"
+        },
+        {
+          "label": "Reol本人 X｜終演後の担当表記",
+          "url": "https://x.com/RRReol/status/1988833330830184682"
+        }
+      ],
+      "order": 3427
+    },
+    {
+      "uuid": "01a2bc36-27d2-7162-be80-e4aa8f4a7de9",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e6d4-7a6f-b41f-30ae6d8d5b49",
+      "itemSongUuid": null,
+      "role": "ヘアスタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "Reol本人のヘア担当。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜幕張メッセでのヘア担当",
+          "url": "https://www.instagram.com/p/DSzgoaqEzUH/"
+        },
+        {
+          "label": "Reol本人 Instagram｜COUNTDOWN JAPAN 25/26 終演報告",
+          "url": "https://www.instagram.com/p/DSzVnolk2tV/"
+        },
+        {
+          "label": "rockinon.com｜COUNTDOWN JAPAN 25/26 Reol",
+          "url": "https://rockinon.com/quick/cdj2526/detail/214021"
+        }
+      ],
+      "order": 3428
+    },
+    {
+      "uuid": "01a2bbc8-4ce0-7fe4-93ab-5e532a531c36",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "「白夜 / White Midnight」MVメイキング映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@koshikun0 Instagram｜白夜(White Midnight)",
+          "url": "https://www.instagram.com/p/CWDeK2FhnDe/"
+        },
+        {
+          "label": "Reol Official｜Making of 白夜",
+          "url": "https://www.youtube.com/watch?v=B_OtdX4ZmFE"
+        }
+      ],
+      "order": 3429
+    },
+    {
+      "uuid": "01a2bbc8-4ce0-7692-a76b-2d06bc07fdc4",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b315-798d-b991-c7fc740b5dc5",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "「白夜 / White Midnight」MVメイキング映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@koshikun0 Instagram｜白夜(White Midnight)",
+          "url": "https://www.instagram.com/p/CWDeK2FhnDe/"
+        },
+        {
+          "label": "Reol Official｜Making of 白夜",
+          "url": "https://www.youtube.com/watch?v=B_OtdX4ZmFE"
+        }
+      ],
+      "order": 3430
+    },
+    {
+      "uuid": "01a2bbc8-4ce0-765c-901b-709296edf5ea",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b92f-7d20-bd2e-2189afd4074b",
+      "itemSongUuid": null,
+      "role": "メイキング映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "『COLORED DISC』期の「secret trip」のメイキング映像。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "@koshikun0 Instagram｜secret trip",
+          "url": "https://www.instagram.com/p/CmBR34ahicC/"
+        }
+      ],
+      "order": 3431
     }
   ]
 }

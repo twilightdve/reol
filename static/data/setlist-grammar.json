@@ -1472,6 +1472,7 @@
         "感情御中 -WANT U LUV IT-",
         "綺羅綺羅(Glitter)",
         "SCORPION",
+        "不乱不破",
         "ULTRA C",
         "切っ先(Edge)",
         "SHINOBI",
@@ -2119,6 +2120,18 @@
       "totalPlays": 3,
       "firstPlayedDate": "2019-07-13",
       "lastPlayedDate": "2020-08-16",
+      "coverageRate": 1
+    },
+    {
+      "discographyUuid": "01a2bc16-b2cf-7ef6-abb5-09486eba481f",
+      "discographyTitle": "不乱不破",
+      "discographySlug": "furan-fuha",
+      "releaseDate": "2024-10-22",
+      "songCount": 1,
+      "playedSongCount": 1,
+      "totalPlays": 3,
+      "firstPlayedDate": "2025-01-19",
+      "lastPlayedDate": "2025-02-02",
       "coverageRate": 1
     },
     {

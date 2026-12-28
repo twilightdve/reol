@@ -14363,7 +14363,7 @@
       "liveItemName": "愛知",
       "date": "2025-01-24",
       "place": "Zepp Nagoya",
-      "sharedCount": 22,
+      "sharedCount": 23,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -14387,7 +14387,8 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-9eea-7677-822b-93f7cf6fbc6a",
         "019e8282-d62f-706e-be6b-2ce618a70d36",
-        "019e8282-d69a-7f53-a378-6231bd5e4dfb"
+        "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+        "01a2bc16-b2d5-70b7-ac57-e839d43f6b39"
       ]
     },
     {
@@ -14397,7 +14398,7 @@
       "liveItemName": "東京",
       "date": "2025-02-02",
       "place": "Zepp DiverCity Tokyo",
-      "sharedCount": 22,
+      "sharedCount": 23,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -14421,7 +14422,8 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-9eea-7677-822b-93f7cf6fbc6a",
         "019e8282-d62f-706e-be6b-2ce618a70d36",
-        "019e8282-d69a-7f53-a378-6231bd5e4dfb"
+        "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+        "01a2bc16-b2d5-70b7-ac57-e839d43f6b39"
       ]
     },
     {
@@ -14432,7 +14434,7 @@
       "date": "2024-02-10",
       "place": "札幌ペニーレーン24",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
         "019e8282-b315-798d-b991-c7fc740b5dc5",
@@ -14453,7 +14455,7 @@
       "date": "2024-03-20",
       "place": "金沢 エイトホール",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -14474,7 +14476,7 @@
       "date": "2024-09-20",
       "place": "なんばHatch",
       "sharedCount": 7,
-      "score": 0.259,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-c4dd-71c6-a878-5e06267be179",
@@ -14494,7 +14496,7 @@
       "liveItemName": "大阪",
       "date": "2025-01-19",
       "place": "Zepp Osaka Bayside",
-      "sharedCount": 22,
+      "sharedCount": 23,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -14518,7 +14520,8 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-9eea-7677-822b-93f7cf6fbc6a",
         "019e8282-d62f-706e-be6b-2ce618a70d36",
-        "019e8282-d69a-7f53-a378-6231bd5e4dfb"
+        "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+        "01a2bc16-b2d5-70b7-ac57-e839d43f6b39"
       ]
     },
     {
@@ -14528,7 +14531,7 @@
       "liveItemName": "東京",
       "date": "2025-02-02",
       "place": "Zepp DiverCity Tokyo",
-      "sharedCount": 22,
+      "sharedCount": 23,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -14552,7 +14555,8 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-9eea-7677-822b-93f7cf6fbc6a",
         "019e8282-d62f-706e-be6b-2ce618a70d36",
-        "019e8282-d69a-7f53-a378-6231bd5e4dfb"
+        "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+        "01a2bc16-b2d5-70b7-ac57-e839d43f6b39"
       ]
     },
     {
@@ -14563,7 +14567,7 @@
       "date": "2024-02-10",
       "place": "札幌ペニーレーン24",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
         "019e8282-b315-798d-b991-c7fc740b5dc5",
@@ -14584,7 +14588,7 @@
       "date": "2024-03-20",
       "place": "金沢 エイトホール",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -14605,7 +14609,7 @@
       "date": "2024-09-20",
       "place": "なんばHatch",
       "sharedCount": 7,
-      "score": 0.259,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-c4dd-71c6-a878-5e06267be179",
@@ -14625,7 +14629,7 @@
       "liveItemName": "大阪",
       "date": "2025-01-19",
       "place": "Zepp Osaka Bayside",
-      "sharedCount": 22,
+      "sharedCount": 23,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -14649,7 +14653,8 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-9eea-7677-822b-93f7cf6fbc6a",
         "019e8282-d62f-706e-be6b-2ce618a70d36",
-        "019e8282-d69a-7f53-a378-6231bd5e4dfb"
+        "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+        "01a2bc16-b2d5-70b7-ac57-e839d43f6b39"
       ]
     },
     {
@@ -14659,7 +14664,7 @@
       "liveItemName": "愛知",
       "date": "2025-01-24",
       "place": "Zepp Nagoya",
-      "sharedCount": 22,
+      "sharedCount": 23,
       "score": 1,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
@@ -14683,7 +14688,8 @@
         "019e8282-8ba5-7d40-902b-e994975bf05a",
         "019e8282-9eea-7677-822b-93f7cf6fbc6a",
         "019e8282-d62f-706e-be6b-2ce618a70d36",
-        "019e8282-d69a-7f53-a378-6231bd5e4dfb"
+        "019e8282-d69a-7f53-a378-6231bd5e4dfb",
+        "01a2bc16-b2d5-70b7-ac57-e839d43f6b39"
       ]
     },
     {
@@ -14694,7 +14700,7 @@
       "date": "2024-02-10",
       "place": "札幌ペニーレーン24",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
         "019e8282-b315-798d-b991-c7fc740b5dc5",
@@ -14715,7 +14721,7 @@
       "date": "2024-03-20",
       "place": "金沢 エイトホール",
       "sharedCount": 9,
-      "score": 0.273,
+      "score": 0.265,
       "sharedSongUuids": [
         "019e8282-b714-7a5d-933a-34fa187bc83b",
         "019e8282-9e87-7c1b-9a4b-fee4ee9ec0a6",
@@ -14736,7 +14742,7 @@
       "date": "2024-09-20",
       "place": "なんばHatch",
       "sharedCount": 7,
-      "score": 0.259,
+      "score": 0.25,
       "sharedSongUuids": [
         "019e8282-b84b-7700-b7fd-523c6a6e9b2c",
         "019e8282-c4dd-71c6-a878-5e06267be179",
@@ -15648,7 +15654,7 @@
       "date": "2025-01-19",
       "place": "Zepp Osaka Bayside",
       "sharedCount": 7,
-      "score": 0.233,
+      "score": 0.226,
       "sharedSongUuids": [
         "019e8282-b315-798d-b991-c7fc740b5dc5",
         "019e8282-c4dd-71c6-a878-5e06267be179",
@@ -15667,7 +15673,7 @@
       "date": "2025-01-24",
       "place": "Zepp Nagoya",
       "sharedCount": 7,
-      "score": 0.233,
+      "score": 0.226,
       "sharedSongUuids": [
         "019e8282-b315-798d-b991-c7fc740b5dc5",
         "019e8282-c4dd-71c6-a878-5e06267be179",
@@ -15686,7 +15692,7 @@
       "date": "2025-02-02",
       "place": "Zepp DiverCity Tokyo",
       "sharedCount": 7,
-      "score": 0.233,
+      "score": 0.226,
       "sharedSongUuids": [
         "019e8282-b315-798d-b991-c7fc740b5dc5",
         "019e8282-c4dd-71c6-a878-5e06267be179",

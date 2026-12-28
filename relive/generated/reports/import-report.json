@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:03:07.549Z",
+  "generatedAt": "2026-12-28T14:03:42.623Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 120,
-    "sourceSongs": 352,
-    "generatedTracks": 352,
+    "sourceDiscographies": 121,
+    "sourceSongs": 353,
+    "generatedTracks": 353,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2190,
+    "matchedEntries": 2193,
     "candidateEntries": 23,
     "specialEntries": 120,
-    "unmatchedEntries": 151
+    "unmatchedEntries": 148
   },
   "unmatchedRawTitles": [
     {
@@ -50,17 +50,6 @@
         "live_item_019e8284-ed23-7141-92cc-06d8f958f7c5",
         "live_item_019e8284-ecc7-72d8-892d-6b5849778f8e",
         "live_item_019e8284-ec68-7ef7-a62b-7b46f4ddcd9b"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "不乱不破",
-      "normalizedTitle": "不乱不破",
-      "count": 3,
-      "exampleSetlistIds": [
-        "live_item_019e8284-df9c-7077-9032-3ff96d8ff44d",
-        "live_item_019e8284-df39-730e-afd3-a575664f8694",
-        "live_item_019e8284-decf-7fec-8307-c5845b9552e4"
       ],
       "reason": "no_discography_match"
     },

@@ -116,10 +116,13 @@
       "displayTitle": "不乱不破",
       "normalizedTitle": "不乱不破",
       "policy": "required",
+      "trackId": "song_01a2bc16-b2d5-70b7-ac57-e839d43f6b39",
+      "aliases": [],
       "afterglowTailSec": 8,
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:exact"
       }
     },
     {
