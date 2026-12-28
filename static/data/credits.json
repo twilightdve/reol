@@ -13604,6 +13604,450 @@
           "url": "https://www.nicovideo.jp/watch/sm21170340"
         }
       ]
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-26348ff7b297",
+      "slug": "aka-tin",
+      "name": "赤ティン",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/1286644"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-26366c8c624b",
+      "slug": "underbar",
+      "name": "___(アンダーバー)",
+      "type": "person",
+      "aliases": [
+        "___",
+        "アンダーバー"
+      ],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/252274"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-2638da91051d",
+      "slug": "ito-kashitaro",
+      "name": "伊東歌詞太郎",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/25761100"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263a6a1eee82",
+      "slug": "kakerine",
+      "name": "カケリネ",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/26846582"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263c5f9f8619",
+      "slug": "kyoichiro",
+      "name": "恭一郎",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/22016249"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263ed0dd5382",
+      "slug": "gero",
+      "name": "Gero",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/190917"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8afe8f8931ee",
+      "slug": "dasoku",
+      "name": "蛇足",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/9193089"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b008a7dd294",
+      "slug": "hyakka-ryoran",
+      "name": "百花繚乱",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/5240997"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b020797e9e7",
+      "slug": "mafumafu",
+      "name": "まふまふ",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/18874531"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b04d6cffdea",
+      "slug": "miume",
+      "name": "みうめ",
+      "type": "person",
+      "aliases": [],
+      "headline": null,
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/7488982"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0638090ce5",
+      "slug": "ririri",
+      "name": "りりり",
+      "type": "person",
+      "aliases": [],
+      "headline": "歌い手",
+      "summary": "「Blessing」SINGERS ver.Bの歌唱に参加。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/17892008"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b08add61105",
+      "slug": "that-zatton",
+      "name": "that",
+      "type": "person",
+      "aliases": [
+        "ざっとん"
+      ],
+      "headline": "ボーカル・監修",
+      "summary": "「Blessing」のコラボで歌唱と監修を担当。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/4438887"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0b78617434",
+      "slug": "halyosy",
+      "name": "halyosy",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞・作曲・編曲",
+      "summary": "「Blessing」の作詞・作曲・編曲などを担当。",
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/1101042"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b11bd6052d9",
+      "slug": "akai-ryusei",
+      "name": "紅い流星",
+      "type": "person",
+      "aliases": [],
+      "headline": "ピアノ",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b13dac9f870",
+      "slug": "193",
+      "name": "193",
+      "type": "person",
+      "aliases": [],
+      "headline": "アコースティックギター",
+      "summary": null,
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/3998065"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b159bd2d707",
+      "slug": "530-sanshin",
+      "name": "530",
+      "type": "person",
+      "aliases": [],
+      "headline": "三線",
+      "summary": null,
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/12603207"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b18c1533fa5",
+      "slug": "mao-bass",
+      "name": "mao",
+      "type": "person",
+      "aliases": [],
+      "headline": "ベース",
+      "summary": null,
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/2348963"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b1aa6df8dae",
+      "slug": "tama-illustration",
+      "name": "たま",
+      "type": "person",
+      "aliases": [],
+      "headline": "イラスト",
+      "summary": null,
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/188761"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b1ca36fb08c",
+      "slug": "ke-sanbeta",
+      "name": "ke-sanβ",
+      "type": "person",
+      "aliases": [],
+      "headline": "映像制作",
+      "summary": null,
+      "links": [
+        {
+          "label": "ニコニコ",
+          "url": "https://www.nicovideo.jp/user/3878600"
+        }
+      ],
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be58-b5c1-794e-bb70-a51ae0eadd4b",
+      "slug": "usagi-nakamura",
+      "name": "中村うさぎ",
+      "type": "person",
+      "aliases": [],
+      "headline": "小説家・エッセイスト",
+      "summary": "小説家・エッセイスト。東京ゲゲゲイがReolをフィーチャーした「HEART」の作詞に参加。",
+      "links": [
+        {
+          "label": "公式サイト",
+          "url": "https://nakamurausagi.com/profile"
+        }
+      ],
+      "sources": [
+        {
+          "label": "中村うさぎ公式プロフィール",
+          "url": "https://nakamurausagi.com/profile"
+        },
+        {
+          "label": "株式会社キテレツメンタルワールドの公式発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000006.000045934.html"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2be58-b5c1-7f34-a938-a7ae9b8ab9f1",
+      "slug": "hideki-ataka",
+      "name": "安宅秀紀",
+      "type": "person",
+      "aliases": [],
+      "headline": "作曲家・編曲家・音楽監督",
+      "summary": "東京ゲゲゲイの作品や公演に作編曲家・音楽監督として参加。Reolが客演した「HEART」を共同作曲。",
+      "links": [],
+      "sources": [
+        {
+          "label": "東京ゲゲゲイ公式｜KIRAKIRA 1PAGE",
+          "url": "https://www.tokyogegegay.com/discography/kirakira1page/"
+        },
+        {
+          "label": "TuneCore Japan｜キテレツメンタルワールド BLACK",
+          "url": "https://linkco.re/bY3AgTgG?lang=ja"
+        }
+      ]
     }
   ],
   "credits": [
@@ -84806,6 +85250,937 @@
         }
       ],
       "order": 3543
+    },
+    {
+      "uuid": "01a2ae42-4c18-7531-af11-2e8a8f18533f",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a664-7242-93a4-8f27649c332a",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 札幌公演の終演後",
+          "url": "https://x.com/setsat666/status/1058708813765722113"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3544
+    },
+    {
+      "uuid": "01a2ae42-4c18-71b7-b05a-a9e8914c71fc",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a664-7242-93a4-8f27649c332a",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 札幌公演の終演後",
+          "url": "https://x.com/setsat666/status/1058708813765722113"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3545
+    },
+    {
+      "uuid": "01a2ae42-4c1a-796c-b385-b85087f499d8",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a6c7-795c-8c06-e825d8986a10",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 福岡公演の終演後",
+          "url": "https://x.com/setsat666/status/1061584271767351297"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3546
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7a9d-83bc-d07478d2c35d",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a6c7-795c-8c06-e825d8986a10",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 福岡公演の終演後",
+          "url": "https://x.com/setsat666/status/1061584271767351297"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3547
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7eb1-adeb-b994d8e9f266",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a735-740d-8851-826e4a1bc770",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 名古屋公演の終演後",
+          "url": "https://x.com/setsat666/status/1063773155901112321"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3548
+    },
+    {
+      "uuid": "01a2ae42-4c1a-7ea8-831f-f74b8ca8f339",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a735-740d-8851-826e4a1bc770",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": "瀬恒啓",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 名古屋公演の終演後",
+          "url": "https://x.com/setsat666/status/1063773155901112321"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3549
+    },
+    {
+      "uuid": "01a2be69-9cd8-78e7-8ed4-d20f97c397f5",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-89a5-74fb-af3d-eba9f9d552a6",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "『虚構集』公式インタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        }
+      ],
+      "order": 3550
+    },
+    {
+      "uuid": "01a2be69-9cd7-7027-8eef-bac0398808fb",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9b94-7dd6-8594-018b304cfdcb",
+      "itemSongUuid": null,
+      "role": "ストリングスアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "『虚構集』公式インタビュー",
+          "url": "https://www.jvcmusic.co.jp/reol/interview/"
+        },
+        {
+          "label": "瀬恒啓 本人X｜「虚構集」の担当曲",
+          "url": "https://x.com/setsat666/status/969200471507267589"
+        }
+      ],
+      "order": 3551
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-2633f8b7422b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3552
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263567e6a3b6",
+      "personUuid": "01a2be23-7cb1-7514-b74e-26348ff7b297",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3553
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-2637fbc20c45",
+      "personUuid": "01a2be23-7cb1-7514-b74e-26366c8c624b",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3554
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-2639e4a7a7a2",
+      "personUuid": "01a2be23-7cb1-7514-b74e-2638da91051d",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3555
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263b7283b74f",
+      "personUuid": "01a2be23-7cb1-7514-b74e-263a6a1eee82",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3556
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263d0c5a9d6e",
+      "personUuid": "01a2be23-7cb1-7514-b74e-263c5f9f8619",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3557
+    },
+    {
+      "uuid": "01a2be23-7cb1-7514-b74e-263fc8c98ca3",
+      "personUuid": "01a2be23-7cb1-7514-b74e-263ed0dd5382",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3558
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8affb16cdd59",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8afe8f8931ee",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3559
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b01220f2d6c",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b008a7dd294",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3560
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b033ad312cf",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b020797e9e7",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3561
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b051227eb64",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b04d6cffdea",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3562
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b07951614db",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b0638090ce5",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3563
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b096e18165e",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b08add61105",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3564
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0a9c0600dc",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b08add61105",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "監修",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3565
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0c3e12ac21",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b0b78617434",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ],
+      "order": 3566
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0db6582de2",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b0b78617434",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ],
+      "order": 3567
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0ef7359cef",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b0b78617434",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        }
+      ],
+      "order": 3568
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b0f270dee6d",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b0b78617434",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "プログラミング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3569
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b1003d1db58",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b0b78617434",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "監修",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3570
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b12ea3519ad",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b11bd6052d9",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "ピアノ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3571
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b142bbfed8c",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b13dac9f870",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "アコースティックギター",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3572
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b160873be29",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b159bd2d707",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "三線",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3573
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b17d0aee415",
+      "personUuid": "01a28f5c-4fb6-7c0f-919d-c62f3b161cd1",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "エレキギター",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3574
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b194fb06bdc",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b18c1533fa5",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3575
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b1bb58b021e",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b1aa6df8dae",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3576
+    },
+    {
+      "uuid": "01a2be23-7cb2-729b-b40a-8b1d05b58fe8",
+      "personUuid": "01a2be23-7cb2-729b-b40a-8b1ca36fb08c",
+      "targetKind": "song",
+      "targetUuid": "01a2bd6f-2339-75b6-974d-901dee4a6902",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（ニコニコ）",
+          "url": "https://www.nicovideo.jp/watch/sm23348371"
+        },
+        {
+          "label": "【ニコニコラボ】Blessing【SINGERS ver.B】（YouTube）",
+          "url": "https://www.youtube.com/watch?v=t65q-8gSIjE"
+        }
+      ],
+      "order": 3577
+    },
+    {
+      "uuid": "01a2be58-b5c1-748a-8186-655ac795b955",
+      "personUuid": "01a28f5c-4fa1-76ff-b7f6-16f0431d6187",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "メインアーティスト",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社キテレツメンタルワールドの公式発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000006.000045934.html"
+        },
+        {
+          "label": "Spotify｜HEART（キテレツメンタルワールド BLACK）",
+          "url": "https://open.spotify.com/track/2fXQJbKM50czprQrW2AdlN"
+        }
+      ],
+      "order": 3578
+    },
+    {
+      "uuid": "01a2be58-b5c1-7b99-8e4d-471c587d6bf0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "客演",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "フィーチャリング",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社キテレツメンタルワールドの公式発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000006.000045934.html"
+        }
+      ],
+      "order": 3579
+    },
+    {
+      "uuid": "01a2be58-b5c1-7cdf-9236-c1bcc09e8b38",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "ラップ詞",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社キテレツメンタルワールドの公式発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000006.000045934.html"
+        }
+      ],
+      "order": 3580
+    },
+    {
+      "uuid": "01a2be58-b5c1-7510-992d-b048020360b3",
+      "personUuid": "01a2a540-cd29-7164-a96c-f43fcf6588a7",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社キテレツメンタルワールドの公式発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000006.000045934.html"
+        },
+        {
+          "label": "TuneCore Japan｜キテレツメンタルワールド BLACK",
+          "url": "https://linkco.re/bY3AgTgG?lang=ja"
+        },
+        {
+          "label": "Spotify｜HEART（キテレツメンタルワールド BLACK）",
+          "url": "https://open.spotify.com/track/2fXQJbKM50czprQrW2AdlN"
+        },
+        {
+          "label": "国際交流基金 Performing Arts Network Japan｜牧宗孝（MIKEY）",
+          "url": "https://performingarts.jpf.go.jp/article/person/munetaka-maki/"
+        }
+      ],
+      "order": 3581
+    },
+    {
+      "uuid": "01a2be58-b5c1-744c-8859-dc2eb8741799",
+      "personUuid": "01a2a540-cd29-7164-a96c-f43fcf6588a7",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TuneCore Japan｜キテレツメンタルワールド BLACK",
+          "url": "https://linkco.re/bY3AgTgG?lang=ja"
+        },
+        {
+          "label": "Spotify｜HEART（キテレツメンタルワールド BLACK）",
+          "url": "https://open.spotify.com/track/2fXQJbKM50czprQrW2AdlN"
+        },
+        {
+          "label": "国際交流基金 Performing Arts Network Japan｜牧宗孝（MIKEY）",
+          "url": "https://performingarts.jpf.go.jp/article/person/munetaka-maki/"
+        }
+      ],
+      "order": 3582
+    },
+    {
+      "uuid": "01a2be58-b5c1-77c7-ae27-3d415601da14",
+      "personUuid": "01a2be58-b5c1-794e-bb70-a51ae0eadd4b",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社キテレツメンタルワールドの公式発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000006.000045934.html"
+        },
+        {
+          "label": "TuneCore Japan｜キテレツメンタルワールド BLACK",
+          "url": "https://linkco.re/bY3AgTgG?lang=ja"
+        },
+        {
+          "label": "Spotify｜HEART（キテレツメンタルワールド BLACK）",
+          "url": "https://open.spotify.com/track/2fXQJbKM50czprQrW2AdlN"
+        }
+      ],
+      "order": 3583
+    },
+    {
+      "uuid": "01a2be58-b5c1-7285-a65c-d1f4565ebab9",
+      "personUuid": "01a2be58-b5c1-7f34-a938-a7ae9b8ab9f1",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "TuneCore Japan｜キテレツメンタルワールド BLACK",
+          "url": "https://linkco.re/bY3AgTgG?lang=ja"
+        },
+        {
+          "label": "Spotify｜HEART（キテレツメンタルワールド BLACK）",
+          "url": "https://open.spotify.com/track/2fXQJbKM50czprQrW2AdlN"
+        }
+      ],
+      "order": 3584
     }
   ]
 }
