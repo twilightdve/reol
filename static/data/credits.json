@@ -86181,6 +86181,424 @@
         }
       ],
       "order": 3584
+    },
+    {
+      "uuid": "01a2bed0-52ed-753d-9e01-4710b3814ea2",
+      "personUuid": "01a28f5c-4f71-729e-a61d-da84adc03bd7",
+      "targetKind": "live",
+      "targetUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
+      "itemSongUuid": null,
+      "role": "グッズイラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "コラボアクリルキーホルダーのイラストデザイン。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "望月けい X｜刮目相待 コラボグッズのイラスト",
+          "url": "https://x.com/key_999/status/994159894134644737"
+        }
+      ],
+      "order": 3585
+    },
+    {
+      "uuid": "01a2bed0-52ea-7af3-8d83-7e6f72af3ca9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-88b1-79fe-846b-112b2ad73457",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "全6公演のツアーメンバー。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム ツアーメンバー",
+          "url": "https://www.instagram.com/p/DLPeM5IB4__/"
+        }
+      ],
+      "order": 3586
+    },
+    {
+      "uuid": "01a2bed0-52c4-7821-9a5a-49c3a5f51a99",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3587
+    },
+    {
+      "uuid": "01a2bed0-52c7-7b41-a6b1-0e4cb922f538",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3588
+    },
+    {
+      "uuid": "01a2bed0-52ca-7a9c-891f-8914c7991d07",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b773-7e30-bbfe-256d8dd37b44",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート愛知公演",
+          "url": "https://www.instagram.com/p/Cc3AH8TLVkZ/"
+        }
+      ],
+      "order": 3589
+    },
+    {
+      "uuid": "01a2bed0-52ce-7bf7-b328-fb9312393f34",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3590
+    },
+    {
+      "uuid": "01a2bed0-52d1-79cd-a380-ff2a261969cc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3591
+    },
+    {
+      "uuid": "01a2bed0-52d4-7582-8a29-e8196e503b88",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b901-7484-8cf4-5a234f4fc725",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート大阪公演",
+          "url": "https://www.instagram.com/p/Cc5d5-Qp8tJ/"
+        }
+      ],
+      "order": 3592
+    },
+    {
+      "uuid": "01a2bed0-52d7-7919-b151-0429ce73bd8a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc20-7763-bc08-90bcab6c5a75",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート福岡の担当",
+          "url": "https://www.instagram.com/p/CdFBuLsJHYh/"
+        }
+      ],
+      "order": 3593
+    },
+    {
+      "uuid": "01a2bed0-52db-7974-ada3-36e249470e98",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート宮城公演",
+          "url": "https://www.instagram.com/p/CdVcCUapwEC/"
+        }
+      ],
+      "order": 3594
+    },
+    {
+      "uuid": "01a2bec5-cda0-7346-a97d-068d7a097e55",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bc7a-7981-b946-495d68c449ab",
+      "itemSongUuid": null,
+      "role": "ライヴビジョン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "中川絢音 Instagram｜激情アラート仙台公演",
+          "url": "https://www.instagram.com/p/CdVdeJUP2xB/"
+        }
+      ],
+      "order": 3595
+    },
+    {
+      "uuid": "01a2bed0-52de-7042-9dc5-4facd1c041de",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day1の担当",
+          "url": "https://www.instagram.com/p/Cdh89AaJIt0/"
+        }
+      ],
+      "order": 3596
+    },
+    {
+      "uuid": "01a2bed0-52e1-7cf2-81bb-9fbe48f9e099",
+      "personUuid": "01a2a540-cd29-7164-a96c-f43fcf6588a7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bcdb-782a-9b24-39c6b22953bb",
+      "itemSongUuid": null,
+      "role": "ゲスト出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": "「第六感」のスペシャルゲスト。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day1の担当",
+          "url": "https://www.instagram.com/p/Cdh89AaJIt0/"
+        }
+      ],
+      "order": 3597
+    },
+    {
+      "uuid": "01a2bed0-52e5-7e4f-b082-200d258636d7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-bd47-779e-b8cb-8fa5e03aaf66",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜激情アラート東京day2の担当",
+          "url": "https://www.instagram.com/p/Cdh9LwcpsZj/"
+        }
+      ],
+      "order": 3598
+    },
+    {
+      "uuid": "01a2bed0-52f2-7e7c-ad96-a27a6e15b15d",
+      "personUuid": "01a28f5c-4fa3-77e5-aa38-647753e93da7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "配信リリース時の新ビジュアル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜ゆーれいずみー 新ビジュアル公開",
+          "url": "https://x.com/RRReol_official/status/1153690208426004481"
+        }
+      ],
+      "order": 3599
+    },
+    {
+      "uuid": "01a2bed0-52f5-7805-9ce6-b67685e4ae04",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-acdf-79e4-b6be-f1de4e78e657",
+      "itemSongUuid": null,
+      "role": "ティザー映像制作",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 X｜ゆーれいずみー 新ビジュアル公開",
+          "url": "https://x.com/RRReol_official/status/1153690208426004481"
+        }
+      ],
+      "order": 3600
+    },
+    {
+      "uuid": "01a2bf00-9731-7844-a74a-69e50c7bb45c",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+      "itemSongUuid": null,
+      "role": "ラップ",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        }
+      ],
+      "order": 3601
+    },
+    {
+      "uuid": "01a2bf00-9731-7532-b5e7-5cfc7907d56a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a85-70bb-b8e0-2d45406e4d2f",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜LUVORATORRRRRY! ver れをる feat.nqrse（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23053733"
+        }
+      ],
+      "order": 3602
+    },
+    {
+      "uuid": "01a2bf00-9733-75c2-b0ea-98ea44e79672",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a86-7a5f-9f5d-574c50f6b221",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜+♂ ver れをる（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm23133906"
+        }
+      ],
+      "order": 3603
+    },
+    {
+      "uuid": "01a2bf00-9732-76aa-827b-db795de6c536",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a89-7a55-99d7-754b5f831fb8",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜drop pop candy ver れをるとギガ（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm24029695"
+        }
+      ],
+      "order": 3604
+    },
+    {
+      "uuid": "01a2bf00-9732-770a-9f7a-4764892e85c7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a89-7a55-99d7-754b5f831fb8",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜drop pop candy ver れをるとギガ（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm24029695"
+        }
+      ],
+      "order": 3605
+    },
+    {
+      "uuid": "01a2bf00-9733-7800-89ab-549875e5375d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a27d9a-3a8b-7d90-bc73-a801c6b03aee",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "れをる投稿｜ヒビカセ ver れをる（ニコニコ動画）",
+          "url": "https://www.nicovideo.jp/watch/sm24536932"
+        }
+      ],
+      "order": 3606
     }
   ]
 }
