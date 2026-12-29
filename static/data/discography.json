@@ -683,7 +683,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb"
   },
   {
     "discographyUuid": "01a1afd0-02af-7a6e-9d30-05bb7e8049f7",
@@ -1025,7 +1025,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -3961,7 +3961,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
   },
   {
     "discographyUuid": "019e8282-7bc5-788e-b1dd-ae8c0d910051",
@@ -4454,7 +4454,32 @@
         "discographyReportUrl": "https://www.billboard-japan.com/special/detail/4734"
       }
     ],
-    "posts": [],
+    "posts": [
+      {
+        "discographyPostUuid": "01a2bf62-457a-73f2-a52c-dcc560298348",
+        "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+        "discographyPostId": "1892884148802720023",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🖋️バルーン × Reol × 椎乃味醂 <br>三者鼎談<a href=\"https://t.co/CS57hcpxq5\">https://t.co/CS57hcpxq5</a><br><br>🎧 <a href=\"https://x.com/hashtag/%E3%83%9C%E3%82%AB%E3%82%B3%E3%83%AC2025%E5%86%AC?src=hash&amp;ref_src=twsrc%5Etfw\">#ボカコレ2025冬</a> <br>プレイリスト<a href=\"https://t.co/c9aYiCc44t\">https://t.co/c9aYiCc44t</a><br><br>インタビューとボカコレプレイリスト<br>ニコニコ動画とボーカロイドはもうひとつの学び舎で、青春だったし今もそう<br>どちらもたのしかった~~是非！</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1892884148802720023?ref_src=twsrc%5Etfw\">February 21, 2025</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-79e2-9844-47353b4ffb69",
+        "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+        "discographyPostId": "1892866733066559576",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">景凪くんもといバルーンさん <a href=\"https://x.com/balloon0120?ref_src=twsrc%5Etfw\">@balloon0120</a> の<br>企画アルバム「Fall Apart」へ<br>参加させていただきます<a href=\"https://t.co/QqJ5JVmYCr\">https://t.co/QqJ5JVmYCr</a><br><br>椎乃味醂さん <a href=\"https://x.com/sheeno3rin?ref_src=twsrc%5Etfw\">@sheeno3rin</a> とともに<br>&quot;レディーレ&quot;を表現させていただきました<br>この楽曲を預けてもらえて嬉しいです<br>4月16日リリース、おたのしみに🌂 <a href=\"https://t.co/cJUjt1qWcI\">pic.twitter.com/cJUjt1qWcI</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1892866733066559576?ref_src=twsrc%5Etfw\">February 21, 2025</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-7a36-9b58-76e856c79b0b",
+        "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+        "discographyPostId": "1892887174682726641",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🔸interview🔸<br><br>Billboard JAPAN様（<a href=\"https://x.com/Billboard_JAPAN?ref_src=twsrc%5Etfw\">@Billboard_JAPAN</a>）にて、ボカコレインタビューが公開されました📢<br>バルーンさん、椎乃味醂さんと鼎談させていただきました！ぜひご覧ください🙏<br><br>バルーン企画アルバム『Fall Apart』鼎談　<br>Reol／椎乃味醂が示したもう一つの「レディーレ」…</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1892887174682726641?ref_src=twsrc%5Etfw\">February 21, 2025</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-7dab-b3cc-f5ec70c2b68b",
+        "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+        "discographyPostId": "1892862230095429698",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">バルーンさんの企画アルバム「Fall Apart」にReolの参加が決定！<br>椎乃味醂さんサウンド・プロデュースのもと、「レディーレ」をカバーいたしました<br><br>アルバムは4月16日リリースです<br><br>▼特設サイト<a href=\"https://t.co/B9dgorJ3yv\">https://t.co/B9dgorJ3yv</a> <a href=\"https://t.co/m65anle7s7\">https://t.co/m65anle7s7</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1892862230095429698?ref_src=twsrc%5Etfw\">February 21, 2025</a></blockquote>\n\n"
+      }
+    ],
     "songs": [
       {
         "songUuid": "01a2868f-92aa-78b2-ab70-3a62c6368f72",
@@ -9325,7 +9350,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02512f924f78135ccb95da1bc4"
   },
   {
     "discographyUuid": "019e8282-77a6-767a-bb1a-cb8495efe90d",
@@ -9654,7 +9679,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029e805eb5d22c9261dbaf4479"
   },
   {
     "discographyUuid": "019e8e7b-265e-72ff-82c3-1a32dd3a1fe9",
@@ -11800,7 +11825,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02625536bad765cdba3d90ad85"
   },
   {
     "discographyUuid": "019e8282-76c0-7c8d-9e1c-94feb2480fbc",
@@ -14176,6 +14201,210 @@
         "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
         "discographyPostId": "ig:CjVJAmmpTCV",
         "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-10-05\",\"url\":\"https://www.instagram.com/reel/CjVJAmmpTCV/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-70d0-8efc-74985eebabd8",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "ig:ClH7ybMvgfE",
+        "discographyPostHTML": "{\"handle\":\"_chapanese_\",\"mode\":\"embed\",\"postedAt\":\"2022-11-19\",\"url\":\"https://www.instagram.com/p/ClH7ybMvgfE/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7846-8ea8-b55559a87414",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "ig:CllEQTBPJK6",
+        "discographyPostHTML": "{\"handle\":\"shimp_mn\",\"mode\":\"embed\",\"postedAt\":\"2022-11-30\",\"url\":\"https://www.instagram.com/p/CllEQTBPJK6/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7869-9434-fda1e4c48827",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "ig:ClnR63Lyz5r",
+        "discographyPostHTML": "{\"handle\":\"_aoooooooooo6_\",\"mode\":\"embed\",\"postedAt\":\"2022-12-01\",\"url\":\"https://www.instagram.com/p/ClnR63Lyz5r/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7dca-b4e1-ffc26fd5a793",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "ig:ClXNhPCBKJS",
+        "discographyPostHTML": "{\"handle\":\"takuro.okubo\",\"mode\":\"embed\",\"postedAt\":\"2022-11-25\",\"url\":\"https://www.instagram.com/p/ClXNhPCBKJS/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-a478-7e15-95f1-ad1e2a8ce99e",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1577620417703206912",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【&quot;COLORED DISC&quot;店舗別予約特典】<br><br>今回も充実のラインナップです<br>デザインは楽しみにお待ちください！<br><br>▼特典一覧はこちら <a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a><a href=\"https://t.co/cgjX4UWqXx\">https://t.co/cgjX4UWqXx</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1577620417703206912?ref_src=twsrc%5Etfw\">October 5, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-a93d-7072-a16a-5fe3c5dd893d",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1577623384598335488",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【&quot;COLORED DISC&quot; Legit盤】<br><br>ファンクラブ限定のLegit盤にはReol自身がデザインを手がけた「Legit Hoodie 2022AW」が付録！<br>ワンサイズのみ、完全限定生産となります<br>こちらもデザインをお楽しみにお待ちください！<br><br>▼予約はこちら（FC会員限定） <a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a> <a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a><a href=\"https://t.co/nhDbxZYMbL\">https://t.co/nhDbxZYMbL</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1577623384598335488?ref_src=twsrc%5Etfw\">October 5, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-adf5-737b-8d9c-4fb4f93cf017",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1591996845558988800",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">&quot;COLORED DISC&quot; リリースまであと2日<br><br>iTunes Storeでプリオーダーした方には”Reolシークレット待ち受け画像”をプレゼント🔖<br>ここでしか手に入らない待ち受け画像です🪐<br>〆切は明日15日まで<br><br>🔻詳細<a href=\"https://t.co/224Rzc4X71\">https://t.co/224Rzc4X71</a><br><br>🔗iTunes Pre-order<a href=\"https://t.co/QeDNUbdi5T\">https://t.co/QeDNUbdi5T</a><a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/2nuo20jYtx\">pic.twitter.com/2nuo20jYtx</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1591996845558988800?ref_src=twsrc%5Etfw\">November 14, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-b29d-781a-957d-30d4bbc371cf",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592344133116387328",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「COLORED DISC」 <br>本日CDフラゲ日🎉㊗<br>______________________<br><br>2022.11.16 Release<br>Reol 1st Single CD『COLORED DISC』💿<br>▼予約受付中<a href=\"https://t.co/bvR9JsR0P6\">https://t.co/bvR9JsR0P6</a><br>______________________<br><br>既にゲットされた方、ご感想は <a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> にてお待ちしています！ <a href=\"https://t.co/6WsAnbSYeZ\">pic.twitter.com/6WsAnbSYeZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1592344133116387328?ref_src=twsrc%5Etfw\">November 15, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-b75a-78dd-9c7d-9a4d43535e3c",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592428905688100864",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】<br>『<a href=\"https://x.com/hashtag/COLOREDDISC?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREDDISC</a>』<br>本日入荷日！<br><br>国内外で人気を誇るReol<br>なんとキャリア初のCDシングルをリリース！<br><br>人気ボカロP・ツミキと初タッグを組んだ<br>「赤裸裸」を含んだ1枚！❤️‍🔥<br>特典はポスター！<br>3Fにて展開中！（Yz) <a href=\"https://t.co/HQu6zhySFS\">pic.twitter.com/HQu6zhySFS</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1592428905688100864?ref_src=twsrc%5Etfw\">November 15, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-bbfc-7fe9-b0b1-585a9b6d5710",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592532876985135104",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">⚡️New Single ”COLORED DISC”  Now on Sale⚡️<br><br>▼STREAMING / DOWNLOAD🎧<a href=\"https://t.co/dDTzSGpLEI\">https://t.co/dDTzSGpLEI</a><br><br>▼PACKAGE💿<a href=\"https://t.co/bvR9JsR0P6\">https://t.co/bvR9JsR0P6</a><br><br>▼XFD MOVIE🎞<a href=\"https://t.co/e8CbrZUiNb\">https://t.co/e8CbrZUiNb</a><a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/wBoHcNBNuW\">pic.twitter.com/wBoHcNBNuW</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1592532876985135104?ref_src=twsrc%5Etfw\">November 15, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-c098-72bd-88de-c1d198f4eb08",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592714080359325696",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">________________<br><br>&#39;secret trip&#39; Music Video OUT on 11/16 21:00 JST<br>________________<br><br>「COLORED DISC」収録の新曲「secret trip」のミュージックビデオを今夜21時にプレミア公開します。<br>チャットにはReolも参加予定📢是非リアルタイムでご視聴ください<br><br>🔗<a href=\"https://t.co/clN9zK0Ac8\">https://t.co/clN9zK0Ac8</a><a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/cvynrg9xfB\">pic.twitter.com/cvynrg9xfB</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1592714080359325696?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-c589-7196-926a-4e17c31cdd44",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592714135686389760",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">“幼いReolの逃避行”描く「secret trip」MV公開（コメントあり）<a href=\"https://t.co/yQJ9GQXi3O\">https://t.co/yQJ9GQXi3O</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1592714135686389760?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-ca89-705f-abe1-35eb32d18aa2",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592714322693672960",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、LDN NOISEとタッグを組んだ「secret trip」MVがプレミア公開！<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><a href=\"https://x.com/hashtag/THEFIRSTTIMES?src=hash&amp;ref_src=twsrc%5Etfw\">#THEFIRSTTIMES</a><br><br>▼写真・記事の詳細はこちら</p>&mdash; THE FIRST TIMES_NEWS (@The_FirstTimesN) <a href=\"https://x.com/The_FirstTimesN/status/1592714322693672960?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-cf51-7b34-84e6-a864a30393b5",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592717845368020993",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「COLORED DISC」リリース記念！<br><br>Spotify Canvasシェアキャンペーンがスタート。<br>ご応募いただいた方に「secret trip」オリジナル待ち受け画像をプレゼント！<br><br>▼期間・応募方法<a href=\"https://t.co/QJekT5D4WO\">https://t.co/QJekT5D4WO</a><br><br>🔗’secret tirp’ on Spotify<a href=\"https://t.co/gAq4uMkBXm\">https://t.co/gAq4uMkBXm</a><br><br>ご応募お待ちしております<a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1592717845368020993?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-d3f8-723e-b55a-d92e7202a6a2",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592726733496942594",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、本日発売の新作CD「COLORED DISC」よりLDN NOISEとタッグを組んだ「secret trip」MVを今夜プレミア公開。在りし日のReolとともに秘密の逃避行へ<br><br>🖇記事はこちら(画像7枚)👇<a href=\"https://t.co/m8GPXSTzW4\">https://t.co/m8GPXSTzW4</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#ニュース</a> <a href=\"https://x.com/hashtag/%E6%97%A5%E5%88%8A%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%A1%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97?src=hash&amp;ref_src=twsrc%5Etfw\">#日刊エンタメクリップ</a>🍀 <a href=\"https://t.co/z4WraiP3ua\">pic.twitter.com/z4WraiP3ua</a></p>&mdash; 日刊エンタメクリップ ニュース【公式】🍀 (@entameclipnews) <a href=\"https://x.com/entameclipnews/status/1592726733496942594?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-d8ca-71b8-9adb-41f80d24f7b7",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592805152012275714",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】<a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a><br><br>＼✨本日発売✨／<br><br>New Single『COLORED DISC』💿<br><br>Legit盤は「Legit Hoodie 2022AW(designed by Reol)」が同梱された豪華仕様✨<br>残りわずかとなっておりますので、チェックはお早めに💦<br><br>🔻詳細は<a href=\"https://t.co/yemrHZm9HI\">https://t.co/yemrHZm9HI</a><br><br>※Legit盤のご購入にはFC登録・ログインが必要です <a href=\"https://t.co/FvaeFg6wWd\">pic.twitter.com/FvaeFg6wWd</a></p>&mdash; ソニーミュージックショップ (@SonyMusicShop) <a href=\"https://x.com/SonyMusicShop/status/1592805152012275714?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-dd93-740f-a98b-5c47fa4be6dc",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592828753423798272",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【 <a href=\"https://x.com/hashtag/%E3%82%BF%E3%83%AF%E6%B8%8B%E8%A8%AA%E5%BA%97?src=hash&amp;ref_src=twsrc%5Etfw\">#タワ渋訪店</a> 】<br><br>本日『<a href=\"https://x.com/hashtag/COLOREDDISC?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREDDISC</a>』をリリースした <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんが渋谷店にご来店くださいました！ありがとうございます🥰🥰<br><br>国内外で人気を誇る彼女のキャリア初のCDシングル！いただいたサインとコメントとともに3Fにて展開中です❤️‍🔥❤️‍🔥ぜひチェックしてください☺️☺️(ぴょん) <a href=\"https://t.co/XCNiZi8Na1\">pic.twitter.com/XCNiZi8Na1</a></p>&mdash; タワーレコード渋谷店 (@TOWER_Shibuya) <a href=\"https://x.com/TOWER_Shibuya/status/1592828753423798272?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-e299-7df1-af64-e15ab453af2c",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592841969726025728",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a>】<br>本日はReolさんが訪店してくださいました‼️‼️<br>今週リリースされた『COLORED DISC』は話題作 間違いなしです🎶<br>ポスターと色紙にサインを頂きましたよ😆<br>絶賛展示中になります🖊️✨ <a href=\"https://t.co/m3dXtM8khU\">pic.twitter.com/m3dXtM8khU</a></p>&mdash; HMV&amp;BOOKS SHIBUYA (@HmvBooksShibuya) <a href=\"https://x.com/HmvBooksShibuya/status/1592841969726025728?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-e765-7e0d-9c26-dc0b116418b6",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592849574129176579",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">&#39;secret trip&#39;ミュージック・ビデオ。間もなくプレミア公開！！<br>Reolもチャットで参加中！<br><br>是非一緒にご覧ください<a href=\"https://t.co/clN9zJJxa8\">https://t.co/clN9zJJxa8</a><a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/BezmjF7BrK\">https://t.co/BezmjF7BrK</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1592849574129176579?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-ec03-7b5c-914d-989280175184",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592849965713305600",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">______________________<br><br>Reol - &#39;secret trip&#39; Music Video公開!!<a href=\"https://t.co/clN9zK0Ac8\">https://t.co/clN9zK0Ac8</a><br>______________________<br><br>🪐Fly me to da moon, na baby🪐<br><br>🎧’COLORED DISC’ 配信中<a href=\"https://t.co/dDTzSGpLEI\">https://t.co/dDTzSGpLEI</a><a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/IAtFgHkP2D\">pic.twitter.com/IAtFgHkP2D</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1592849965713305600?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-f0b1-78be-a690-2c59a52a7160",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1592896869356933120",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"en\" dir=\"ltr\">M2.secret trip<br><br>Lyrics by Reol<br>Music by Reol, <a href=\"https://x.com/LDNNOISE?ref_src=twsrc%5Etfw\">@LDNNOISE</a><br>Sound Produced by <a href=\"https://x.com/LDNNOISE?ref_src=twsrc%5Etfw\">@LDNNOISE</a><br>Mixing by <a href=\"https://x.com/doiidp?ref_src=twsrc%5Etfw\">@doiidp</a> <br>Mastering by Chris Gehringer</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1592896869356933120?ref_src=twsrc%5Etfw\">November 16, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-f550-742b-92a4-2ab0c545f5a4",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593061272706482176",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「COLORED DISC」Legit盤付属のLegit hoodie 2022 AW<br><br>Reol自身がデザインを手がけた1着です💫完全限定生産🏃<br>お手元に届いた方の喜びの声、拝見しております🙏<br><br>▼予約はこちら（ファンクラブ会員限定）<a href=\"https://t.co/z9x6FBjyO9\">https://t.co/z9x6FBjyO9</a><a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://x.com/hashtag/ReoLegit?src=hash&amp;ref_src=twsrc%5Etfw\">#ReoLegit</a> <a href=\"https://t.co/K9f7kB2fGv\">https://t.co/K9f7kB2fGv</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1593061272706482176?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-fa04-7ec7-a450-c6a0129805be",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593076469290319872",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【特集】Reolがレーベル移籍後初のCDリリース<br>初シングル「COLORED DISC」インタビュー<br>彼女が長年追求し続けた「Reolとは何か？」の答えに迫る<a href=\"https://x.com/hashtag/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%E3%81%9F%E3%81%8B%E3%81%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#ジャンボたかお</a> <a href=\"https://x.com/hashtag/syudou?src=hash&amp;ref_src=twsrc%5Etfw\">#syudou</a> <a href=\"https://x.com/hashtag/%E6%88%90%E7%94%B0%E6%82%A0%E8%BC%94?src=hash&amp;ref_src=twsrc%5Etfw\">#成田悠輔</a> <a href=\"https://x.com/hashtag/YOASOBI?src=hash&amp;ref_src=twsrc%5Etfw\">#YOASOBI</a> <a href=\"https://x.com/hashtag/LiSA?src=hash&amp;ref_src=twsrc%5Etfw\">#LiSA</a> からのコメントも掲載<a href=\"https://x.com/hashtag/reol?src=hash&amp;ref_src=twsrc%5Etfw\">#reol</a> <a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a><a href=\"https://t.co/RF9OwG9JXI\">https://t.co/RF9OwG9JXI</a> <a href=\"https://t.co/FDx8KzlOcx\">pic.twitter.com/FDx8KzlOcx</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/1593076469290319872?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7e-feb6-7d1f-b414-a053fde88f8a",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593080690190716930",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">⚡️INTERVIEW⚡️<br><br>Reolのインタビューがナタリーにて公開！<br>新作「COLORED DISC」について語り尽くしています<br><br>🔗<a href=\"https://t.co/liWDtFAAc8\">https://t.co/liWDtFAAc8</a><br><br>そして、「COLORED DISC」をお聴きいただいたReolが敬愛してやまないアーティスト、クリエイターの皆様からのメッセージも掲載！<br><br>是非ご覧ください  <a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/ocAMAHhGi7\">pic.twitter.com/ocAMAHhGi7</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1593080690190716930?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-035a-7e35-9e02-2be6f48260da",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593081256455000064",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">レインボー ジャンボたかおさん(<a href=\"https://x.com/kando_jjj?ref_src=twsrc%5Etfw\">@kando_jjj</a>)<br>syudouさん(<a href=\"https://x.com/tikandame?ref_src=twsrc%5Etfw\">@tikandame</a>)<br>成田悠輔さん(<a href=\"https://x.com/narita_yusuke?ref_src=twsrc%5Etfw\">@narita_yusuke</a>)<br>YOASOBI  Ayaseさん(<a href=\"https://x.com/Ayase_0404?ref_src=twsrc%5Etfw\">@Ayase_0404</a>), ikuraさん(<a href=\"https://x.com/ikutalilas?ref_src=twsrc%5Etfw\">@ikutalilas</a>)<br>LiSAさん(<a href=\"https://x.com/LiSA_OLiVE?ref_src=twsrc%5Etfw\">@LiSA_OLiVE</a>)<br><br>温かく力強いReolへのメッセージをありがとうございます...！<a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1593081256455000064?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-081e-71fc-a14e-2dda70a0ce19",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593082402636984321",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)さんのリリースにあたってコメント書かせて頂きました！メンツの並びが素敵過ぎますね🔥改めてリリースおめでとうございます🎉 <a href=\"https://t.co/hsEUj2ecpN\">https://t.co/hsEUj2ecpN</a></p>&mdash; syudou🦩 (@tikandame) <a href=\"https://x.com/tikandame/status/1593082402636984321?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-0ccd-7ac3-9609-12f13a9adc3b",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593082625920753667",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">なんか凄まじいメンバーの中に入れて頂いております。<br>とにかくReolさんはいかちい、、、、<a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/Rwygx7LgUO\">https://t.co/Rwygx7LgUO</a></p>&mdash; レインボー ジャンボたかお (@kando_jjj) <a href=\"https://x.com/kando_jjj/status/1593082625920753667?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-116a-77b4-a098-b7179cd034bd",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593090579961085952",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reolさんの初CDシングル「COLORED DISC」発売に寄せて、Ayase＆ikuraからコメントをお贈りしました！<br>二人にとっても、互いに刺激し合える素敵な仲間だそう。新たな門出に祝福を㊗️<a href=\"https://t.co/PHMZDWBOPR\">https://t.co/PHMZDWBOPR</a></p>&mdash; YOASOBI (@YOASOBI_staff) <a href=\"https://x.com/YOASOBI_staff/status/1593090579961085952?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-15ff-73d8-b833-b1f3f3221cea",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593097873339846656",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">昨日、Reolと店舗さんにご挨拶させていただきました！直筆メッセージやサインを書きましたので、お店に足を運んでみてくださいね🪐<br><br>SHIBUYA TSUTAYA様、TOWER RECORDS渋谷様、HMV&amp;BOOKS SHIBUYA様、ありがとうございました🙌<br>※撮影時のみマスクを外しております。<a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/PvPvajEQzw\">pic.twitter.com/PvPvajEQzw</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1593097873339846656?ref_src=twsrc%5Etfw\">November 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-1a9c-79ab-adcd-62f93607fa45",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1593557838076383236",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">⚡️INTERVIEW⚡️<br><br>Reolインタビュー記事がsmart WEBにて掲載されています！「COLORED DISC」について、そしてこの先の展望についても語りました<br>是非ご覧ください <a href=\"https://x.com/hashtag/COLOREOL?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREOL</a> <a href=\"https://t.co/QQZRGWQHF8\">https://t.co/QQZRGWQHF8</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1593557838076383236?ref_src=twsrc%5Etfw\">November 18, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-1f4a-7cb5-99a4-18962c070ea2",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1597148146815356928",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「secret trip」Spotify Canvasシェアキャンペーンは明日29日〆切となります！<br>ぜひご応募ください🪐 <a href=\"https://t.co/GfndkJe2rZ\">https://t.co/GfndkJe2rZ</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1597148146815356928?ref_src=twsrc%5Etfw\">November 28, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-242f-7a1e-9e72-445cdfca5ed2",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1597903785275555841",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">＼B-PASS 2023年1月号／<br><br>🟨Reol<br><br>キャリア初となるCDシングル「COLORED DISC」で、彼女がパッケージしたかったものとは? 制作とその合間の息抜きについてなど、じっくりと語ってもらいました。インタビュー＋撮り下ろしカットでお送りする8P特集💿⚡️<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/COLOREDDISC?src=hash&amp;ref_src=twsrc%5Etfw\">#COLOREDDISC</a><br><br>🔗<a href=\"https://t.co/BD2GDK6zdx\">https://t.co/BD2GDK6zdx</a> <a href=\"https://t.co/xjIK5SAcMk\">pic.twitter.com/xjIK5SAcMk</a></p>&mdash; B-PASS（ビーパス）編集部 (@BP_40th) <a href=\"https://x.com/BP_40th/status/1597903785275555841?ref_src=twsrc%5Etfw\">November 30, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-28ee-7afd-8a1c-6a4ef1eae678",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1598192629900247041",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【MV公開】<br>Reol - 「secret trip」<br><br>中川・根本出演させて頂きました🐰🐻<br>(さて、どこにいるでしょうか？！)<br><br>昔、自分が遊んだ玩具箱や、大切にしていた宝箱を開けるような気持ちを思い出しながら観てほしいMVです🎁🤖🎹<br><br>👇<a href=\"https://t.co/xOTv1MV21c\">https://t.co/xOTv1MV21c</a><a href=\"https://x.com/hashtag/reol?src=hash&amp;ref_src=twsrc%5Etfw\">#reol</a> <a href=\"https://t.co/qZRTL0CH3g\">https://t.co/qZRTL0CH3g</a> <a href=\"https://t.co/dDjWJMHtHh\">pic.twitter.com/dDjWJMHtHh</a></p>&mdash; 水中めがね∞ (@suimega8) <a href=\"https://x.com/suimega8/status/1598192629900247041?ref_src=twsrc%5Etfw\">December 1, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-2db2-772e-a453-d7b95a7dab82",
+        "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
+        "discographyPostId": "1601139601212588032",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">／<br>📘B-PASS 2023年1月号<br>✨好評発売中✨<br>＼<br><br>好評発売中『B-PASS 1月号』では、<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> さんをカラー8Pで特集‼️<br>最新シングル「COLORED DISC」についてのインタビュー＋撮り下ろしカットをお届け致します💿⚡️<a href=\"https://x.com/hashtag/BPASS?src=hash&amp;ref_src=twsrc%5Etfw\">#BPASS</a><br><br>▼お求めはコチラ<a href=\"https://t.co/LzGre9iyLO\">https://t.co/LzGre9iyLO</a> <a href=\"https://t.co/dIhulUQj78\">pic.twitter.com/dIhulUQj78</a></p>&mdash; B-PASS（ビーパス）編集部 (@BP_40th) <a href=\"https://x.com/BP_40th/status/1601139601212588032?ref_src=twsrc%5Etfw\">December 9, 2022</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -14904,6 +15133,30 @@
         "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
         "discographyPostId": "1559873784689328130",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">れをるさんのNo title Seaside RemixのMV制作させて頂きました〜〜！ずーっと曲も映像もだいすきな作品だったのでとっても感激です最高感謝！み！て！ <a href=\"https://t.co/BlvR9LRFuu\">https://t.co/BlvR9LRFuu</a></p>&mdash; 筆者 (@hissya) <a href=\"https://x.com/hissya/status/1559873784689328130?ref_src=twsrc%5Etfw\">August 17, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf4d-4ac3-7547-a255-18628577e53c",
+        "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
+        "discographyPostId": "1557925555957166081",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">🌊New Release🌊<br>______________________<br><br>「No title - Seaside Remix」<br>2022.08.17.0:00<br>配信決定!!<br>______________________<br><br>Rearranged by ぬゆり(<a href=\"https://x.com/nulut?ref_src=twsrc%5Etfw\">@nulut</a>)<br>Additional Chorus by Reol2022<br><br>「No title」Original Ver.<a href=\"https://t.co/gXL1B6XmqX\">https://t.co/gXL1B6XmqX</a><a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><a href=\"https://x.com/hashtag/%E3%81%AC%E3%82%86%E3%82%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#ぬゆり</a><a href=\"https://x.com/hashtag/Notitle?src=hash&amp;ref_src=twsrc%5Etfw\">#Notitle</a> <a href=\"https://t.co/l2LMjlzdun\">pic.twitter.com/l2LMjlzdun</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1557925555957166081?ref_src=twsrc%5Etfw\">August 12, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf4d-4ac3-78f2-b075-a5acfcf4b3c1",
+        "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
+        "discographyPostId": "1557928105167421440",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">恐れ多くも「No title」リミックスさせていただきました…！<br>8/17　よろしくお願いします！！<a href=\"https://t.co/n83BTudJWr\">https://t.co/n83BTudJWr</a></p>&mdash; ぬゆり / Lanndo (@nulut) <a href=\"https://x.com/nulut/status/1557928105167421440?ref_src=twsrc%5Etfw\">August 12, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf4d-4ac3-79af-969f-8bb172f4974f",
+        "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
+        "discographyPostId": "1558032070890229760",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、ボカロP・ぬゆり手掛けた「No title」リミックスを配信リリース <a href=\"https://t.co/cvnwbvQqDA\">https://t.co/cvnwbvQqDA</a> <a href=\"https://t.co/JCYwSe2Zve\">pic.twitter.com/JCYwSe2Zve</a></p>&mdash; Billboard JAPAN（ビルボードジャパン） (@Billboard_JAPAN) <a href=\"https://x.com/Billboard_JAPAN/status/1558032070890229760?ref_src=twsrc%5Etfw\">August 12, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf4d-4ac3-7f29-baa3-b04bcee422e9",
+        "discographyUuid": "019e8282-74c4-7ccc-89ae-85d89c764bea",
+        "discographyPostId": "1557942108316569601",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">Reol、YouTube登録者数が150万人を突破！<br><br>「No title-Seaside Remix」の配信リリースが決定<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/%E3%81%AC%E3%82%86%E3%82%8A?src=hash&amp;ref_src=twsrc%5Etfw\">#ぬゆり</a> <a href=\"https://x.com/hashtag/THEFIRSTTIMES?src=hash&amp;ref_src=twsrc%5Etfw\">#THEFIRSTTIMES</a> <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <br><br>▼写真・記事の詳細はこちら<a href=\"https://t.co/H9tkQLw6iA\">https://t.co/H9tkQLw6iA</a> <a href=\"https://t.co/hTMOn69PpR\">pic.twitter.com/hTMOn69PpR</a></p>&mdash; THE FIRST TIMES_NEWS (@The_FirstTimesN) <a href=\"https://x.com/The_FirstTimesN/status/1557942108316569601?ref_src=twsrc%5Etfw\">August 12, 2022</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -15609,6 +15862,36 @@
         "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
         "discographyPostId": "1564428670487236609",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「<a href=\"https://x.com/hashtag/%E3%81%BC%E3%82%93%E3%83%80%E3%83%B3%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw\">#ぼんダンス</a>」チャレンジ on TikTok、たくさんのご参加ありがとうございました！！<br><br>当選者には随時TikTokで連絡しています！プッシュ通知をONにしてチェックしてくださいね✅<a href=\"https://x.com/hashtag/%E7%85%BD%E3%81%92%E3%82%84%E5%B0%8A%E3%81%97?src=hash&amp;ref_src=twsrc%5Etfw\">#煽げや尊し</a> <a href=\"https://t.co/DSjThq6nnv\">https://t.co/DSjThq6nnv</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1564428670487236609?ref_src=twsrc%5Etfw\">August 30, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7394-a7c9-4fa1a7c4b215",
+        "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
+        "discographyPostId": "ig:CghS_RPvm9x",
+        "discographyPostHTML": "{\"handle\":\"_aoooooooooo6_\",\"mode\":\"embed\",\"postedAt\":\"2022-07-28\",\"url\":\"https://www.instagram.com/p/CghS_RPvm9x/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-783a-b1f0-f07bc88e4fe3",
+        "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
+        "discographyPostId": "ig:CghUGNnvh5N",
+        "discographyPostHTML": "{\"handle\":\"shimp_mn\",\"mode\":\"embed\",\"postedAt\":\"2022-07-28\",\"url\":\"https://www.instagram.com/p/CghUGNnvh5N/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7b51-8ad8-dbbbc848370c",
+        "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
+        "discographyPostId": "ig:CgbgrFAJ2T1",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2022-07-25\",\"url\":\"https://www.instagram.com/p/CgbgrFAJ2T1/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7ed0-87cf-321065265084",
+        "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
+        "discographyPostId": "ig:Cgn-L1zJU53",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-07-30\",\"url\":\"https://www.instagram.com/p/Cgn-L1zJU53/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf63-ee18-7f09-a90d-9f83dbf21c9a",
+        "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
+        "discographyPostId": "ig:CgbrpWfJ55Z",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-07-25\",\"url\":\"https://www.instagram.com/p/CgbrpWfJ55Z/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -15650,7 +15933,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02abf2335ab68564cfed92ffe4"
   },
   {
     "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
@@ -17193,6 +17476,48 @@
         "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
         "discographyPostId": "ig:CX2rOn8ptli",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2021-12-24\",\"url\":\"https://www.instagram.com/p/CX2rOn8ptli/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2b-bfe5-7597-a3cf-73cdae885030",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CXd12bwBeZB",
+        "discographyPostHTML": "{\"handle\":\"sky_twilight\",\"mode\":\"embed\",\"postedAt\":\"2021-12-14\",\"url\":\"https://www.instagram.com/p/CXd12bwBeZB/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2d-49a4-71c3-9b95-d2bb3eed0817",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CZeBfAlJeNR",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-02-02\",\"url\":\"https://www.instagram.com/p/CZeBfAlJeNR/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2d-49a4-742c-8790-6e5f92c7c254",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CZoUonWJtu6",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-02-06\",\"url\":\"https://www.instagram.com/p/CZoUonWJtu6/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2d-49a4-7768-b4dd-d6e3e4f4f7ee",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CZjLET-pfcH",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-02-04\",\"url\":\"https://www.instagram.com/p/CZjLET-pfcH/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2d-49a4-7b2a-a14c-fbcdc0492d6c",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CZq5nEwJO0O",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-02-07\",\"url\":\"https://www.instagram.com/p/CZq5nEwJO0O/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2d-49a4-7d3e-8d4e-30d9c981338d",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CZgmWg8prrZ",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-02-03\",\"url\":\"https://www.instagram.com/p/CZgmWg8prrZ/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf2d-49a4-7f6f-b90b-84374b47f549",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CZlv6jFJbRH",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-02-05\",\"url\":\"https://www.instagram.com/p/CZlv6jFJbRH/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -18305,6 +18630,12 @@
         "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
         "discographyPostId": "1420721214096510981",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">新曲「白夜」が現在様々な配信サービスにて急上昇中📈✨✨<br><br>皆様のお陰です、たくさんのシェア本当にありがとうございます🙏<br>今後も色々な形で、Reolの音楽をお楽しみください！<br><br>白夜 / White Midnight <a href=\"https://x.com/hashtag/ReolWM?src=hash&amp;ref_src=twsrc%5Etfw\">#ReolWM</a><a href=\"https://t.co/cRfozsoACk\">https://t.co/cRfozsoACk</a> <a href=\"https://t.co/sZnSDes9Az\">pic.twitter.com/sZnSDes9Az</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1420721214096510981?ref_src=twsrc%5Etfw\">July 29, 2021</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf2b-bfe5-7b3c-ae66-42d0b23ed1dc",
+        "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+        "discographyPostId": "ig:CXd12bwBeZB",
+        "discographyPostHTML": "{\"handle\":\"sky_twilight\",\"mode\":\"embed\",\"postedAt\":\"2021-12-14\",\"url\":\"https://www.instagram.com/p/CXd12bwBeZB/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -22188,7 +22519,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b20063d3a6d09bde8c383358"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b20063d3a6d09bde8c383358"
   },
   {
     "discographyUuid": "019e8282-6ac8-7ed7-abd4-1e883a2cba06",
@@ -26836,7 +27167,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bbeef1892f5f0828f7818776"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bbeef1892f5f0828f7818776"
   },
   {
     "discographyUuid": "019e8282-654b-730d-b992-f93b7917576a",
@@ -27171,7 +27502,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
   },
   {
     "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
@@ -28010,6 +28341,12 @@
         "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
         "discographyPostId": "ig:BJPxPFQBQ2I",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2016-08-18\",\"url\":\"https://www.instagram.com/p/BJPxPFQBQ2I/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2bf7f-325e-7d58-87ce-c7355826d107",
+        "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
+        "discographyPostId": "793002541520818176",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【インタビュー】REOLが語る、“異質”のクリエイター3人がタッグ組んだ理由「精神的な部分で共鳴できる」<a href=\"https://t.co/PUCj4wDLAy\">https://t.co/PUCj4wDLAy</a> <a href=\"https://t.co/PVCXTQcQzZ\">pic.twitter.com/PVCXTQcQzZ</a></p>&mdash; Real Sound（リアルサウンド） (@realsoundjp) <a href=\"https://x.com/realsoundjp/status/793002541520818176?ref_src=twsrc%5Etfw\">October 31, 2016</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -28495,7 +28832,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667"
   },
   {
     "discographyUuid": "019e8282-6394-7946-8d73-5f4c8bba1514",
@@ -29959,7 +30296,26 @@
         "discographyReportUrl": "https://mbmelodies.substack.com/p/make-believe-mailer-121-reol-2015"
       }
     ],
-    "posts": [],
+    "posts": [
+      {
+        "discographyPostUuid": "01a2bf62-457a-70af-bd46-ddad41cc1182",
+        "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
+        "discographyPostId": "583917963440361472",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「ロジックエージェント」: <a href=\"https://t.co/67PIGR1MU7\">https://t.co/67PIGR1MU7</a> 　　Youtubeにもあがっているの</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/583917963440361472?ref_src=twsrc%5Etfw\">April 3, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-74ae-8e4e-8632bdb24118",
+        "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
+        "discographyPostId": "583917467820429312",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">「 ロジックエージェント 」 (3:34) <a href=\"http://t.co/9UlGIu35TC\">http://t.co/9UlGIu35TC</a> <a href=\"https://x.com/hashtag/sm25938273?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25938273</a>　　動画を作りましたnikiさんとれをる氏の凄く胸アツなやつです見てね　早く見て　見て</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/583917467820429312?ref_src=twsrc%5Etfw\">April 3, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-77c9-94f8-1d17139bb158",
+        "discographyUuid": "019e8282-6045-7fcc-a476-f98242270d11",
+        "discographyPostId": "583935235240230912",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">れをるさんに書き下ろしの新作でーす「 ロジックエージェント 」 (3:34) <a href=\"http://t.co/ulEmwOr9ts\">http://t.co/ulEmwOr9ts</a> <a href=\"https://x.com/hashtag/sm25938273?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25938273</a></p>&mdash; niki (@niki_reverse) <a href=\"https://x.com/niki_reverse/status/583935235240230912?ref_src=twsrc%5Etfw\">April 3, 2015</a></blockquote>\n\n"
+      }
+    ],
     "songs": [
       {
         "songUuid": "01a27d9a-3a91-7332-b14a-9fc9fdf0f15d",
@@ -30026,6 +30382,18 @@
         "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
         "discographyPostId": "1902525498166485137",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日3月20日で10周年🎉<br>『〔れをる〕 妄想税 〔nqrse〕』<br><br>リズミカルでクリアな歌声が素敵なれをるさん(<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>)と、<br>クールなリリックセンスと低音が効いたnqrseさん(<a href=\"https://x.com/nqrse?ref_src=twsrc%5Etfw\">@nqrse</a>)のRap🎤✨<br>コントラストがたまらない一曲❣<a href=\"https://t.co/XCs6rOiX8k\">https://t.co/XCs6rOiX8k</a><br><br>Mix:ギガ <a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Special Thanks:お菊 <a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/1902525498166485137?ref_src=twsrc%5Etfw\">March 20, 2025</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-7345-baa4-ecb07c634566",
+        "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
+        "discographyPostId": "578893256307560448",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる〕 妄想税 〔nqrse〕 (3:35) <a href=\"http://t.co/nMqVtqMMVb\">http://t.co/nMqVtqMMVb</a> <a href=\"https://x.com/hashtag/sm25833043?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25833043</a>　ラップ部分の歌詞を動画内に入れさせてもらいましたですや</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/578893256307560448?ref_src=twsrc%5Etfw\">March 20, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-78ef-8e08-4188c8206e5c",
+        "discographyUuid": "019e8282-5fdd-77e0-a753-b71563ba01c6",
+        "discographyPostId": "578891750397235200",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【動画】〔れをる〕 妄想税 〔nqrse〕 <a href=\"http://t.co/Mh8lrD7q0D\">http://t.co/Mh8lrD7q0D</a> を投稿しました。 <a href=\"https://x.com/hashtag/sm25833043?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25833043</a>    とうこうされました😇</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/578891750397235200?ref_src=twsrc%5Etfw\">March 20, 2015</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -30110,7 +30478,74 @@
     "themeColorSecondary": null,
     "spotifyAlbumId": null,
     "reports": [],
-    "posts": [],
+    "posts": [
+      {
+        "discographyPostUuid": "01a2bf97-3975-762e-89ad-f5bf85cf1ae6",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "542639875237769216",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【動画】【kradness＆れをる】 鬼KYOKAN 【歌ってみた】 <a href=\"http://t.co/9riR6jNpOY\">http://t.co/9riR6jNpOY</a> を投稿しました。 <a href=\"https://x.com/hashtag/sm25091605?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25091605</a></p>&mdash; Kradness＠2027年7月3日ワンマン (@kradness55) <a href=\"https://x.com/kradness55/status/542639875237769216?ref_src=twsrc%5Etfw\">December 10, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7520-8508-d42c05548242",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "542644293119115264",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">△○□×さんお菊さんkradnessさんれをるさんありがとうございました</p>&mdash; ワンオポ/ワンダフル☆オポチュニティ！ (@WAN_OPO) <a href=\"https://x.com/WAN_OPO/status/542644293119115264?ref_src=twsrc%5Etfw\">December 10, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-793c-9ba3-52948179476b",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "543750300725547008",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">先日告知しました！どちらも宜しくお願いします！<br><br>【kradness＆れをる】鬼KYOKAN【歌ってみた】 <a href=\"http://t.co/9riR6jNpOY\">http://t.co/9riR6jNpOY</a> <br><br>2nd アルバム「KRAD MATRiX」2015年3月4日発売決定！ → <a href=\"http://t.co/wD1xpASBSq\">http://t.co/wD1xpASBSq</a></p>&mdash; Kradness＠2027年7月3日ワンマン (@kradness55) <a href=\"https://x.com/kradness55/status/543750300725547008?ref_src=twsrc%5Etfw\">December 13, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7aa8-ad51-8fd02c34bf2e",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "545881708013162497",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">先週告知しました！宜しくお願いします！<br><br>【kradness＆れをる】鬼KYOKAN【歌ってみた】 <a href=\"http://t.co/9riR6jNpOY\">http://t.co/9riR6jNpOY</a> <br><br>2nd アルバム「KRAD MATRiX」2015年3月4日発売決定！ → <a href=\"http://t.co/wD1xpASBSq\">http://t.co/wD1xpASBSq</a></p>&mdash; Kradness＠2027年7月3日ワンマン (@kradness55) <a href=\"https://x.com/kradness55/status/545881708013162497?ref_src=twsrc%5Etfw\">December 19, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7b2f-865a-4e2550670313",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "543369408714788865",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">2ndアルバム収録曲の中から1曲投稿してました！よろしくお願いします！<br>【動画】【kradness＆れをる】 鬼KYOKAN 【歌ってみた】 <a href=\"http://t.co/9riR6jNpOY\">http://t.co/9riR6jNpOY</a>  <a href=\"https://x.com/hashtag/sm25091605?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25091605</a></p>&mdash; Kradness＠2027年7月3日ワンマン (@kradness55) <a href=\"https://x.com/kradness55/status/543369408714788865?ref_src=twsrc%5Etfw\">December 12, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7bc9-a853-74744d0e168e",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "542643805963288577",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> こちらこそありがとうございました！かわいくてかっこいい歌声で聞いてて楽しかったです^^</p>&mdash; ワンオポ/ワンダフル☆オポチュニティ！ (@WAN_OPO) <a href=\"https://x.com/WAN_OPO/status/542643805963288577?ref_src=twsrc%5Etfw\">December 10, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7c18-a31a-3e1bf560fe1b",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "542658386555195393",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">YouTubeにも投稿しました！<br>【kradness＆れをる】 鬼KYOKAN 【歌ってみた】: <a href=\"http://t.co/vlFssOk8qD\">http://t.co/vlFssOk8qD</a> <a href=\"https://x.com/YouTube?ref_src=twsrc%5Etfw\">@YouTube</a>さんから</p>&mdash; Kradness＠2027年7月3日ワンマン (@kradness55) <a href=\"https://x.com/kradness55/status/542658386555195393?ref_src=twsrc%5Etfw\">December 10, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7cdb-a9ab-15cd2a69b2bc",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "544823283959332864",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">12月18日からKONAMIさんの音楽ゲーム「SOUND VOLTEX III」にて先日投稿した「鬼KYOKAN / kradness＆れをる」が配信されます！ぜひプレイしてみてね！　→ <a href=\"http://t.co/8KTleSxjEt\">http://t.co/8KTleSxjEt</a></p>&mdash; Kradness＠2027年7月3日ワンマン (@kradness55) <a href=\"https://x.com/kradness55/status/544823283959332864?ref_src=twsrc%5Etfw\">December 16, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7d6b-815f-0a98b898723e",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "542645411597398017",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/miwasiba?ref_src=twsrc%5Etfw\">@miwasiba</a> お疲れ様でした～！kradnessさんれをるさんVerもリンレンVerもちょう可愛かったです！ありがとうございました</p>&mdash; ワンオポ/ワンダフル☆オポチュニティ！ (@WAN_OPO) <a href=\"https://x.com/WAN_OPO/status/542645411597398017?ref_src=twsrc%5Etfw\">December 10, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7da6-a86e-90cffec3bedf",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "544822946846351360",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">鬼KYOKAN サンボル入曲決定<a href=\"http://t.co/Oo3hEiOzmG\">http://t.co/Oo3hEiOzmG</a> …【kradness＆れをる】 鬼KYOKAN 【歌ってみた】<a href=\"http://t.co/64kuaJG5Nb\">http://t.co/64kuaJG5Nb</a>  【鏡音リンレン】鬼KYOKAN【オリジナルMV】<a href=\"http://t.co/NKHzjHobHM\">http://t.co/NKHzjHobHM</a></p>&mdash; ワンオポ/ワンダフル☆オポチュニティ！ (@WAN_OPO) <a href=\"https://x.com/WAN_OPO/status/544822946846351360?ref_src=twsrc%5Etfw\">December 16, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf97-3976-7fe8-b4a8-6eba3d8be064",
+        "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
+        "discographyPostId": "542643465750728705",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">【kradness＆れをる】 鬼KYOKAN 【歌ってみた】 (3:30) <a href=\"http://t.co/O6W88Ef4aO\">http://t.co/O6W88Ef4aO</a> <a href=\"https://x.com/hashtag/sm25091605?src=hash&amp;ref_src=twsrc%5Etfw\">#sm25091605</a>　　動画を作りました！！！！！！！！！！！！！！！</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/542643465750728705?ref_src=twsrc%5Etfw\">December 10, 2014</a></blockquote>\n\n"
+      }
+    ],
     "songs": [
       {
         "songUuid": "01a2a889-4fa2-7c49-815b-a142c622af66",
@@ -31485,6 +31920,18 @@
         "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
         "discographyPostId": "416215506417221634",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる〕 一心不乱 〔feat ill.bell,nqrse〕 (3:18) <a href=\"http://t.co/u7z7GAfLMD\">http://t.co/u7z7GAfLMD</a> <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a>　帰宅してちゃんとみたんですけど　これかっこいいですね（KONAMI）</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/416215506417221634?ref_src=twsrc%5Etfw\">December 26, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-70ae-b1fa-b9e82108cc39",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "570243724292198401",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる〕 一心不乱 〔feat ill.bell,nqrse〕 (3:18) <a href=\"http://t.co/u7z7GAfLMD\">http://t.co/u7z7GAfLMD</a> <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a>   100まんさいせい イェ〜〜〜〜〜イ👊 ありがとう😳</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/570243724292198401?ref_src=twsrc%5Etfw\">February 24, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2bf62-457a-7a73-8951-6d79d41fec6a",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "570250799369990144",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">おおう！本当だ、数字が見たことない桁に！めでたい！有難うございます。 〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕 (3:18) <a href=\"http://t.co/mLXmvr3Apx\">http://t.co/mLXmvr3Apx</a> <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a></p>&mdash; ill.bell (@illbell) <a href=\"https://x.com/illbell/status/570250799369990144?ref_src=twsrc%5Etfw\">February 24, 2015</a></blockquote>\n\n"
       }
     ],
     "songs": [
