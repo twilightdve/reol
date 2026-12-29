@@ -7264,7 +7264,12 @@
       "aliases": [],
       "headline": "ヘアメイク",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/toyoda_madoka/"
+        }
+      ],
       "sources": [
         {
           "label": "Reol - 'Q?' Music Video",
@@ -14046,6 +14051,38 @@
         {
           "label": "TuneCore Japan｜キテレツメンタルワールド BLACK",
           "url": "https://linkco.re/bY3AgTgG?lang=ja"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bfda-c1f5-71a5-8ff0-b23892768c7d",
+      "slug": "person-92768c7d",
+      "name": "浅色朵拉",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": "Reolのライヴ公演写真の撮影を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム 成都公演",
+          "url": "https://www.instagram.com/p/DLPggy1Bt36/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2bfda-c1f5-758f-bc17-fa19ca470beb",
+      "slug": "person-ca470beb",
+      "name": "猫田短",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真撮影",
+      "summary": "Reolのライヴ公演写真の撮影を担当。",
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜カルチュア・カリキュラム 成都公演",
+          "url": "https://www.instagram.com/p/DLPggy1Bt36/"
         }
       ]
     }
@@ -86603,6 +86640,82 @@
         }
       ],
       "order": 3606
+    },
+    {
+      "uuid": "01a2bfb2-8c86-7318-91cc-4f9b50856ce2",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9677-71ba-834f-526dbc3b7b50",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL「ちるちる」公式MVの概要欄",
+          "url": "https://www.youtube.com/watch?v=VVaNq9uSJgY"
+        }
+      ],
+      "order": 3607
+    },
+    {
+      "uuid": "01a2bfda-e4d2-7278-a3b0-2f4fb18c3375",
+      "personUuid": "01a2a31c-d742-717c-b02d-32e071b09c9f",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b92f-7d20-bd2e-2189afd4074b",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜secret trip の担当",
+          "url": "https://x.com/RRReol/status/1592896869356933120"
+        }
+      ],
+      "order": 3608
+    },
+    {
+      "uuid": "01a2bfda-e4d2-7278-a3b0-2f50a4d9ba13",
+      "personUuid": "01a2aeb2-d82f-78a8-b770-adf28ae677c4",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b92f-7d20-bd2e-2189afd4074b",
+      "itemSongUuid": null,
+      "role": "マスタリング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜secret trip の担当",
+          "url": "https://x.com/RRReol/status/1592896869356933120"
+        }
+      ],
+      "order": 3609
+    },
+    {
+      "uuid": "01a2bfb2-8c86-7429-9583-765265664989",
+      "personUuid": "01a2be58-b5c1-7f34-a938-a7ae9b8ab9f1",
+      "targetKind": "song",
+      "targetUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
+      "itemSongUuid": null,
+      "role": "編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "東京ゲゲゲイ「HEART」公式MVの概要欄",
+          "url": "https://www.youtube.com/watch?v=nRWw-SfmLNw"
+        }
+      ],
+      "order": 3610
     }
   ]
 }
