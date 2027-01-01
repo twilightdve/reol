@@ -189,7 +189,12 @@
       ],
       "headline": "ドラム",
       "summary": null,
-      "links": [],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/shunsukedrums/"
+        }
+      ],
       "sources": [
         {
           "label": "「宵々古今」日本武道館 公式ライヴ映像",
@@ -210,6 +215,10 @@
         {
           "label": "Reol公式特設サイト「音沙汰」2027",
           "url": "https://reol.jp/feature/otosata_2027"
+        },
+        {
+          "label": "BLUE NOTE PLACE 出演者プロフィール（上原俊亮）",
+          "url": "https://www.bluenoteplace.jp/live/ai-furusato-240630/"
         }
       ]
     },
@@ -94382,6 +94391,170 @@
         }
       ],
       "order": 3934
+    },
+    {
+      "uuid": "01a2d226-ad19-724d-a226-89f885e2a228",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a79f-7f1d-aa5b-1217419bf9be",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MIFツアー東京ファイナル映像の収録告知",
+          "url": "https://x.com/setsat666/status/1088842490612920320"
+        }
+      ],
+      "order": 3935
+    },
+    {
+      "uuid": "01a2d21a-b193-7765-8c79-6802582c6265",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": "019e82a7-0fe2-7987-8c36-8d6d954a200c",
+      "role": "ライヴアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓本人の投稿（Hameln [Live at OTOSATA Tokyo]）",
+          "url": "https://x.com/setsat666/status/1441740811595501574"
+        },
+        {
+          "label": "Reol - Hameln [Live at OTOSATA Tokyo]",
+          "url": "https://www.youtube.com/watch?v=UFLxRQ-S374"
+        }
+      ],
+      "order": 3936
+    },
+    {
+      "uuid": "01a2d21a-b193-7765-8c79-6803f757f8bf",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b648-7830-b110-8a8f621d156c",
+      "itemSongUuid": "019e82a7-0fe2-7987-8c36-8d6d954a200c",
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓本人の投稿（Hameln [Live at OTOSATA Tokyo]）",
+          "url": "https://x.com/setsat666/status/1441740811595501574"
+        }
+      ],
+      "order": 3937
+    },
+    {
+      "uuid": "01a2d21a-b195-704c-970c-0abccc9faf91",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞の投稿（ROCK IN JAPAN FESTIVAL 2022への参加）",
+          "url": "https://x.com/suimega8/status/1549308295441448960"
+        },
+        {
+          "label": "Reol本人 Instagram｜ROCK IN JAPAN FESTIVAL 2022の担当",
+          "url": "https://www.instagram.com/p/Cg8vCawJ2TT/"
+        }
+      ],
+      "order": 3938
+    },
+    {
+      "uuid": "01a2d21a-b195-704c-970c-0abd63d67463",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-be0d-7313-9126-280dce017540",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞の投稿（ROCK IN JAPAN FESTIVAL 2022への参加）",
+          "url": "https://x.com/suimega8/status/1549308295441448960"
+        },
+        {
+          "label": "根本紳平 Instagram｜ROCK IN JAPAN FESTIVAL 2022の出演報告",
+          "url": "https://www.instagram.com/p/ChCM2Z4vUfR/"
+        }
+      ],
+      "order": 3939
+    },
+    {
+      "uuid": "01a2d21a-b192-735c-8ec5-a8b0dd815b4a",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9eea-7677-822b-93f7cf6fbc6a",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 公式X（SAIREN）",
+          "url": "https://x.com/setsat666/status/1030396406027055104"
+        }
+      ],
+      "order": 3940
+    },
+    {
+      "uuid": "01a2d21a-b191-7231-97a9-1949da576f6e",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-eb4a-7a57-bbd9-3ae17a084e6f",
+      "itemSongUuid": null,
+      "role": "ストリングスアレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓本人の投稿（No title' in NIPPON BUDOKANのEcho）",
+          "url": "https://x.com/setsat666/status/1960862419313680683"
+        }
+      ],
+      "order": 3941
+    },
+    {
+      "uuid": "01a2d1e2-991d-703b-8a5c-77ad64dd97c1",
+      "personUuid": "01a2a38c-51fe-7b5a-8664-e1f9a1d73e4b",
+      "targetKind": "song",
+      "targetUuid": "01a293ef-137d-7477-88b9-6c631fce2c91",
+      "itemSongUuid": null,
+      "role": "コンポジット",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": "概要欄の「Director, Edit & Composition」のComposition（映像の合成）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "虚像のCarousel 公式MV（概要欄）",
+          "url": "https://www.youtube.com/watch?v=JddQTOY9MZI"
+        }
+      ],
+      "order": 3942
     }
   ]
 }
