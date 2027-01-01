@@ -206,6 +206,11 @@
       },
       "releases": [
         {
+          "title": "東方ボカロEDM2",
+          "slug": "toho-vocaloid-edm2",
+          "releaseDate": "2014-08-16"
+        },
+        {
           "title": "No title-",
           "slug": "no-title-2",
           "releaseDate": "2014-08-17"
@@ -289,9 +294,9 @@
       "liveItemCount": 2,
       "performanceCount": 16,
       "latestRelease": {
-        "title": "【kradness＆れをる】 鬼KYOKAN",
-        "slug": "kradness-oni-kyokan",
-        "releaseDate": "2014-12-10"
+        "title": "東方ボーカルEDM2",
+        "slug": "toho-vocal-edm2",
+        "releaseDate": "2014-12-29"
       },
       "nextLive": {
         "title": "nico nico Spirit.",
@@ -305,6 +310,11 @@
           "title": "【kradness＆れをる】 鬼KYOKAN",
           "slug": "kradness-oni-kyokan",
           "releaseDate": "2014-12-10"
+        },
+        {
+          "title": "東方ボーカルEDM2",
+          "slug": "toho-vocal-edm2",
+          "releaseDate": "2014-12-29"
         }
       ],
       "lives": [],
@@ -753,6 +763,33 @@
           "title": "Σ",
           "slug": "siguma",
           "releaseDate": "2016-10-19"
+        }
+      ],
+      "lives": [],
+      "newSongs": []
+    },
+    {
+      "month": "2016-12",
+      "songCount": 26,
+      "liveItemCount": 11,
+      "performanceCount": 135,
+      "latestRelease": {
+        "title": "東方ベストEDM",
+        "slug": "toho-best-edm",
+        "releaseDate": "2016-12-29"
+      },
+      "nextLive": {
+        "title": "REOLワンマンライブ 『テンカイ ノ コウシキ』",
+        "itemName": "TOKYO",
+        "date": "2017-02-26",
+        "place": "Zepp Tokyo",
+        "liveSlug": "reol"
+      },
+      "releases": [
+        {
+          "title": "東方ベストEDM",
+          "slug": "toho-best-edm",
+          "releaseDate": "2016-12-29"
         }
       ],
       "lives": [],
@@ -4845,8 +4882,8 @@
       "liveItemCount": 185,
       "performanceCount": 2446,
       "latestRelease": {
-        "title": "Tribute to Khaos",
-        "slug": "tribute-to-khaos",
+        "title": "Signal",
+        "slug": "signal",
         "releaseDate": "2026-12-23"
       },
       "nextLive": {
@@ -4860,6 +4897,11 @@
         {
           "title": "Tribute to Khaos",
           "slug": "tribute-to-khaos",
+          "releaseDate": "2026-12-23"
+        },
+        {
+          "title": "Signal",
+          "slug": "signal",
           "releaseDate": "2026-12-23"
         }
       ],
@@ -4905,8 +4947,8 @@
       "liveItemCount": 185,
       "performanceCount": 2446,
       "latestRelease": {
-        "title": "Tribute to Khaos",
-        "slug": "tribute-to-khaos",
+        "title": "Signal",
+        "slug": "signal",
         "releaseDate": "2026-12-23"
       },
       "nextLive": {

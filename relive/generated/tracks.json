@@ -10312,6 +10312,82 @@
         "songUuid": "01a2be01-b826-73e8-b61f-d5b54fd64ddd",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d03a-0c7b-7656-9737-bc439ce7a492",
+      "canonicalTitle": "Signal",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "signal"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d03a-0c77-7480-9f78-50b9fe09328c",
+        "songUuid": "01a2d03a-0c7b-7656-9737-bc439ce7a492",
+        "spotifyTrackId": "5T0yXTbeMUvVgZK4CY3hD9"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d041-c432-7e2c-bae4-753f8a8eb626",
+      "canonicalTitle": "Bad Apple!!",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "badapple"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d041-c42e-76f0-93c3-61a7bd2f2ca6",
+        "songUuid": "01a2d041-c432-7e2c-bae4-753f8a8eb626",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d041-c43a-735b-a852-e528632dfa25",
+      "canonicalTitle": "Bad Apple!!",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "badapple"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d041-c436-7345-b070-7d3d7ab2df4f",
+        "songUuid": "01a2d041-c43a-735b-a852-e528632dfa25",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d041-c441-79cf-9372-0a2f186cf644",
+      "canonicalTitle": "Bad Apple!!",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "badapple"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d041-c43d-75f0-8c7c-cff9b7ab8876",
+        "songUuid": "01a2d041-c441-79cf-9372-0a2f186cf644",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

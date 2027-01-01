@@ -456,6 +456,43 @@
     "spotifyArtworkUrl": null
   },
   {
+    "discographyUuid": "01a2d03a-0c77-7480-9f78-50b9fe09328c",
+    "slug": "signal",
+    "title": "Signal",
+    "releaseDate": "2026-12-23",
+    "name": "Reol",
+    "format": "配信SG",
+    "siteUrl": "",
+    "xfdUrl": null,
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2d03a-0c7b-7656-9737-bc439ce7a492",
+        "slug": "signal-3",
+        "discographyUuid": "01a2d03a-0c77-7480-9f78-50b9fe09328c",
+        "discographyTitle": "Signal",
+        "songNo": 1,
+        "songName": "Signal",
+        "tieupDescription": "",
+        "downloadUrl": "https://reol.lnk.to/Signal",
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": "5T0yXTbeMUvVgZK4CY3hD9",
+        "lyricMember": "TK from 凛として時雨",
+        "musicMember": "TK from 凛として時雨",
+        "produceMember": null,
+        "etcMember": null
+      }
+    ],
+    "spotifyArtworkUrl": null
+  },
+  {
     "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
     "slug": "tribute-to-khaos",
     "title": "Tribute to Khaos",
@@ -683,7 +720,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb"
   },
   {
     "discographyUuid": "01a1afd0-02af-7a6e-9d30-05bb7e8049f7",
@@ -1025,7 +1062,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -3854,6 +3891,24 @@
         "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
         "discographyPostId": "ig:DWWX_EvifxE",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2026-03-26\",\"url\":\"https://www.instagram.com/p/DWWX_EvifxE/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2c4c4-edd0-7141-a9f3-96051390e6f9",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DL4hxZdBZ-S",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-07-09\",\"url\":\"https://www.instagram.com/reel/DL4hxZdBZ-S/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2c788-d090-71f3-9afc-275fb38bf503",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSeyGkvk7MA",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-12-20\",\"url\":\"https://www.instagram.com/p/DSeyGkvk7MA/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2c788-d090-733e-8baf-390feeb6e0e8",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSNEZTbidZD",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-12-13\",\"url\":\"https://www.instagram.com/p/DSNEZTbidZD/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -4165,7 +4220,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e863abdb82c3e63338dd40e"
   },
   {
     "discographyUuid": "019e8282-7bc5-788e-b1dd-ae8c0d910051",
@@ -6938,6 +6993,12 @@
         "discographyUuid": "019e8282-7a2b-7261-a873-761451702a1c",
         "discographyPostId": "ig:DIOM9doJp8I",
         "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-04-09\",\"url\":\"https://www.instagram.com/reel/DIOM9doJp8I/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2c455-825a-77c5-8e8d-5a0038475d7b",
+        "discographyUuid": "019e8282-7a2b-7261-a873-761451702a1c",
+        "discographyPostId": "ig:DCTgycdJ30M",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2024-11-13\",\"url\":\"https://www.instagram.com/reel/DCTgycdJ30M/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -6961,7 +7022,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020a768703b0fd74096d494533"
   },
   {
     "discographyUuid": "019e8282-79bd-743c-b866-15bc14a32adb",
@@ -11930,7 +11991,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4"
   },
   {
     "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
@@ -12101,6 +12162,12 @@
         "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
         "discographyPostId": "ig:CxvZae_SHK5",
         "discographyPostHTML": "{\"handle\":\"gigankomax\",\"mode\":\"embed\",\"postedAt\":\"2023-09-29\",\"url\":\"https://www.instagram.com/p/CxvZae_SHK5/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d03c-d3db-7dc4-94f8-c7dc7fbeb6cd",
+        "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
+        "discographyPostId": "ig:CyQmrDzhKi_",
+        "discographyPostHTML": "{\"handle\":\"misaishibashi_\",\"mode\":\"embed\",\"postedAt\":\"2023-10-11\",\"url\":\"https://www.instagram.com/reel/CyQmrDzhKi_/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -12124,7 +12191,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -12929,6 +12996,12 @@
         "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
         "discographyPostId": "ig:CzpyVwuypLS",
         "discographyPostHTML": "{\"handle\":\"yrtto\",\"mode\":\"embed\",\"postedAt\":\"2023-11-15\",\"url\":\"https://www.instagram.com/p/CzpyVwuypLS/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d03c-d3fb-7875-b81a-2f622c96b018",
+        "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
+        "discographyPostId": "ig:Cvg7RuwJZyL",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2023-08-04\",\"url\":\"https://www.instagram.com/p/Cvg7RuwJZyL/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -13861,6 +13934,18 @@
         "discographyUuid": "019e8282-75fe-7b0b-a80a-8f786730c963",
         "discographyPostId": "ig:CsgLXgfpe-A",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2023-05-21\",\"url\":\"https://www.instagram.com/p/CsgLXgfpe-A/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d8-7531-8d0c-da383c41f0c8",
+        "discographyUuid": "019e8282-75fe-7b0b-a80a-8f786730c963",
+        "discographyPostId": "ig:CsqbwXkptqx",
+        "discographyPostHTML": "{\"handle\":\"_chapanese_\",\"mode\":\"embed\",\"postedAt\":\"2023-05-25\",\"url\":\"https://www.instagram.com/p/CsqbwXkptqx/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d8-79df-aefb-e6e400726e9b",
+        "discographyUuid": "019e8282-75fe-7b0b-a80a-8f786730c963",
+        "discographyPostId": "ig:DO-xuVSknFh",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-09-24\",\"url\":\"https://www.instagram.com/reel/DO-xuVSknFh/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -13982,7 +14067,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462"
   },
   {
     "discographyUuid": "019e8282-7590-798e-9cd2-d275e8de457a",
@@ -15311,6 +15396,12 @@
         "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
         "discographyPostId": "1599694096939225088",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\"><a href=\"https://x.com/hashtag/TikTok?src=hash&amp;ref_src=twsrc%5Etfw\">#TikTok</a> 更新！<a href=\"https://t.co/3mUWfcjedN\">https://t.co/3mUWfcjedN</a><br><br>SCORPIONのエフェクトが登場！<br>Reolも撮ってみました📸<br>たくさん使ってくださいね🔫🔫</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1599694096939225088?ref_src=twsrc%5Etfw\">December 5, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03c-d415-7cfa-a0ea-8ceec3a0a2e9",
+        "discographyUuid": "019e8282-7527-7765-91b7-ed528cde4667",
+        "discographyPostId": "ig:Cl2gJvVSzuL",
+        "discographyPostHTML": "{\"handle\":\"masayoshiiimori\",\"mode\":\"embed\",\"postedAt\":\"2022-12-07\",\"url\":\"https://www.instagram.com/p/Cl2gJvVSzuL/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -15661,7 +15752,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7"
   },
   {
     "discographyUuid": "019e8282-715a-79c1-a9cc-df04477e2747",
@@ -17120,6 +17211,24 @@
         "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
         "discographyPostId": "1526894149634781186",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">❕tiktok更新❕<a href=\"https://x.com/hashtag/Reol%E8%B5%A4%E8%A3%B8%E8%A3%B8?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol赤裸裸</a> <a href=\"https://x.com/hashtag/TikTok?src=hash&amp;ref_src=twsrc%5Etfw\">#TikTok</a><a href=\"https://t.co/WyQOpXIVIg\">https://t.co/WyQOpXIVIg</a><a href=\"https://x.com/hashtag/%E6%BF%80%E6%83%85%E3%82%A2%E3%83%A9%E3%83%BC%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw\">#激情アラート</a> 東京公演、赤裸裸披露時のライヴ映像SPOTを公開❤️‍🔥</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1526894149634781186?ref_src=twsrc%5Etfw\">May 18, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d4-75ec-9b3d-b7244929967b",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "ig:Cdimyw2psJD",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2022-05-14\",\"url\":\"https://www.instagram.com/p/Cdimyw2psJD/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d4-7b6b-844b-ee03e1cf4ab6",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "ig:CeiOIgRpzXL",
+        "discographyPostHTML": "{\"handle\":\"_chapanese_\",\"mode\":\"embed\",\"postedAt\":\"2022-06-08\",\"url\":\"https://www.instagram.com/reel/CeiOIgRpzXL/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d4-7d9c-b28c-2a1a92269244",
+        "discographyUuid": "019e8282-7093-722f-90f0-156233c1d91a",
+        "discographyPostId": "ig:CeDzh9spJRT",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2022-05-27\",\"url\":\"https://www.instagram.com/p/CeDzh9spJRT/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -18197,6 +18306,12 @@
         "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
         "discographyPostId": "1497498446198358017",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">THANK YOU &quot;ミュータント&quot; MV 100,000 VIEWS‼︎<br><br>YouTube <a href=\"https://t.co/qsDVl5qCNO\">https://t.co/qsDVl5qCNO</a><br><br>先日公開した&quot;ミュータント&quot;MUSIC VIDEOが10万再生を突破致しました。<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> <a href=\"https://x.com/hashtag/Reol6?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol6</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1497498446198358017?ref_src=twsrc%5Etfw\">February 26, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2c2a1-fc6a-7f63-8f85-1fa7922a718b",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CXs9cjNhttp",
+        "discographyPostHTML": "{\"handle\":\"misaishibashi_\",\"mode\":\"embed\",\"postedAt\":\"2021-12-20\",\"url\":\"https://www.instagram.com/p/CXs9cjNhttp/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -18763,7 +18878,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a21ba9c32ceaf007af4d856c"
   },
   {
     "discographyUuid": "01a240bd-c5fa-7847-8d71-a777ac095d3f",
@@ -19315,6 +19430,36 @@
         "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
         "discographyPostId": "ig:CXd12bwBeZB",
         "discographyPostHTML": "{\"handle\":\"sky_twilight\",\"mode\":\"embed\",\"postedAt\":\"2021-12-14\",\"url\":\"https://www.instagram.com/p/CXd12bwBeZB/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d5-711b-8da8-a3f70a07d0d0",
+        "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+        "discographyPostId": "ig:CVCKs3xAb8M",
+        "discographyPostHTML": "{\"handle\":\"_aoooooooooo6_\",\"mode\":\"embed\",\"postedAt\":\"2021-10-15\",\"url\":\"https://www.instagram.com/reel/CVCKs3xAb8M/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d5-73fa-8a64-5d856bac3823",
+        "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+        "discographyPostId": "ig:CVdwKgkhUXM",
+        "discographyPostHTML": "{\"handle\":\"yrtto\",\"mode\":\"embed\",\"postedAt\":\"2021-10-26\",\"url\":\"https://www.instagram.com/p/CVdwKgkhUXM/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d5-75fb-8ef3-dfa8c7ec11cc",
+        "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+        "discographyPostId": "ig:CVA64lLl0_z",
+        "discographyPostHTML": "{\"handle\":\"shimp_mn\",\"mode\":\"embed\",\"postedAt\":\"2021-10-15\",\"url\":\"https://www.instagram.com/reel/CVA64lLl0_z/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d5-7967-b352-447bb24e1abc",
+        "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+        "discographyPostId": "ig:CR1R7Y3J7vl",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2021-07-27\",\"url\":\"https://www.instagram.com/p/CR1R7Y3J7vl/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d5-7f59-9d32-d73ab7555728",
+        "discographyUuid": "019e8282-6f69-7468-b8d3-dd7133fa6d75",
+        "discographyPostId": "ig:CVA3iguJ41u",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2021-10-15\",\"url\":\"https://www.instagram.com/reel/CVA3iguJ41u/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -24584,6 +24729,18 @@
         "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
         "discographyPostId": "1099957508821508099",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◆インストアイベントが決定◆<br><br>「文明EP」の発売を記念して、東京と大阪でインストアイベントが決定しました！ぜひお越しくださいませ！<br><br>3/21(木・祝)タワーレコード渋谷店5F<br>3/24(日)タワーレコード梅田NU茶屋町店イベントスペース<br><br>詳細は公式HPにて↓<a href=\"https://t.co/7rQ3zR40sK\">https://t.co/7rQ3zR40sK</a></p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1099957508821508099?ref_src=twsrc%5Etfw\">February 25, 2019</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d7-7782-b852-1ccbbab15047",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "ig:Btol9ZYAQhP",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2019-02-09\",\"url\":\"https://www.instagram.com/p/Btol9ZYAQhP/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d057-79d7-7cef-8808-afddb29e05a5",
+        "discographyUuid": "019e8282-69de-70bd-a74f-23c7d5ea84f7",
+        "discographyPostId": "ig:ByX-U3VpmnH",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2019-06-07\",\"url\":\"https://www.instagram.com/reel/ByX-U3VpmnH/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -27705,7 +27862,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a"
   },
   {
     "discographyUuid": "019e8282-65b9-7ba5-850f-a814d3f0fde3",
@@ -28235,7 +28392,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2"
   },
   {
     "discographyUuid": "01a2945c-f745-7eda-b96a-a6faddad692c",
@@ -28273,6 +28430,44 @@
       }
     ],
     "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
+  },
+  {
+    "discographyUuid": "01a2d041-c43d-75f0-8c7c-cff9b7ab8876",
+    "slug": "toho-best-edm",
+    "title": "東方ベストEDM",
+    "releaseDate": "2016-12-29",
+    "name": "Reol",
+    "format": "歌唱",
+    "siteUrl": "",
+    "xfdUrl": "https://youtu.be/CIYfvMpQd5c",
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2d041-c441-79cf-9372-0a2f186cf644",
+        "slug": "bad-apple-3",
+        "discographyUuid": "01a2d041-c43d-75f0-8c7c-cff9b7ab8876",
+        "discographyTitle": "東方ベストEDM",
+        "songNo": 1,
+        "songName": "Bad Apple!!",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ],
+    "spotifyArtworkUrl": null
   },
   {
     "discographyUuid": "019e8282-64e9-795d-804b-f73e051824ac",
@@ -29640,7 +29835,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c96219ad54ac7a1e81034df"
   },
   {
     "discographyUuid": "019e8282-6339-7988-b72d-06f2649b8160",
@@ -31199,6 +31394,44 @@
     "spotifyArtworkUrl": null
   },
   {
+    "discographyUuid": "01a2d041-c436-7345-b070-7d3d7ab2df4f",
+    "slug": "toho-vocal-edm2",
+    "title": "東方ボーカルEDM2",
+    "releaseDate": "2014-12-29",
+    "name": "Reol",
+    "format": "歌唱",
+    "siteUrl": "",
+    "xfdUrl": "https://youtu.be/prA5ucwFC8A",
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2d041-c43a-735b-a852-e528632dfa25",
+        "slug": "bad-apple-2",
+        "discographyUuid": "01a2d041-c436-7345-b070-7d3d7ab2df4f",
+        "discographyTitle": "東方ボーカルEDM2",
+        "songNo": 1,
+        "songName": "Bad Apple!!",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": "あおまふ",
+        "musicMember": null,
+        "produceMember": null,
+        "etcMember": null,
+        "feature": null
+      }
+    ],
+    "spotifyArtworkUrl": null
+  },
+  {
     "discographyUuid": "01a2a889-4fa1-76b4-9967-c3020a7bf02c",
     "slug": "kradness-oni-kyokan",
     "title": "【kradness＆れをる】 鬼KYOKAN",
@@ -32146,6 +32379,44 @@
     "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34"
   },
   {
+    "discographyUuid": "01a2d041-c42e-76f0-93c3-61a7bd2f2ca6",
+    "slug": "toho-vocaloid-edm2",
+    "title": "東方ボカロEDM2",
+    "releaseDate": "2014-08-16",
+    "name": "Reol",
+    "format": "歌唱",
+    "siteUrl": "",
+    "xfdUrl": "https://youtu.be/JMGdShzVvME",
+    "themeColorPrimary": null,
+    "themeColorSecondary": null,
+    "spotifyAlbumId": null,
+    "reports": [],
+    "posts": [],
+    "songs": [
+      {
+        "songUuid": "01a2d041-c432-7e2c-bae4-753f8a8eb626",
+        "slug": "bad-apple",
+        "discographyUuid": "01a2d041-c42e-76f0-93c3-61a7bd2f2ca6",
+        "discographyTitle": "東方ボカロEDM2",
+        "songNo": 1,
+        "songName": "Bad Apple!!",
+        "tieupDescription": "",
+        "downloadUrl": null,
+        "musicVideoUrl": null,
+        "lyricVideoUrl": null,
+        "liveVideoUrl": null,
+        "lyricUrl": null,
+        "spotifyTrackId": null,
+        "lyricMember": null,
+        "musicMember": null,
+        "produceMember": "Spacelectro",
+        "etcMember": null,
+        "feature": null
+      }
+    ],
+    "spotifyArtworkUrl": null
+  },
+  {
     "discographyUuid": "019e8282-5c7c-7c82-8f79-575eb0d2cd42",
     "slug": "drop-pop-candy-ver",
     "title": "drop pop candy ver れをるとギガ",
@@ -32378,6 +32649,30 @@
         "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
         "discographyPostId": "1531882980012347392",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">[MV] LUVORATORRRRRY! ver Reol(れをる) feat.nqrse<a href=\"https://t.co/WFroVU0IAi\">https://t.co/WFroVU0IAi</a> <br><br>70,000,000 views ヤバ、ありがとーう</p>&mdash; Reol れをる (@RRReol) <a href=\"https://x.com/RRReol/status/1531882980012347392?ref_src=twsrc%5Etfw\">June 1, 2022</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e77-73b5-8970-d163ebad087b",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "discographyPostId": "442586432951959552",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">LUVORATORRRRRY! ver れをる feat nqrse (3:25) <a href=\"http://t.co/ng62IdrzKw\">http://t.co/ng62IdrzKw</a> <a href=\"https://x.com/hashtag/sm23053733?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23053733</a>　なるせです！　ラップしてるよ～！　よろしくお願いします！　</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/442586432951959552?ref_src=twsrc%5Etfw\">March 9, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e7a-7d3d-8198-73b871a02032",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "discographyPostId": "442635650622181376",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">LUVORATORRRRRY! ver れをる feat.nqrse (3:25) <a href=\"http://t.co/lmxhPeiCiE\">http://t.co/lmxhPeiCiE</a> <a href=\"https://x.com/hashtag/sm23053733?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23053733</a>　　ラップの部分だけ歌詞いれる為にちょこっと動画いじらせていただいたやつ</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/442635650622181376?ref_src=twsrc%5Etfw\">March 9, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e7e-7dbb-913e-4088fd57cc79",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "discographyPostId": "442648292564799489",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">LUVORATORRRRRY! ver れをる feat.nqrse (3:25) <a href=\"http://t.co/ng62IdrzKw\">http://t.co/ng62IdrzKw</a> <a href=\"https://x.com/hashtag/sm23053733?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23053733</a>　今日上がりましたーftでちょこちょこラップしてます！　れをるもラップしてるから聞いてみて！かっこいいよ！</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/442648292564799489?ref_src=twsrc%5Etfw\">March 9, 2014</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e82-7f62-a086-ba9615b06914",
+        "discographyUuid": "019e8282-5a9e-76b4-a71b-5aa6a042a434",
+        "discographyPostId": "448106380721790979",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">LUVORATORRRRRY! ver れをる feat.nqrse (3:25) <a href=\"http://t.co/ng62IdrzKw\">http://t.co/ng62IdrzKw</a> <a href=\"https://x.com/hashtag/sm23053733?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23053733</a>　ラボラトリー10万回再生！！　聞いてくださった皆さん、ツイートしてくださった皆さん本当にありがとうございます！</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/448106380721790979?ref_src=twsrc%5Etfw\">March 24, 2014</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -32665,6 +32960,36 @@
         "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
         "discographyPostId": "570250799369990144",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">おおう！本当だ、数字が見たことない桁に！めでたい！有難うございます。 〔れをる〕 一心不乱 〔feat.ill.bell,nqrse〕 (3:18) <a href=\"http://t.co/mLXmvr3Apx\">http://t.co/mLXmvr3Apx</a> <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a></p>&mdash; ill.bell (@illbell) <a href=\"https://x.com/illbell/status/570250799369990144?ref_src=twsrc%5Etfw\">February 24, 2015</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e50-70bf-a101-35571c4c0b3b",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "414682407430672384",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">絵のお手伝いさせてもらったです！よろしくお願いします〜〜〜〜〜〜v( &#39;ω&#39; )v 〔れをる〕 一心不乱 〔feat ill.bell,nqrse〕 (3:18) <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a> <a href=\"http://t.co/XoQHFW0mNL\">http://t.co/XoQHFW0mNL</a></p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/414682407430672384?ref_src=twsrc%5Etfw\">December 22, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e54-775a-a65d-c6e25318fd96",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "414686205507153920",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる〕 一心不乱 〔feat ill.bell,nqrse〕 (3:18) <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a> <a href=\"http://t.co/PihHDj3Jwn\">http://t.co/PihHDj3Jwn</a> 　動画のお手伝いしました！あのね、超格好良いから絶対見てお願い見てねぇ見て</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/414686205507153920?ref_src=twsrc%5Etfw\">December 22, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e58-7de9-8424-b2157c4ed746",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "414689881894301697",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">さっき上げた一心不乱を 知り合いに聞かせたら れをるさんが炊き込みご飯で ill.bellさんが生姜焼きで なるせはワカメの酢の物って言われたの思い出した</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/414689881894301697?ref_src=twsrc%5Etfw\">December 22, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e5c-7ff4-8d5d-674e1840013b",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "414765626423394305",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる〕 一心不乱 〔feat ill.bell,nqrse〕 (3:18) <a href=\"http://t.co/fD76VqdRJn\">http://t.co/fD76VqdRJn</a> <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a> 成瀬＞＞＞bell＞れをる　の順です。　えっ　何がって？　見れば分かる！すぐ分かる！</p>&mdash; ill.bell (@illbell) <a href=\"https://x.com/illbell/status/414765626423394305?ref_src=twsrc%5Etfw\">December 22, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e60-7bf3-949f-3342180943b0",
+        "discographyUuid": "019e8282-583b-7abe-97d3-6e82adbbf9c2",
+        "discographyPostId": "416564707437211648",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる〕 一心不乱 〔feat ill.bell,nqrse〕 (3:18) <a href=\"https://x.com/hashtag/sm22501222?src=hash&amp;ref_src=twsrc%5Etfw\">#sm22501222</a> <a href=\"http://t.co/u7z7GAfLMD\">http://t.co/u7z7GAfLMD</a>  マイリストが1万超えてる！！ ほんとに嬉しい。 まだ聞いてない人は是非！</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/416564707437211648?ref_src=twsrc%5Etfw\">December 27, 2013</a></blockquote>\n\n"
       }
     ],
     "songs": [
@@ -33173,6 +33498,36 @@
         "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
         "discographyPostId": "1771748777684238419",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">本日3月24日は、れをるさん<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>投稿<br>『〔れをる〕 Sweet Devil 〔feat.kradness〕』11周年🎉<br><br>kradnessさん<a href=\"https://x.com/kradness55?ref_src=twsrc%5Etfw\">@kradness55</a>とのハモリが素敵❣<br>大胆アレンジが魅力的な、かっこかわいい歌ってみた😈🤎<a href=\"https://t.co/bCPmbGoN0H\">https://t.co/bCPmbGoN0H</a><br><br>Mix:ギガ<a href=\"https://x.com/GigaMozuku?ref_src=twsrc%5Etfw\">@GigaMozuku</a><br>Illust:けい<a href=\"https://x.com/key_999?ref_src=twsrc%5Etfw\">@key_999</a><br>Movie:お菊<a href=\"https://x.com/__Lizel?ref_src=twsrc%5Etfw\">@__Lizel</a></p>&mdash; ニコニコ公式 (@nico_nico_info) <a href=\"https://x.com/nico_nico_info/status/1771748777684238419?ref_src=twsrc%5Etfw\">March 24, 2024</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e64-7b01-a5df-0210a3f9d9ec",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "discographyPostId": "315788557753135104",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる feat kradness〕 Sweet Devil 〔歌ってみた〕 (4:08) <a href=\"https://x.com/hashtag/sm20423774?src=hash&amp;ref_src=twsrc%5Etfw\">#sm20423774</a> <a href=\"http://t.co/3U68WQj5E6\">http://t.co/3U68WQj5E6</a>　　動画のお手伝いしましたーーーー！！</p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/315788557753135104?ref_src=twsrc%5Etfw\">March 24, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e68-7e89-831a-16726260253a",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "discographyPostId": "315788961035460611",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">動画のpvの絵描かせてもらったよう～～～～～～～！ひょーーーーーー 〔れをる feat kradness〕 Sweet Devil 〔歌ってみた〕 (4:08) <a href=\"https://x.com/hashtag/sm20423774?src=hash&amp;ref_src=twsrc%5Etfw\">#sm20423774</a> <a href=\"http://t.co/s65UiNPifx\">http://t.co/s65UiNPifx</a></p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/315788961035460611?ref_src=twsrc%5Etfw\">March 24, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e6b-700d-9525-2bb7708bf594",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "discographyPostId": "315868432379813888",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">ねるまえせんでんぷちょへんざですー 〔れをる feat kradness〕 Sweet Devil 〔歌ってみた〕 <a href=\"http://t.co/s65UiNPifx\">http://t.co/s65UiNPifx</a> <a href=\"https://x.com/hashtag/sm20423774?src=hash&amp;ref_src=twsrc%5Etfw\">#sm20423774</a> pv絵描いたの</p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/315868432379813888?ref_src=twsrc%5Etfw\">March 24, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e6f-7e90-9159-30f0413a5392",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "discographyPostId": "316171295895216128",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">〔れをる feat kradness〕 Sweet Devil 〔歌ってみた〕 (4:08) <a href=\"https://x.com/hashtag/sm20423774?src=hash&amp;ref_src=twsrc%5Etfw\">#sm20423774</a> <a href=\"http://t.co/s65UiNPifx\">http://t.co/s65UiNPifx</a>　あのねあのねこれpv絵描いたやつ昨日あがったからよろしくね</p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/316171295895216128?ref_src=twsrc%5Etfw\">March 25, 2013</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d03a-7e73-708b-acee-36981835aecd",
+        "discographyUuid": "019e8282-53f9-724b-b346-ba776de42c8c",
+        "discographyPostId": "320420618367553536",
+        "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">あと、これも素敵だった！Special Thanks ありがとうございます RT <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> 【動画】〔れをる feat kradness〕 Sweet Devil 〔歌ってみた〕 <a href=\"http://t.co/neLVquiAJD\">http://t.co/neLVquiAJD</a>  を投稿しました。</p>&mdash; ill.bell (@illbell) <a href=\"https://x.com/illbell/status/320420618367553536?ref_src=twsrc%5Etfw\">April 6, 2013</a></blockquote>\n\n"
       }
     ],
     "songs": [

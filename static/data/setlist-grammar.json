@@ -2445,6 +2445,18 @@
       "firstPlayedDate": null,
       "lastPlayedDate": null,
       "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2d041-c42e-76f0-93c3-61a7bd2f2ca6",
+      "discographyTitle": "東方ボカロEDM2",
+      "discographySlug": "toho-vocaloid-edm2",
+      "releaseDate": "2014-08-16",
+      "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
     }
   ]
 }

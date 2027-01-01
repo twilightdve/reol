@@ -92971,6 +92971,865 @@
         }
       ],
       "order": 3872
+    },
+    {
+      "uuid": "01a2c872-42c4-7ed9-ab34-c9898e6358cb",
+      "personUuid": "01a2c872-42a8-73eb-9a87-6445159d2950",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "itemSongUuid": null,
+      "role": "映像送出",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "公演全体の映像制作",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社権四郎の制作実績「SUMMIT OF DIVISIONS」",
+          "url": "https://www.gonshiro.co.jp/works/440/"
+        },
+        {
+          "label": "ヒプノシスマイク公式 7th LIVE 公演・中継概要",
+          "url": "https://hypnosismic.com/news/hm7th210806/"
+        }
+      ],
+      "order": 3873
+    },
+    {
+      "uuid": "01a2c872-42c4-7cb3-b55f-286383d707d1",
+      "personUuid": "01a2c872-42a8-73eb-9a87-6445159d2950",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "itemSongUuid": null,
+      "role": "映像収録",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "公演全体の映像制作",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社権四郎の制作実績「SUMMIT OF DIVISIONS」",
+          "url": "https://www.gonshiro.co.jp/works/440/"
+        },
+        {
+          "label": "ヒプノシスマイク公式 7th LIVE 公演・中継概要",
+          "url": "https://hypnosismic.com/news/hm7th210806/"
+        }
+      ],
+      "order": 3874
+    },
+    {
+      "uuid": "01a2c872-42c4-7e45-8f60-6ce04311fe41",
+      "personUuid": "01a2c872-42a8-73eb-9a87-6445159d2950",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "itemSongUuid": null,
+      "role": "ライブ配信",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "公演全体の映像制作",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社権四郎の制作実績「SUMMIT OF DIVISIONS」",
+          "url": "https://www.gonshiro.co.jp/works/440/"
+        },
+        {
+          "label": "ヒプノシスマイク公式 7th LIVE 公演・中継概要",
+          "url": "https://hypnosismic.com/news/hm7th210806/"
+        }
+      ],
+      "order": 3875
+    },
+    {
+      "uuid": "01a2c872-42c4-7f90-99ca-829bc1a06f8d",
+      "personUuid": "01a2c872-42a8-73eb-9a87-6445159d2950",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "itemSongUuid": null,
+      "role": "ライブビューイング",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "公演全体の映像制作",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社権四郎の制作実績「SUMMIT OF DIVISIONS」",
+          "url": "https://www.gonshiro.co.jp/works/440/"
+        },
+        {
+          "label": "ヒプノシスマイク公式 7th LIVE 公演・中継概要",
+          "url": "https://hypnosismic.com/news/hm7th210806/"
+        }
+      ],
+      "order": 3876
+    },
+    {
+      "uuid": "01a2c872-42c4-7e2b-a245-667baa21d4be",
+      "personUuid": "01a2c872-42aa-74da-aec2-27659b901271",
+      "targetKind": "live",
+      "targetUuid": "019e8284-7951-7809-92bc-6a9fadc897fb",
+      "itemSongUuid": null,
+      "role": "撮影監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "公演全体の映像制作（原典表記：DOP）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "株式会社権四郎の制作実績「SUMMIT OF DIVISIONS」",
+          "url": "https://www.gonshiro.co.jp/works/440/"
+        },
+        {
+          "label": "ヒプノシスマイク公式 7th LIVE 公演・中継概要",
+          "url": "https://hypnosismic.com/news/hm7th210806/"
+        }
+      ],
+      "order": 3877
+    },
+    {
+      "uuid": "01a2d03b-67f6-7d04-852f-cf6f0319f345",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "live",
+      "targetUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "itemSongUuid": null,
+      "role": "撮影",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "ドキュメンタリー「NAKED 'GEKIA'」",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "koshi-kun本人の投稿｜NAKED 'GEKIA'",
+          "url": "https://www.instagram.com/p/ClEL1zMhSoC/"
+        }
+      ],
+      "order": 3878
+    },
+    {
+      "uuid": "01a2d03b-67f6-7213-a2cb-8b56789bc321",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "live",
+      "targetUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "itemSongUuid": null,
+      "role": "編集",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "ドキュメンタリー「NAKED 'GEKIA'」",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "koshi-kun本人の投稿｜NAKED 'GEKIA'",
+          "url": "https://www.instagram.com/p/ClEL1zMhSoC/"
+        }
+      ],
+      "order": 3879
+    },
+    {
+      "uuid": "01a2cfbe-7fed-7fa0-8008-3733c2593fb7",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "イントロ制作",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "ツアーの「UNBOX black」公演用音源（black編）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masayoshi Iimori本人 Instagram｜UNBOX black",
+          "url": "https://www.instagram.com/p/C3gx4H8SEVP/"
+        },
+        {
+          "label": "Reol公式｜UNBOX black/pure 公演日程",
+          "url": "https://reol.jp/news/detail/243"
+        }
+      ],
+      "order": 3880
+    },
+    {
+      "uuid": "01a2cfbe-7fed-7aa3-b930-516ba23258b4",
+      "personUuid": "01a28f5c-4f8b-79df-ad3c-af588a0b2bc5",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "インタールード制作",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "ツアーの「UNBOX black」公演用音源（black編）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Masayoshi Iimori本人 Instagram｜UNBOX black",
+          "url": "https://www.instagram.com/p/C3gx4H8SEVP/"
+        },
+        {
+          "label": "Reol公式｜UNBOX black/pure 公演日程",
+          "url": "https://reol.jp/news/detail/243"
+        }
+      ],
+      "order": 3881
+    },
+    {
+      "uuid": "01a2cf17-28b8-7221-9b54-f871a38593cb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "グッズ着用モデル",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式ツアーグッズの着用写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Instagram｜UNBOX公式グッズの担当",
+          "url": "https://www.instagram.com/p/CxfL-Sbp8Wr/"
+        },
+        {
+          "label": "Reol公式サイト｜UNBOXツアーグッズ通信販売",
+          "url": "https://reol.jp/news/detail/240"
+        }
+      ],
+      "order": 3882
+    },
+    {
+      "uuid": "01a2cf17-28b8-7ff6-ba42-5d02f4d01a42",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "グッズプロデュース",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式ツアーグッズ全体のプロデュース。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式Instagram｜UNBOX公式グッズの担当",
+          "url": "https://www.instagram.com/p/CxfL-Sbp8Wr/"
+        }
+      ],
+      "order": 3883
+    },
+    {
+      "uuid": "01a2d03b-67f7-7319-aa77-00d0e71e716f",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e8721e2b3ba",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "密着ドキュメンタリー「NAKED \"UNBOX\"」",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "koshi-kun本人の投稿｜NAKED \"UNBOX\"",
+          "url": "https://www.instagram.com/p/C8Ybdl-Bzjx/"
+        }
+      ],
+      "order": 3884
+    },
+    {
+      "uuid": "01a2c5de-fb32-7d36-b184-3c26d440d73f",
+      "personUuid": "01a2c5de-fb32-7cce-81a8-dacaccf57840",
+      "targetKind": "live",
+      "targetUuid": "019e8284-883e-7930-a992-5ce81682402c",
+      "itemSongUuid": null,
+      "role": "ブッキング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2024年11月8〜10日のフェス全体でのアーティストブッキング。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Festival Life｜WONDERLIVET 2024 主催・関係者インタビュー",
+          "url": "https://festival-life.com/132566"
+        }
+      ],
+      "order": 3885
+    },
+    {
+      "uuid": "01a2abba-6ec7-7407-93ae-e03f14f3f136",
+      "personUuid": "01a2abba-6e97-77d7-a4d1-b8fe0260238f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "えふとん本人の投稿（ダンサー紹介）",
+          "url": "https://x.com/fton25/status/382016489701638144"
+        }
+      ],
+      "order": 3886
+    },
+    {
+      "uuid": "01a2abba-6ecb-78ed-874f-551a01f8cac1",
+      "personUuid": "01a2abba-6e9c-7d7b-9868-92f6f15ae9f8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "えふとん本人の投稿（ダンサー紹介）",
+          "url": "https://x.com/fton25/status/382016489701638144"
+        }
+      ],
+      "order": 3887
+    },
+    {
+      "uuid": "01a2abba-6ed0-7ce6-83c4-420b01b38b65",
+      "personUuid": "01a2abba-6ea1-75e7-a3bf-e567e79077c1",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "えふとん本人の投稿（ダンサー紹介）",
+          "url": "https://x.com/fton25/status/382016489701638144"
+        }
+      ],
+      "order": 3888
+    },
+    {
+      "uuid": "01a2abba-6ed3-7b64-8906-28391d100f86",
+      "personUuid": "01a2abba-6ea5-75ba-9edf-fdb8b5114b53",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "えふとん本人の投稿（ダンサー紹介）",
+          "url": "https://x.com/fton25/status/382016489701638144"
+        },
+        {
+          "label": "217⛩の投稿",
+          "url": "https://x.com/disnyna/status/382014672137760768"
+        }
+      ],
+      "order": 3889
+    },
+    {
+      "uuid": "01a2abba-6ed7-7b15-b593-21f7b116a948",
+      "personUuid": "01a2abba-6ea8-71c0-b2cf-124a4f9ec0fc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "えふとん本人の投稿（ダンサー紹介）",
+          "url": "https://x.com/fton25/status/382016489701638144"
+        }
+      ],
+      "order": 3890
+    },
+    {
+      "uuid": "01a2ccb7-6c15-7c32-87a7-afc765a356ac",
+      "personUuid": "01a2ccb7-6c15-7feb-b2d4-7ec86b27937f",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "後援",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOT STUFF PROMOTION｜Summer Rise 2016",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 3891
+    },
+    {
+      "uuid": "01a2ccb7-6c15-7c99-9e4d-57f1c28ce5fb",
+      "personUuid": "01a2ccb7-6c15-736f-ad7a-52b1680f1770",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9a9f-78e0-a56d-a42756093efb",
+      "itemSongUuid": null,
+      "role": "後援",
+      "scope": "staff",
+      "creditedAs": "tvk",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "HOT STUFF PROMOTION｜Summer Rise 2016",
+          "url": "https://www.red-hot.ne.jp/sp/neec/hachi/"
+        }
+      ],
+      "order": 3892
+    },
+    {
+      "uuid": "01a2d060-2c7c-7e1b-bdc5-73140808f28e",
+      "personUuid": "01a29297-26fb-7092-9c1e-b751c2fa818e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9e9a-74b6-8004-255ecae3cc6a",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2017年3月5日 なんばHatch公演の問い合わせ窓口。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "トイズファクトリー REOL『テンカイ ノ コウシキ』特設",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 3893
+    },
+    {
+      "uuid": "01a2cc86-84f1-7e43-9fb2-a8925ebbe948",
+      "personUuid": "01a2cc86-84f1-7ce6-a270-757aded4b3a6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9f02-766e-bae7-3359761e8a68",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "HONGDAE V-HALLの韓国開催回。公式特設の問い合わせ先表記。主催・招聘・舞台制作の記載は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL公式 テンカイ ノ コウシキ韓国日程",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 3894
+    },
+    {
+      "uuid": "01a2cc86-84f1-7f4c-a906-10da7cdf666f",
+      "personUuid": "01a2cc86-84f1-7ce6-a270-757aded4b3a6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-9f67-7bef-9f49-35cd1b52476b",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "HONGDAE V-HALLの韓国開催回。公式特設の問い合わせ先表記。主催・招聘・舞台制作の記載は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "REOL公式 テンカイ ノ コウシキ韓国日程",
+          "url": "https://www.toysfactory.co.jp/artist/reol/official/live/tennkainokoushiki/"
+        }
+      ],
+      "order": 3895
+    },
+    {
+      "uuid": "01a2d062-4412-7d27-baa0-ba0c13132df7",
+      "personUuid": "01a2a5af-60d8-76ba-ac9a-e2548fc09c0d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a800-7d6c-94ec-e88dd02b3f74",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SHiN 本人X｜MADE IN FACTION 韓国公演の終演後",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1073924338267480064"
+        },
+        {
+          "label": "Reol公式X MADE IN FACTION バンド紹介投稿",
+          "url": "https://x.com/RRReol/status/1053673681572913152"
+        },
+        {
+          "label": "SHiN 本人X｜ツアー参加の告知",
+          "url": "https://x.com/SHiN_Dr_KUMA/status/1053675569693384706"
+        }
+      ],
+      "order": 3896
+    },
+    {
+      "uuid": "01a2d062-4412-7a68-94bd-2ecb74072c9a",
+      "personUuid": "01a2cc86-84f1-7ce6-a270-757aded4b3a6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a800-7d6c-94ec-e88dd02b3f74",
+      "itemSongUuid": null,
+      "role": "制作協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SQUARE MUSIQ 公式X｜MADE IN FACTION in KOREA 製作協力の告知",
+          "url": "https://x.com/SQUAREMUSIQ/status/1052137809555812352"
+        }
+      ],
+      "order": 3897
+    },
+    {
+      "uuid": "01a2d062-4410-70f2-a6f9-6a86dd876211",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a862-7b80-986e-1434d04549db",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜上海公演当日の投稿",
+          "url": "https://x.com/setsat666/status/1083984320123920385"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3898
+    },
+    {
+      "uuid": "01a2d062-4410-75d7-b231-6b1b295fe085",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a862-7b80-986e-1434d04549db",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜上海公演当日の投稿",
+          "url": "https://x.com/setsat666/status/1083984320123920385"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3899
+    },
+    {
+      "uuid": "01a2d062-4411-76f6-99cb-64ff96eac7ea",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a8c0-77d1-be32-c1ab1b630350",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 上海公演の終演後",
+          "url": "https://x.com/setsat666/status/1084146020055797760"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3900
+    },
+    {
+      "uuid": "01a2d062-4411-7cff-948f-456b83be83e9",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-a8c0-77d1-be32-c1ab1b630350",
+      "itemSongUuid": null,
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "瀬恒啓 本人X｜MADE IN FACTION 上海公演の終演後",
+          "url": "https://x.com/setsat666/status/1084146020055797760"
+        },
+        {
+          "label": "瀬恒啓 本人X｜ツアー参加の告知",
+          "url": "https://x.com/setsat666/status/1053683853418610689"
+        }
+      ],
+      "order": 3901
+    },
+    {
+      "uuid": "01a2b3df-0c26-7ae1-bda5-1b81f569e1ba",
+      "personUuid": "01a2b3df-0c20-715a-a698-0805f9a62bd8",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "公演レポート執筆",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "公演全体の公式レポート。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ],
+      "order": 3902
+    },
+    {
+      "uuid": "01a2b3df-0c2b-77d2-90c5-2e6a8d447fac",
+      "personUuid": "01a2b3df-0c26-744a-929b-639477f9a7f3",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演全体の公式レポート。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ],
+      "order": 3903
+    },
+    {
+      "uuid": "01a2b3df-0c31-73f6-9870-aae1e9c55796",
+      "personUuid": "01a2b3df-0c2b-7b16-bd04-3068a51dbf6c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演全体の公式レポート。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ],
+      "order": 3904
+    },
+    {
+      "uuid": "01a2b3df-0c37-7e3f-b7b3-92d1062cf8bb",
+      "personUuid": "01a2b3df-0c31-7063-ad24-4d99e13a4113",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b711-7aad-a178-e2fcf5e4c792",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演全体の公式レポート。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "SPICE ヒプノシスマイク7thLIVE Day1公式レポート",
+          "url": "https://spice.eplus.jp/articles/291064"
+        }
+      ],
+      "order": 3905
+    },
+    {
+      "uuid": "01a2c9f1-2096-734b-b920-af3728f9fbac",
+      "personUuid": "01a2a9c2-d620-780d-8882-5fc9217eab1e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
+      "itemSongUuid": null,
+      "role": "企画・運営",
+      "scope": "staff",
+      "creditedAs": "LuckyFM茨城放送",
+      "detail": "LuckyFes 2023のフェス全体の共同担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "LuckyFes 2023公式 開催概要",
+          "url": "https://2023.luckyfes.com/event-outline"
+        },
+        {
+          "label": "LuckyFes 2023公式 出演アーティスト",
+          "url": "https://2023.luckyfes.com/lineup"
+        }
+      ],
+      "order": 3906
+    },
+    {
+      "uuid": "01a2c9f1-2096-7781-8478-40e5eb98fe06",
+      "personUuid": "01a2c9f1-2096-732d-beea-4d97a84fb6fd",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
+      "itemSongUuid": null,
+      "role": "企画・運営",
+      "scope": "staff",
+      "creditedAs": "ADN STATE",
+      "detail": "LuckyFes 2023のフェス全体の共同担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "LuckyFes 2023公式 開催概要",
+          "url": "https://2023.luckyfes.com/event-outline"
+        },
+        {
+          "label": "LuckyFes 2023公式 出演アーティスト",
+          "url": "https://2023.luckyfes.com/lineup"
+        }
+      ],
+      "order": 3907
+    },
+    {
+      "uuid": "01a2c9f1-2096-78f7-bc4f-da9fa45a25d9",
+      "personUuid": "01a2c9f1-2096-7ccd-a9d5-cb77f1866212",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c728-7cc6-a77e-2978c04ea33f",
+      "itemSongUuid": null,
+      "role": "企画・運営",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "LuckyFes 2023のフェス全体の共同担当",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "LuckyFes 2023公式 開催概要",
+          "url": "https://2023.luckyfes.com/event-outline"
+        },
+        {
+          "label": "LuckyFes 2023公式 出演アーティスト",
+          "url": "https://2023.luckyfes.com/lineup"
+        }
+      ],
+      "order": 3908
+    },
+    {
+      "uuid": "01a2c838-8031-7568-84d7-644d3921728e",
+      "personUuid": "01a2c838-8031-71f0-816a-d021522e981e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "フェスティバル全体の主催。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Impactnation Japan Festival 2023 / GOERS Official Ticketing Partner / Aftermovie",
+          "url": "https://www.youtube.com/watch?v=7WpZ3_dh1wU"
+        },
+        {
+          "label": "JETRO 東京国際ミュージック・マーケット 海外バイヤー資料",
+          "url": "https://www.jetro.go.jp/newsletter/dna/2024/timm_2024buyerlist.pdf#page=9"
+        }
+      ],
+      "order": 3909
+    },
+    {
+      "uuid": "01a2c838-8031-7bfe-a042-4913dd1b1d4b",
+      "personUuid": "01a2c838-8031-785e-a2e7-4b575944b412",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-c7fa-7f44-859b-c2c844e5fe35",
+      "itemSongUuid": null,
+      "role": "公式チケット販売",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "フェスティバル全体の公式チケット販売パートナー。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Impactnation Japan Festival 2023 / GOERS Official Ticketing Partner / Aftermovie",
+          "url": "https://www.youtube.com/watch?v=7WpZ3_dh1wU"
+        }
+      ],
+      "order": 3910
+    },
+    {
+      "uuid": "01a2d03b-67f8-7d94-af7e-cbac570a4bd6",
+      "personUuid": "01a290a1-26ab-77f2-8fd2-1591168aaaa2",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e310-7509-9ed2-1faafc189aae",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Amazon Music JPの投稿｜DEAD POP FESTiVAL 2025配信告知",
+          "url": "https://www.instagram.com/reel/DN7nOkFkx6A/"
+        }
+      ],
+      "order": 3911
+    },
+    {
+      "uuid": "01a2c2da-46fc-77c3-ba8b-c64d776b5779",
+      "personUuid": "01a2c2da-46fc-7398-8e0f-ef725fb3c3ae",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "公演グッズコラボ",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "横浜アリーナ公演オリジナルパッケージのKongen Sweets Chocolateアソートセット。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 横浜アリーナ公演グッズ会場販売告知",
+          "url": "https://reol.jp/news/detail/473"
+        },
+        {
+          "label": "八幡屋礒五郎 Kongen Sweets",
+          "url": "https://www.yawataya.co.jp/products/17.php"
+        }
+      ],
+      "order": 3912
+    },
+    {
+      "uuid": "01a2d03b-67f6-7fd1-8602-729738bf810a",
+      "personUuid": "01a29a4b-209d-7ad7-816b-e0e926c444dc",
+      "targetKind": "song",
+      "targetUuid": "01a27c64-2bf8-79c0-b6cb-16cdd0741ae8",
+      "itemSongUuid": null,
+      "role": "ミキシング",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "MEG本人の投稿｜切っ先 -Anime Ver.- のMix",
+          "url": "https://www.instagram.com/p/CtrPt6ISqeQ/"
+        }
+      ],
+      "order": 3913
     }
   ]
 }
