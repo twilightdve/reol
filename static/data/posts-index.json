@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2138935872460558676",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">MIKIROCK PARTY<br>2日間ベース弾かせていただきます<br>ᯠ_   ̫ _ᯄ Ⳋ.ᐟ.ᐟ<br><br>初めてのガーデンシアターでみきとさんの曲を弾きまくれるの、たのしみすぎる。。 <a href=\"https://t.co/rHuhnVDYIL\">https://t.co/rHuhnVDYIL</a></p>&mdash; アヤコノ (@ayaconno) <a href=\"https://x.com/ayaconno/status/2138935872460558676?ref_src=twsrc%5Etfw\">January 1, 2027</a></blockquote>",
+      "handle": "ayaconno",
+      "displayName": "アヤコノ",
+      "postedAt": "2027-01-01",
+      "category": "その他",
+      "sourceType": "live",
+      "sourceTitle": "MIKITOP Tribute Live ”MIKIROCK PARTY”",
+      "sourceSlug": "/live/#live-mikitop-tribute-live-mikirock-party",
+      "platform": "x",
+      "rowUuid": "01a2d0e0-1d0b-7a44-93ea-43a094d456fa"
+    },
+    {
       "id": "2137836023522767270",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">Reol SECRET LIVE &#39;極秘LEGIT #2&#39; <br>大阪・西の宴 GORILLA HALL<br>東京・東の宴 Zepp Shinjuku<br><br>中川絢音,根本紳平が振付として関わらせて頂きました✊🪩<br>東京でのライヴにはわたくし達も駆け付けさせて頂き、熱狂した空間を堪能しました❤️ありがとうございました！<a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><br>Dancer:HARUKA TANADA, conoa <a href=\"https://t.co/p996b9XSw1\">pic.twitter.com/p996b9XSw1</a></p>&mdash; 水中めがね∞ (@suimega8) <a href=\"https://x.com/suimega8/status/2137836023522767270?ref_src=twsrc%5Etfw\">December 29, 2026</a></blockquote>",
       "handle": "suimega8",
@@ -12536,6 +12549,21 @@
       "rowUuid": "01a23978-f591-7fe0-8f94-fcbf951e51f0"
     },
     {
+      "id": "ig:DVLhvNyGHHS",
+      "rowUuid": "01a2c8a2-4132-7f73-a63b-e63ebb0ced17",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DVLhvNyGHHS/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2026-02-25",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
+    },
+    {
       "id": "ig:DVLDFncAMF1",
       "rowUuid": "01a29de7-3cbe-7e28-9d02-a5174a37d69b",
       "platform": "instagram",
@@ -12592,6 +12620,21 @@
       "rowUuid": "01a23978-f5ab-755d-9c41-8ec02635611b"
     },
     {
+      "id": "ig:DVGRRsvEgbW",
+      "rowUuid": "01a2c8a2-4130-70ef-9c28-58b1c9874bf7",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DVGRRsvEgbW/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2026-02-23",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
+    },
+    {
       "id": "ig:DVDsc_BElYs",
       "rowUuid": "01a2baae-9554-7dd1-94d8-5f506fa1305a",
       "platform": "instagram",
@@ -12602,6 +12645,21 @@
       "displayName": null,
       "postedAt": "2026-02-22",
       "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
+    },
+    {
+      "id": "ig:DVBSFmwElk8",
+      "rowUuid": "01a2c8a2-412e-7514-a0e8-662b2de8cb05",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DVBSFmwElk8/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2026-02-21",
+      "category": "公式",
       "sourceType": "discography",
       "sourceTitle": "美辞学 (Rhetoric) ",
       "sourceSlug": "/discography/#disc-rhetoric"
@@ -12794,6 +12852,21 @@
       "sourceSlug": "/discography/#disc-rhetoric",
       "platform": "x",
       "rowUuid": "01a23978-f58e-7461-b54c-0b1573d09cc7"
+    },
+    {
+      "id": "ig:DU0Wjp3GBCS",
+      "rowUuid": "01a2c86a-2cda-7edf-9cb3-3dc3b99b11c1",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DU0Wjp3GBCS/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2026-02-16",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
     },
     {
       "id": "ig:DU0ano0E208",
@@ -13283,6 +13356,21 @@
       "sourceSlug": "/discography/#disc-rhetoric",
       "platform": "x",
       "rowUuid": "01a2bfb9-8cb0-7b6b-ae58-2dea141ed455"
+    },
+    {
+      "id": "ig:DUZ951uD5ob",
+      "rowUuid": "01a2c834-d3b9-7b4f-a750-61418b03b731",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DUZ951uD5ob/",
+      "mode": "embed",
+      "handle": "shotaro__y",
+      "displayName": null,
+      "postedAt": "2026-02-06",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
     },
     {
       "id": "ig:DUaLyppk9PG",
@@ -14125,6 +14213,21 @@
       "rowUuid": "01a2bfb9-8c75-758f-82d1-6e8b1b8cd4dd"
     },
     {
+      "id": "ig:DT2XQbCkuG1",
+      "rowUuid": "01a2c834-d3b8-70cd-8d00-2e22727ea5d6",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DT2XQbCkuG1/",
+      "mode": "embed",
+      "handle": "fusaetachibanaworks",
+      "displayName": null,
+      "postedAt": "2026-01-23",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
+    },
+    {
       "id": "ig:DT1sEm6E_s0",
       "rowUuid": "01a29db1-b981-7088-a30b-72c101fd265b",
       "platform": "instagram",
@@ -14241,6 +14344,21 @@
       "tourDates": [
         "2025-11-09"
       ]
+    },
+    {
+      "id": "ig:DTz00AOkXrQ",
+      "rowUuid": "01a2c86a-2cd9-7a9f-9fff-ff4aa7697386",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DTz00AOkXrQ/",
+      "mode": "embed",
+      "handle": "sonymusic_taiwan_jpop",
+      "displayName": null,
+      "postedAt": "2026-01-22",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "美辞学 (Rhetoric) ",
+      "sourceSlug": "/discography/#disc-rhetoric"
     },
     {
       "id": "ig:DTxv4pyE0I4",
@@ -20533,6 +20651,21 @@
       "rowUuid": "01a23b31-06d4-76c4-8bb0-109a419156a7"
     },
     {
+      "id": "ig:DQq4t6mEkRN",
+      "rowUuid": "01a2d0c8-24c5-7d7f-912b-222cedd3f8e4",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DQq4t6mEkRN/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2025-11-05",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "Σ",
+      "sourceSlug": "/discography/#disc-siguma"
+    },
+    {
       "id": "1986010609779916804",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">╭━━━╮<a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a><br>ライブ🎤<br>╰ｖ━━╯<br>「Reol Oneman Live 2025<a href=\"https://x.com/hashtag/%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A5%E3%82%A2%E3%82%AB%E3%83%AA%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%A0?src=hash&amp;ref_src=twsrc%5Etfw\">#カルチュアカリキュラム</a>」より<br>ツアーファイナルとなった<br>Zepp DiverCity(TOKYO)公演を<br>明日リピート放送🪑<br><br>📅11/6(木)26:00～<br>📱スマホ視聴可<br>📝オンエアリスト公開中<br>🔗<a href=\"https://t.co/voRKmOglAk\">https://t.co/voRKmOglAk</a><a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a><a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a> <a href=\"https://t.co/9TQBDsSO52\">pic.twitter.com/9TQBDsSO52</a></p>&mdash; MUSIC ON! TV（エムオン!） (@MUSIC_ON_TV_PR) <a href=\"https://x.com/MUSIC_ON_TV_PR/status/1986010609779916804?ref_src=twsrc%5Etfw\">November 5, 2025</a></blockquote>",
       "handle": "MUSIC_ON_TV_PR",
@@ -20791,6 +20924,21 @@
       "sourceSlug": "/live/toukyou-3/",
       "platform": "x",
       "rowUuid": "01a265d8-1186-754a-a261-d222b544e205"
+    },
+    {
+      "id": "ig:DQMFFwWkrHt",
+      "rowUuid": "01a2d0c8-24c5-7132-a9f4-27e8f166ab84",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DQMFFwWkrHt/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2025-10-24",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "Q?",
+      "sourceSlug": "/discography/#disc-q-question"
     },
     {
       "id": "1981666901672726621",
@@ -21247,6 +21395,45 @@
       "sourceSlug": "/live/#live-reol-oneman-live-in-yokohama-arena",
       "platform": "x",
       "rowUuid": "01a29001-2c2d-7d19-8389-cb1976dec17b"
+    },
+    {
+      "id": "ig:DPi1BaUEqmp",
+      "rowUuid": "01a2d0c8-24c5-71d0-9f1d-32cde9e8d53e",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DPi1BaUEqmp/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2025-10-08",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "Σ",
+      "sourceSlug": "/discography/#disc-siguma"
+    },
+    {
+      "id": "ig:DPYocKUAXUZ",
+      "rowUuid": "01a2d0c8-24c5-7133-9892-4bac332fccd7",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DPYocKUAXUZ/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2025-10-04",
+      "category": "公式",
+      "sourceType": "liveItem",
+      "sourceTitle": "Reol Oneman Live 2022「激情アラート」 - 東京",
+      "sourceSlug": "/live/toukyou-6/",
+      "liveUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
+      "tourDates": [
+        "2022-04-27",
+        "2022-04-28",
+        "2022-05-02",
+        "2022-05-08",
+        "2022-05-12",
+        "2022-05-13"
+      ]
     },
     {
       "id": "1974442447150502038",
@@ -21801,6 +21988,21 @@
       "rowUuid": "01a25990-1500-7001-8000-a4d828fb5bb6"
     },
     {
+      "id": "ig:DOciPvlAa-o",
+      "rowUuid": "01a2d0c5-2385-77ec-9e2d-460167d9ec8e",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DOciPvlAa-o/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2025-09-11",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
+      "sourceSlug": "/discography/#disc-reol-oneman-live-no-title-in-nippon-budokan"
+    },
+    {
       "id": "1965355072118030434",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">2025.11.09<br>Reol Oneman Live「無題」<br>in YOKOHAMA ARENA<br><br>新たなお花の取り組み、「&#39;無題&#39;インスタレーション」について公開しました💐<br><br>本施策は公演の世界観をインスタレーションとして表現、お客さまにはフォトスポットとしてお楽しみいただけます。…</p>&mdash; Reol OFFICIAL (@RRReol_official) <a href=\"https://x.com/RRReol_official/status/1965355072118030434?ref_src=twsrc%5Etfw\">September 9, 2025</a></blockquote>",
       "handle": "RRReol_official",
@@ -21885,6 +22087,21 @@
       "sourceSlug": "/live/#live-dead-pop-festival-2025",
       "platform": "x",
       "rowUuid": "01a24cfe-fb7a-7000-8092-b92b6500e51b"
+    },
+    {
+      "id": "ig:DOFiyKGEuw0",
+      "rowUuid": "01a2d0c5-2386-7f81-905a-868203afd0d0",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DOFiyKGEuw0/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2025-09-02",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "Reol Oneman Live 'No title' in NIPPON BUDOKAN",
+      "sourceSlug": "/discography/#disc-reol-oneman-live-no-title-in-nippon-budokan"
     },
     {
       "id": "1962833660383752297",
@@ -25962,6 +26179,25 @@
       ]
     },
     {
+      "id": "ig:DGEuVEvSNMi",
+      "rowUuid": "01a2ce6a-38b2-7dcd-a538-1ca6626dd2f9",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DGEuVEvSNMi/",
+      "mode": "embed",
+      "handle": "suimega8",
+      "displayName": null,
+      "postedAt": "2025-02-15",
+      "category": "その他",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
+    },
+    {
       "id": "1890553179818885337",
       "html": "<blockquote><p lang=\"en\" dir=\"ltr\">The day has finally come when I can meet you. ARE YOU READY? I&#39;M READY!<br><br>Reol’s first U.S. show<br>Musical guest at Sakura-Con 2025!<br>Date：April 18th - 20th<br>Venue：Seattle Convention Center<br> <br>▽Check the event website for more details.<a href=\"https://t.co/uRJ0ijRejd\">https://t.co/uRJ0ijRejd</a> <a href=\"https://t.co/bKeUlZMkTN\">pic.twitter.com/bKeUlZMkTN</a></p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1890553179818885337?ref_src=twsrc%5Etfw\">February 15, 2025</a></blockquote>",
       "handle": "RRReol",
@@ -26858,6 +27094,21 @@
       "sourceType": "discography",
       "sourceTitle": "RE RESCUE",
       "sourceSlug": "/discography/#disc-re-rescue"
+    },
+    {
+      "id": "ig:DEPFPWiJZus",
+      "rowUuid": "01a2d0c8-24c5-7f12-9b90-02ade7ec86ec",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DEPFPWiJZus/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2024-12-31",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "感情御中 -WANT U LUV IT",
+      "sourceSlug": "/discography/#disc-want-u-luv-it"
     },
     {
       "id": "ig:DEPFdwVprlC",
@@ -28102,6 +28353,21 @@
       "rowUuid": "01a24f8f-1ab2-7ad5-a1d6-c5742ebfd19b"
     },
     {
+      "id": "ig:DCWrFCABT8h",
+      "rowUuid": "01a2d0c8-24c5-7899-8449-e142d244adca",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/reel/DCWrFCABT8h/",
+      "mode": "embed",
+      "handle": "rrreol_official",
+      "displayName": null,
+      "postedAt": "2024-11-14",
+      "category": "公式",
+      "sourceType": "discography",
+      "sourceTitle": "感情御中 -WANT U LUV IT",
+      "sourceSlug": "/discography/#disc-want-u-luv-it"
+    },
+    {
       "id": "ig:DCTjqwrB_lu",
       "rowUuid": "01a2c379-0130-7f8c-a542-b722f1d6f1b5",
       "platform": "instagram",
@@ -29301,6 +29567,101 @@
       "rowUuid": "019e8284-59b0-7d67-b690-76bceb36e362"
     },
     {
+      "id": "ig:DAimQbJhH4M",
+      "rowUuid": "01a2cd59-13b1-79d1-964a-6d01bb182440",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DAimQbJhH4M/",
+      "mode": "embed",
+      "handle": "rrreol999",
+      "displayName": null,
+      "postedAt": "2024-09-30",
+      "category": "本人",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
+    },
+    {
+      "id": "ig:DAilXUIB7Yd",
+      "rowUuid": "01a2cd59-13ae-727d-aadf-d0327b1f32bf",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DAilXUIB7Yd/",
+      "mode": "embed",
+      "handle": "rrreol999",
+      "displayName": null,
+      "postedAt": "2024-09-30",
+      "category": "本人",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
+    },
+    {
+      "id": "ig:DAilturhBYw",
+      "rowUuid": "01a2cd59-13b0-79fb-a91e-aef54f2df39a",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DAilturhBYw/",
+      "mode": "embed",
+      "handle": "rrreol999",
+      "displayName": null,
+      "postedAt": "2024-09-30",
+      "category": "本人",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
+    },
+    {
+      "id": "ig:DAilOSehp2q",
+      "rowUuid": "01a2c6b3-a0a9-7a8b-a895-548475c9b444",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DAilOSehp2q/",
+      "mode": "embed",
+      "handle": "rrreol999",
+      "displayName": null,
+      "postedAt": "2024-09-30",
+      "category": "本人",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
+    },
+    {
+      "id": "ig:DAiljqehhWE",
+      "rowUuid": "01a2cd59-13af-7fa6-893a-bf215539e368",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/DAiljqehhWE/",
+      "mode": "embed",
+      "handle": "rrreol999",
+      "displayName": null,
+      "postedAt": "2024-09-30",
+      "category": "本人",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
+    },
+    {
       "id": "1840685521103724733",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">【NCT2024】<br>2024.10.26(土)<br>at Yogibo META VALLEY<br><br>Namba Culture Terminal 2024<br>-1st Anniversary- <br><br>Reol <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a> <a href=\"https://x.com/RRReol_official?ref_src=twsrc%5Etfw\">@RRReol_official</a><br><br>w/ Cö shu Nie<a href=\"https://x.com/co_shu_nie?ref_src=twsrc%5Etfw\">@co_shu_nie</a><br><br>🎫 チケット一般販売中💨<a href=\"https://t.co/f4ANt4yDkC\">https://t.co/f4ANt4yDkC</a> <a href=\"https://t.co/bAUEYuQiwK\">pic.twitter.com/bAUEYuQiwK</a></p>&mdash; Yogibo META VALLEY (@mv_namba) <a href=\"https://x.com/mv_namba/status/1840685521103724733?ref_src=twsrc%5Etfw\">September 30, 2024</a></blockquote>",
       "handle": "mv_namba",
@@ -29795,6 +30156,25 @@
       "sourceSlug": "/discography/#disc-dia",
       "platform": "x",
       "rowUuid": "019e8284-5706-7a5a-87bb-a7a7bf22c5ed"
+    },
+    {
+      "id": "ig:C_XP45OyuIN",
+      "rowUuid": "01a2c6b3-a0a9-7aa7-b314-0e8138ca9bdb",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/C_XP45OyuIN/",
+      "mode": "embed",
+      "handle": "bettyharuka",
+      "displayName": null,
+      "postedAt": "2024-09-01",
+      "category": "その他",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
     },
     {
       "id": "1830097140791796199",
@@ -30806,6 +31186,25 @@
       "sourceType": "discography",
       "sourceTitle": "No title-(アナログ盤)",
       "sourceSlug": "/discography/#disc-no-title-3"
+    },
+    {
+      "id": "ig:C9hRv45BDs6",
+      "rowUuid": "01a2c67b-c592-7b7f-b35b-b7d130563f84",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/C9hRv45BDs6/",
+      "mode": "embed",
+      "handle": "rrreol999",
+      "displayName": null,
+      "postedAt": "2024-07-17",
+      "category": "本人",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live「No title」",
+      "sourceSlug": "/live/#live-reol-oneman-liveno-title",
+      "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "tourDates": [
+        "2024-08-17"
+      ]
     },
     {
       "id": "1813514941816836509",
@@ -33206,6 +33605,21 @@
       "displayName": null,
       "postedAt": "2024-03-29",
       "category": "本人",
+      "sourceType": "discography",
+      "sourceTitle": "感情御中 -WANT U LUV IT",
+      "sourceSlug": "/discography/#disc-want-u-luv-it"
+    },
+    {
+      "id": "ig:C5Gb2Cpv89J",
+      "rowUuid": "01a2d0c8-24c5-74a1-81a8-64f878f1e939",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/C5Gb2Cpv89J/",
+      "mode": "embed",
+      "handle": "norainu03019",
+      "displayName": null,
+      "postedAt": "2024-03-29",
+      "category": "その他",
       "sourceType": "discography",
       "sourceTitle": "感情御中 -WANT U LUV IT",
       "sourceSlug": "/discography/#disc-want-u-luv-it"
@@ -53367,6 +53781,33 @@
       "sourceSlug": "/live/#live-sayonara-nakanosanpuraza-ongaku-sai",
       "platform": "x",
       "rowUuid": "01a255cb-be1b-7ade-b00c-5f85eb3fcd17"
+    },
+    {
+      "id": "ig:CqJ6HdPvCxT",
+      "rowUuid": "01a2d0c8-24c5-7ea5-baa4-b42a85e08a90",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/CqJ6HdPvCxT/",
+      "mode": "embed",
+      "handle": "locokinoshita",
+      "displayName": null,
+      "postedAt": "2023-03-24",
+      "category": "その他",
+      "sourceType": "liveItem",
+      "sourceTitle": "Reol Oneman Live 2023「新式浪漫 Neo Nostalgia」 - 長野",
+      "sourceSlug": "/live/nagano/",
+      "liveUuid": "019e8284-7c76-7696-a0b5-ce0f4f776156",
+      "tourDates": [
+        "2023-01-26",
+        "2023-01-29",
+        "2023-02-05",
+        "2023-02-11",
+        "2023-02-18",
+        "2023-02-23",
+        "2023-02-25",
+        "2023-02-26",
+        "2023-03-05"
+      ]
     },
     {
       "id": "ig:CqHUAP-vEV9",
@@ -76926,6 +77367,33 @@
       "rowUuid": "019e8283-c7f5-7139-adb6-60c9959507d1"
     },
     {
+      "id": "ig:CEHaKfinYXi",
+      "rowUuid": "01a2d0c8-24c5-76af-aff7-6be7bceccbdb",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/CEHaKfinYXi/",
+      "mode": "embed",
+      "handle": "shimp_mn",
+      "displayName": null,
+      "postedAt": "2020-08-21",
+      "category": "その他",
+      "sourceType": "liveItem",
+      "sourceTitle": "Reol Oneman Live 2020「ハーメルンの大号令」 - 接続編（無観客LiveYouTube）",
+      "sourceSlug": "/live/liveyoutube/",
+      "liveUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "tourDates": [
+        "2020-02-08",
+        "2020-02-09",
+        "2020-02-15",
+        "2020-02-22",
+        "2020-02-29",
+        "2020-03-07",
+        "2020-03-21",
+        "2020-04-04",
+        "2020-08-16"
+      ]
+    },
+    {
       "id": "1296736087788814337",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">会う人会う人みんなが第六感と生中継ライヴを褒めてくれる　もっと会いたい</p>&mdash; Reol れをる (@RRReol) <a href=\"https://twitter.com/RRReol/status/1296736087788814337?ref_src=twsrc%5Etfw\">August 21, 2020</a></blockquote>",
       "handle": "RRReol",
@@ -76952,6 +77420,33 @@
       "sourceType": "live",
       "sourceTitle": "Reol Oneman Live 2020「ハーメルンの大号令」",
       "sourceSlug": "/live/#live-reol-oneman-live-2020",
+      "liveUuid": "019e8284-769c-725d-b466-ae659843b954",
+      "tourDates": [
+        "2020-02-08",
+        "2020-02-09",
+        "2020-02-15",
+        "2020-02-22",
+        "2020-02-29",
+        "2020-03-07",
+        "2020-03-21",
+        "2020-04-04",
+        "2020-08-16"
+      ]
+    },
+    {
+      "id": "ig:CECh_0RF3L_",
+      "rowUuid": "01a2d0c8-24c5-7164-85fa-10fe00ba9dc7",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/CECh_0RF3L_/",
+      "mode": "embed",
+      "handle": "_aoooooooooo6_",
+      "displayName": null,
+      "postedAt": "2020-08-19",
+      "category": "その他",
+      "sourceType": "liveItem",
+      "sourceTitle": "Reol Oneman Live 2020「ハーメルンの大号令」 - 接続編（無観客LiveYouTube）",
+      "sourceSlug": "/live/liveyoutube/",
       "liveUuid": "019e8284-769c-725d-b466-ae659843b954",
       "tourDates": [
         "2020-02-08",
@@ -101615,6 +102110,71 @@
       "rowUuid": "01a2bfce-07bf-7f86-a08b-c950f2bbda36"
     },
     {
+      "id": "490063701978783745",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">動画のお手伝いしました〜〜〜！ボカロオリジナルと歌ってみた両方イラスト描きましたでへへ めちゃがんばったからみて  【Rin＊Luka】drop pop candy【オリジナル】<a href=\"http://t.co/MJt6lBDWii\">http://t.co/MJt6lBDWii</a> <a href=\"https://x.com/hashtag/sm24029703?src=hash&amp;ref_src=twsrc%5Etfw\">#sm24029703</a> リンクミスってた</p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/490063701978783745?ref_src=twsrc%5Etfw\">July 18, 2014</a></blockquote>",
+      "handle": "key_999",
+      "displayName": "望月けい",
+      "postedAt": "2014-07-18",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "drop pop candy ver れをるとギガ",
+      "sourceSlug": "/discography/#disc-drop-pop-candy-ver",
+      "platform": "x",
+      "rowUuid": "01a2d0c2-1c0d-7de8-bdaf-78386840a0cb"
+    },
+    {
+      "id": "490060773763600384",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">れをるさんの歌ってみたのほうもイラスト描いたから一緒によろしく⸜( ⌓̈ )⸝ お菊さんと一緒に作ったよ  drop pop candy ver れをるとギガ  <a href=\"http://t.co/OoBDAeg8m7\">http://t.co/OoBDAeg8m7</a> <a href=\"https://x.com/hashtag/sm24029695?src=hash&amp;ref_src=twsrc%5Etfw\">#sm24029695</a></p>&mdash; 望月けい (@key_999) <a href=\"https://x.com/key_999/status/490060773763600384?ref_src=twsrc%5Etfw\">July 18, 2014</a></blockquote>",
+      "handle": "key_999",
+      "displayName": "望月けい",
+      "postedAt": "2014-07-18",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "drop pop candy ver れをるとギガ",
+      "sourceSlug": "/discography/#disc-drop-pop-candy-ver",
+      "platform": "x",
+      "rowUuid": "01a2d0c2-1c01-7d9b-b3a9-371fe2724476"
+    },
+    {
+      "id": "490060070374227968",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">けいと一緒に動画作りました可愛いよ～～～～～ RT <a href=\"https://x.com/RRReol?ref_src=twsrc%5Etfw\">@RRReol</a>: 【動画】drop pop candy ver れをるとギガ <a href=\"http://t.co/BAGw8zA18G\">http://t.co/BAGw8zA18G</a> を投稿しました。 <a href=\"https://x.com/hashtag/sm24029695?src=hash&amp;ref_src=twsrc%5Etfw\">#sm24029695</a></p>&mdash; お菊 (@__Lizel) <a href=\"https://x.com/__Lizel/status/490060070374227968?ref_src=twsrc%5Etfw\">July 18, 2014</a></blockquote>",
+      "handle": "__Lizel",
+      "displayName": "お菊",
+      "postedAt": "2014-07-18",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "drop pop candy ver れをるとギガ",
+      "sourceSlug": "/discography/#disc-drop-pop-candy-ver",
+      "platform": "x",
+      "rowUuid": "01a2d0c2-1bf4-7780-9d08-8fca52ffbe62"
+    },
+    {
+      "id": "487966781818933248",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">セッションしてみたw（２）　〔PSYCHO-PASS〕 abnormalize -Band Cover- 〔歌ってみた〕 (3:41) <a href=\"http://t.co/eSJxkXpVg2\">http://t.co/eSJxkXpVg2</a> <a href=\"https://x.com/hashtag/sm23986776?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23986776</a></p>&mdash; H.J.Freaks (@hjfreaks) <a href=\"https://x.com/hjfreaks/status/487966781818933248?ref_src=twsrc%5Etfw\">July 12, 2014</a></blockquote>",
+      "handle": "hjfreaks",
+      "displayName": "H.J.Freaks",
+      "postedAt": "2014-07-12",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "〔PSYCHO-PASS〕 abnormalize -Band Cover-",
+      "sourceSlug": "/discography/#disc-psycho-pass-abnormalize-band-cover",
+      "platform": "x",
+      "rowUuid": "01a2d0c2-1be7-7684-af4e-37368feadba4"
+    },
+    {
+      "id": "487913428569161729",
+      "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">音周りやらせてもらいました！原曲をリスペクトしつつ皆好きにやっててかっこいいからみんなで聴こう！ 〔PSYCHO-PASS〕 abnormalize -Band Edition- 〔凛として時雨〕 (3:41) <a href=\"http://t.co/fDqXoJUO9Y\">http://t.co/fDqXoJUO9Y</a> <a href=\"https://x.com/hashtag/sm23986776?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23986776</a></p>&mdash; 友達募集P (@tomobop) <a href=\"https://x.com/tomobop/status/487913428569161729?ref_src=twsrc%5Etfw\">July 12, 2014</a></blockquote>",
+      "handle": "tomobop",
+      "displayName": "友達募集P",
+      "postedAt": "2014-07-12",
+      "category": "その他",
+      "sourceType": "discography",
+      "sourceTitle": "〔PSYCHO-PASS〕 abnormalize -Band Cover-",
+      "sourceSlug": "/discography/#disc-psycho-pass-abnormalize-band-cover",
+      "platform": "x",
+      "rowUuid": "01a2d0c2-1bdb-7474-8ef0-7c8386f6d0cb"
+    },
+    {
       "id": "448106380721790979",
       "html": "<blockquote><p lang=\"ja\" dir=\"ltr\">LUVORATORRRRRY! ver れをる feat.nqrse (3:25) <a href=\"http://t.co/ng62IdrzKw\">http://t.co/ng62IdrzKw</a> <a href=\"https://x.com/hashtag/sm23053733?src=hash&amp;ref_src=twsrc%5Etfw\">#sm23053733</a>　ラボラトリー10万回再生！！　聞いてくださった皆さん、ツイートしてくださった皆さん本当にありがとうございます！</p>&mdash; なるせ🍥 (@nqrse) <a href=\"https://x.com/nqrse/status/448106380721790979?ref_src=twsrc%5Etfw\">March 24, 2014</a></blockquote>",
       "handle": "nqrse",
@@ -102180,6 +102740,41 @@
       "sourceType": "discography",
       "sourceTitle": "赤裸裸(NAKED)",
       "sourceSlug": "/discography/#disc-naked"
+    },
+    {
+      "id": "ig:C3gx4H8SEVP",
+      "rowUuid": "01a2cfaf-e1a0-7f04-ad82-a8fac6a48463",
+      "platform": "instagram",
+      "html": "",
+      "url": "https://www.instagram.com/p/C3gx4H8SEVP/",
+      "mode": "embed",
+      "handle": "masayoshiiimori",
+      "displayName": null,
+      "postedAt": null,
+      "category": "その他",
+      "sourceType": "live",
+      "sourceTitle": "Reol Oneman Live 2023/24「UNBOX black/pure」",
+      "sourceSlug": "/live/#live-reol-oneman-live-202324unbox-blackpure",
+      "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "tourDates": [
+        "2023-11-18",
+        "2023-12-01",
+        "2023-12-02",
+        "2023-12-09",
+        "2023-12-10",
+        "2023-12-16",
+        "2023-12-17",
+        "2023-12-24",
+        "2023-12-25",
+        "2024-01-27",
+        "2024-01-28",
+        "2024-02-03",
+        "2024-02-04",
+        "2024-02-10",
+        "2024-02-18",
+        "2024-03-19",
+        "2024-03-20"
+      ]
     },
     {
       "id": "ig:B6Ab_5xjjA2",
