@@ -62224,6 +62224,10 @@
         {
           "label": "Reol本人 Instagram｜第4回ももいろ紅白歌合戦の担当",
           "url": "https://www.instagram.com/p/CJf3_0lJ9tl/"
+        },
+        {
+          "label": "Misa Ishibashi本人 Instagram｜第4回ももいろ歌合戦のスタイリング",
+          "url": "https://www.instagram.com/p/CJgDpe2Bf7S/"
         }
       ],
       "order": 2316
@@ -62262,6 +62266,10 @@
         {
           "label": "Reol本人 Instagram｜CDTV年越しスペシャルの担当",
           "url": "https://www.instagram.com/p/CJf5qR-p-3K/"
+        },
+        {
+          "label": "Misa Ishibashi本人 Instagram｜CDTV年越しのスタイリング",
+          "url": "https://www.instagram.com/p/CJgIIcahAHZ/"
         }
       ],
       "order": 2318
@@ -69293,6 +69301,10 @@
         {
           "label": "Reol Official Instagram｜UNBOXグッズ トリックマグ",
           "url": "https://www.instagram.com/p/CxfQndmpxVT/"
+        },
+        {
+          "label": "Reol公式Instagram｜UNBOX公式グッズの担当",
+          "url": "https://www.instagram.com/p/CxfL-Sbp8Wr/"
         }
       ],
       "order": 2683
@@ -69306,12 +69318,24 @@
       "role": "グッズデザイン",
       "scope": "staff",
       "creditedAs": null,
-      "detail": "グッズ「アンボックスアクリルキーチェーン」ほか一部の品目。",
+      "detail": "ツアーグッズのアンボックスアクリルキーチェーン、UNBOX OPP Tape、Trick Big Bagのデザイン、UNBOX Trick Stickerのイラストを担当。",
       "spoiler": false,
       "sources": [
         {
           "label": "Reol Official Instagram｜UNBOXグッズ アクリルキーチェーン",
           "url": "https://www.instagram.com/p/CxfQ_4yJm-V/"
+        },
+        {
+          "label": "Reol ONLINE SHOP｜UNBOX Trick Sticker",
+          "url": "https://reol.ec-front.jp/products/aqre0091"
+        },
+        {
+          "label": "Reol ONLINE SHOP｜UNBOX OPP Tape",
+          "url": "https://reol.ec-front.jp/collections/legit-%E4%BC%9A%E5%93%A1%E9%99%90%E5%AE%9Agoods/products/aqre0092"
+        },
+        {
+          "label": "Reol ONLINE SHOP｜Trick Big Bag",
+          "url": "https://reol.ec-front.jp/products/aqre0085"
         }
       ],
       "order": 2684
@@ -93830,6 +93854,86 @@
         }
       ],
       "order": 3913
+    },
+    {
+      "uuid": "01a2d09c-f019-7187-a2f0-881223a4f61d",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7c3e2d165d",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+      "itemSongUuid": null,
+      "role": "ロゴデザイン",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "「UNBOX」のロゴ。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "パンチ本人X｜UNBOX ロゴ・グッズ",
+          "url": "https://x.com/punch6789/status/1735274598068060434"
+        }
+      ],
+      "order": 3914
+    },
+    {
+      "uuid": "01a2d09c-f018-7eea-9df3-b49b43e6fc69",
+      "personUuid": "01a2a42c-f540-733f-966b-9e7c3e2d165d",
+      "targetKind": "live",
+      "targetUuid": "019f545f-8666-731a-89e3-417d86337c10",
+      "itemSongUuid": null,
+      "role": "グッズデザイン",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式グッズ（品目の内訳は記載なし）。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "パンチ本人X｜極秘LEGIT #2 グッズ",
+          "url": "https://x.com/punch6789/status/2111013305192190098"
+        }
+      ],
+      "order": 3915
+    },
+    {
+      "uuid": "01a2cff7-3b85-7664-b15a-ef624c716522",
+      "personUuid": "01a2cff7-3b85-7726-8511-4179a87817ec",
+      "targetKind": "live_item",
+      "targetUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
+      "itemSongUuid": null,
+      "role": "ライブ配信",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": "ABEMA SPECIAL2で公演全編を生配信",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "第4回ももいろ歌合戦公式 オンエア情報",
+          "url": "https://www.momoclo.net/momoiroutagassen_4/"
+        },
+        {
+          "label": "株式会社AbemaTV 第4回ももいろ歌合戦 全編生中継の公式発表",
+          "url": "https://abematv.co.jp/posts/11776471"
+        }
+      ],
+      "order": 3916
+    },
+    {
+      "uuid": "01a2d095-28af-7b64-bd2c-2c63d25ece31",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b714-7a5d-933a-34fa187bc83b",
+      "itemSongUuid": null,
+      "role": "主演",
+      "scope": "mv",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜赤裸裸 Music Video",
+          "url": "https://www.instagram.com/p/CeDzh9spJRT/"
+        }
+      ],
+      "order": 3917
     }
   ]
 }

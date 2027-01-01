@@ -970,7 +970,7 @@
         "liveUuid": "019f1dd4-db23-741a-a47d-199e67da41ed",
         "liveReportName": "Manga Barcelona 2026｜Reolのライブ、交流会、12月7日のトーク予定（主催者）",
         "liveReportUrl": "https://www.manga-barcelona.com/es/invitados.cfm/id/mrsyq0z1vvdvm/reol.htm",
-        "ogImage": "https://www.manga-barcelona.com/es/invitados.cfm/id/mrsyq0z1vvdvm/https&#x3a;&#x2f;&#x2f;media.ficomic.cc&#x2f;guests&#x2f;mtl706hs-1gn3ph.jpg",
+        "ogImage": "https://media.ficomic.cc/guests/mtl706hs-1gn3ph.jpg",
         "ogImageWidth": null,
         "ogImageHeight": null,
         "ogSiteName": "Manga Barcelona"
@@ -12877,6 +12877,12 @@
         "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
         "livePostId": "ig:DSkjfppkyJs",
         "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-12-23\",\"url\":\"https://www.instagram.com/p/DSkjfppkyJs/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c834-d3bb-7b14-9377-84c21ed02ade",
+        "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
+        "livePostId": "ig:DLRr0o-JY2s",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-06-24\",\"url\":\"https://www.instagram.com/reel/DLRr0o-JY2s/\",\"v\":1}"
       }
     ],
     "items": [
@@ -16749,6 +16755,24 @@
             "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
             "liveItemPostId": "ig:DScdWyDkilb",
             "liveItemPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-12-19\",\"url\":\"https://www.instagram.com/reel/DScdWyDkilb/\",\"v\":1}"
+          },
+          {
+            "liveItemPostUuid": "01a2d08e-fa2b-7273-af77-2ce2becf5d91",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "ig:DR4YpVsEnIN",
+            "liveItemPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-12-05\",\"url\":\"https://www.instagram.com/reel/DR4YpVsEnIN/\",\"v\":1}"
+          },
+          {
+            "liveItemPostUuid": "01a2d08e-fa2b-7736-a9f4-e9ad8fc5fd1a",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "ig:DSzm8UrklJ5",
+            "liveItemPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-12-28\",\"url\":\"https://www.instagram.com/reel/DSzm8UrklJ5/\",\"v\":1}"
+          },
+          {
+            "liveItemPostUuid": "01a2d08e-fa2b-79f6-bb8e-af18f9c65189",
+            "liveItemUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+            "liveItemPostId": "ig:DOij5JFElyy",
+            "liveItemPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-09-13\",\"url\":\"https://www.instagram.com/reel/DOij5JFElyy/\",\"v\":1}"
           }
         ]
       },
@@ -18803,6 +18827,66 @@
         "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
         "livePostId": "ig:C9rqeOPpPq9",
         "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2024-07-21\",\"url\":\"https://www.instagram.com/p/C9rqeOPpPq9/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c608-d3c8-73dc-b0a3-547f0d18a192",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:C-zqSG4hp7Q",
+        "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2024-08-18\",\"url\":\"https://www.instagram.com/p/C-zqSG4hp7Q/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c608-d3c9-75ea-be13-c742acd31257",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:C-zsFaZhKWs",
+        "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2024-08-18\",\"url\":\"https://www.instagram.com/p/C-zsFaZhKWs/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c608-d3ca-7732-a90a-f4a80bcc834f",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:C-0HUaUyxBZ",
+        "livePostHTML": "{\"handle\":\"shunsukedrums\",\"mode\":\"embed\",\"postedAt\":\"2024-08-18\",\"url\":\"https://www.instagram.com/p/C-0HUaUyxBZ/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c608-d3cb-7d1b-b9aa-fc76d7e0f82c",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:C-2gg2oS7SH",
+        "livePostHTML": "{\"handle\":\"tatsurobob\",\"mode\":\"embed\",\"postedAt\":\"2024-08-19\",\"url\":\"https://www.instagram.com/p/C-2gg2oS7SH/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c608-d3cc-7b85-b9ca-2cdd5722d793",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:C-2hSiaSEgw",
+        "livePostHTML": "{\"handle\":\"mori_came\",\"mode\":\"embed\",\"postedAt\":\"2024-08-19\",\"url\":\"https://www.instagram.com/p/C-2hSiaSEgw/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c646-6b05-737e-a086-e9fde35c3d6c",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:DCbramXBiTK",
+        "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2024-11-16\",\"url\":\"https://www.instagram.com/reel/DCbramXBiTK/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c646-6b06-72b9-9b85-c5808e0a61fb",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:DC_lZQwBr1M",
+        "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2024-11-30\",\"url\":\"https://www.instagram.com/reel/DC_lZQwBr1M/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c646-6b07-713b-bcd9-dc759744af76",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:DH-rxcwJ-5l",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-04-03\",\"url\":\"https://www.instagram.com/reel/DH-rxcwJ-5l/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c646-6b08-7031-bf1e-418c8191b791",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:DI0sUgnpbxx",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-04-24\",\"url\":\"https://www.instagram.com/reel/DI0sUgnpbxx/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2c646-6b09-765c-adb2-c803be3781ba",
+        "liveUuid": "019e8284-8535-7303-acd8-712a29fea774",
+        "livePostId": "ig:DMzg1YCpRsr",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-08-01\",\"url\":\"https://www.instagram.com/reel/DMzg1YCpRsr/\",\"v\":1}"
       }
     ],
     "items": [
@@ -22766,6 +22850,36 @@
         "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
         "livePostId": "ig:C3lGdwsS2pn",
         "livePostHTML": "{\"handle\":\"shimp_mn\",\"mode\":\"embed\",\"postedAt\":\"2024-02-21\",\"url\":\"https://www.instagram.com/p/C3lGdwsS2pn/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2cbd7-8e09-771a-9cd1-eee82bbbf8c6",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "ig:C3jhzN3xj4q",
+        "livePostHTML": "{\"handle\":\"shunsukedrums\",\"mode\":\"embed\",\"postedAt\":\"2024-02-20\",\"url\":\"https://www.instagram.com/p/C3jhzN3xj4q/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2cbd7-8e0a-7fc2-a7bf-ff5f99e8937d",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "ig:DIX-ZHIJ-cF",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-04-13\",\"url\":\"https://www.instagram.com/reel/DIX-ZHIJ-cF/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2ce6a-38b3-7398-87a1-d71fedd2503a",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "ig:CxfOg2iJQRr",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2023-09-22\",\"url\":\"https://www.instagram.com/p/CxfOg2iJQRr/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2cea2-4c55-7fe6-b129-3bb0b5cc852b",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "ig:CxfQndmpxVT",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2023-09-22\",\"url\":\"https://www.instagram.com/p/CxfQndmpxVT/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2cea2-4c56-71ca-a736-1bae0a35b289",
+        "liveUuid": "019e8284-8137-72c8-a205-53a93aee8b1c",
+        "livePostId": "ig:CxfQ_4yJm-V",
+        "livePostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2023-09-22\",\"url\":\"https://www.instagram.com/p/CxfQ_4yJm-V/\",\"v\":1}"
       }
     ],
     "items": [
@@ -39973,7 +40087,20 @@
     "siteOgImage": null,
     "siteOgImageWidth": null,
     "siteOgImageHeight": null,
-    "posts": [],
+    "posts": [
+      {
+        "livePostUuid": "01a2d08c-b02d-7adf-8d7c-c6197728519e",
+        "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+        "livePostId": "ig:CJf5qR-p-3K",
+        "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2021-01-01\",\"url\":\"https://www.instagram.com/p/CJf5qR-p-3K/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2d08c-b02e-728e-a712-3f2c02327828",
+        "liveUuid": "01a24731-7e9d-7232-a419-1e69d9eb276d",
+        "livePostId": "ig:CJgIIcahAHZ",
+        "livePostHTML": "{\"handle\":\"misaishibashi_\",\"mode\":\"embed\",\"postedAt\":\"2021-01-01\",\"url\":\"https://www.instagram.com/p/CJgIIcahAHZ/\",\"v\":1}"
+      }
+    ],
     "items": [
       {
         "liveItemUuid": "01a24731-7ea1-7b0e-a318-9655738c6b6e",
@@ -40018,7 +40145,20 @@
     "siteOgImage": null,
     "siteOgImageWidth": null,
     "siteOgImageHeight": null,
-    "posts": [],
+    "posts": [
+      {
+        "livePostUuid": "01a2d08c-b02f-72ac-959d-9c5293fb7cb1",
+        "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+        "livePostId": "ig:CJf3_0lJ9tl",
+        "livePostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2021-01-01\",\"url\":\"https://www.instagram.com/p/CJf3_0lJ9tl/\",\"v\":1}"
+      },
+      {
+        "livePostUuid": "01a2d08c-b030-70b4-b47f-eb9a42c3c0d9",
+        "liveUuid": "01a24731-7e91-7b91-99a4-46badd00e214",
+        "livePostId": "ig:CJgDpe2Bf7S",
+        "livePostHTML": "{\"handle\":\"misaishibashi_\",\"mode\":\"embed\",\"postedAt\":\"2021-01-01\",\"url\":\"https://www.instagram.com/p/CJgDpe2Bf7S/\",\"v\":1}"
+      }
+    ],
     "items": [
       {
         "liveItemUuid": "01a24731-7e95-7aa6-be84-d736281999cc",
@@ -45396,20 +45536,20 @@
         "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
         "liveReportName": "文明ココロミー｜開催経緯と次ツアーへの伏線を語る事後インタビュー",
         "liveReportUrl": "https://web.archive.org/web/20260514101904/https://meetia.net/interview/reol_interview/",
-        "ogImage": "https://web.archive.org/web/20260514101904im_/https://meetia.net/wp-content/uploads/2019/09/Reol_main.jpg",
-        "ogImageWidth": 1024,
-        "ogImageHeight": 683,
-        "ogSiteName": "ミーティア(MEETIA)"
+        "ogImage": null,
+        "ogImageWidth": null,
+        "ogImageHeight": null,
+        "ogSiteName": "web.archive.org"
       },
       {
         "liveReportUuid": "01a21eab-ef5b-7077-a81d-990a9e32f6fb",
         "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
         "liveReportName": "歌、映像、サウンドが一体となったReol圧巻のパフォーマンス",
         "liveReportUrl": "https://web.archive.org/web/20230410081853/https://meetia.net/event/reol_live/2/",
-        "ogImage": "https://web.archive.org/web/20230410081853im_/https://meetia.net/wp-content/uploads/2019/08/10-e1565275491258.jpg",
-        "ogImageWidth": 1024,
-        "ogImageHeight": 683,
-        "ogSiteName": "ミーティア(MEETIA)"
+        "ogImage": null,
+        "ogImageWidth": null,
+        "ogImageHeight": null,
+        "ogSiteName": "web.archive.org"
       }
     ]
   },
