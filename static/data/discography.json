@@ -697,6 +697,12 @@
         "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
         "discographyPostId": "2130588476034953616",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">◢◤ ◢◤ ◢◤◢◤ ◢◤ <br> TK from 凛として時雨<br>ソロ15周年トリビュートをリリース<br>◢◤ ◢◤ ◢◤◢◤ ◢◤<br><br>ano、ヨルシカ、澤野弘之×HYDE、LiSA、indigo la End、幾田りら、アイナ・ジ・エンド、阿部芙蓉美、Reol、ジグザグ、斎藤宏介、内澤崇仁、稲葉浩志の13組が参加！<a href=\"https://t.co/A00PkG249G\">https://t.co/A00PkG249G</a> <a href=\"https://t.co/Gw68aZIGcX\">pic.twitter.com/Gw68aZIGcX</a></p>&mdash; 音楽ナタリー (@natalie_mu) <a href=\"https://x.com/natalie_mu/status/2130588476034953616?ref_src=twsrc%5Etfw\">December 9, 2026</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d143-22c3-7696-9097-54b47a140a22",
+        "discographyUuid": "01a27aff-4025-72d0-8aee-93b53ce83295",
+        "discographyPostId": "ig:DhSkjLwSpze",
+        "discographyPostHTML": "{\"handle\":\"naoki_itai\",\"mode\":\"embed\",\"postedAt\":\"2026-12-23\",\"url\":\"https://www.instagram.com/p/DhSkjLwSpze/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -867,7 +873,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1f2b438e2b48a7834859248"
   },
   {
     "discographyUuid": "019f545f-7df0-7f3d-9e1b-c5524f33fe6c",
@@ -1062,7 +1068,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc4e9c690aa12f2823511d52"
   },
   {
     "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
@@ -2119,6 +2125,12 @@
         "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
         "discographyReportName": "今日のゲスト「Reol」（FMヨコハマ『Tresen』）",
         "discographyReportUrl": "https://tresen.fmyokohama.jp/47847/"
+      },
+      {
+        "discographyRepoUuid": "01a2d115-6ca4-70a4-8d57-143bb55d1ca1",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyReportName": "美辞学｜盟友LiSAとのコラボが実現、MONJOEやShin Sakiuraらの曲も充実（Mikiki／bounce）",
+        "discographyReportUrl": "https://mikiki.tokyo.jp/articles/-/43979"
       }
     ],
     "posts": [
@@ -3987,6 +3999,72 @@
         "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
         "discographyPostId": "ig:DTPnkjuk7Wo",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2026-01-08\",\"url\":\"https://www.instagram.com/p/DTPnkjuk7Wo/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba41-76a3-aa60-320ae89d79df",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSE0StoklTL",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-12-10\",\"url\":\"https://www.instagram.com/reel/DSE0StoklTL/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-7110-922f-051d4116872e",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DUFrvzcEvRm",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-01-29\",\"url\":\"https://www.instagram.com/reel/DUFrvzcEvRm/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-719f-9465-0558cf504057",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DT4z2yaEpb8",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-01-24\",\"url\":\"https://www.instagram.com/reel/DT4z2yaEpb8/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-71d3-9952-1df7b5f386df",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DT99KouEk9i",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-01-26\",\"url\":\"https://www.instagram.com/reel/DT99KouEk9i/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-720d-a1e0-0059e4442a9b",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSj9kmXEsPz",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-12-22\",\"url\":\"https://www.instagram.com/reel/DSj9kmXEsPz/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-737f-829a-19f480744c0b",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSmk73fkz5_",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-12-23\",\"url\":\"https://www.instagram.com/reel/DSmk73fkz5_/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-7518-9331-945849988d9b",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DT2O3KNEQBm",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-01-23\",\"url\":\"https://www.instagram.com/reel/DT2O3KNEQBm/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-751d-8402-dcd09580448b",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DUK786jki1q",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2026-01-31\",\"url\":\"https://www.instagram.com/reel/DUK786jki1q/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-76fa-a003-948400adb218",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DTm7g7okw80",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2026-01-17\",\"url\":\"https://www.instagram.com/reel/DTm7g7okw80/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-77d5-b937-9e72aadc9c6f",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSKbMq_kjHN",
+        "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-12-12\",\"url\":\"https://www.instagram.com/reel/DSKbMq_kjHN/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d1a4-ba42-784b-af07-99ed090a4d7f",
+        "discographyUuid": "019e8282-7c9d-77bc-aa8d-1d02ca304c69",
+        "discographyPostId": "ig:DSmkRRJk_cP",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2025-12-23\",\"url\":\"https://www.instagram.com/reel/DSmkRRJk_cP/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -4863,6 +4941,12 @@
         "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
         "discographyPostId": "ig:DInv9LWJX9f",
         "discographyPostHTML": "{\"handle\":\"rrreol_official\",\"mode\":\"embed\",\"postedAt\":\"2025-04-19\",\"url\":\"https://www.instagram.com/reel/DInv9LWJX9f/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d0fd-625e-7309-9a19-4a8067f30a68",
+        "discographyUuid": "01a2868f-92aa-745e-9e3b-ab40692525bd",
+        "discographyPostId": "ig:DIiytkjpusw",
+        "discographyPostHTML": "{\"handle\":\"naoki_itai\",\"mode\":\"embed\",\"postedAt\":\"2025-04-17\",\"url\":\"https://www.instagram.com/p/DIiytkjpusw/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -7425,7 +7509,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0283c12d4335497f1b3a4702f6"
   },
   {
     "discographyUuid": "019e8282-78f1-73fc-a385-038b060a52dc",
@@ -12342,6 +12426,12 @@
         "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
         "discographyPostId": "ig:CyQmrDzhKi_",
         "discographyPostHTML": "{\"handle\":\"misaishibashi_\",\"mode\":\"embed\",\"postedAt\":\"2023-10-11\",\"url\":\"https://www.instagram.com/reel/CyQmrDzhKi_/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d0fd-625d-7463-90a9-e4c896df1f37",
+        "discographyUuid": "01a27c37-7920-79ea-98ff-9fbb270bf356",
+        "discographyPostId": "ig:CyQmiZhh3uo",
+        "discographyPostHTML": "{\"handle\":\"misaishibashi_\",\"mode\":\"embed\",\"postedAt\":\"2023-10-11\",\"url\":\"https://www.instagram.com/p/CyQmiZhh3uo/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -12365,7 +12455,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201700c4d0794464288efec47"
   },
   {
     "discographyUuid": "01a27c37-7920-703f-b2fa-9984e40aca1a",
@@ -13176,6 +13266,12 @@
         "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
         "discographyPostId": "ig:Cvg7RuwJZyL",
         "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2023-08-04\",\"url\":\"https://www.instagram.com/p/Cvg7RuwJZyL/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d0fd-625f-7b14-8537-8765835a9364",
+        "discographyUuid": "01a293ef-137c-77d4-bab4-cc834acc200f",
+        "discographyPostId": "ig:Cvg5NYFSY8q",
+        "discographyPostHTML": "{\"handle\":\"meg_201605\",\"mode\":\"embed\",\"postedAt\":\"2023-08-04\",\"url\":\"https://www.instagram.com/p/Cvg5NYFSY8q/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -13199,7 +13295,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0"
   },
   {
     "discographyUuid": "019e8282-765c-7fd1-8ac4-ab571e47154c",
@@ -13706,7 +13802,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026ed2ece2b20cf611e328a0ca"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026ed2ece2b20cf611e328a0ca"
   },
   {
     "discographyUuid": "01a27c3a-3840-7333-aa46-eaf1fbd4257d",
@@ -18504,6 +18600,12 @@
         "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
         "discographyPostId": "ig:CXlo4emAIJ0",
         "discographyPostHTML": "{\"handle\":\"yar_wagatsuma\",\"mode\":\"embed\",\"postedAt\":\"2021-12-17\",\"url\":\"https://www.instagram.com/p/CXlo4emAIJ0/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d16d-5432-7b89-b037-4a9a352351e7",
+        "discographyUuid": "019e8282-7034-709a-8b32-806fbb0afb70",
+        "discographyPostId": "ig:CXkWyWNrBJ3",
+        "discographyPostHTML": "{\"handle\":\"studio_hide\",\"mode\":\"embed\",\"postedAt\":\"2021-12-17\",\"url\":\"https://www.instagram.com/p/CXkWyWNrBJ3/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -21645,6 +21747,18 @@
         "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
         "discographyPostId": "1384495367484370952",
         "discographyPostHTML": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">👏👏👏<br>引き続き <a href=\"https://x.com/hashtag/Reol?src=hash&amp;ref_src=twsrc%5Etfw\">#Reol</a> の <a href=\"https://x.com/hashtag/%E7%AC%AC%E5%85%AD%E6%84%9F?src=hash&amp;ref_src=twsrc%5Etfw\">#第六感</a> をどんどん楽しんで下さい📲<a href=\"https://t.co/Ldl2Mft1dI\">https://t.co/Ldl2Mft1dI</a> <a href=\"https://t.co/om0ScvEgm1\">https://t.co/om0ScvEgm1</a></p>&mdash; ビクターエンタテインメント (@VictorMusic) <a href=\"https://x.com/VictorMusic/status/1384495367484370952?ref_src=twsrc%5Etfw\">April 20, 2021</a></blockquote>\n\n"
+      },
+      {
+        "discographyPostUuid": "01a2d0fd-6257-70e6-9045-e6e18910739e",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "ig:CDMRmiSJPjb",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2020-07-29\",\"url\":\"https://www.instagram.com/p/CDMRmiSJPjb/\",\"v\":1}"
+      },
+      {
+        "discographyPostUuid": "01a2d0fd-6257-73a3-bf77-5bf896e165b0",
+        "discographyUuid": "019e8282-6c4f-78a7-8a70-d83f2b33d38b",
+        "discographyPostId": "ig:CDMRrYaJivl",
+        "discographyPostHTML": "{\"handle\":\"rrreol999\",\"mode\":\"embed\",\"postedAt\":\"2020-07-29\",\"url\":\"https://www.instagram.com/p/CDMRrYaJivl/\",\"v\":1}"
       }
     ],
     "songs": [
@@ -25091,7 +25205,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524"
+    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524"
   },
   {
     "discographyUuid": "01a29493-7f78-7a32-b8bf-8d499b65c493",
@@ -26928,7 +27042,7 @@
         }
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b228a3ff5cde7fd4c65018d"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b228a3ff5cde7fd4c65018d"
   },
   {
     "discographyUuid": "019e8282-6687-73c7-882a-0ea8735912fb",
@@ -28627,7 +28741,7 @@
         "etcMember": null
       }
     ],
-    "spotifyArtworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
+    "spotifyArtworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f"
   },
   {
     "discographyUuid": "01a2d041-c43d-75f0-8c7c-cff9b7ab8876",
