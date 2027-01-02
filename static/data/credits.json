@@ -97530,6 +97530,219 @@
         }
       ],
       "order": 4067
+    },
+    {
+      "uuid": "01a2d52d-79f5-70af-9b32-6f5162513781",
+      "personUuid": "01a297b1-af06-7ae0-9fd3-24c01ae95159",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 武道館公演の一般発売告知（問い合わせ先）",
+          "url": "https://reol.jp/news/detail/328"
+        }
+      ],
+      "order": 4068
+    },
+    {
+      "uuid": "01a2d521-9db6-7d8a-8f7a-c0c03572a97e",
+      "personUuid": "01a29146-5d3c-7f39-bae3-cf8e8355fb23",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e002-701d-a4b3-25a4a95a582b",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 香港公演の公式告知（問い合わせ先）",
+          "url": "https://reol.jp/news/detail/425"
+        }
+      ],
+      "order": 4069
+    },
+    {
+      "uuid": "01a2d521-9dba-74da-ab73-43f67f872282",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e07a-7364-a39a-565ade3f71ed",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 広州・成都公演の公式告知（広州の問い合わせ先）",
+          "url": "https://reol.jp/news/detail/431"
+        }
+      ],
+      "order": 4070
+    },
+    {
+      "uuid": "01a2d521-9dbd-7e7a-98e9-fc1a28400ec7",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e0eb-7cc7-8c5b-9919e849ba61",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 広州・成都公演の公式告知（成都の問い合わせ先）",
+          "url": "https://reol.jp/news/detail/431"
+        }
+      ],
+      "order": 4071
+    },
+    {
+      "uuid": "01a2d52d-79f8-7490-ad88-6098fd74a42d",
+      "personUuid": "01a291ee-3e96-7b3a-bdd4-a5f3896c654c",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e1b2-76cb-a62c-ddae3cac9f98",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol VIVAL 出演告知（問い合わせ先）",
+          "url": "https://reol.jp/news/detail/416"
+        }
+      ],
+      "order": 4072
+    },
+    {
+      "uuid": "01a2d2f6-5f1f-7830-bc00-bb56c7d24bea",
+      "personUuid": "01a2d2f6-5f1f-7bb7-88bc-99b9fc36b356",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e221-77bc-aaa9-1d70e433ad82",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "Otaku Blend掲載のReol公演写真。現地4月19日の公演。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Otaku Blend｜Reol’s First U.S. Show at Sakura-Con 2025",
+          "url": "https://otakublend.com/reols-first-u-s-show-at-sakura-con-2025/"
+        }
+      ],
+      "order": 4073
+    },
+    {
+      "uuid": "01a2d284-ac80-7787-a455-8a247eadae06",
+      "personUuid": "01a2d284-ac80-7687-9091-d030f6bb5e51",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e375-7cc4-9665-1dc3d0966c27",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "須田景凪公式 MINGLE -三面鏡-",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        },
+        {
+          "label": "キョードー大阪 採用情報・部署紹介",
+          "url": "https://kyodo-osaka.co.jp/recruit/introduction.html"
+        }
+      ],
+      "order": 4074
+    },
+    {
+      "uuid": "01a2d521-9db3-7900-9280-29f0094eeae7",
+      "personUuid": "01a290d9-8df6-7583-9401-caa28e597e90",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e456-75bb-aea4-a4de231dca9a",
+      "itemSongUuid": null,
+      "role": "主催",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 上海公演の公式告知（グッズ案内内の公演情報）",
+          "url": "https://reol.jp/news/detail/459"
+        }
+      ],
+      "order": 4075
+    },
+    {
+      "uuid": "01a2d52d-79f9-7809-becb-5e8bdbb2af86",
+      "personUuid": "01a28beb-fd1a-7703-b74e-2007b10448e3",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f2b9-7086-94cd-4756bc3a8a38",
+      "itemSongUuid": null,
+      "role": "公演問い合わせ窓口",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 台北公演公式告知（問い合わせ先）",
+          "url": "https://reol.jp/news/detail/533"
+        }
+      ],
+      "order": 4076
+    },
+    {
+      "uuid": "01a2d521-9dac-7da0-a294-bf6039b8eba6",
+      "personUuid": "01a29596-6070-78ed-9edf-b0b290a99fb7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f2b9-7086-94cd-4756bc3a8a38",
+      "itemSongUuid": null,
+      "role": "公演協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式告知の「協力」。具体的な制作担当は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 台北公演公式告知（協力欄）",
+          "url": "https://reol.jp/news/detail/533"
+        }
+      ],
+      "order": 4077
+    },
+    {
+      "uuid": "01a2d521-9daf-733e-987c-55a3ef3143b9",
+      "personUuid": "01a29596-6070-7768-8ec0-53c0e55bbf9d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-f2b9-7086-94cd-4756bc3a8a38",
+      "itemSongUuid": null,
+      "role": "公演協力",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "公式告知の「協力」。具体的な制作担当は未確認。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 台北公演公式告知（協力欄）",
+          "url": "https://reol.jp/news/detail/533"
+        }
+      ],
+      "order": 4078
     }
   ]
 }
