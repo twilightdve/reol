@@ -14960,6 +14960,54 @@
           "url": "https://www.instagram.com/p/CVC6BHyp4kt/"
         }
       ]
+    },
+    {
+      "uuid": "01a2d54e-e631-7842-92fa-333376484f7c",
+      "slug": "momosaki-yuzu",
+      "name": "ももさきゆず",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【巡音ルカ】流線プリズム【オリジナル曲】",
+          "url": "https://www.nicovideo.jp/watch/sm9624903"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2d54e-e631-7a82-843f-935308fa0d34",
+      "slug": "yasuo",
+      "name": "ヤスオ",
+      "type": "person",
+      "aliases": [],
+      "headline": "作詞・作曲",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【鏡音リン・レン】えれくとりっく・えんじぇぅ【アレンジカバー】",
+          "url": "https://www.nicovideo.jp/watch/sm20040564"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2d54e-e631-7e09-98d6-39e12ff9c5c8",
+      "slug": "person-39e12ff9c5c8",
+      "name": "保冷剤",
+      "type": "person",
+      "aliases": [],
+      "headline": "作曲",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【巡音ルカ】流線プリズム【オリジナル曲】",
+          "url": "https://www.nicovideo.jp/watch/sm9624903"
+        }
+      ]
     }
   ],
   "credits": [
@@ -97743,6 +97791,570 @@
         }
       ],
       "order": 4078
+    },
+    {
+      "uuid": "01a2d54e-e635-795c-bb9d-9310390cbf5c",
+      "personUuid": "01a28f5c-4fbc-7abf-8adf-0a8632ff2ed0",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        },
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4079
+    },
+    {
+      "uuid": "01a2d54e-e635-73d8-ad3d-186689b6c814",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        },
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4080
+    },
+    {
+      "uuid": "01a2d54e-e635-7f29-a916-1d67c47ee4a8",
+      "personUuid": "01a28f5c-4fb3-7318-8d90-fa887ae2ad67",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        },
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4081
+    },
+    {
+      "uuid": "01a2d54e-e635-703f-b4ff-f930ca75f2e5",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        },
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4082
+    },
+    {
+      "uuid": "01a2d54e-e635-7508-a14d-025adfdd2e00",
+      "personUuid": "01a28f5c-4fb9-76be-b58c-79ff786a93ed",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        },
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4083
+    },
+    {
+      "uuid": "01a2d54e-e635-77d1-aedd-539373cdbecb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4084
+    },
+    {
+      "uuid": "01a2d54e-e635-76ef-9983-6683bfc15352",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4085
+    },
+    {
+      "uuid": "01a2d54e-e635-7f44-98f1-ba75ddb55f64",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "itemSongUuid": null,
+      "role": "ミックス",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜〔オリジナル〕cLick cRack ver NORISHIO味",
+          "url": "https://www.nicovideo.jp/watch/sm21402937"
+        }
+      ],
+      "order": 4086
+    },
+    {
+      "uuid": "01a2d54e-e634-73fb-9961-143fbc052a95",
+      "personUuid": "01a28f5c-4fbc-7abf-8adf-0a8632ff2ed0",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-78e8-b85f-f7eed4546953",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        }
+      ],
+      "order": 4087
+    },
+    {
+      "uuid": "01a2d54e-e634-73f5-b495-e7a91e70aa42",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-78e8-b85f-f7eed4546953",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        }
+      ],
+      "order": 4088
+    },
+    {
+      "uuid": "01a2d54e-e634-772f-84a0-06d25ebc9fa3",
+      "personUuid": "01a2d54e-e631-7a82-843f-935308fa0d34",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-78e8-b85f-f7eed4546953",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【鏡音リン・レン】えれくとりっく・えんじぇぅ【アレンジカバー】",
+          "url": "https://www.nicovideo.jp/watch/sm20040564"
+        }
+      ],
+      "order": 4089
+    },
+    {
+      "uuid": "01a2d54e-e634-722c-97df-5ba163136cdb",
+      "personUuid": "01a2d54e-e631-7a82-843f-935308fa0d34",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-78e8-b85f-f7eed4546953",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【鏡音リン・レン】えれくとりっく・えんじぇぅ【アレンジカバー】",
+          "url": "https://www.nicovideo.jp/watch/sm20040564"
+        }
+      ],
+      "order": 4090
+    },
+    {
+      "uuid": "01a2d54e-e634-72e7-bae5-0920b453c053",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7a62-884c-88e5e603ac4f",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        }
+      ],
+      "order": 4091
+    },
+    {
+      "uuid": "01a2d54e-e634-7225-a3d6-983f4324a72f",
+      "personUuid": "01a2a65b-2a5b-78b0-aa34-e0b885d57fd4",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7a62-884c-88e5e603ac4f",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【GUMIさん】テトロドトキサイザ2号【オリジナル】",
+          "url": "https://www.nicovideo.jp/watch/sm16483227"
+        }
+      ],
+      "order": 4092
+    },
+    {
+      "uuid": "01a2d54e-e634-7cd4-a8fe-12c0a48474da",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7a62-884c-88e5e603ac4f",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【GUMIさん】テトロドトキサイザ2号【オリジナル】",
+          "url": "https://www.nicovideo.jp/watch/sm16483227"
+        }
+      ],
+      "order": 4093
+    },
+    {
+      "uuid": "01a2d54e-e634-7dd3-b989-867a2b830594",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        }
+      ],
+      "order": 4094
+    },
+    {
+      "uuid": "01a2d54e-e634-745c-8a8f-c4acb1f61054",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜ぎがばなな ざ べすと ～NORISHIO味～（DGSA-10072）",
+          "url": "https://www.cdjapan.co.jp/product/DGSA-10072"
+        }
+      ],
+      "order": 4095
+    },
+    {
+      "uuid": "01a2d54e-e634-75bf-8b97-f25329f9d467",
+      "personUuid": "01a2d54e-e631-7842-92fa-333376484f7c",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【巡音ルカ】流線プリズム【オリジナル曲】",
+          "url": "https://www.nicovideo.jp/watch/sm9624903"
+        }
+      ],
+      "order": 4096
+    },
+    {
+      "uuid": "01a2d54e-e634-7ac3-ab35-745a560a17b4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【巡音ルカ】流線プリズム【オリジナル曲】",
+          "url": "https://www.nicovideo.jp/watch/sm9624903"
+        }
+      ],
+      "order": 4097
+    },
+    {
+      "uuid": "01a2d54e-e634-7a73-9163-96c3f40dfd87",
+      "personUuid": "01a2d54e-e631-7e09-98d6-39e12ff9c5c8",
+      "targetKind": "song",
+      "targetUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "ニコニコ動画｜【巡音ルカ】流線プリズム【オリジナル曲】",
+          "url": "https://www.nicovideo.jp/watch/sm9624903"
+        }
+      ],
+      "order": 4098
+    },
+    {
+      "uuid": "01a2d54e-e635-715e-8adb-51dc4388456c",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-5149-77bc-bd76-c897520ad24a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜KRAD VORTEX（VICL-64088）",
+          "url": "https://www.cdjapan.co.jp/product/VICL-64088"
+        },
+        {
+          "label": "Apple Music｜おこちゃま戦争（KRAD VORTEX）",
+          "url": "https://music.apple.com/jp/song/748107638"
+        }
+      ],
+      "order": 4099
+    },
+    {
+      "uuid": "01a2d54e-e635-7a92-9c68-a732f82f4cc7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-5149-77bc-bd76-c897520ad24a",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜KRAD VORTEX（VICL-64088）",
+          "url": "https://www.cdjapan.co.jp/product/VICL-64088"
+        }
+      ],
+      "order": 4100
+    },
+    {
+      "uuid": "01a2d54e-e635-72d6-b09e-76f9f3e18f94",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-5149-77bc-bd76-c897520ad24a",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music｜おこちゃま戦争（KRAD VORTEX）",
+          "url": "https://music.apple.com/jp/song/748107638"
+        },
+        {
+          "label": "ニコニコ動画｜【鏡音リン・レン】おこちゃま戦争【オリジナル】",
+          "url": "https://www.nicovideo.jp/watch/sm22349544"
+        }
+      ],
+      "order": 4101
+    },
+    {
+      "uuid": "01a2d54e-e635-7b8e-abc0-86d34e72033f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-5149-77bc-bd76-c897520ad24a",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Apple Music｜おこちゃま戦争（KRAD VORTEX）",
+          "url": "https://music.apple.com/jp/song/748107638"
+        },
+        {
+          "label": "ニコニコ動画｜【鏡音リン・レン】おこちゃま戦争【オリジナル】",
+          "url": "https://www.nicovideo.jp/watch/sm22349544"
+        }
+      ],
+      "order": 4102
+    },
+    {
+      "uuid": "01a2d54e-e635-7d9a-9784-c8861d140430",
+      "personUuid": "01a28f5c-4fba-79bf-a102-a87a45a0fac8",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-514d-78df-a868-d59a6fcf6d29",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜KRAD VORTEX（VICL-64088）",
+          "url": "https://www.cdjapan.co.jp/product/VICL-64088"
+        }
+      ],
+      "order": 4103
+    },
+    {
+      "uuid": "01a2d54e-e635-7ffd-8060-5018bef0d9f0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-514d-78df-a868-d59a6fcf6d29",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": "れをる",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "CDJapan｜KRAD VORTEX（VICL-64088）",
+          "url": "https://www.cdjapan.co.jp/product/VICL-64088"
+        }
+      ],
+      "order": 4104
+    },
+    {
+      "uuid": "01a2d54e-e635-7f8c-9132-1ce7fafce5bf",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-514d-78df-a868-d59a6fcf6d29",
+      "itemSongUuid": null,
+      "role": "作詞",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube｜リモコン（Reol Official）",
+          "url": "https://www.youtube.com/watch?v=6177L73_DNY"
+        }
+      ],
+      "order": 4105
+    },
+    {
+      "uuid": "01a2d54e-e635-78d1-a350-cf6c3a9aa742",
+      "personUuid": "01a2a509-6570-7c22-a9b1-48039a05085d",
+      "targetKind": "song",
+      "targetUuid": "01a2d483-514d-78df-a868-d59a6fcf6d29",
+      "itemSongUuid": null,
+      "role": "作曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "YouTube｜リモコン（Reol Official）",
+          "url": "https://www.youtube.com/watch?v=6177L73_DNY"
+        }
+      ],
+      "order": 4106
     }
   ]
 }
