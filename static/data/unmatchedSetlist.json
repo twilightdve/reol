@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2204,
-    "unmatchedInstances": 271,
-    "uniqueSongsPlayed": 125,
-    "uniqueUnmatched": 133
+    "matchedInstances": 2209,
+    "unmatchedInstances": 266,
+    "uniqueSongsPlayed": 129,
+    "uniqueUnmatched": 129
   },
   "unmatched": [
     {
@@ -296,23 +296,6 @@
       ]
     },
     {
-      "name": "テトロドトキサイザ2号",
-      "count": 2,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2019-07-13",
-          "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-          "liveItemName": "-東の塔-"
-        },
-        {
-          "date": "2019-07-14",
-          "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-          "liveItemName": "-西の塔-"
-        }
-      ]
-    },
-    {
       "name": "21世紀難民",
       "count": 2,
       "type": "song",
@@ -415,18 +398,6 @@
       ]
     },
     {
-      "name": "えれくとりっく・えんじぇぅ（れをる）",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2013-09-23",
-          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
-          "liveItemName": null
-        }
-      ]
-    },
-    {
       "name": "ネトゲ廃人シュプレヒコール（kradness）",
       "count": 1,
       "type": "cover",
@@ -440,18 +411,6 @@
     },
     {
       "name": "からくりピエロ（96猫）",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2013-09-23",
-          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
-          "liveItemName": null
-        }
-      ]
-    },
-    {
-      "name": "流線プリズム（kradness＆れをる）",
       "count": 1,
       "type": "cover",
       "samples": [
@@ -488,18 +447,6 @@
     },
     {
       "name": "演奏者・ダンサー紹介",
-      "count": 1,
-      "type": "cover",
-      "samples": [
-        {
-          "date": "2013-09-23",
-          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
-          "liveItemName": null
-        }
-      ]
-    },
-    {
-      "name": "cLick cRack（れをる＆kradness＆そらる＆96猫）",
       "count": 1,
       "type": "cover",
       "samples": [

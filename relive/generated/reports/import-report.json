@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:02:10.581Z",
+  "generatedAt": "2027-01-02T07:03:02.544Z",
   "counts": {
     "sourceLives": 93,
     "sourceLiveItems": 192,
     "sourceSetlistEntries": 2484,
-    "sourceDiscographies": 127,
-    "sourceSongs": 359,
-    "generatedTracks": 359,
+    "sourceDiscographies": 129,
+    "sourceSongs": 365,
+    "generatedTracks": 365,
     "generatedSetlists": 192,
     "generatedVenues": 126,
     "verifiedVenueCapacities": 21,
     "venueCapacitiesNeedingVerification": 105,
-    "matchedEntries": 2193,
+    "matchedEntries": 2198,
     "candidateEntries": 23,
     "specialEntries": 120,
-    "unmatchedEntries": 148
+    "unmatchedEntries": 143
   },
   "unmatchedRawTitles": [
     {
@@ -95,16 +95,6 @@
       "reason": "no_discography_match"
     },
     {
-      "rawTitle": "テトロドトキサイザ2号",
-      "normalizedTitle": "テトロドトキサイザ2号",
-      "count": 2,
-      "exampleSetlistIds": [
-        "live_item_019e8284-aa1a-7693-9934-f043910ff12e",
-        "live_item_019e8284-a9ab-73bb-a2f5-5dcab3612283"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
       "rawTitle": "丸竹夷",
       "normalizedTitle": "丸竹夷",
       "count": 2,
@@ -147,15 +137,6 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "cLick cRack（れをる＆kradness＆そらる＆96猫）",
-      "normalizedTitle": "clickcrackれをるkradnessそらる96猫",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-94b3-73df-bc42-de6fd1bfd63c"
       ],
       "reason": "no_discography_match"
     },
@@ -414,15 +395,6 @@
     {
       "rawTitle": "いーあるふぁんくらぶ（れをる＆kradness＆そらる＆96猫）",
       "normalizedTitle": "いーあるふぁんくらぶれをるkradnessそらる96猫",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-94b3-73df-bc42-de6fd1bfd63c"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "えれくとりっく・えんじぇぅ（れをる）",
-      "normalizedTitle": "えれくとりっくえんじぇぅれをる",
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-94b3-73df-bc42-de6fd1bfd63c"
@@ -1002,15 +974,6 @@
       "count": 1,
       "exampleSetlistIds": [
         "live_item_019e8284-9640-7f73-b4b4-2231cb92f105"
-      ],
-      "reason": "no_discography_match"
-    },
-    {
-      "rawTitle": "流線プリズム（kradness＆れをる）",
-      "normalizedTitle": "流線プリズムkradnessれをる",
-      "count": 1,
-      "exampleSetlistIds": [
-        "live_item_019e8284-94b3-73df-bc42-de6fd1bfd63c"
       ],
       "reason": "no_discography_match"
     },

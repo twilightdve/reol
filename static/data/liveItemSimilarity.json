@@ -278,7 +278,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 4,
-      "score": 0.211,
+      "score": 0.2,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -14844,8 +14844,8 @@
       "liveItemName": "-西の塔-",
       "date": "2019-07-14",
       "place": "梅田バナナホール",
-      "sharedCount": 13,
-      "score": 0.684,
+      "sharedCount": 14,
+      "score": 0.7,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14859,7 +14859,8 @@
         "019e8282-a763-7a98-ab53-31b9a3d16b68",
         "019e8282-a7d9-7308-98f9-05fe78d54b53",
         "019e8282-872d-7ca7-ad90-7fdc19b21e83",
-        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+        "01a2d450-3785-7a62-884c-88e5e603ac4f"
       ]
     },
     {
@@ -14870,7 +14871,7 @@
       "date": "2019-10-06",
       "place": "松下IMPホール",
       "sharedCount": 9,
-      "score": 0.3,
+      "score": 0.29,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14891,7 +14892,7 @@
       "date": "2019-10-11",
       "place": "ReNY limited",
       "sharedCount": 9,
-      "score": 0.3,
+      "score": 0.29,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14912,7 +14913,7 @@
       "date": "2019-10-19",
       "place": "新木場スタジオコースト",
       "sharedCount": 9,
-      "score": 0.3,
+      "score": 0.29,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14933,7 +14934,7 @@
       "date": "2020-08-16",
       "place": "LINE CUBE SHIBUYA",
       "sharedCount": 7,
-      "score": 0.212,
+      "score": 0.206,
       "sharedSongUuids": [
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
@@ -14953,8 +14954,8 @@
       "liveItemName": "-東の塔-",
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
-      "sharedCount": 13,
-      "score": 0.684,
+      "sharedCount": 14,
+      "score": 0.7,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -14968,7 +14969,8 @@
         "019e8282-a763-7a98-ab53-31b9a3d16b68",
         "019e8282-a7d9-7308-98f9-05fe78d54b53",
         "019e8282-872d-7ca7-ad90-7fdc19b21e83",
-        "01a29493-7f7d-716f-8a0f-4ef8695d928a"
+        "01a29493-7f7d-716f-8a0f-4ef8695d928a",
+        "01a2d450-3785-7a62-884c-88e5e603ac4f"
       ]
     },
     {
@@ -14979,7 +14981,7 @@
       "date": "2019-10-06",
       "place": "松下IMPホール",
       "sharedCount": 9,
-      "score": 0.281,
+      "score": 0.273,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15000,7 +15002,7 @@
       "date": "2019-10-11",
       "place": "ReNY limited",
       "sharedCount": 9,
-      "score": 0.281,
+      "score": 0.273,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15021,7 +15023,7 @@
       "date": "2019-10-19",
       "place": "新木場スタジオコースト",
       "sharedCount": 9,
-      "score": 0.281,
+      "score": 0.273,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15042,7 +15044,7 @@
       "date": "2020-08-16",
       "place": "LINE CUBE SHIBUYA",
       "sharedCount": 7,
-      "score": 0.2,
+      "score": 0.194,
       "sharedSongUuids": [
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
         "019e8282-a0ad-7f0c-8601-1254a08351e9",
@@ -15160,7 +15162,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 9,
-      "score": 0.3,
+      "score": 0.29,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15174,24 +15176,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-aa1a-7693-9934-f043910ff12e",
-      "liveItemSlug": "nishi-no-tou",
-      "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-      "liveItemName": "-西の塔-",
-      "date": "2019-07-14",
-      "place": "梅田バナナホール",
-      "sharedCount": 9,
-      "score": 0.281,
+      "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+      "liveItemSlug": "youtube-2",
+      "liveTitle": "YOUTUBE MUSIC WEEKEND",
+      "liveItemName": "YouTube",
+      "date": "2020-12-06",
+      "place": null,
+      "sharedCount": 7,
+      "score": 0.28,
       "sharedSongUuids": [
-        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
-        "019e8282-a112-7a3a-9938-28cc87cc9f00",
-        "019e8282-a0ad-7f0c-8601-1254a08351e9",
+        "019e8282-defc-71bb-a384-f0f8f9f8d84d",
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-908f-7915-a305-74f7c9d6efcc",
         "019e8282-acdf-79e4-b6be-f1de4e78e657",
-        "019e8282-a763-7a98-ab53-31b9a3d16b68",
-        "019e8282-a7d9-7308-98f9-05fe78d54b53",
-        "019e8282-872d-7ca7-ad90-7fdc19b21e83"
+        "019e8282-a3bf-78da-920a-67daf07accf9",
+        "019e8282-a763-7a98-ab53-31b9a3d16b68"
       ]
     }
   ],
@@ -15301,7 +15301,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 9,
-      "score": 0.3,
+      "score": 0.29,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15315,24 +15315,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-aa1a-7693-9934-f043910ff12e",
-      "liveItemSlug": "nishi-no-tou",
-      "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-      "liveItemName": "-西の塔-",
-      "date": "2019-07-14",
-      "place": "梅田バナナホール",
-      "sharedCount": 9,
-      "score": 0.281,
+      "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+      "liveItemSlug": "youtube-2",
+      "liveTitle": "YOUTUBE MUSIC WEEKEND",
+      "liveItemName": "YouTube",
+      "date": "2020-12-06",
+      "place": null,
+      "sharedCount": 7,
+      "score": 0.28,
       "sharedSongUuids": [
-        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
-        "019e8282-a112-7a3a-9938-28cc87cc9f00",
-        "019e8282-a0ad-7f0c-8601-1254a08351e9",
+        "019e8282-defc-71bb-a384-f0f8f9f8d84d",
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-908f-7915-a305-74f7c9d6efcc",
         "019e8282-acdf-79e4-b6be-f1de4e78e657",
-        "019e8282-a763-7a98-ab53-31b9a3d16b68",
-        "019e8282-a7d9-7308-98f9-05fe78d54b53",
-        "019e8282-872d-7ca7-ad90-7fdc19b21e83"
+        "019e8282-a3bf-78da-920a-67daf07accf9",
+        "019e8282-a763-7a98-ab53-31b9a3d16b68"
       ]
     }
   ],
@@ -15442,7 +15440,7 @@
       "date": "2019-07-13",
       "place": "渋谷ストリームホール",
       "sharedCount": 9,
-      "score": 0.3,
+      "score": 0.29,
       "sharedSongUuids": [
         "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
         "019e8282-a112-7a3a-9938-28cc87cc9f00",
@@ -15456,24 +15454,22 @@
       ]
     },
     {
-      "liveItemUuid": "019e8284-aa1a-7693-9934-f043910ff12e",
-      "liveItemSlug": "nishi-no-tou",
-      "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
-      "liveItemName": "-西の塔-",
-      "date": "2019-07-14",
-      "place": "梅田バナナホール",
-      "sharedCount": 9,
-      "score": 0.281,
+      "liveItemUuid": "019e8284-b525-7323-8153-ac56616348a4",
+      "liveItemSlug": "youtube-2",
+      "liveTitle": "YOUTUBE MUSIC WEEKEND",
+      "liveItemName": "YouTube",
+      "date": "2020-12-06",
+      "place": null,
+      "sharedCount": 7,
+      "score": 0.28,
       "sharedSongUuids": [
-        "019e8282-9b2c-7a66-bdf5-273cec80a6c4",
-        "019e8282-a112-7a3a-9938-28cc87cc9f00",
-        "019e8282-a0ad-7f0c-8601-1254a08351e9",
+        "019e8282-defc-71bb-a384-f0f8f9f8d84d",
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
+        "019e8282-908f-7915-a305-74f7c9d6efcc",
         "019e8282-acdf-79e4-b6be-f1de4e78e657",
-        "019e8282-a763-7a98-ab53-31b9a3d16b68",
-        "019e8282-a7d9-7308-98f9-05fe78d54b53",
-        "019e8282-872d-7ca7-ad90-7fdc19b21e83"
+        "019e8282-a3bf-78da-920a-67daf07accf9",
+        "019e8282-a763-7a98-ab53-31b9a3d16b68"
       ]
     }
   ],
@@ -15892,7 +15888,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 5,
-      "score": 0.185,
+      "score": 0.179,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",
@@ -15991,7 +15987,7 @@
       "date": "2019-07-14",
       "place": "梅田バナナホール",
       "sharedCount": 5,
-      "score": 0.185,
+      "score": 0.179,
       "sharedSongUuids": [
         "019e8282-a69c-7448-bfb1-ae2273ccc08c",
         "019e8282-a6fa-7cbd-899e-ba76bb0b5bdf",

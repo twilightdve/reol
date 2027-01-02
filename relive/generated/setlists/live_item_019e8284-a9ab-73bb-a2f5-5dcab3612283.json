@@ -164,11 +164,14 @@
       "displayTitle": "テトロドトキサイザ2号",
       "normalizedTitle": "テトロドトキサイザ2号",
       "policy": "cover",
+      "trackId": "song_01a2d450-3785-7a62-884c-88e5e603ac4f",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:exact"
       }
     },
     {

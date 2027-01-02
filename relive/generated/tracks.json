@@ -10388,6 +10388,120 @@
         "songUuid": "01a2d041-c441-79cf-9372-0a2f186cf644",
         "spotifyTrackId": null
       }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d450-3785-7374-b906-325fa40450e1",
+      "canonicalTitle": "cLick cRack",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "clickcrack"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+        "songUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d450-3785-78e8-b85f-f7eed4546953",
+      "canonicalTitle": "えれくとりっく・えんじぇぅ",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "えれくとりっくえんじぇぅ"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+        "songUuid": "01a2d450-3785-78e8-b85f-f7eed4546953",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d450-3785-7a62-884c-88e5e603ac4f",
+      "canonicalTitle": "テトロドトキサイザ2号",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "テトロドトキサイザ2号"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+        "songUuid": "01a2d450-3785-7a62-884c-88e5e603ac4f",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "canonicalTitle": "流線プリズム",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "流線プリズム"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+        "songUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d483-5149-77bc-bd76-c897520ad24a",
+      "canonicalTitle": "おこちゃま戦争",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "おこちゃま戦争"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d483-5144-7ef3-a072-1d4c2c7bb2e7",
+        "songUuid": "01a2d483-5149-77bc-bd76-c897520ad24a",
+        "spotifyTrackId": null
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "trackId": "song_01a2d483-514d-78df-a868-d59a6fcf6d29",
+      "canonicalTitle": "リモコン",
+      "aliases": [],
+      "artistNames": [
+        "Reol"
+      ],
+      "kind": "original",
+      "matchHints": [
+        "リモコン"
+      ],
+      "source": {
+        "type": "fansite-discography-json",
+        "discographyUuid": "01a2d483-5144-7ef3-a072-1d4c2c7bb2e7",
+        "songUuid": "01a2d483-514d-78df-a868-d59a6fcf6d29",
+        "spotifyTrackId": null
+      }
     }
   ]
 }

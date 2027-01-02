@@ -21,11 +21,14 @@
       "displayTitle": "えれくとりっく・えんじぇぅ（れをる）",
       "normalizedTitle": "えれくとりっくえんじぇぅれをる",
       "policy": "cover",
+      "trackId": "song_01a2d450-3785-78e8-b85f-f7eed4546953",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:stripped"
       }
     },
     {
@@ -87,11 +90,14 @@
       "displayTitle": "流線プリズム（kradness＆れをる）",
       "normalizedTitle": "流線プリズムkradnessれをる",
       "policy": "cover",
+      "trackId": "song_01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:stripped"
       }
     },
     {
@@ -162,11 +168,14 @@
       "displayTitle": "cLick cRack（れをる＆kradness＆そらる＆96猫）",
       "normalizedTitle": "clickcrackれをるkradnessそらる96猫",
       "policy": "cover",
+      "trackId": "song_01a2d450-3785-7374-b906-325fa40450e1",
+      "aliases": [],
       "afterglowTailSec": 8,
       "note": "source_cover",
       "match": {
-        "status": "missing",
-        "reason": "no_discography_match"
+        "status": "matched",
+        "score": 1,
+        "reason": "source_song_uuid:stripped"
       }
     },
     {

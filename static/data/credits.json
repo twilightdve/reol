@@ -271,6 +271,10 @@
         {
           "label": "所属先プロフィール",
           "url": "https://www.suichumegane.com/about"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/shimp_mn/"
         }
       ],
       "sources": [
@@ -843,14 +847,24 @@
       "slug": "aeju-kim",
       "name": "Aeju Kim",
       "type": "person",
-      "aliases": [],
+      "aliases": [
+        "金愛珠"
+      ],
       "headline": "ダンサー",
-      "summary": null,
+      "summary": "水中めがね∞に所属し、舞台や映像作品に出演するダンサー。Reolの横浜アリーナ公演「美辞学」にダンサーとして参加。",
       "links": [],
       "sources": [
         {
           "label": "「うつくしじごく」公式ライヴ映像",
           "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        },
+        {
+          "label": "水中めがね∞ 公式メンバープロフィール",
+          "url": "https://www.suichumegane.com/about"
+        },
+        {
+          "label": "Tomo Sone Dance Projects「No Man's Land」出演者プロフィール",
+          "url": "https://tomosonedancepj.wixsite.com/tsdp"
         }
       ]
     },
@@ -14876,6 +14890,76 @@
           "url": "https://booth.pm/ja/items/416285"
         }
       ]
+    },
+    {
+      "uuid": "01a2d284-ac80-7687-9091-d030f6bb5e51",
+      "slug": "kyodo-information",
+      "name": "キョードーインフォメーション",
+      "type": "team",
+      "aliases": [],
+      "headline": "公演の問い合わせ窓口",
+      "summary": "キョードー関西グループの公演案内窓口。須田景凪主催の2025年大阪公演「MINGLE -三面鏡-」で問い合わせ窓口を担当した。",
+      "links": [
+        {
+          "label": "キョードー大阪の部署紹介",
+          "url": "https://kyodo-osaka.co.jp/recruit/introduction.html"
+        }
+      ],
+      "sources": [
+        {
+          "label": "キョードー大阪 採用情報・部署紹介",
+          "url": "https://kyodo-osaka.co.jp/recruit/introduction.html"
+        },
+        {
+          "label": "須田景凪公式 MINGLE -三面鏡-",
+          "url": "https://www.tabloid0120.com/live/5082/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2d2f6-5f1f-7bb7-88bc-99b9fc36b356",
+      "slug": "jun-otaku-blend",
+      "name": "Jun",
+      "type": "person",
+      "aliases": [],
+      "headline": "写真家・Otaku Blend共同創設者",
+      "summary": "Otaku Blendの共同創設者で写真家。Sakura-Con 2025でReolの公演写真を撮影した。",
+      "links": [
+        {
+          "label": "Otaku Blend 著者プロフィール",
+          "url": "https://otakublend.com/author/jun/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/cosplayjunco/"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Otaku Blend｜Junの著者プロフィール",
+          "url": "https://otakublend.com/author/jun/"
+        },
+        {
+          "label": "Otaku Blend｜Reol’s First U.S. Show at Sakura-Con 2025",
+          "url": "https://otakublend.com/reols-first-u-s-show-at-sakura-con-2025/"
+        }
+      ]
+    },
+    {
+      "uuid": "01a2d3d0-c246-7b3f-83d8-f48bc8262775",
+      "slug": "kohei-taniguchi",
+      "name": "kohei_taniguchi",
+      "type": "person",
+      "aliases": [],
+      "headline": "ヘアカラー",
+      "summary": null,
+      "links": [],
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜新アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVC6BHyp4kt/"
+        }
+      ]
     }
   ],
   "credits": [
@@ -16213,6 +16297,10 @@
         {
           "label": "「宵々古今」日本武道館 公式ライヴ映像",
           "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "水中めがね∞ Instagram｜武道館「宵々古今」の振付・ダンサー",
+          "url": "https://www.instagram.com/reel/DCgmng4SaWc/"
         }
       ],
       "order": 69
@@ -16232,6 +16320,10 @@
         {
           "label": "「宵々古今」日本武道館 公式ライヴ映像",
           "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "水中めがね∞ Instagram｜武道館「宵々古今」の振付・ダンサー",
+          "url": "https://www.instagram.com/reel/DCgmng4SaWc/"
         }
       ],
       "order": 70
@@ -39554,12 +39646,16 @@
       "role": "写真撮影",
       "scope": "artwork",
       "creditedAs": null,
-      "detail": "公演レポートの3組の共演写真に限定。",
+      "detail": "公演レポート掲載のReolのステージ写真・3組の共演写真。",
       "spoiler": true,
       "sources": [
         {
           "label": "音楽ナタリー／JOYSOUND 大阪公演レポート",
           "url": "https://news.joysound.com/article/634223"
+        },
+        {
+          "label": "体験募集.com MINGLE -三面鏡- 大阪公演レポート",
+          "url": "https://xn--tqq59f855fs0c.com/contents/music3862/"
         }
       ],
       "order": 1258
@@ -59009,6 +59105,10 @@
         {
           "label": "Sony Music Taiwan／Japan Instagram：美辞学・DEAD CENTER feat. LiSA",
           "url": "https://www.instagram.com/p/DTz00AOkXrQ/"
+        },
+        {
+          "label": "Spotify｜DEAD CENTER（美辞学）曲別クレジット",
+          "url": "https://open.spotify.com/track/26mR5pRpqRqgSBZ6ZTR1ix"
         }
       ],
       "order": 2145
@@ -66395,8 +66495,8 @@
       "spoiler": false,
       "sources": [
         {
-          "label": "Spotify 楽曲クレジット",
-          "url": "https://open.spotify.com/track/5f3Dg1YIy5yTlFa7H4MyCO"
+          "label": "Spotify Web Player｜『秘色録』収録「感情御中」曲別クレジット",
+          "url": "https://open.spotify.com/track/26WgVHymDD4lLwptWqntbg"
         }
       ],
       "order": 2525
@@ -75697,6 +75797,10 @@
         {
           "label": "水中めがね∞の投稿（JAPAN ONLINE FES. 2020）",
           "url": "https://x.com/suimega8/status/1325059765425250311"
+        },
+        {
+          "label": "根本紳平 Instagram｜JAPAN ONLINE FESTIVAL 2020 終演報告",
+          "url": "https://www.instagram.com/p/CHUPSKSHZfS/"
         }
       ],
       "order": 3001
@@ -94555,6 +94659,2877 @@
         }
       ],
       "order": 3942
+    },
+    {
+      "uuid": "01a2d3d8-0650-756f-b144-13d6290e1d74",
+      "personUuid": "01a299ab-1d90-74f4-8d47-89e7fe3da689",
+      "targetKind": "live",
+      "targetUuid": "019e8284-8535-7303-acd8-712a29fea774",
+      "itemSongUuid": null,
+      "role": "写真撮影",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "公演の告知写真。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Loco Kinoshita本人 Instagram｜日本武道館公演の告知写真",
+          "url": "https://www.instagram.com/p/C39WjleSisN/"
+        }
+      ],
+      "order": 3943
+    },
+    {
+      "uuid": "01a2d32a-4433-7090-be61-3a3d9cd6187b",
+      "personUuid": "01a28f5c-4fc1-70f2-953e-25a817e44f5c",
+      "targetKind": "live",
+      "targetUuid": "019e8284-88b1-79fe-846b-112b2ad73457",
+      "itemSongUuid": null,
+      "role": "イラスト",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "ツアーグッズ「秘色御籤」に付くホログラムシールのイラスト4点。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "路地子本人 X｜カルチュア・カリキュラム「秘色御籤」のイラスト",
+          "url": "https://x.com/rojirojiroji/status/1859877572848517594"
+        }
+      ],
+      "order": 3944
+    },
+    {
+      "uuid": "01a2d32f-5227-7fd8-86a6-7c14525bcb0e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-b4b7-7050-a79a-0d20c96c5af1",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "Reolステージの振付更新",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "根本紳平 Instagram｜JAPAN ONLINE FESTIVAL 2020 終演報告",
+          "url": "https://www.instagram.com/p/CHUPSKSHZfS/"
+        }
+      ],
+      "order": 3945
+    },
+    {
+      "uuid": "01a2d484-bf7a-705f-85b6-fbc3410b070b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-47f6-76b7-b094-c4a4b247126b",
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol公式 「極彩色」日本武道館 ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        }
+      ],
+      "order": 3946
+    },
+    {
+      "uuid": "01a2d484-bfa9-7fe8-9bab-f2b0b9102357",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4857-72c8-b6ee-ec32becb7851",
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "「オオエドランヴ」日本武道館 公式ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        }
+      ],
+      "order": 3947
+    },
+    {
+      "uuid": "01a2d484-bfd8-772a-98e8-5f8457e03b06",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4a81-7b40-82c9-cea76965923e",
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN] #Reol11th",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        }
+      ],
+      "order": 3948
+    },
+    {
+      "uuid": "01a2d484-c005-72d8-922f-5e080c10d926",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-db09-75c5-8464-3176f8b63fb0",
+      "itemSongUuid": "019e82a9-4e6f-7e4b-8c5f-8779082c378d",
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": "Ryosuke Nikamoto",
+      "detail": "バンドリーダー",
+      "spoiler": true,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        }
+      ],
+      "order": 3949
+    },
+    {
+      "uuid": "01a2d361-f4bd-7ddf-b9b1-228823287908",
+      "personUuid": "01a28f5c-4f81-7e2d-829a-afce3a8fd2e5",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "メイク",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の終演後の投稿：写真・メイク・ヘア・スタイリングの担当（Instagram）",
+          "url": "https://www.instagram.com/p/DFm76qEhVbx/"
+        }
+      ],
+      "order": 3950
+    },
+    {
+      "uuid": "01a2d361-f4bd-7b48-8143-1bf1b6132619",
+      "personUuid": "01a28f5c-4f81-778e-88a6-ec124a127668",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "ヘア",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の終演後の投稿：写真・メイク・ヘア・スタイリングの担当（Instagram）",
+          "url": "https://www.instagram.com/p/DFm76qEhVbx/"
+        }
+      ],
+      "order": 3951
+    },
+    {
+      "uuid": "01a2d361-f4bd-7a6d-802d-223376cf014c",
+      "personUuid": "01a28f61-be7c-7c13-bf62-f185ae9656a9",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "スタイリング",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の終演後の投稿：写真・メイク・ヘア・スタイリングの担当（Instagram）",
+          "url": "https://www.instagram.com/p/DFm76qEhVbx/"
+        }
+      ],
+      "order": 3952
+    },
+    {
+      "uuid": "01a2d361-f4bd-7b7f-97ba-be1a8e281655",
+      "personUuid": "01a28f5c-4f9f-7707-bd55-33463ca3facb",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "効果音",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の終演後の投稿：バンド・映像・効果音の担当（Instagram）",
+          "url": "https://www.instagram.com/p/DFm8JBphco7/"
+        },
+        {
+          "label": "Reol本人の投稿（東京公演の前日）",
+          "url": "https://x.com/RRReol/status/1885586387996652010"
+        }
+      ],
+      "order": 3953
+    },
+    {
+      "uuid": "01a2d361-f4bd-71a7-8828-0a79c791bf97",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-df9c-7077-9032-3ff96d8ff44d",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の終演後の投稿：バンド・映像・効果音の担当（Instagram）",
+          "url": "https://www.instagram.com/p/DFm8JBphco7/"
+        },
+        {
+          "label": "Reol本人の投稿（東京公演の前日）",
+          "url": "https://x.com/RRReol/status/1885586387996652010"
+        }
+      ],
+      "order": 3954
+    },
+    {
+      "uuid": "01a2d4e2-dadc-75a0-9d0e-a2b54d9ac350",
+      "personUuid": "01a28ddc-48e1-768e-8196-c6340301b5f6",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞公式サイト｜美辞学 横浜アリーナの振付・出演報告",
+          "url": "https://www.suichumegane.com/post/2025-11-09-%E3%80%90%E6%8C%AF%E4%BB%98-%E5%87%BA%E6%BC%94%E3%80%91reol-oneman-live%E3%80%8C%E7%84%A1%E9%A1%8C%E3%80%8D%E6%94%B9%E3%82%81%E3%80%8C%E7%BE%8E%E8%BE%9E%E5%AD%A6%E3%80%8D-in-yokohama-arena"
+        },
+        {
+          "label": "水中めがね∞公式｜2025年11月9日 横浜アリーナ出演報告",
+          "url": "https://www.instagram.com/p/DQ88Qc4AQw3/"
+        }
+      ],
+      "order": 3955
+    },
+    {
+      "uuid": "01a2d4aa-a847-7e96-92f4-e2d2181acefd",
+      "personUuid": "01a28ddc-48de-7bbc-80ed-ad8eb1ceff86",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-fea4-7727-ae40-4f4ea090a326",
+      "role": "ギター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "Reolと二家本亮介の対談で、公演の同曲で二家本亮介と菰口雄矢がステージ前方に出たことに触れている。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 3956
+    },
+    {
+      "uuid": "01a2d4aa-a847-7362-b7a9-a0610e6f6d70",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82a9-fea4-7727-ae40-4f4ea090a326",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": "Reolと二家本亮介の対談で、公演の同曲で二家本亮介と菰口雄矢がステージ前方に出たことに触れている。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 3957
+    },
+    {
+      "uuid": "01a2d4aa-a847-7c3f-8406-58ff90223a19",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-00a9-7231-ae9e-45fa25b712e3",
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": "旗を持って踊ったと本人が発言。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        }
+      ],
+      "order": 3958
+    },
+    {
+      "uuid": "01a2d4aa-a847-7df5-a3f8-05d44a9d6707",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-07c2-7207-adc6-02d31ed234a4",
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（3ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/3"
+        },
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（1ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10"
+        },
+        {
+          "label": "「うつくしじごく」公式ライヴ映像",
+          "url": "https://www.youtube.com/watch?v=q_LSSqQt5nk"
+        }
+      ],
+      "order": 3959
+    },
+    {
+      "uuid": "01a2d4aa-a847-7a01-b770-65a1f9f41a26",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "live_item",
+      "targetUuid": "019e8284-e5f0-7f59-83aa-58e3ca28cc89",
+      "itemSongUuid": "019e82aa-0692-761c-81ab-c7bfc13ac63c",
+      "role": "演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "ダンサーが過去の衣装を着て踊る演出を考えたと本人が説明。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "音楽ナタリー 横浜アリーナ特集（2ページ目）",
+          "url": "https://natalie.mu/music/pp/reol10/page/2"
+        }
+      ],
+      "order": 3960
+    },
+    {
+      "uuid": "01a2d2be-0b93-795a-a0a0-4f29afed936b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9f54-7887-9472-340713e38467",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3961
+    },
+    {
+      "uuid": "01a2d2be-0b95-765a-8b48-49f91ff41fe4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-9fde-74c9-907d-aa211e4a9e75",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3962
+    },
+    {
+      "uuid": "01a2d2be-0b97-7d91-921b-ee3c203e314e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a043-72e8-a2e5-fe78da7ab58c",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3963
+    },
+    {
+      "uuid": "01a2d2be-0b98-7ce4-96a8-f91804cdd9d1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a0ad-7f0c-8601-1254a08351e9",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3964
+    },
+    {
+      "uuid": "01a2d2be-0b99-7604-bab1-f8a406251fde",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a112-7a3a-9938-28cc87cc9f00",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3965
+    },
+    {
+      "uuid": "01a2d2be-0b9a-775f-a7c5-9ddc3b38af19",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a173-7574-883d-03ba2a816c1a",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3966
+    },
+    {
+      "uuid": "01a2d2be-0b9b-7d65-baa3-55c82f77dbbb",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a3bf-78da-920a-67daf07accf9",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3967
+    },
+    {
+      "uuid": "01a2d2be-0b9c-7d6c-8a81-56c9bf062116",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a484-7754-947a-b329bcd014cd",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3968
+    },
+    {
+      "uuid": "01a2d2be-0b9d-7a07-b115-c384a7fd479d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a4de-75f6-b17b-bdbff7c6a3d6",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3969
+    },
+    {
+      "uuid": "01a2d2be-0b9d-7ae0-ae1c-4802ba7b1f09",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a55e-7762-a9ca-0995bc06f57f",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3970
+    },
+    {
+      "uuid": "01a2d2be-0b9e-7372-9246-3d13a6e951af",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-a5c3-7479-a563-f338a6fdab57",
+      "itemSongUuid": null,
+      "role": "プロデュース",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": "『事実上』通常盤CD全曲共通のプロデュース表記。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人の『事実上』通常盤の告知投稿",
+          "url": "https://www.instagram.com/p/Bna2h26hZfC/"
+        }
+      ],
+      "order": 3971
+    },
+    {
+      "uuid": "01a2d3d0-c24b-79ca-8093-091a0408a6c6",
+      "personUuid": "01a2d3d0-c246-7b3f-83d8-f48bc8262775",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "ヘアカラー",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜新アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVC6BHyp4kt/"
+        }
+      ],
+      "order": 3972
+    },
+    {
+      "uuid": "01a2d3d0-c24b-7791-83df-ef240763cf81",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "song",
+      "targetUuid": "019e8282-b400-70bc-af3c-8f7696c20ef8",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "アーティスト写真（ミニアルバム『第六感』）",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜新アーティスト写真の担当表記",
+          "url": "https://www.instagram.com/p/CVC6BHyp4kt/"
+        }
+      ],
+      "order": 3973
+    },
+    {
+      "uuid": "01a2d473-1776-76ca-9cc0-c5e9456086f4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d84d-7330-b4a0-c5f74d6f22d9",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 極彩色[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3974
+    },
+    {
+      "uuid": "01a2d473-1779-73a1-ab76-1c6760ec3b8d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d84d-7330-b4a0-c5f74d6f22d9",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 極彩色[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3975
+    },
+    {
+      "uuid": "01a2d473-177c-7f7c-a6a1-80c72db7ae7d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d84d-7330-b4a0-c5f74d6f22d9",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 極彩色[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3976
+    },
+    {
+      "uuid": "01a2d473-177f-77b4-af14-ca7ff7eb0e23",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d84d-7330-b4a0-c5f74d6f22d9",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 極彩色[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=38zFT05sqfE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3977
+    },
+    {
+      "uuid": "01a2d473-1784-72b1-90c3-76b4f9e5cad5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3978
+    },
+    {
+      "uuid": "01a2d473-1787-7a4c-ae2a-181a9db734f9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3979
+    },
+    {
+      "uuid": "01a2d473-178a-7228-b550-7d878f3bc829",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3980
+    },
+    {
+      "uuid": "01a2d473-178d-77a7-a5ba-0a004140508a",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3981
+    },
+    {
+      "uuid": "01a2d473-1790-7420-ae2c-236c92e9be90",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3982
+    },
+    {
+      "uuid": "01a2d473-1793-7f9e-870a-af318fccda7e",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3983
+    },
+    {
+      "uuid": "01a2d473-1796-7060-b9b9-1a0d7e1bb90b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3984
+    },
+    {
+      "uuid": "01a2d473-1799-733b-8111-6706d553de43",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3985
+    },
+    {
+      "uuid": "01a2d473-179c-7350-b695-cd863955525b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7337dd0b2c6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3986
+    },
+    {
+      "uuid": "01a2d473-179f-7cd4-ac24-8deaadd84070",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - オオエドランヴ feat. nqrse[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=7XIKr2mcHIA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3987
+    },
+    {
+      "uuid": "01a2d484-bf0c-76c9-a8c0-5fdaf2b80467",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3988
+    },
+    {
+      "uuid": "01a2d484-bf0f-77cf-9a26-63ab3be53521",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3989
+    },
+    {
+      "uuid": "01a2d484-bf13-723e-8e19-e96eb87ead34",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "LEDビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3990
+    },
+    {
+      "uuid": "01a2d484-bf16-75b0-940b-bf99eafb337c",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "LEDビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3991
+    },
+    {
+      "uuid": "01a2d484-bf19-7a15-9a81-c982ef0bf118",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d8b6-7a54-89e6-60ef20ae23ce",
+      "itemSongUuid": null,
+      "role": "公演用アレンジ",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「オオエドランヴ」",
+          "url": "https://www.instagram.com/p/DGFW_WsBeX3/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3992
+    },
+    {
+      "uuid": "01a2d473-17a3-77ac-a0dc-d83ac047e840",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3993
+    },
+    {
+      "uuid": "01a2d473-17a6-72c8-9185-f304b8f107d0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3994
+    },
+    {
+      "uuid": "01a2d473-17a9-7bc6-9bea-a7229230ea23",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3995
+    },
+    {
+      "uuid": "01a2d473-17ac-74d9-ad5e-d54d094231d8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3996
+    },
+    {
+      "uuid": "01a2d473-17af-7776-ba1c-257bb1a380fc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3997
+    },
+    {
+      "uuid": "01a2d473-17b2-733a-8590-155a318bd229",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3998
+    },
+    {
+      "uuid": "01a2d473-17b5-7603-9cf4-5c932d6b32e3",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 3999
+    },
+    {
+      "uuid": "01a2d473-17b8-7094-a866-694795c04ca1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7337dd0b2c6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4000
+    },
+    {
+      "uuid": "01a2d473-17bb-7a96-afdc-8be664456fe5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 宵々古今[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=qBuE0y67ofE"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4001
+    },
+    {
+      "uuid": "01a2d484-bf1d-75f9-b385-cf2ee3fa0fb9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "SE",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4002
+    },
+    {
+      "uuid": "01a2d484-bf20-7dca-ad4d-8de2aa42eb33",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d729da13418d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4003
+    },
+    {
+      "uuid": "01a2d484-bf23-7cdb-ba8f-139dc7903fcf",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "ビジョン映像",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4004
+    },
+    {
+      "uuid": "01a2d484-bf27-7801-a1eb-f2c59722664b",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「宵々古今」",
+          "url": "https://www.instagram.com/p/DCbramXBiTK/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4005
+    },
+    {
+      "uuid": "01a2d484-bf2a-7bb2-b7b9-9bc77afe603d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞「Reol - 宵々古今」参加報告",
+          "url": "https://www.suichumegane.com/post/%E3%80%90live%E3%80%91reol-%E5%AE%B5%E3%80%85%E5%8F%A4%E4%BB%8A"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4006
+    },
+    {
+      "uuid": "01a2d484-bf2d-7cea-9a24-2b2343aae012",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-d9aa-7043-a87c-4b51e2b511bc",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "水中めがね∞「Reol - 宵々古今」参加報告",
+          "url": "https://www.suichumegane.com/post/%E3%80%90live%E3%80%91reol-%E5%AE%B5%E3%80%85%E5%8F%A4%E4%BB%8A"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4007
+    },
+    {
+      "uuid": "01a2d473-17bf-7d29-a067-c2b2de3ee62d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4008
+    },
+    {
+      "uuid": "01a2d473-17c2-7de6-a765-13493381b1b4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4009
+    },
+    {
+      "uuid": "01a2d473-17c5-7ea9-9b91-b052e3e3ccff",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4010
+    },
+    {
+      "uuid": "01a2d473-17c8-7ab3-ba8c-02c3bfad14a0",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4011
+    },
+    {
+      "uuid": "01a2d473-17cb-7c8e-8fba-b44125c9cf18",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4012
+    },
+    {
+      "uuid": "01a2d473-17cf-7b63-9321-4a5725b1bbce",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4013
+    },
+    {
+      "uuid": "01a2d473-17d2-783c-85cd-b20998ce6341",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4014
+    },
+    {
+      "uuid": "01a2d473-17d5-7b72-a79f-3e205abada13",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7326dd60a5a",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4015
+    },
+    {
+      "uuid": "01a2d473-17d8-77de-a0fb-648c82eb41bf",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7337dd0b2c6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4016
+    },
+    {
+      "uuid": "01a2d473-17db-7227-a95f-057152ea1b5c",
+      "personUuid": "01a2a540-cd29-7164-a96c-f43fcf6588a7",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ゲスト出演",
+      "scope": "guest",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4017
+    },
+    {
+      "uuid": "01a2d473-17de-7897-ba23-d18ceedfbff4",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dad1-7a96-81a1-727cc448fac2",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 第六感 feat. 東京ゲゲゲイ[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=e9FJjxWnrLs"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4018
+    },
+    {
+      "uuid": "01a2d484-bf35-78d8-a394-d46f18daaff9",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-db99-7d79-b744-737cba3ee204",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「RE RESCUE」",
+          "url": "https://www.instagram.com/p/DCTjqwrB_lu/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4019
+    },
+    {
+      "uuid": "01a2d484-bf38-79f3-a925-c9faaa5d99b5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-db99-7d79-b744-737cba3ee204",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「RE RESCUE」",
+          "url": "https://www.instagram.com/p/DCTjqwrB_lu/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4020
+    },
+    {
+      "uuid": "01a2d484-bf31-723e-bc0c-83f450971a6d",
+      "personUuid": "01a28f61-be66-716e-a8e6-30062792bc4d",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "映像制作",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 Instagram｜武道館ライヴ映像「白夜」",
+          "url": "https://www.instagram.com/p/DDjY0DaBetg/"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4021
+    },
+    {
+      "uuid": "01a2d473-17e1-789b-82ec-7717d85c49bc",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4022
+    },
+    {
+      "uuid": "01a2d473-17e4-7605-9cf2-99aec60466dd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4023
+    },
+    {
+      "uuid": "01a2d473-17e7-754c-9ab0-0d297936e31f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4024
+    },
+    {
+      "uuid": "01a2d473-17ea-76b2-821a-01b315bbb540",
+      "personUuid": "01a28f5c-4f9a-706e-a073-65d1f1844fcc",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4025
+    },
+    {
+      "uuid": "01a2d473-17ed-72bf-83cd-c83b7f9e1925",
+      "personUuid": "01a2996a-efe3-7002-878d-de6e5fd29f05",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ヴァイオリン",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4026
+    },
+    {
+      "uuid": "01a2d473-17f5-7179-9ad2-25db906bb8f4",
+      "personUuid": "01a2996a-efe4-7003-8171-5609f7c746c6",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ヴィオラ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4027
+    },
+    {
+      "uuid": "01a2d473-17f8-7575-a13d-e7fc60155d06",
+      "personUuid": "01a2996a-efe5-7003-8b54-cda58fbbee87",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "チェロ",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4028
+    },
+    {
+      "uuid": "01a2d473-17fb-74be-8573-ebd5ae8b9a5b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-dce7-762b-92ff-843bafb668cf",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 白夜[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=3jgP2NIJ7k4"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4029
+    },
+    {
+      "uuid": "01a2d473-17ff-7d57-a8d7-56ced85e5bec",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72b833e1e06",
+      "targetKind": "song",
+      "targetUuid": "019e8282-de9c-7b90-bf1d-b7ef1f6069dd",
+      "itemSongUuid": null,
+      "role": "ゲストボーカル",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ヒビカセ[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=Jt_8Ek2tiLA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4030
+    },
+    {
+      "uuid": "01a2d473-1802-7f9d-b510-26568ad7d772",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-de9c-7b90-bf1d-b7ef1f6069dd",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ヒビカセ[Live at 'No title' in Nippon Budokan]",
+          "url": "https://www.youtube.com/watch?v=Jt_8Ek2tiLA"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4031
+    },
+    {
+      "uuid": "01a2d473-1805-729c-aae8-28b78f1d8f27",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-defc-71bb-a384-f0f8f9f8d84d",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 劣等上等[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=28fCmxXk2C0"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4032
+    },
+    {
+      "uuid": "01a2d473-1809-7931-b271-438294f902de",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e50d-7766-92e8-5edfa82f644f",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ギガンティックO.T.N[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=Z-0-t4lcP48"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4033
+    },
+    {
+      "uuid": "01a2d473-180c-7789-82da-226cd22d288b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e50d-7766-92e8-5edfa82f644f",
+      "itemSongUuid": null,
+      "role": "バンドマスター",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ギガンティックO.T.N[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=Z-0-t4lcP48"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4034
+    },
+    {
+      "uuid": "01a2d473-180f-70bf-b4d8-267139e7f92d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e50d-7766-92e8-5edfa82f644f",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ギガンティックO.T.N[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=Z-0-t4lcP48"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4035
+    },
+    {
+      "uuid": "01a2d473-1812-78a2-852b-3af860c866e1",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7344fc0df77",
+      "targetKind": "song",
+      "targetUuid": "019e8282-e50d-7766-92e8-5edfa82f644f",
+      "itemSongUuid": null,
+      "role": "ライヴ映像監督",
+      "scope": "live_video",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - ギガンティックO.T.N[Live at 'No title' in NIPPON BUDOKAN]",
+          "url": "https://www.youtube.com/watch?v=Z-0-t4lcP48"
+        },
+        {
+          "label": "Reol公式「'No title' in NIPPON BUDOKAN」DVD/BD",
+          "url": "https://reol.jp/discography/detail/46/"
+        }
+      ],
+      "order": 4036
+    },
+    {
+      "uuid": "01a2d4aa-a840-79a7-8d2f-f95b467a3e74",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b331-7d22-bc17-e3184810aa3f",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4037
+    },
+    {
+      "uuid": "01a2d4aa-a840-7bf5-b159-0d470d77b2b2",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b39b-7e06-83c9-ea363755f78f",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4038
+    },
+    {
+      "uuid": "01a2d4aa-a841-7377-8cda-9f54566481ea",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b46d-74e4-977a-85e1447feec5",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4039
+    },
+    {
+      "uuid": "01a2d4aa-a841-70d9-8d40-c56f81b53f57",
+      "personUuid": "01a2b0d5-684c-755d-b050-dbc950a7a303",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b64a-74e5-8908-785b3b3d0cfb",
+      "itemSongUuid": null,
+      "role": "ボイス",
+      "scope": "other",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人X｜横浜アリーナ公演のナレーション",
+          "url": "https://x.com/RRReol/status/1987815061969338559"
+        },
+        {
+          "label": "RIETI｜成田悠輔の寄稿",
+          "url": "https://www.rieti.go.jp/jp/papers/contribution/narita-yusuke/03.html"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4040
+    },
+    {
+      "uuid": "01a2d4aa-a841-7260-ac40-b18860899698",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7270b281c8d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b64a-74e5-8908-785b3b3d0cfb",
+      "itemSongUuid": null,
+      "role": "歌唱",
+      "scope": "vocal",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol公式 おとめの肖像MV公開",
+          "url": "https://reol.jp/news/detail/486"
+        },
+        {
+          "label": "音楽ナタリー／JOYSOUND 横浜アリーナ公演レポート",
+          "url": "https://news.joysound.com/article/647738"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4041
+    },
+    {
+      "uuid": "01a2d4aa-a842-72aa-8e5c-5d12a966ca30",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "song",
+      "targetUuid": "019f2411-b7c8-77e9-b097-4e75eb2fe002",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4042
+    },
+    {
+      "uuid": "01a2d4aa-a843-7994-9fc5-75839c9ba434",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bbaf-7ef6-8fbd-2c95eda9668a",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4043
+    },
+    {
+      "uuid": "01a2d4aa-a843-7523-8506-e687ca699eca",
+      "personUuid": "01a28b0d-a0fa-7789-be75-e0ea344adc4d",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bc20-75e0-9c65-a13212845002",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol本人 X｜美辞学演出映像チーム",
+          "url": "https://x.com/RRReol/status/1988161969153773994"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4044
+    },
+    {
+      "uuid": "01a2d4aa-a843-79fd-8fc6-d57f5068313b",
+      "personUuid": "01a2a20a-56ea-75f3-a9e6-d5f97fd90e30",
+      "targetKind": "song",
+      "targetUuid": "019f2411-bd66-761e-9e46-8f28164d83a9",
+      "itemSongUuid": null,
+      "role": "背景映像演出",
+      "scope": "staff",
+      "creditedAs": null,
+      "detail": "2025年11月9日横浜アリーナ公演の収録版。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "玲架 本人のX投稿",
+          "url": "https://x.com/rei__k/status/1988108518730379676"
+        },
+        {
+          "label": "Reol公式 映像作品の収録公演の告知",
+          "url": "https://reol.jp/news/detail/536"
+        }
+      ],
+      "order": 4045
+    },
+    {
+      "uuid": "01a2d2f6-5f1f-72ec-9f85-fb9669ee8e67",
+      "personUuid": "01a2a12f-80c4-71d8-896c-5e83cf9f62da",
+      "targetKind": "song",
+      "targetUuid": "019f545f-7ffa-748f-b2bd-bf0b4d4b68ee",
+      "itemSongUuid": null,
+      "role": "ネイル",
+      "scope": "artwork",
+      "creditedAs": null,
+      "detail": "「COCOON」のアートを取り入れたReolのネイル。",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "sky 本人Instagram｜COCOONのネイル",
+          "url": "https://www.instagram.com/p/DbItjxSmksC/"
+        }
+      ],
+      "order": 4046
+    },
+    {
+      "uuid": "01a2d444-77b5-758b-b5e8-e3481f6d909d",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe102",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - VIP KID[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=yEof7tbrSog"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4047
+    },
+    {
+      "uuid": "01a2d444-77b5-70bf-9803-8ab1daffe634",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe102",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - VIP KID[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=yEof7tbrSog"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4048
+    },
+    {
+      "uuid": "01a2d444-77b5-7425-a9d6-890625dffe52",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d728d78a4c62",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe102",
+      "itemSongUuid": null,
+      "role": "ライヴイントロ編曲",
+      "scope": "audio",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol 本人X｜VIP KID ライヴ映像公開",
+          "url": "https://x.com/RRReol/status/1789266886418665750"
+        },
+        {
+          "label": "Reol公式YouTube｜VIP KID Live at UNBOX black",
+          "url": "https://www.youtube.com/watch?v=yEof7tbrSog"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4049
+    },
+    {
+      "uuid": "01a2d444-77b6-7e33-ae0f-00b2233ea563",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先[Live at 'UNBOX black' Yokohama]",
+          "url": "https://www.youtube.com/watch?v=0W8Q6xip5Vk"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4050
+    },
+    {
+      "uuid": "01a2d444-77b6-7e03-8064-986810da826b",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先[Live at 'UNBOX black' Yokohama]",
+          "url": "https://www.youtube.com/watch?v=0W8Q6xip5Vk"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4051
+    },
+    {
+      "uuid": "01a2d444-77b6-73b0-a0c3-5e53ffb33247",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先[Live at 'UNBOX black' Yokohama]",
+          "url": "https://www.youtube.com/watch?v=0W8Q6xip5Vk"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4052
+    },
+    {
+      "uuid": "01a2d444-77b7-74a2-b843-be4713583b37",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先[Live at 'UNBOX black' Yokohama]",
+          "url": "https://www.youtube.com/watch?v=0W8Q6xip5Vk"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4053
+    },
+    {
+      "uuid": "01a2d444-77b7-7ae8-a1e0-ce2c629c64bd",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d73059d3d2ad",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先[Live at 'UNBOX black' Yokohama]",
+          "url": "https://www.youtube.com/watch?v=0W8Q6xip5Vk"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4054
+    },
+    {
+      "uuid": "01a2d444-77b7-7be2-b30e-d7d282cda8e8",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - 切っ先[Live at 'UNBOX black' Yokohama]",
+          "url": "https://www.youtube.com/watch?v=0W8Q6xip5Vk"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4055
+    },
+    {
+      "uuid": "01a2d444-77b7-73f8-b567-e087380e6e88",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Haruka Tanada（@bettyharuka）の投稿｜UNBOX black「切っ先」",
+          "url": "https://www.instagram.com/p/DS44KgPk_Nu/"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4056
+    },
+    {
+      "uuid": "01a2d444-77b7-7777-89b3-0e8c5a679e81",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe111",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Haruka Tanada（@bettyharuka）の投稿｜UNBOX black「切っ先」",
+          "url": "https://www.instagram.com/p/DS44KgPk_Nu/"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4057
+    },
+    {
+      "uuid": "01a2d444-77b7-7fd8-86d5-06d94c3fd944",
+      "personUuid": "01a28f5c-4f79-7de4-a26b-cdf4224b8752",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "itemSongUuid": null,
+      "role": "ゲスト",
+      "scope": "guest",
+      "creditedAs": "Attack Nishimoto",
+      "detail": "Special Guest",
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "THE FIRST TIMES「DDD」ライブ映像の公開記事",
+          "url": "https://www.thefirsttimes.jp/news/0000436764/"
+        },
+        {
+          "label": "Reol公式／本人 Instagram C8OofUcpLVV",
+          "url": "https://www.instagram.com/reel/C8OofUcpLVV/"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4058
+    },
+    {
+      "uuid": "01a2d444-77b7-7d8e-925c-cdce8bb3f4c7",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": "Ryosuke Nikamoto",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4059
+    },
+    {
+      "uuid": "01a2d444-77b7-70e2-ba66-cc2a15b1f43f",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": "Shunsuke Uehara",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4060
+    },
+    {
+      "uuid": "01a2d444-77b7-72ce-919e-929b652a5544",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": "Shimpei Nemoto",
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4061
+    },
+    {
+      "uuid": "01a2d444-77b7-7ca5-a0e2-1cc0dfbe2d46",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d7312ddcb57c",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe113",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - DDD[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=PDMbb-t5bzc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4062
+    },
+    {
+      "uuid": "01a2d444-77b9-7118-8bbe-1c2d715c5e44",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72c68a80f80",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "itemSongUuid": null,
+      "role": "ベース",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - TAKE OFF[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=Q3v8WJ9a4jc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4063
+    },
+    {
+      "uuid": "01a2d444-77b9-7e3f-8264-60e76d348fe6",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72dadb60e33",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "itemSongUuid": null,
+      "role": "ドラム",
+      "scope": "band",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - TAKE OFF[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=Q3v8WJ9a4jc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4064
+    },
+    {
+      "uuid": "01a2d444-77b9-7b52-aaa5-c934352130c5",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72e53e38fc7",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - TAKE OFF[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=Q3v8WJ9a4jc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4065
+    },
+    {
+      "uuid": "01a2d444-77b9-7bdb-bc97-f27cab1fd014",
+      "personUuid": "01a28a8e-93db-7527-9bc5-d72f40ecef7e",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "itemSongUuid": null,
+      "role": "ダンサー",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - TAKE OFF[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=Q3v8WJ9a4jc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4066
+    },
+    {
+      "uuid": "01a2d444-77b9-71ca-8013-5682d1d7b180",
+      "personUuid": "01a28ddc-48e1-7c7d-b076-c033675d6040",
+      "targetKind": "song",
+      "targetUuid": "01a2838c-f1d4-7b20-8f31-b129307fe114",
+      "itemSongUuid": null,
+      "role": "振付",
+      "scope": "dance",
+      "creditedAs": null,
+      "detail": null,
+      "spoiler": false,
+      "sources": [
+        {
+          "label": "Reol - TAKE OFF[Live at \"UNBOX\" black Yokohama]",
+          "url": "https://www.youtube.com/watch?v=Q3v8WJ9a4jc"
+        },
+        {
+          "label": "Reol公式「UNBOX black」全曲完全収録発売告知",
+          "url": "https://reol.jp/news/detail/314"
+        },
+        {
+          "label": "Reol Oneman Live 2023/24 \"UNBOX\" black XFDMovie",
+          "url": "https://www.youtube.com/watch?v=k1QPh2FHang"
+        }
+      ],
+      "order": 4067
     }
   ]
 }

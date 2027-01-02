@@ -1,10 +1,10 @@
 {
   "summary": {
     "totalSetlistInstances": 2486,
-    "matchedInstances": 2204,
-    "unmatchedInstances": 271,
-    "uniqueSongsPlayed": 125,
-    "uniqueUnmatched": 133
+    "matchedInstances": 2209,
+    "unmatchedInstances": 266,
+    "uniqueSongsPlayed": 129,
+    "uniqueUnmatched": 129
   },
   "songStats": [
     {
@@ -5409,7 +5409,7 @@
       "lastPlayedDate": "2026-12-07",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736",
       "plays": [
         {
           "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
@@ -6235,7 +6235,7 @@
       "lastPlayedDate": "2026-12-07",
       "musicVideoUrl": "https://youtu.be/UC_qla6FQwM",
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
       "plays": [
         {
           "liveUuid": "019e8284-7136-7d18-868c-c3b750f137e1",
@@ -6926,7 +6926,7 @@
       "lastPlayedDate": "2026-07-26",
       "musicVideoUrl": "https://youtu.be/YVIvnYFsfXM",
       "downloadUrl": "https://jvcmusic.lnk.to/reol_whitemidnight",
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029479d72b56ef3ef7d3885031",
       "plays": [
         {
           "liveUuid": "019e8284-78f9-7151-851e-dab821f871cf",
@@ -11613,7 +11613,7 @@
       "lastPlayedDate": "2026-12-07",
       "musicVideoUrl": "https://youtu.be/FpwYVKN4w2U",
       "downloadUrl": "https://reol.lnk.to/Kissaki",
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e5beef30a697eaf95df1de1",
       "plays": [
         {
           "liveUuid": "019e8284-7e7f-7b86-95f0-fe75d00dbf0a",
@@ -12214,7 +12214,7 @@
       "lastPlayedDate": "2025-12-28",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736",
       "plays": [
         {
           "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
@@ -13897,7 +13897,7 @@
       "lastPlayedDate": "2026-12-15",
       "musicVideoUrl": "https://youtu.be/-6MwZGrias0",
       "downloadUrl": "https://reol.lnk.to/Glitter",
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd50242214603f1257203357",
       "plays": [
         {
           "liveUuid": "019e8284-7ce5-76df-ae95-dd262899a483",
@@ -17880,7 +17880,7 @@
       "lastPlayedDate": "2026-12-15",
       "musicVideoUrl": "https://youtu.be/aCT5mClB3yM",
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524",
       "plays": [
         {
           "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
@@ -18331,7 +18331,7 @@
       "lastPlayedDate": "2026-12-15",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524",
       "plays": [
         {
           "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
@@ -22406,7 +22406,7 @@
       "lastPlayedDate": "2024-04-06",
       "musicVideoUrl": "https://youtu.be/3mUXwYx1CQs",
       "downloadUrl": "https://jvcmusic.lnk.to/reol_phantome",
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bcc5bd448f7c9d5884bf34b7",
       "plays": [
         {
           "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
@@ -27102,7 +27102,7 @@
       "lastPlayedDate": "2026-12-07",
       "musicVideoUrl": "https://youtu.be/oBTxxpYre3g",
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024e82c5b45f56b38e05be054a",
       "plays": [
         {
           "liveUuid": "019e8284-775f-7687-aa9a-96d8800107b6",
@@ -27343,7 +27343,7 @@
       "lastPlayedDate": "2025-04-05",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020c07bdc66d95440c98815524",
       "plays": [
         {
           "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
@@ -27795,7 +27795,7 @@
       "lastPlayedDate": "2026-07-26",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b3d52f255be4bab0f200cb2",
       "plays": [
         {
           "liveUuid": "019e8284-7136-7d18-868c-c3b750f137e1",
@@ -28428,7 +28428,7 @@
       "lastPlayedDate": "2026-08-01",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a",
       "plays": [
         {
           "liveUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
@@ -31853,7 +31853,7 @@
       "lastPlayedDate": "2024-04-06",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
       "plays": [
         {
           "liveUuid": "019e8284-7017-73c9-b0e6-5b6e10dc165d",
@@ -31989,7 +31989,7 @@
       "lastPlayedDate": "2021-06-27",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c58411e7dfcfa88e038214a",
       "plays": [
         {
           "liveUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
@@ -32503,7 +32503,7 @@
       "lastPlayedDate": "2024-04-06",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
       "plays": [
         {
           "liveUuid": "019e8284-7017-73c9-b0e6-5b6e10dc165d",
@@ -32624,7 +32624,7 @@
       "lastPlayedDate": "2025-08-17",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
       "plays": [
         {
           "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
@@ -32836,7 +32836,7 @@
       "lastPlayedDate": "2025-08-17",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
       "plays": [
         {
           "liveUuid": "019e8284-6ef0-7b6b-9a0e-18c7b62839c8",
@@ -32942,7 +32942,7 @@
       "lastPlayedDate": "2025-08-17",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024e284a106820b99e32349bbd",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e284a106820b99e32349bbd",
       "plays": [
         {
           "liveUuid": "019e8284-71f9-7490-a34f-5c74c54bd7a9",
@@ -33639,7 +33639,7 @@
       "lastPlayedDate": "2017-10-22",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
       "plays": [
         {
           "liveUuid": "019e8284-7017-73c9-b0e6-5b6e10dc165d",
@@ -33715,7 +33715,7 @@
       "lastPlayedDate": "2023-12-16",
       "musicVideoUrl": "https://youtu.be/m85HJODlIYI",
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027eb0b6f27578d87476a12667",
       "plays": [
         {
           "liveUuid": "019e8284-7017-73c9-b0e6-5b6e10dc165d",
@@ -33791,7 +33791,7 @@
       "lastPlayedDate": "2019-10-19",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ed5713bd79cd3aabd648d736",
       "plays": [
         {
           "liveUuid": "019e8284-7266-7fd4-94bb-b58bf6cef96b",
@@ -34004,7 +34004,7 @@
       "lastPlayedDate": "2025-12-28",
       "musicVideoUrl": "https://youtu.be/RfpavxJOCok",
       "downloadUrl": "https://reol.lnk.to/SeasideRemix",
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f790d28340b7b9a7c71762f7",
       "plays": [
         {
           "liveUuid": "019e8284-9004-71cd-8d29-3e1b6cb843be",
@@ -34492,7 +34492,7 @@
       "lastPlayedDate": "2024-03-16",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0248cbdef454b5636ee5ebeb34",
       "plays": [
         {
           "liveUuid": "019e8284-79b9-797b-b7ab-5f3f80d0db18",
@@ -34665,6 +34665,52 @@
       ]
     },
     {
+      "songUuid": "01a2d450-3785-7a62-884c-88e5e603ac4f",
+      "slug": "tetorodotokisaiza-2-gigabanana",
+      "songName": "テトロドトキサイザ2号",
+      "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+      "discographySlug": "gigabanana-za-best-norishio",
+      "spotifyTrackId": null,
+      "totalPlays": 2,
+      "firstPlayedDate": "2019-07-13",
+      "lastPlayedDate": "2019-07-14",
+      "musicVideoUrl": null,
+      "downloadUrl": null,
+      "artworkUrl": null,
+      "plays": [
+        {
+          "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+          "liveSlug": "reol-secret-live-2019",
+          "liveItemUuid": "019e8284-a9ab-73bb-a2f5-5dcab3612283",
+          "liveItemSlug": "azuma-no-tou",
+          "liveItemSongUuid": "019e82a6-a697-7a66-b94d-7f7f94f5cd31",
+          "date": "2019-07-13",
+          "place": "渋谷ストリームホール",
+          "liveItemName": "-東の塔-",
+          "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
+          "rawName": "テトロドトキサイザ2号",
+          "type": "cover",
+          "matchSource": "exact",
+          "youtubeVideoId": null
+        },
+        {
+          "liveUuid": "019e8284-72c7-775a-99b2-f53a45b873a3",
+          "liveSlug": "reol-secret-live-2019",
+          "liveItemUuid": "019e8284-aa1a-7693-9934-f043910ff12e",
+          "liveItemSlug": "nishi-no-tou",
+          "liveItemSongUuid": "019e82a6-b3d2-740d-a8ce-4e393ad1e746",
+          "date": "2019-07-14",
+          "place": "梅田バナナホール",
+          "liveItemName": "-西の塔-",
+          "liveTitle": "Reol Secret Live 2019「文明ココロミー」",
+          "rawName": "テトロドトキサイザ2号",
+          "type": "cover",
+          "matchSource": "exact",
+          "youtubeVideoId": null
+        }
+      ]
+    },
+    {
       "songUuid": "019e8282-8bff-7dd2-846d-ed1e8b78c431",
       "slug": "syrup",
       "songName": "Syrup",
@@ -34831,7 +34877,7 @@
       "lastPlayedDate": "2024-07-20",
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a090d0c65039647509a555f",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028a090d0c65039647509a555f",
       "plays": [
         {
           "liveUuid": "019e8284-840a-76af-887b-5bce93eb19d8",
@@ -35068,6 +35114,99 @@
       ]
     },
     {
+      "songUuid": "01a2d450-3785-78e8-b85f-f7eed4546953",
+      "slug": "electric-enjeu-gigabanana",
+      "songName": "えれくとりっく・えんじぇぅ",
+      "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+      "discographySlug": "gigabanana-za-best-norishio",
+      "spotifyTrackId": null,
+      "totalPlays": 1,
+      "firstPlayedDate": "2013-09-23",
+      "lastPlayedDate": "2013-09-23",
+      "musicVideoUrl": null,
+      "downloadUrl": null,
+      "artworkUrl": null,
+      "plays": [
+        {
+          "liveUuid": "019e8284-6cd6-7138-99cc-22a335d06b80",
+          "liveSlug": "gigabanana-za-besuto-shikurettoraibu",
+          "liveItemUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+          "liveItemSlug": "gigaba-na-na-za",
+          "liveItemSongUuid": "019e82a6-1a76-746b-abf6-18d42974e7b6",
+          "date": "2013-09-23",
+          "place": "東京 ニッショーホール",
+          "liveItemName": null,
+          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
+          "rawName": "えれくとりっく・えんじぇぅ（れをる）",
+          "type": "cover",
+          "matchSource": "stripped",
+          "youtubeVideoId": null
+        }
+      ]
+    },
+    {
+      "songUuid": "01a2d450-3785-7eb3-b5b1-3b97fc69d1aa",
+      "slug": "ryusen-prism-gigabanana",
+      "songName": "流線プリズム",
+      "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+      "discographySlug": "gigabanana-za-best-norishio",
+      "spotifyTrackId": null,
+      "totalPlays": 1,
+      "firstPlayedDate": "2013-09-23",
+      "lastPlayedDate": "2013-09-23",
+      "musicVideoUrl": null,
+      "downloadUrl": null,
+      "artworkUrl": null,
+      "plays": [
+        {
+          "liveUuid": "019e8284-6cd6-7138-99cc-22a335d06b80",
+          "liveSlug": "gigabanana-za-besuto-shikurettoraibu",
+          "liveItemUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+          "liveItemSlug": "gigaba-na-na-za",
+          "liveItemSongUuid": "019e82a6-1b4a-7ec0-b893-a8c5c861cee2",
+          "date": "2013-09-23",
+          "place": "東京 ニッショーホール",
+          "liveItemName": null,
+          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
+          "rawName": "流線プリズム（kradness＆れをる）",
+          "type": "cover",
+          "matchSource": "stripped",
+          "youtubeVideoId": null
+        }
+      ]
+    },
+    {
+      "songUuid": "01a2d450-3785-7374-b906-325fa40450e1",
+      "slug": "click-crack-gigabanana",
+      "songName": "cLick cRack",
+      "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+      "discographySlug": "gigabanana-za-best-norishio",
+      "spotifyTrackId": null,
+      "totalPlays": 1,
+      "firstPlayedDate": "2013-09-23",
+      "lastPlayedDate": "2013-09-23",
+      "musicVideoUrl": null,
+      "downloadUrl": null,
+      "artworkUrl": null,
+      "plays": [
+        {
+          "liveUuid": "019e8284-6cd6-7138-99cc-22a335d06b80",
+          "liveSlug": "gigabanana-za-besuto-shikurettoraibu",
+          "liveItemUuid": "019e8284-94b3-73df-bc42-de6fd1bfd63c",
+          "liveItemSlug": "gigaba-na-na-za",
+          "liveItemSongUuid": "019e82a6-1c66-7a3f-9c91-469f3d73b34b",
+          "date": "2013-09-23",
+          "place": "東京 ニッショーホール",
+          "liveItemName": null,
+          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
+          "rawName": "cLick cRack（れをる＆kradness＆そらる＆96猫）",
+          "type": "cover",
+          "matchSource": "stripped",
+          "youtubeVideoId": null
+        }
+      ]
+    },
+    {
       "songUuid": "019e8282-87ff-7c86-886c-662768f1a782",
       "slug": "otn-big-death-edition",
       "songName": "ギガンティックO.T.N -Big Death Edition-",
@@ -35109,7 +35248,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": null,
       "downloadUrl": "https://reol.lnk.to/_COLOREDDISC",
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc721f26cece2f654a82ba3a",
       "plays": []
     },
     {
@@ -35319,7 +35458,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": null,
       "downloadUrl": "https://reol.lnk.to/EdgeAnimeVer",
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aeae981166f3338982d1d19b",
       "plays": []
     },
     {
@@ -35349,7 +35488,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f2812e00f98cdff64ee2462",
       "plays": []
     },
     {
@@ -35394,7 +35533,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be3696b3a270a64347390fc4",
       "plays": []
     },
     {
@@ -35424,7 +35563,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": "https://youtu.be/eFE87_UX-OM",
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020ddc6f25e4f82d2b73b330fb",
       "plays": []
     },
     {
@@ -35454,7 +35593,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": null,
       "downloadUrl": null,
-      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f",
+      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c089b68e9c3dcdb5797af91f",
       "plays": []
     },
     {
@@ -35484,7 +35623,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": "https://youtu.be/JddQTOY9MZI",
       "downloadUrl": "https://lnk.to/mc_kc",
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026000b937ba3ca57bb8f2f4b0",
       "plays": []
     },
     {
@@ -35514,7 +35653,7 @@
       "lastPlayedDate": null,
       "musicVideoUrl": "https://youtu.be/EUP5aVNDJxk",
       "downloadUrl": "https://kmu.lnk.to/DangerDanger_Remix",
-      "artworkUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2ac9b95e06931e983125df9",
+      "artworkUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2ac9b95e06931e983125df9",
       "plays": []
     },
     {
@@ -35568,6 +35707,36 @@
       "songName": "Bad Apple!!",
       "discographyUuid": "01a2d041-c42e-76f0-93c3-61a7bd2f2ca6",
       "discographySlug": "toho-vocaloid-edm2",
+      "spotifyTrackId": null,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "musicVideoUrl": null,
+      "downloadUrl": null,
+      "artworkUrl": null,
+      "plays": []
+    },
+    {
+      "songUuid": "01a2d483-5149-77bc-bd76-c897520ad24a",
+      "slug": "okochama-sensou-krad-vortex",
+      "songName": "おこちゃま戦争",
+      "discographyUuid": "01a2d483-5144-7ef3-a072-1d4c2c7bb2e7",
+      "discographySlug": "krad-vortex",
+      "spotifyTrackId": null,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "musicVideoUrl": null,
+      "downloadUrl": null,
+      "artworkUrl": null,
+      "plays": []
+    },
+    {
+      "songUuid": "01a2d483-514d-78df-a868-d59a6fcf6d29",
+      "slug": "remocon-krad-vortex",
+      "songName": "リモコン",
+      "discographyUuid": "01a2d483-5144-7ef3-a072-1d4c2c7bb2e7",
+      "discographySlug": "krad-vortex",
       "spotifyTrackId": null,
       "totalPlays": 0,
       "firstPlayedDate": null,

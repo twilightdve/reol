@@ -1053,22 +1053,6 @@
       ]
     },
     {
-      "name": "ギガンティックO.T.N",
-      "count": 2,
-      "sources": [
-        {
-          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
-          "liveSlug": "gigabanana-za-besuto-shikurettoraibu",
-          "date": "2013-09-23"
-        },
-        {
-          "liveTitle": "ウタカツ！スーパーライブ2015",
-          "liveSlug": "2015",
-          "date": "2015-03-22"
-        }
-      ]
-    },
-    {
       "name": "ギミアブレスタッナウ",
       "count": 2,
       "sources": [
@@ -1113,6 +1097,17 @@
           "liveTitle": "Reol「金字塔 リリース記念ライヴ」from YouTube Space Tokyo",
           "liveSlug": "kijoto-youtube-space-tokyo",
           "date": "2020-01-22"
+        }
+      ]
+    },
+    {
+      "name": "cLick cRack",
+      "count": 1,
+      "sources": [
+        {
+          "liveTitle": "ぎがばなな ざ べすと シークレットライブ",
+          "liveSlug": "gigabanana-za-besuto-shikurettoraibu",
+          "date": "2013-09-23"
         }
       ]
     }
@@ -1160,7 +1155,7 @@
   "yearlyOpenerTop": [
     {
       "year": "2013",
-      "topSong": "ギガンティックO.T.N",
+      "topSong": "えれくとりっく・えんじぇぅ",
       "count": 1,
       "sources": [
         {
@@ -1565,6 +1560,7 @@
         "ミラージュ",
         "-BWW SCREAM-",
         "Winners feat. Reol & Giga",
+        "テトロドトキサイザ2号",
         "ニュータイプトーキョー",
         "サマーホラーパーティ",
         "ゆーれいずみー",
@@ -2063,6 +2059,18 @@
       "coverageRate": 1
     },
     {
+      "discographyUuid": "01a2d450-3785-7b0c-8f91-b344089f5092",
+      "discographyTitle": "ぎがばなな ざ べすと ～NORISHIO味～",
+      "discographySlug": "gigabanana-za-best-norishio",
+      "releaseDate": "2013-07-24",
+      "songCount": 4,
+      "playedSongCount": 4,
+      "totalPlays": 5,
+      "firstPlayedDate": "2013-09-23",
+      "lastPlayedDate": "2019-07-14",
+      "coverageRate": 1
+    },
+    {
       "discographyUuid": "019f2411-aa87-7995-9dde-d8aff5ec83b9",
       "discographyTitle": "Reol Oneman Live '美辞学' in YOKOHAMA ARENA",
       "discographySlug": "reol-oneman-live-in-yokohama-arena",
@@ -2452,6 +2460,18 @@
       "discographySlug": "toho-vocaloid-edm2",
       "releaseDate": "2014-08-16",
       "songCount": 1,
+      "playedSongCount": 0,
+      "totalPlays": 0,
+      "firstPlayedDate": null,
+      "lastPlayedDate": null,
+      "coverageRate": 0
+    },
+    {
+      "discographyUuid": "01a2d483-5144-7ef3-a072-1d4c2c7bb2e7",
+      "discographyTitle": "KRAD VORTEX",
+      "discographySlug": "krad-vortex",
+      "releaseDate": "2013-12-04",
+      "songCount": 2,
       "playedSongCount": 0,
       "totalPlays": 0,
       "firstPlayedDate": null,
